@@ -4,7 +4,7 @@
 _fates_text:
 
 .arm
-fn_0017D09C:
+MI_MealYes_BCall:
     @ StackTrace: MI_MealYes::BCall(void)
     mov r0, #0    @ 0017D09C
     bx lr    @ 0017D0A0

@@ -4,7 +4,7 @@
 _fates_text:
 
 .arm
-fn_005090E4:
+ActFuncRange_IsOverRange:
     @ StackTrace: ActFuncRange::IsOverRange(float) const
     ldrb r1, [r0, #8]    @ 005090E4
     cmp r1, #0    @ 005090E8

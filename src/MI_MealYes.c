@@ -1,5 +1,5 @@
 #include "MI_MealYes.h"
 
-int fn_0017D09C(void) {
+int MI_MealYes_BCall(void) {
     return 0;
 }

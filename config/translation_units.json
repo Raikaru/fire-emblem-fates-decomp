@@ -27,6 +27,7 @@
       "functions": [
         {
           "label": "fn_005090E4",
+          "c_name": "ActFuncRange_IsOverRange",
           "retail_name": "ActFuncRange::IsOverRange(float) const",
           "address": "0x005090E4",
           "size": 32,
@@ -47,6 +48,7 @@
       "functions": [
         {
           "label": "fn_0017D09C",
+          "c_name": "MI_MealYes_BCall",
           "retail_name": "MI_MealYes::BCall(void)",
           "address": "0x0017D09C",
           "size": 8,

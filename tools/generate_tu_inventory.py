@@ -145,6 +145,15 @@ def unit_labels(unit: dict[str, Any]) -> list[str]:
     return [str(label) for label in unit.get("function_labels", [])]
 
 
+def function_symbol(unit: dict[str, Any], label: str) -> str:
+    if unit["state"] != "implemented":
+        return label
+    for function in unit.get("functions", []):
+        if str(function["label"]) == label:
+            return str(function.get("c_name", label))
+    return label
+
+
 def byte_rows(data: bytes) -> list[str]:
     return [
         "    .byte " + ",".join(f"0x{value:02X}" for value in data[offset : offset + 16])
@@ -187,13 +196,14 @@ def generate_target_objects(
                     f"{label}: code range 0x{address:08X}+0x{size:X} is outside "
                     f"{code_path}"
                 )
+            symbol = function_symbol(unit, label)
             lines.extend(
                 [
-                    f".global {label}",
-                    f".type {label}, %function",
-                    f"{label}:",
+                    f".global {symbol}",
+                    f".type {symbol}, %function",
+                    f"{symbol}:",
                     *byte_rows(raw),
-                    f".size {label}, .-{label}",
+                    f".size {symbol}, .-{symbol}",
                 ]
             )
         assembly_path.write_text("\n".join(lines) + "\n", encoding="utf-8")

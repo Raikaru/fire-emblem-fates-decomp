@@ -7,6 +7,6 @@ struct ActFuncRange {
     unsigned char enabled;
 };
 
-int fn_005090E4(const struct ActFuncRange *self, float value);
+int ActFuncRange_IsOverRange(const struct ActFuncRange *self, float value);
 
 #endif
