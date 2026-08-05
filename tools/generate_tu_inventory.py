@@ -150,7 +150,7 @@ def function_symbol(unit: dict[str, Any], label: str) -> str:
         return label
     for function in unit.get("functions", []):
         if str(function["label"]) == label:
-            return str(function.get("c_name", label))
+            return str(function.get("cxx_symbol", function.get("c_name", label)))
     return label
 
 

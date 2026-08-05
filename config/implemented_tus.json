@@ -5,19 +5,21 @@
       "name": "ActFuncRange",
       "slug": "ActFuncRange",
       "state": "implemented",
-      "source": "src/ActFuncRange.c",
+      "source": "src/ActFuncRange.cpp",
       "headers": [
         "include/ActFuncRange.h"
       ],
       "functions": [
         {
           "label": "fn_005090E4",
-          "c_name": "ActFuncRange_IsOverRange",
+          "source_name": "ActFuncRange::IsOverRange",
+          "reference_label": "ActFuncRange_IsOverRange",
+          "cxx_symbol": "_ZNK12ActFuncRange11IsOverRangeEf",
           "retail_name": "ActFuncRange::IsOverRange(float) const",
           "address": "0x005090E4",
           "size": 32,
           "reference_assembly": "asm/retail/fn_005090E4.s",
-          "scratch": "EM5nc"
+          "scratch": "T3Afu"
         }
       ]
     },
@@ -25,19 +27,21 @@
       "name": "MI_MealYes",
       "slug": "MI_MealYes",
       "state": "implemented",
-      "source": "src/MI_MealYes.c",
+      "source": "src/MI_MealYes.cpp",
       "headers": [
         "include/MI_MealYes.h"
       ],
       "functions": [
         {
           "label": "fn_0017D09C",
-          "c_name": "MI_MealYes_BCall",
+          "source_name": "MI_MealYes::BCall",
+          "reference_label": "MI_MealYes_BCall",
+          "cxx_symbol": "_ZN10MI_MealYes5BCallEv",
           "retail_name": "MI_MealYes::BCall(void)",
           "address": "0x0017D09C",
           "size": 8,
           "reference_assembly": "asm/retail/fn_0017D09C.s",
-          "scratch": "RSEp2"
+          "scratch": "Xjddb"
         }
       ]
     }

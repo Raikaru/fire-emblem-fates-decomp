@@ -18,8 +18,8 @@ Examples:
       --context include/context.h \
       --label fn_00100048
 
-The default flags target Thumb C at -O2. Pass --flags "-O2 --cpp --arm"
-(or another explicit ARMCC flag string) when probing a different mode.
+The default flags target ARM C++ at -O2. Pass --flags "-O2 --c90 --arm"
+(or another explicit ARMCC flag string) when probing C output.
 """
 
 from __future__ import annotations
@@ -38,7 +38,7 @@ ROOT = Path(__file__).resolve().parents[1]
 API = "https://decomp.me"
 USER_AGENT = "decomp-permuter"
 DEFAULT_PLATFORM = "n3ds"
-DEFAULT_FLAGS = "-O2 --c90 --thumb"
+DEFAULT_FLAGS = "-O2 --cpp --arm"
 
 
 def _request(

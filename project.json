@@ -27,6 +27,6 @@
     "family": "ARMCC",
     "version": "4.1",
     "build": "713",
-    "flags": "-O2 --c90 --arm"
+    "flags": "-O2 --cpp --arm"
   }
 }

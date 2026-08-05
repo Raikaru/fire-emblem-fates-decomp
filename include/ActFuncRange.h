@@ -5,8 +5,8 @@ struct ActFuncRange {
     unsigned char pad[4];
     float limit;
     unsigned char enabled;
-};
 
-int ActFuncRange_IsOverRange(const struct ActFuncRange *self, float value);
+    int IsOverRange(float value) const;
+};
 
 #endif

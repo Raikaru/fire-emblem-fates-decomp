@@ -105,9 +105,11 @@ def main() -> int:
                 fail(f"{name}: {label} is absent from {symbols_path}")
             if state == "implemented":
                 function = next(item for item in functions if str(item["label"]) == label)
-                c_name = str(function.get("c_name", label))
-                if c_name not in source_text:
-                    fail(f"{name}: {c_name} is not present in {source_path}")
+                source_name = str(
+                    function.get("source_name", function.get("c_name", label))
+                )
+                if source_name not in source_text:
+                    fail(f"{name}: {source_name} is not present in {source_path}")
                 address = int(str(function["address"]), 0)
                 if int(entry["address"]) != address:
                     fail(
@@ -128,9 +130,16 @@ def main() -> int:
                 reference_path = resolve(Path(function["reference_assembly"]))
                 if not reference_path.is_file():
                     fail(f"{label}: reference assembly not found: {reference_path}")
-                if c_name not in reference_path.read_text(encoding="utf-8"):
+                reference_label = str(
+                    function.get(
+                        "reference_label",
+                        function.get("c_name", source_name),
+                    )
+                )
+                if reference_label not in reference_path.read_text(encoding="utf-8"):
                     fail(
-                        f"{label}: reference assembly does not contain {c_name}"
+                        f"{label}: reference assembly does not contain "
+                        f"{reference_label}"
                     )
 
         function_count += len(labels)
