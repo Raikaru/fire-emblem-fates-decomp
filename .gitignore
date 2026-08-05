@@ -1,0 +1,24 @@
+# Original media and generated extraction data
+*.cci
+*.3ds
+*.3dz
+*.cia
+build/
+extracted/
+.venv/
+__pycache__/
+*.pyc
+
+# Generated decompilation artifacts
+*.elf
+*.map
+*.o
+
+# Downloaded tool installations
+/tools/ctrtool/
+/tools/objdiff/
+/tools/ghidra/*.zip
+/tools/ghidra/ghidra_*/
+!/tools/ghidra/ghidra_scripts/
+!/tools/ghidra/ghidra_scripts/**
+/tools/m2c/

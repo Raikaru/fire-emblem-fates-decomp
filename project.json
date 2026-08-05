@@ -1,0 +1,32 @@
+{
+  "title": "Fire Emblem Fates - Special Edition (USA)",
+  "rom": "../Fire Emblem Fates - Special Edition (USA)/Fire Emblem Fates - Special Edition (USA).cci",
+  "partition": 0,
+  "title_id": "0004000000179800",
+  "product_code": "CTR-P-BFZE",
+  "code": {
+    "text_address": "0x00100000",
+    "text_size": "0x0051011C",
+    "text_max_size": "0x00511000",
+    "ro_address": "0x00611000",
+    "ro_size": "0x000A23B0",
+    "ro_max_size": "0x000A3000",
+    "data_address": "0x006B4000",
+    "data_size": "0x0004AF50",
+    "data_max_size": "0x0004B000",
+    "bss_size": "0x0007BE28"
+  },
+  "debug": {
+    "romfs_directory": "debug",
+    "name_file": "name.StackTrace",
+    "address_file": "addr.StackTrace"
+  },
+  "compiler": {
+    "platform": "n3ds",
+    "id": "armcc_41_713",
+    "family": "ARMCC",
+    "version": "4.1",
+    "build": "713",
+    "flags": "-O2 --c90 --arm"
+  }
+}
