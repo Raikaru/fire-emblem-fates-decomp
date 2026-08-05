@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "translation_units": [
+    {
+      "name": "ActFuncRange",
+      "slug": "ActFuncRange",
+      "state": "implemented",
+      "source": "src/ActFuncRange.c",
+      "headers": [
+        "include/ActFuncRange.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_005090E4",
+          "retail_name": "ActFuncRange::IsOverRange(float) const",
+          "address": "0x005090E4",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_005090E4.s",
+          "scratch": "EM5nc"
+        }
+      ]
+    },
+    {
+      "name": "MI_MealYes",
+      "slug": "MI_MealYes",
+      "state": "implemented",
+      "source": "src/MI_MealYes.c",
+      "headers": [
+        "include/MI_MealYes.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0017D09C",
+          "retail_name": "MI_MealYes::BCall(void)",
+          "address": "0x0017D09C",
+          "size": 8,
+          "reference_assembly": "asm/retail/fn_0017D09C.s",
+          "scratch": "RSEp2"
+        }
+      ]
+    }
+  ]
+}

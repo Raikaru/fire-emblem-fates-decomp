@@ -58,9 +58,14 @@ def old_units(path: Path) -> list[dict[str, Any]]:
     return list(document.get("translation_units", document.get("units", [])))
 
 
-def implemented_units(path: Path) -> dict[str, dict[str, Any]]:
+def implemented_units(
+    manifest_path: Path, registry_path: Path | None = None
+) -> dict[str, dict[str, Any]]:
     result: dict[str, dict[str, Any]] = {}
-    for unit in old_units(path):
+    candidates = old_units(manifest_path)
+    if registry_path is not None:
+        candidates.extend(old_units(registry_path))
+    for unit in candidates:
         state = unit.get("state", "implemented" if unit.get("source") else "inventory")
         if state != "implemented" or not unit.get("source"):
             continue
@@ -73,9 +78,11 @@ def implemented_units(path: Path) -> dict[str, dict[str, Any]]:
 
 
 def build_units(
-    entries: list[dict[str, Any]], old_manifest: Path
+    entries: list[dict[str, Any]],
+    old_manifest: Path,
+    implementation_registry: Path | None = None,
 ) -> tuple[list[dict[str, Any]], int]:
-    preserved = implemented_units(old_manifest)
+    preserved = implemented_units(old_manifest, implementation_registry)
     grouped: dict[str, list[str]] = {}
     entry_by_label = {str(entry["label"]): entry for entry in entries}
     for entry in entries:
@@ -249,6 +256,12 @@ def main() -> int:
         "--manifest", type=Path, default=ROOT / "config/translation_units.json"
     )
     parser.add_argument(
+        "--implemented",
+        type=Path,
+        default=ROOT / "config/implemented_tus.json",
+        help="registry of source-backed translation units",
+    )
+    parser.add_argument(
         "--objdiff", type=Path, default=ROOT / "objdiff.json"
     )
     parser.add_argument(
@@ -266,13 +279,16 @@ def main() -> int:
 
     symbols_path = resolve(args.symbols)
     manifest_path = resolve(args.manifest)
+    implementation_registry = resolve(args.implemented)
     objdiff_path = resolve(args.objdiff)
     code_path = resolve(args.code)
     target_dir = resolve(args.target_dir)
     symbols = load_json(symbols_path)
     project = load_json(ROOT / "project.json")
     entries = list(symbols["entries"])
-    units, implemented_count = build_units(entries, manifest_path)
+    units, implemented_count = build_units(
+        entries, manifest_path, implementation_registry
+    )
     labels = [
         label
         for unit in units
