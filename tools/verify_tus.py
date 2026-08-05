@@ -1,0 +1,123 @@
+#!/usr/bin/env python3
+"""Validate Fates translation-unit metadata against retail symbols."""
+
+from __future__ import annotations
+
+import argparse
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def resolve(path: Path) -> Path:
+    return path if path.is_absolute() else ROOT / path
+
+
+def load_json(path: Path) -> dict:
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def fail(message: str) -> None:
+    raise ValueError(message)
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--manifest", type=Path, default=ROOT / "config/translation_units.json"
+    )
+    parser.add_argument("--project", type=Path, default=ROOT / "project.json")
+    parser.add_argument(
+        "--symbols", type=Path, default=ROOT / "build/verify/symbols.json"
+    )
+    args = parser.parse_args()
+
+    manifest_path = resolve(args.manifest)
+    project_path = resolve(args.project)
+    symbols_path = resolve(args.symbols)
+    manifest = load_json(manifest_path)
+    project = load_json(project_path)
+    symbols = load_json(symbols_path)
+
+    project_compiler = project.get("compiler", {}).get("id")
+    manifest_compiler = manifest.get("compiler")
+    if manifest_compiler != project_compiler:
+        fail(
+            f"manifest compiler {manifest_compiler!r} does not match "
+            f"project compiler {project_compiler!r}"
+        )
+
+    symbol_by_label = {entry["label"]: entry for entry in symbols["entries"]}
+    seen_sources: set[str] = set()
+    seen_labels: set[str] = set()
+    function_count = 0
+
+    for unit in manifest["translation_units"]:
+        name = str(unit["name"])
+        source_path = resolve(Path(unit["source"]))
+        if not source_path.is_file():
+            fail(f"{name}: source file not found: {source_path}")
+        source_key = str(source_path.resolve()).casefold()
+        if source_key in seen_sources:
+            fail(f"{name}: source file is listed by multiple translation units")
+        seen_sources.add(source_key)
+        source_text = source_path.read_text(encoding="utf-8")
+
+        for header in unit.get("headers", []):
+            header_path = resolve(Path(header))
+            if not header_path.is_file():
+                fail(f"{name}: header file not found: {header_path}")
+
+        functions = unit.get("functions", [])
+        if not functions:
+            fail(f"{name}: translation unit has no functions")
+        for function in functions:
+            label = str(function["label"])
+            if label in seen_labels:
+                fail(f"duplicate function label: {label}")
+            seen_labels.add(label)
+            if label not in source_text:
+                fail(f"{name}: {label} is not present in {source_path}")
+            entry = symbol_by_label.get(label)
+            if entry is None:
+                fail(f"{name}: {label} is absent from {symbols_path}")
+            address = int(str(function["address"]), 0)
+            if int(entry["address"]) != address:
+                fail(
+                    f"{label}: manifest address 0x{address:08X} does not match "
+                    f"retail address 0x{int(entry['address']):08X}"
+                )
+            size = int(function["size"])
+            if int(entry["size"]) != size:
+                fail(
+                    f"{label}: manifest size {size} does not match "
+                    f"retail size {int(entry['size'])}"
+                )
+            if function.get("retail_name") != entry.get("name"):
+                fail(
+                    f"{label}: manifest retail name does not match "
+                    f"{entry.get('name')!r}"
+                )
+            reference_path = resolve(Path(function["reference_assembly"]))
+            if not reference_path.is_file():
+                fail(f"{label}: reference assembly not found: {reference_path}")
+            if label not in reference_path.read_text(encoding="utf-8"):
+                fail(f"{label}: reference assembly does not contain its label")
+            function_count += 1
+
+        print(f"{name}: {len(functions)} function(s) -> {source_path.relative_to(ROOT)}")
+
+    print(
+        f"validated {len(manifest['translation_units'])} translation unit(s), "
+        f"{function_count} function(s)"
+    )
+    return 0
+
+
+if __name__ == "__main__":
+    try:
+        raise SystemExit(main())
+    except (KeyError, TypeError, ValueError, OSError, json.JSONDecodeError) as error:
+        print(f"verify_tus: {error}")
+        raise SystemExit(1)

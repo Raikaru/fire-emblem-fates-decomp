@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "compiler": "armcc_41_713",
+  "flags": "-O2 --c90 --arm",
+  "translation_units": [
+    {
+      "name": "ActFuncRange",
+      "source": "src/ActFuncRange.c",
+      "headers": [
+        "include/ActFuncRange.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_005090E4",
+          "retail_name": "ActFuncRange::IsOverRange(float) const",
+          "address": "0x005090E4",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_005090E4.s",
+          "scratch": "EM5nc"
+        }
+      ]
+    }
+  ]
+}

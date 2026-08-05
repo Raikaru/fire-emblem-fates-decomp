@@ -11,7 +11,7 @@ Examples:
       --target-asm build/fn_00100048.s \
       --source build/fn_00100048.c \
       --label fn_00100048 \
-      --against armcc_40_771,armcc_41_1454
+      --against armcc_41_713,armcc_41_1454
   python tools/decompme.py --upload \
       --target-asm build/fn_00100048.s \
       --source build/fn_00100048.c \
@@ -27,10 +27,13 @@ from __future__ import annotations
 import argparse
 import json
 from pathlib import Path
+import re
 import sys
 import urllib.error
 import urllib.parse
 import urllib.request
+
+ROOT = Path(__file__).resolve().parents[1]
 
 API = "https://decomp.me"
 USER_AGENT = "decomp-permuter"
@@ -129,6 +132,39 @@ def _read(path: Path | None) -> str:
     return path.read_text(encoding="utf-8") if path else ""
 
 
+_INCLUDE_RE = re.compile(r"^(\s*)#include\s+\"([^\"]+)\"\s*$", re.MULTILINE)
+
+
+def _find_include(name: str, source_path: Path, include_dirs: list[Path]) -> Path:
+    for directory in (source_path.parent, *include_dirs):
+        candidate = (directory / name).resolve()
+        if candidate.is_file():
+            return candidate
+    raise ValueError(f"quoted include not found: {name} from {source_path}")
+
+
+def _flatten_includes(
+    path: Path, include_dirs: list[Path], stack: tuple[Path, ...] = ()
+) -> str:
+    source_path = path.resolve()
+    if source_path in stack:
+        chain = " -> ".join(str(item) for item in (*stack, source_path))
+        raise ValueError(f"recursive quoted include: {chain}")
+    source = source_path.read_text(encoding="utf-8")
+
+    def replace(match: re.Match[str]) -> str:
+        indent, name = match.groups()
+        include_path = _find_include(name, source_path, include_dirs)
+        included = _flatten_includes(include_path, include_dirs, (*stack, source_path))
+        return (
+            f"{indent}/* begin include: {name} */\n"
+            f"{included}\n"
+            f"{indent}/* end include: {name} */"
+        )
+
+    return _INCLUDE_RE.sub(replace, source)
+
+
 def _compiler_set(raw: str | None, available: list[str]) -> list[str]:
     if not raw or raw.lower() == "all":
         return available
@@ -169,6 +205,18 @@ def main() -> int:
     parser.add_argument("--target-asm", type=Path)
     parser.add_argument("--source", type=Path)
     parser.add_argument("--context", type=Path)
+    parser.add_argument(
+        "--flatten-includes",
+        action="store_true",
+        help="inline local quoted includes before sending source to decomp.me",
+    )
+    parser.add_argument(
+        "--include-dir",
+        action="append",
+        type=Path,
+        default=[],
+        help="additional include directory for --flatten-includes",
+    )
     parser.add_argument("--label", required=False, help="target function label")
     parser.add_argument("--slug", help="probe an existing scratch instead of creating")
     parser.add_argument("--name")
@@ -192,7 +240,15 @@ def main() -> int:
         if not args.source:
             parser.error("--upload/--probe require --source")
 
-        source = _read(args.source)
+        if args.flatten_includes:
+            include_dirs = [ROOT / "include"]
+            include_dirs.extend(
+                path if path.is_absolute() else Path.cwd() / path
+                for path in args.include_dir
+            )
+            source = _flatten_includes(args.source, include_dirs)
+        else:
+            source = _read(args.source)
         context = _read(args.context)
         available = compilers(args.platform)
         if args.compiler not in available and not args.slug:
