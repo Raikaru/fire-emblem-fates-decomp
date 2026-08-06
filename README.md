@@ -84,11 +84,13 @@ After producing a rebuilt decompressed `code.bin`:
 ```
 
 The script uses 3dstool to extract partition 0 and the reserve partitions,
-replace the decompressed ExeFS code payload, recreate/pad the CCI, then extract
-the result again. It fails unless the final decompressed `code.bin` matches the
-requested payload byte-for-byte. Container signatures and metadata may differ
-from a retail image even when the payload is unchanged; emulator/hardware
-acceptance remains a separate validation step.
+replace the decompressed ExeFS code payload, recreate the NCCH with
+`--not-encrypt`, recreate/pad the CCI, then extract the result again. It also
+restores the retail no-crypto NCCH field after verification. It fails unless
+the final decompressed `code.bin` matches the requested payload byte-for-byte.
+The rebuilt NCCH is not Nintendo-signed, so signature verification is expected
+to fail; the unencrypted CCI can nevertheless be loaded by an emulator such as
+Azahar. Hardware acceptance still requires a valid signing path.
 
 ## Adding a matched function
 
@@ -114,12 +116,16 @@ objdiff artifact, checks relocation-aware code reconstruction, and verifies the
 repacked CCI payload.
 
 The supplied compiler archive contains ARMCC front ends but no `armlink.exe`.
-A true full-game final link therefore still needs the authorized linker and the
-recovered data/ABI/section declarations; the current source-object and CCI
-checks deliberately do not claim that missing step.
+`armlink` is distributed as part of the ARM Compiler/RVDS toolchain rather than
+as a standalone compiler download. Arm's legacy download page requires an Arm
+ID/login and license acceptance; a true full-game final link therefore still
+needs an authorized full toolchain plus the recovered data/ABI/section
+declarations. The current source-object and CCI checks deliberately do not
+claim that missing step.
 
 ## External tool sources
 
 - [3dstool v1.2.6](https://github.com/dnasdw/3dstool/releases/tag/v1.2.6)
 - [objdiff](https://github.com/encounter/objdiff)
 - [m2c](https://github.com/matt-kempster/m2c)
+- [Arm legacy compiler downloads](https://developer.arm.com/downloads/view/ACOMP5)

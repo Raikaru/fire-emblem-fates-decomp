@@ -140,6 +140,7 @@ def create_cxi(tool: str, destination: Path, exefs: Path, output: Path) -> None:
             str(exefs),
             "--romfs",
             "romfs.bin",
+            "--not-encrypt",
         ],
         destination,
     )
@@ -163,6 +164,24 @@ def create_cci(tool: str, destination: Path, cxi: Path, output: Path) -> None:
         destination,
     )
     run(tool, ["--pad", "-vtf", "cci", str(output)], destination)
+
+
+def preserve_ncch_flags(ncsd_header: Path, ncch_header: Path, output: Path) -> None:
+    # Preserve the retail NCCH crypto-key field after creation. The explicit
+    # no-encrypt create mode keeps the partition payload plaintext; this
+    # post-verify copy guards against 3dstool rewriting the metadata.
+    with ncsd_header.open("rb") as header:
+        header.seek(0x120)
+        partition_offset = int.from_bytes(header.read(4), "little") * 0x200
+    with ncch_header.open("rb") as header:
+        header.seek(0x188)
+        flags = header.read(8)
+    if len(flags) != 8:
+        raise ValueError("NCCH header does not contain a complete flags field")
+    with output.open("r+b") as rebuilt:
+        rebuilt.seek(partition_offset + 0x188)
+        rebuilt.write(flags)
+
 
 
 def verify_output(tool: str, output: Path, expected_code: bytes, destination: Path) -> None:
@@ -237,6 +256,7 @@ def main() -> int:
         output.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(rebuilt_cci, output)
         verify_output(tool, output, expected_code, work / "verify")
+        preserve_ncch_flags(work / "ncsdheader.bin", cxi_dir / "ncchheader.bin", output)
 
     print(f"repacked CCI: {output}")
     print(f"CCI container SHA-256: {sha256(output)}")

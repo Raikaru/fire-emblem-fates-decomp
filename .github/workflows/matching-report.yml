@@ -81,6 +81,7 @@ jobs:
       - name: Upload Decomp.dev report
         uses: actions/upload-artifact@v4
         with:
+          name: Fates_report
           path: |
             build/verify/Fates_report.json
             build/dashboard/index.html

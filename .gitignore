@@ -17,6 +17,7 @@ __pycache__/
 # Downloaded tool installations
 /tools/ctrtool/
 /tools/3dstool/
+/tools/azahar/
 /tools/objdiff/
 /tools/ghidra/*.zip
 /tools/ghidra/ghidra_*/
