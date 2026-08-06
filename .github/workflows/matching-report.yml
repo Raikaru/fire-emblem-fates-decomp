@@ -68,6 +68,9 @@ jobs:
       - name: Generate progress report
         shell: pwsh
         run: .\tools\objdiff\objdiff-cli.exe report generate -p . -o build\verify\Fates_report.json -f json
+      - name: Validate relocation-free code reconstruction
+        shell: pwsh
+        run: .\.venv\Scripts\python.exe tools\patch_retail_code.py
       - name: Upload Decomp.dev report
         uses: actions/upload-artifact@v4
         with:
