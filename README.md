@@ -48,6 +48,10 @@ proven game-owned function/data anchors are in
 literal-pool addresses and the `DishWindow` string against the extracted
 retail image. These are link-layout foundations, not a claim that every class
 or global declaration has been recovered.
+`config/abi_layout.json` records only ABI fields directly evidenced by retail
+instructions so far (`ProcInst::proc_desc`, `name_hash`, and `state`); it is
+intentionally incomplete until the remaining class and descriptor layouts are
+recovered.
 
 ## Build and matching report
 

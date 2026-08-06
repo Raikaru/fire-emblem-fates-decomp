@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "source": "build/verify/retail.s and source-backed function declarations",
+  "structures": [
+    {
+      "name": "ProcInst",
+      "known_size": null,
+      "fields": [
+        {
+          "name": "proc_desc",
+          "offset": "0x004",
+          "type": "const ProcDesc *",
+          "evidence": {
+            "function": "0x003D277C",
+            "instruction": "ldr r1, [r0, #4]"
+          }
+        },
+        {
+          "name": "name_hash",
+          "offset": "0x02C",
+          "type": "int",
+          "evidence": {
+            "function": "0x003D27D0",
+            "instruction": "ldr r1, [r0, #0x2c]"
+          }
+        },
+        {
+          "name": "state",
+          "offset": "0x854",
+          "type": "unsigned char",
+          "evidence": {
+            "function": "0x0017D0A8",
+            "instruction": "strb r1, [r0, #0x854]"
+          }
+        }
+      ]
+    },
+    {
+      "name": "ProcDesc",
+      "known_size": null,
+      "fields": [],
+      "note": "The descriptor addresses are recovered; descriptor field layout is not yet proven."
+    }
+  ]
+}

@@ -53,6 +53,44 @@ def find_function_entry(entries: list[dict[str, Any]], name: str) -> dict[str, A
         )
     return matches[0]
 
+def validate_abi(
+    abi: dict[str, Any],
+    regions: list[dict[str, Any]],
+    entries: list[dict[str, Any]],
+) -> int:
+    checked_fields = 0
+    for structure in abi.get("structures", []):
+        previous_offset = -1
+        for field in structure.get("fields", []):
+            offset = number(field["offset"])
+            if offset <= previous_offset:
+                raise ValueError(
+                    f"{structure['name']}: ABI field offsets are not ascending"
+                )
+            previous_offset = offset
+            evidence = field.get("evidence", {})
+            function_address = evidence.get("function")
+            if function_address is None:
+                raise ValueError(
+                    f"{structure['name']}.{field['name']}: missing evidence function"
+                )
+            function_address_int = number(function_address)
+            region_for(regions, function_address_int)
+            if not any(
+                number(entry.get("address", 0)) == function_address_int
+                for entry in entries
+            ):
+                raise ValueError(
+                    f"{structure['name']}.{field['name']}: evidence function "
+                    f"0x{function_address_int:08X} is absent from StackTrace symbols"
+                )
+            if not str(evidence.get("instruction", "")).strip():
+                raise ValueError(
+                    f"{structure['name']}.{field['name']}: missing instruction evidence"
+                )
+            checked_fields += 1
+    return checked_fields
+
 
 def validate(
     code_path: Path,
@@ -60,7 +98,8 @@ def validate(
     symbols: dict[str, Any],
     project: dict[str, Any],
     stack_symbols: dict[str, Any],
-) -> tuple[int, int]:
+    abi: dict[str, Any],
+) -> tuple[int, int, int]:
     code = resolve(code_path).read_bytes()
     regions = list(layout["regions"])
     if not regions:
@@ -127,6 +166,7 @@ def validate(
             raise ValueError(f"project code {max_field} disagrees with layout")
 
     entries = list(stack_symbols.get("entries", []))
+    checked_fields = validate_abi(abi, regions, entries)
     checked_functions = 0
     checked_objects = 0
     for symbol in symbols.get("symbols", []):
@@ -176,7 +216,7 @@ def validate(
                 raise ValueError(f"{name}: recovered object value does not match code.bin")
         checked_objects += 1
 
-    return checked_functions, checked_objects
+    return checked_functions, checked_objects, checked_fields
 
 
 def main() -> int:
@@ -184,6 +224,7 @@ def main() -> int:
     parser.add_argument("--code", type=Path, default=ROOT / "build/verify/exefs/code.bin")
     parser.add_argument("--layout", type=Path, default=ROOT / "config/retail_layout.json")
     parser.add_argument("--symbols", type=Path, default=ROOT / "config/retail_symbols.json")
+    parser.add_argument("--abi", type=Path, default=ROOT / "config/abi_layout.json")
     parser.add_argument("--project", type=Path, default=ROOT / "project.json")
     parser.add_argument(
         "--stack-symbols",
@@ -192,15 +233,19 @@ def main() -> int:
         help="StackTrace-derived symbols.json used to verify function anchors",
     )
     args = parser.parse_args()
-    functions, objects = validate(
+    functions, objects, fields = validate(
         args.code,
         load_json(args.layout),
         load_json(args.symbols),
         load_json(args.project),
         load_json(args.stack_symbols),
+        load_json(args.abi),
     )
     print(f"validated retail layout: {resolve(args.code)}")
-    print(f"validated {functions} function anchor(s) and {objects} data anchor(s)")
+    print(
+        f"validated {functions} function anchor(s), {objects} data anchor(s), "
+        f"and {fields} ABI field anchor(s)"
+    )
     return 0
 
 
