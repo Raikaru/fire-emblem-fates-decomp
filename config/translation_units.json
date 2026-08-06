@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 77,
-  "translation_unit_count": 1067,
+  "implemented_function_count": 83,
+  "translation_unit_count": 1073,
   "translation_units": [
     {
       "name": "ActFuncRange",
@@ -836,6 +836,28 @@
       "function_count": 1
     },
     {
+      "name": "JobIntroWaitCamera_Leave",
+      "slug": "JobIntroWaitCamera_Leave",
+      "state": "implemented",
+      "source": "src/JobIntroWaitCamera_Leave.cpp",
+      "headers": [
+        "include/JobIntroWaitCamera.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0020CC40",
+          "source_name": "JobIntroWaitCamera::Leave",
+          "reference_label": "JobIntroWaitCamera_Leave",
+          "cxx_symbol": "_ZN18JobIntroWaitCamera5LeaveEv",
+          "retail_name": "JobIntroWaitCamera::Leave(void)",
+          "address": "0x0020CC40",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_0020CC40.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "MI_JailPrisonerMenu_Empty_OnSelect",
       "slug": "MI_JailPrisonerMenu_Empty_OnSelect",
       "state": "implemented",
@@ -927,6 +949,28 @@
       "function_count": 1
     },
     {
+      "name": "MapFileMenu_DrawBackCursor",
+      "slug": "MapFileMenu_DrawBackCursor",
+      "state": "implemented",
+      "source": "src/MapFileMenu_DrawBackCursor.cpp",
+      "headers": [
+        "include/MapFileMenu.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0019EE08",
+          "source_name": "MapFileMenu::DrawBackCursor",
+          "reference_label": "MapFileMenu_DrawBackCursor",
+          "cxx_symbol": "_ZN11MapFileMenu14DrawBackCursorEv",
+          "retail_name": "MapFileMenu::DrawBackCursor(void)",
+          "address": "0x0019EE08",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_0019EE08.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "MovieViewer_Finalize",
       "slug": "MovieViewer_Finalize",
       "state": "implemented",
@@ -1011,6 +1055,28 @@
           "size": 4,
           "reference_assembly": "asm/retail/fn_00180304.s",
           "scratch": "KeBQI"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "ProcInst_Tick",
+      "slug": "ProcInst_Tick",
+      "state": "implemented",
+      "source": "src/ProcInst_Tick.cpp",
+      "headers": [
+        "include/ProcInst.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004EE0B8",
+          "source_name": "ProcInst::Tick",
+          "reference_label": "ProcInst_Tick",
+          "cxx_symbol": "_ZN8ProcInst4TickEv",
+          "retail_name": "ProcInst::Tick(void)",
+          "address": "0x004EE0B8",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_004EE0B8.s"
         }
       ],
       "function_count": 1
@@ -1192,6 +1258,28 @@
           "address": "0x00210A94",
           "size": 4,
           "reference_assembly": "asm/retail/fn_00210A94.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "RelianceRecallMenu_Tick",
+      "slug": "RelianceRecallMenu_Tick",
+      "state": "implemented",
+      "source": "src/RelianceRecallMenu_Tick.cpp",
+      "headers": [
+        "include/RelianceRecallMenu.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00210F6C",
+          "source_name": "RelianceRecallMenu::Tick",
+          "reference_label": "RelianceRecallMenu_Tick",
+          "cxx_symbol": "_ZN18RelianceRecallMenu4TickEv",
+          "retail_name": "RelianceRecallMenu::Tick(void)",
+          "address": "0x00210F6C",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_00210F6C.s"
         }
       ],
       "function_count": 1
@@ -1579,6 +1667,50 @@
           "size": 4,
           "reference_assembly": "asm/retail/fn_00216DB4.s",
           "scratch": "TFuO7"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "UnitIconInstance_OnEnd",
+      "slug": "UnitIconInstance_OnEnd",
+      "state": "implemented",
+      "source": "src/UnitIconInstance_OnEnd.cpp",
+      "headers": [
+        "include/UnitIconInstance.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001F230C",
+          "source_name": "UnitIconInstance::OnEnd",
+          "reference_label": "UnitIconInstance_OnEnd",
+          "cxx_symbol": "_ZN16UnitIconInstance5OnEndEv",
+          "retail_name": "UnitIconInstance::OnEnd(void)",
+          "address": "0x001F230C",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_001F230C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "UnitViewerCamera_Leave",
+      "slug": "UnitViewerCamera_Leave",
+      "state": "implemented",
+      "source": "src/UnitViewerCamera_Leave.cpp",
+      "headers": [
+        "include/UnitViewerCamera.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001F2FE4",
+          "source_name": "UnitViewerCamera::Leave",
+          "reference_label": "UnitViewerCamera_Leave",
+          "cxx_symbol": "_ZN16UnitViewerCamera5LeaveEv",
+          "retail_name": "UnitViewerCamera::Leave(void)",
+          "address": "0x001F2FE4",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_001F2FE4.s"
         }
       ],
       "function_count": 1
@@ -8718,11 +8850,10 @@
       "name": "JobIntroWaitCamera",
       "slug": "JobIntroWaitCamera",
       "state": "inventory",
-      "function_count": 11,
+      "function_count": 10,
       "function_labels": [
         "fn_0020CC0C",
         "fn_0020CC38",
-        "fn_0020CC40",
         "fn_0020CC44",
         "fn_0020CC70",
         "fn_0050D248",
@@ -10120,10 +10251,9 @@
       "name": "MapFileMenu",
       "slug": "MapFileMenu",
       "state": "inventory",
-      "function_count": 6,
+      "function_count": 5,
       "function_labels": [
         "fn_0019EDC8",
-        "fn_0019EE08",
         "fn_0019EE0C",
         "fn_0019F16C",
         "fn_0019F170",
@@ -11812,7 +11942,7 @@
       "name": "ProcInst",
       "slug": "ProcInst",
       "state": "inventory",
-      "function_count": 20,
+      "function_count": 19,
       "function_labels": [
         "fn_00109AC4",
         "fn_0010A0F4",
@@ -11825,7 +11955,6 @@
         "fn_004EDEF8",
         "fn_004EDFCC",
         "fn_004EE098",
-        "fn_004EE0B8",
         "fn_004EE0BC",
         "fn_004EE170",
         "fn_004EE200",
@@ -12827,14 +12956,13 @@
       "name": "RelianceRecallMenu",
       "slug": "RelianceRecallMenu",
       "state": "inventory",
-      "function_count": 12,
+      "function_count": 11,
       "function_labels": [
         "fn_00125C64",
         "fn_00210A98",
         "fn_00210BC8",
         "fn_00210C70",
         "fn_00210CD4",
-        "fn_00210F6C",
         "fn_00210F70",
         "fn_00210FBC",
         "fn_00211144",
@@ -15362,11 +15490,10 @@
       "name": "UnitIconInstance",
       "slug": "UnitIconInstance",
       "state": "inventory",
-      "function_count": 10,
+      "function_count": 9,
       "function_labels": [
         "fn_001F1F68",
         "fn_001F21CC",
-        "fn_001F230C",
         "fn_001F2310",
         "fn_001F23D0",
         "fn_001F24F8",
@@ -15643,11 +15770,10 @@
       "name": "UnitViewerCamera",
       "slug": "UnitViewerCamera",
       "state": "inventory",
-      "function_count": 13,
+      "function_count": 12,
       "function_labels": [
         "fn_001F299C",
         "fn_001F2FDC",
-        "fn_001F2FE4",
         "fn_001F2FE8",
         "fn_001F2FEC",
         "fn_001F3208",

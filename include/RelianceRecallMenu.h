@@ -3,6 +3,7 @@
 
 struct RelianceRecallMenu {
     void AfterBuild(void);
+    void Tick(void);
 };
 
 #endif

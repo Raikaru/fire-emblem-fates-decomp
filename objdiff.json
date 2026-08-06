@@ -342,6 +342,15 @@
       "base_path": "build/tu-base/GameMessage_SEClose.o"
     },
     {
+      "name": "JobIntroWaitCamera_Leave",
+      "target_path": "build/tu-targets/JobIntroWaitCamera_Leave.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/JobIntroWaitCamera_Leave.o"
+    },
+    {
       "name": "MI_JailPrisonerMenu_Empty_OnSelect",
       "target_path": "build/tu-targets/MI_JailPrisonerMenu_Empty_OnSelect.o",
       "metadata": {
@@ -378,6 +387,15 @@
       "base_path": "build/tu-base/MI_ScoutNo_ACall.o"
     },
     {
+      "name": "MapFileMenu_DrawBackCursor",
+      "target_path": "build/tu-targets/MapFileMenu_DrawBackCursor.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/MapFileMenu_DrawBackCursor.o"
+    },
+    {
       "name": "MovieViewer_Finalize",
       "target_path": "build/tu-targets/MovieViewer_Finalize.o",
       "metadata": {
@@ -412,6 +430,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/ProcDining_NoMeal.o"
+    },
+    {
+      "name": "ProcInst_Tick",
+      "target_path": "build/tu-targets/ProcInst_Tick.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcInst_Tick.o"
     },
     {
       "name": "ProcJobGroup_EndGroup",
@@ -484,6 +511,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/RelianceRecallMenu_AfterBuild.o"
+    },
+    {
+      "name": "RelianceRecallMenu_Tick",
+      "target_path": "build/tu-targets/RelianceRecallMenu_Tick.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/RelianceRecallMenu_Tick.o"
     },
     {
       "name": "ShadowActor_OnDrawOpa",
@@ -637,6 +673,24 @@
         "complete": false
       },
       "base_path": "build/tu-base/TouchButtonCallback_OnTrigger.o"
+    },
+    {
+      "name": "UnitIconInstance_OnEnd",
+      "target_path": "build/tu-targets/UnitIconInstance_OnEnd.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/UnitIconInstance_OnEnd.o"
+    },
+    {
+      "name": "UnitViewerCamera_Leave",
+      "target_path": "build/tu-targets/UnitViewerCamera_Leave.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/UnitViewerCamera_Leave.o"
     },
     {
       "name": "WaitingCamera_Leave",

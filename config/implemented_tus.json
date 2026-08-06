@@ -1668,6 +1668,132 @@
           "reference_assembly": "asm/retail/fn_001E97E4.s"
         }
       ]
+    },
+    {
+      "name": "MapFileMenu_DrawBackCursor",
+      "slug": "MapFileMenu_DrawBackCursor",
+      "state": "implemented",
+      "source": "src/MapFileMenu_DrawBackCursor.cpp",
+      "headers": [
+        "include/MapFileMenu.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0019EE08",
+          "source_name": "MapFileMenu::DrawBackCursor",
+          "reference_label": "MapFileMenu_DrawBackCursor",
+          "cxx_symbol": "_ZN11MapFileMenu14DrawBackCursorEv",
+          "retail_name": "MapFileMenu::DrawBackCursor(void)",
+          "address": "0x0019EE08",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_0019EE08.s"
+        }
+      ]
+    },
+    {
+      "name": "ProcInst_Tick",
+      "slug": "ProcInst_Tick",
+      "state": "implemented",
+      "source": "src/ProcInst_Tick.cpp",
+      "headers": [
+        "include/ProcInst.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004EE0B8",
+          "source_name": "ProcInst::Tick",
+          "reference_label": "ProcInst_Tick",
+          "cxx_symbol": "_ZN8ProcInst4TickEv",
+          "retail_name": "ProcInst::Tick(void)",
+          "address": "0x004EE0B8",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_004EE0B8.s"
+        }
+      ]
+    },
+    {
+      "name": "UnitIconInstance_OnEnd",
+      "slug": "UnitIconInstance_OnEnd",
+      "state": "implemented",
+      "source": "src/UnitIconInstance_OnEnd.cpp",
+      "headers": [
+        "include/UnitIconInstance.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001F230C",
+          "source_name": "UnitIconInstance::OnEnd",
+          "reference_label": "UnitIconInstance_OnEnd",
+          "cxx_symbol": "_ZN16UnitIconInstance5OnEndEv",
+          "retail_name": "UnitIconInstance::OnEnd(void)",
+          "address": "0x001F230C",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_001F230C.s"
+        }
+      ]
+    },
+    {
+      "name": "UnitViewerCamera_Leave",
+      "slug": "UnitViewerCamera_Leave",
+      "state": "implemented",
+      "source": "src/UnitViewerCamera_Leave.cpp",
+      "headers": [
+        "include/UnitViewerCamera.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001F2FE4",
+          "source_name": "UnitViewerCamera::Leave",
+          "reference_label": "UnitViewerCamera_Leave",
+          "cxx_symbol": "_ZN16UnitViewerCamera5LeaveEv",
+          "retail_name": "UnitViewerCamera::Leave(void)",
+          "address": "0x001F2FE4",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_001F2FE4.s"
+        }
+      ]
+    },
+    {
+      "name": "RelianceRecallMenu_Tick",
+      "slug": "RelianceRecallMenu_Tick",
+      "state": "implemented",
+      "source": "src/RelianceRecallMenu_Tick.cpp",
+      "headers": [
+        "include/RelianceRecallMenu.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00210F6C",
+          "source_name": "RelianceRecallMenu::Tick",
+          "reference_label": "RelianceRecallMenu_Tick",
+          "cxx_symbol": "_ZN18RelianceRecallMenu4TickEv",
+          "retail_name": "RelianceRecallMenu::Tick(void)",
+          "address": "0x00210F6C",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_00210F6C.s"
+        }
+      ]
+    },
+    {
+      "name": "JobIntroWaitCamera_Leave",
+      "slug": "JobIntroWaitCamera_Leave",
+      "state": "implemented",
+      "source": "src/JobIntroWaitCamera_Leave.cpp",
+      "headers": [
+        "include/JobIntroWaitCamera.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0020CC40",
+          "source_name": "JobIntroWaitCamera::Leave",
+          "reference_label": "JobIntroWaitCamera_Leave",
+          "cxx_symbol": "_ZN18JobIntroWaitCamera5LeaveEv",
+          "retail_name": "JobIntroWaitCamera::Leave(void)",
+          "address": "0x0020CC40",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_0020CC40.s"
+        }
+      ]
     }
   ]
 }
