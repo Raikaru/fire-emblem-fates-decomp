@@ -1416,6 +1416,132 @@
           "reference_assembly": "asm/retail/fn_001AD96C.s"
         }
       ]
+    },
+    {
+      "name": "EncounterCamera_Enter",
+      "slug": "EncounterCamera_Enter",
+      "state": "implemented",
+      "source": "src/EncounterCamera_Enter.cpp",
+      "headers": [
+        "include/EncounterCamera.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001DE2B0",
+          "source_name": "EncounterCamera::Enter",
+          "reference_label": "EncounterCamera_Enter",
+          "cxx_symbol": "_ZN15EncounterCamera5EnterEv",
+          "retail_name": "EncounterCamera::Enter(void)",
+          "address": "0x001DE2B0",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_001DE2B0.s"
+        }
+      ]
+    },
+    {
+      "name": "SilentComebackCamera_Enter",
+      "slug": "SilentComebackCamera_Enter",
+      "state": "implemented",
+      "source": "src/SilentComebackCamera_Enter.cpp",
+      "headers": [
+        "include/SilentComebackCamera.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_002192C8",
+          "source_name": "SilentComebackCamera::Enter",
+          "reference_label": "SilentComebackCamera_Enter",
+          "cxx_symbol": "_ZN20SilentComebackCamera5EnterEv",
+          "retail_name": "SilentComebackCamera::Enter(void)",
+          "address": "0x002192C8",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_002192C8.s"
+        }
+      ]
+    },
+    {
+      "name": "MI_JailPrisonerMenu_Empty_OnSelect",
+      "slug": "MI_JailPrisonerMenu_Empty_OnSelect",
+      "state": "implemented",
+      "source": "src/MI_JailPrisonerMenu_Empty_OnSelect.cpp",
+      "headers": [
+        "include/MI_JailPrisonerMenu_Empty.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00221AF0",
+          "source_name": "MI_JailPrisonerMenu_Empty::OnSelect",
+          "reference_label": "MI_JailPrisonerMenu_Empty_OnSelect",
+          "cxx_symbol": "_ZN25MI_JailPrisonerMenu_Empty8OnSelectEv",
+          "retail_name": "MI_JailPrisonerMenu_Empty::OnSelect(void)",
+          "address": "0x00221AF0",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_00221AF0.s"
+        }
+      ]
+    },
+    {
+      "name": "SoundPrivate_OnPlugHeadphoneChange",
+      "slug": "SoundPrivate_OnPlugHeadphoneChange",
+      "state": "implemented",
+      "source": "src/SoundPrivate_OnPlugHeadphoneChange.cpp",
+      "headers": [
+        "include/SoundPrivate.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001BF398",
+          "source_name": "SoundPrivate::OnPlugHeadphoneChange",
+          "reference_label": "SoundPrivate_OnPlugHeadphoneChange",
+          "cxx_symbol": "_ZN12SoundPrivate21OnPlugHeadphoneChangeEv",
+          "retail_name": "SoundPrivate::OnPlugHeadphoneChange(void)",
+          "address": "0x001BF398",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_001BF398.s"
+        }
+      ]
+    },
+    {
+      "name": "BossWaitingCamera_ChangeToNormal",
+      "slug": "BossWaitingCamera_ChangeToNormal",
+      "state": "implemented",
+      "source": "src/BossWaitingCamera_ChangeToNormal.cpp",
+      "headers": [
+        "include/BossWaitingCamera.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001FC020",
+          "source_name": "BossWaitingCamera::ChangeToNormal",
+          "reference_label": "BossWaitingCamera_ChangeToNormal",
+          "cxx_symbol": "_ZN17BossWaitingCamera14ChangeToNormalEv",
+          "retail_name": "BossWaitingCamera::ChangeToNormal(void)",
+          "address": "0x001FC020",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_001FC020.s"
+        }
+      ]
+    },
+    {
+      "name": "RawFileObject_Setup",
+      "slug": "RawFileObject_Setup",
+      "state": "implemented",
+      "source": "src/RawFileObject_Setup.cpp",
+      "headers": [
+        "include/RawFileObject.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001CAA88",
+          "source_name": "RawFileObject::Setup",
+          "reference_label": "RawFileObject_Setup",
+          "cxx_symbol": "_ZN13RawFileObject5SetupEv",
+          "retail_name": "RawFileObject::Setup(void)",
+          "address": "0x001CAA88",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_001CAA88.s"
+        }
+      ]
     }
   ]
 }

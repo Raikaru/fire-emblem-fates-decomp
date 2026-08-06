@@ -135,6 +135,15 @@
       "base_path": "build/tu-base/BossEncounterCamera_Leave.o"
     },
     {
+      "name": "BossWaitingCamera_ChangeToNormal",
+      "target_path": "build/tu-targets/BossWaitingCamera_ChangeToNormal.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/BossWaitingCamera_ChangeToNormal.o"
+    },
+    {
       "name": "CameraParam_Destructor",
       "target_path": "build/tu-targets/CameraParam_Destructor.o",
       "metadata": {
@@ -234,6 +243,15 @@
       "base_path": "build/tu-base/DummyItem_OnSelect.o"
     },
     {
+      "name": "EncounterCamera_Enter",
+      "target_path": "build/tu-targets/EncounterCamera_Enter.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/EncounterCamera_Enter.o"
+    },
+    {
       "name": "FieldPlant_OnDrawXlu",
       "target_path": "build/tu-targets/FieldPlant_OnDrawXlu.o",
       "metadata": {
@@ -304,6 +322,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/GameMessage_SEClose.o"
+    },
+    {
+      "name": "MI_JailPrisonerMenu_Empty_OnSelect",
+      "target_path": "build/tu-targets/MI_JailPrisonerMenu_Empty_OnSelect.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/MI_JailPrisonerMenu_Empty_OnSelect.o"
     },
     {
       "name": "MI_MealYes",
@@ -405,6 +432,15 @@
       "base_path": "build/tu-base/ProcThread_Begin.o"
     },
     {
+      "name": "RawFileObject_Setup",
+      "target_path": "build/tu-targets/RawFileObject_Setup.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/RawFileObject_Setup.o"
+    },
+    {
       "name": "ShadowActor_OnDrawOpa",
       "target_path": "build/tu-targets/ShadowActor_OnDrawOpa.o",
       "metadata": {
@@ -459,6 +495,15 @@
       "base_path": "build/tu-base/ShadowRender_OnUpdate.o"
     },
     {
+      "name": "SilentComebackCamera_Enter",
+      "target_path": "build/tu-targets/SilentComebackCamera_Enter.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/SilentComebackCamera_Enter.o"
+    },
+    {
       "name": "SortieTest_Initialize",
       "target_path": "build/tu-targets/SortieTest_Initialize.o",
       "metadata": {
@@ -466,6 +511,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/SortieTest_Initialize.o"
+    },
+    {
+      "name": "SoundPrivate_OnPlugHeadphoneChange",
+      "target_path": "build/tu-targets/SoundPrivate_OnPlugHeadphoneChange.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/SoundPrivate_OnPlugHeadphoneChange.o"
     },
     {
       "name": "TPSCamera_Enter",

@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 65,
-  "translation_unit_count": 1055,
+  "implemented_function_count": 71,
+  "translation_unit_count": 1061,
   "translation_units": [
     {
       "name": "ActFuncRange",
@@ -316,6 +316,28 @@
       "function_count": 1
     },
     {
+      "name": "BossWaitingCamera_ChangeToNormal",
+      "slug": "BossWaitingCamera_ChangeToNormal",
+      "state": "implemented",
+      "source": "src/BossWaitingCamera_ChangeToNormal.cpp",
+      "headers": [
+        "include/BossWaitingCamera.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001FC020",
+          "source_name": "BossWaitingCamera::ChangeToNormal",
+          "reference_label": "BossWaitingCamera_ChangeToNormal",
+          "cxx_symbol": "_ZN17BossWaitingCamera14ChangeToNormalEv",
+          "retail_name": "BossWaitingCamera::ChangeToNormal(void)",
+          "address": "0x001FC020",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_001FC020.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "CameraParam_Destructor",
       "slug": "CameraParam_Destructor",
       "state": "implemented",
@@ -566,6 +588,28 @@
       "function_count": 1
     },
     {
+      "name": "EncounterCamera_Enter",
+      "slug": "EncounterCamera_Enter",
+      "state": "implemented",
+      "source": "src/EncounterCamera_Enter.cpp",
+      "headers": [
+        "include/EncounterCamera.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001DE2B0",
+          "source_name": "EncounterCamera::Enter",
+          "reference_label": "EncounterCamera_Enter",
+          "cxx_symbol": "_ZN15EncounterCamera5EnterEv",
+          "retail_name": "EncounterCamera::Enter(void)",
+          "address": "0x001DE2B0",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_001DE2B0.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "FieldPlant_OnDrawXlu",
       "slug": "FieldPlant_OnDrawXlu",
       "state": "implemented",
@@ -743,6 +787,28 @@
           "address": "0x0019AD08",
           "size": 4,
           "reference_assembly": "asm/retail/fn_0019AD08.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "MI_JailPrisonerMenu_Empty_OnSelect",
+      "slug": "MI_JailPrisonerMenu_Empty_OnSelect",
+      "state": "implemented",
+      "source": "src/MI_JailPrisonerMenu_Empty_OnSelect.cpp",
+      "headers": [
+        "include/MI_JailPrisonerMenu_Empty.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00221AF0",
+          "source_name": "MI_JailPrisonerMenu_Empty::OnSelect",
+          "reference_label": "MI_JailPrisonerMenu_Empty_OnSelect",
+          "cxx_symbol": "_ZN25MI_JailPrisonerMenu_Empty8OnSelectEv",
+          "retail_name": "MI_JailPrisonerMenu_Empty::OnSelect(void)",
+          "address": "0x00221AF0",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_00221AF0.s"
         }
       ],
       "function_count": 1
@@ -999,6 +1065,28 @@
       "function_count": 1
     },
     {
+      "name": "RawFileObject_Setup",
+      "slug": "RawFileObject_Setup",
+      "state": "implemented",
+      "source": "src/RawFileObject_Setup.cpp",
+      "headers": [
+        "include/RawFileObject.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001CAA88",
+          "source_name": "RawFileObject::Setup",
+          "reference_label": "RawFileObject_Setup",
+          "cxx_symbol": "_ZN13RawFileObject5SetupEv",
+          "retail_name": "RawFileObject::Setup(void)",
+          "address": "0x001CAA88",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_001CAA88.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "ShadowActor_OnDrawOpa",
       "slug": "ShadowActor_OnDrawOpa",
       "state": "implemented",
@@ -1136,6 +1224,28 @@
       "function_count": 1
     },
     {
+      "name": "SilentComebackCamera_Enter",
+      "slug": "SilentComebackCamera_Enter",
+      "state": "implemented",
+      "source": "src/SilentComebackCamera_Enter.cpp",
+      "headers": [
+        "include/SilentComebackCamera.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_002192C8",
+          "source_name": "SilentComebackCamera::Enter",
+          "reference_label": "SilentComebackCamera_Enter",
+          "cxx_symbol": "_ZN20SilentComebackCamera5EnterEv",
+          "retail_name": "SilentComebackCamera::Enter(void)",
+          "address": "0x002192C8",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_002192C8.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "SortieTest_Initialize",
       "slug": "SortieTest_Initialize",
       "state": "implemented",
@@ -1153,6 +1263,28 @@
           "address": "0x0018DE50",
           "size": 4,
           "reference_assembly": "asm/retail/fn_0018DE50.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "SoundPrivate_OnPlugHeadphoneChange",
+      "slug": "SoundPrivate_OnPlugHeadphoneChange",
+      "state": "implemented",
+      "source": "src/SoundPrivate_OnPlugHeadphoneChange.cpp",
+      "headers": [
+        "include/SoundPrivate.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001BF398",
+          "source_name": "SoundPrivate::OnPlugHeadphoneChange",
+          "reference_label": "SoundPrivate_OnPlugHeadphoneChange",
+          "cxx_symbol": "_ZN12SoundPrivate21OnPlugHeadphoneChangeEv",
+          "retail_name": "SoundPrivate::OnPlugHeadphoneChange(void)",
+          "address": "0x001BF398",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_001BF398.s"
         }
       ],
       "function_count": 1
@@ -3619,10 +3751,9 @@
       "name": "BossWaitingCamera",
       "slug": "BossWaitingCamera",
       "state": "inventory",
-      "function_count": 14,
+      "function_count": 13,
       "function_labels": [
         "fn_001FBFE4",
-        "fn_001FC020",
         "fn_001FC024",
         "fn_001FC050",
         "fn_001FC0B0",
@@ -5240,10 +5371,9 @@
       "name": "EncounterCamera",
       "slug": "EncounterCamera",
       "state": "inventory",
-      "function_count": 5,
+      "function_count": 4,
       "function_labels": [
         "fn_001DE204",
-        "fn_001DE2B0",
         "fn_001DE2B4",
         "fn_001DE2BC",
         "fn_001DE2EC"
@@ -9129,11 +9259,10 @@
       "name": "MI_JailPrisonerMenu_Empty",
       "slug": "MI_JailPrisonerMenu_Empty",
       "state": "inventory",
-      "function_count": 3,
+      "function_count": 2,
       "function_labels": [
         "fn_00221A6C",
-        "fn_00221AE8",
-        "fn_00221AF0"
+        "fn_00221AE8"
       ]
     },
     {
@@ -12417,9 +12546,8 @@
       "name": "RawFileObject",
       "slug": "RawFileObject",
       "state": "inventory",
-      "function_count": 6,
+      "function_count": 5,
       "function_labels": [
-        "fn_001CAA88",
         "fn_001CAA8C",
         "fn_001CAA90",
         "fn_0050A51C",
@@ -13026,9 +13154,8 @@
       "name": "SilentComebackCamera",
       "slug": "SilentComebackCamera",
       "state": "inventory",
-      "function_count": 2,
+      "function_count": 1,
       "function_labels": [
-        "fn_002192C8",
         "fn_002192CC"
       ]
     },
@@ -13270,7 +13397,7 @@
       "name": "SoundPrivate",
       "slug": "SoundPrivate",
       "state": "inventory",
-      "function_count": 20,
+      "function_count": 19,
       "function_labels": [
         "fn_00104CA8",
         "fn_00104D74",
@@ -13284,7 +13411,6 @@
         "fn_001BF270",
         "fn_001BF2D0",
         "fn_001BF334",
-        "fn_001BF398",
         "fn_001BF39C",
         "fn_001BF4B4",
         "fn_001BF5F8",
