@@ -47,8 +47,9 @@ jobs:
           if (-not (Test-Path $env:FATES_ROM_PATH)) {
             throw "Retail CCI not found at $env:FATES_ROM_PATH"
           }
-          if (-not $env:FATES_ARMCC -and -not $env:ARMCC_HOME) {
-            throw "Set FATES_ARMCC or ARMCC_HOME on the self-hosted runner"
+          $localArmcc = Join-Path $env:GITHUB_WORKSPACE "tools/armcc/4.1/b713/bin/armcc.exe"
+          if (-not $env:FATES_ARMCC -and -not $env:ARMCC_HOME -and -not (Test-Path $localArmcc)) {
+            throw "Set FATES_ARMCC or ARMCC_HOME, or install ARMCC under tools/armcc/4.1/b713"
           }
       - name: Install project tools
         shell: pwsh

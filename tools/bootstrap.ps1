@@ -63,4 +63,4 @@ Invoke-ProjectPython "tools/generate_tu_inventory.py" @()
 Invoke-ProjectPython "tools/verify_tus.py" @()
 
 Write-Host "Bootstrap complete for $RomPath"
-Write-Host "Next: set FATES_ARMCC or ARMCC_HOME, then run tools/build_base.py"
+Write-Host "Next: run tools/build_base.py; it auto-detects tools/armcc/4.1/b713 or honors FATES_ARMCC/ARMCC_HOME"

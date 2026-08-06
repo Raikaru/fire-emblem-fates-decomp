@@ -286,6 +286,270 @@
           "scratch": "iR4oj"
         }
       ]
+    },
+    {
+      "name": "ProcThread",
+      "slug": "ProcThread",
+      "state": "implemented",
+      "source": "src/ProcThread_End.cpp",
+      "headers": [
+        "include/ProcThread.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0018D820",
+          "source_name": "ProcThread::End",
+          "reference_label": "ProcThread_End",
+          "cxx_symbol": "_ZN10ProcThread3EndEv",
+          "retail_name": "ProcThread::End(void)",
+          "address": "0x0018D820",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_0018D820.s",
+          "scratch": "oBuPZ"
+        }
+      ]
+    },
+    {
+      "name": "ProcThread_Begin",
+      "slug": "ProcThread_Begin",
+      "state": "implemented",
+      "source": "src/ProcThread_Begin.cpp",
+      "headers": [
+        "include/ProcThread.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0018D918",
+          "source_name": "ProcThread::Begin",
+          "reference_label": "ProcThread_Begin",
+          "cxx_symbol": "_ZN10ProcThread5BeginEv",
+          "retail_name": "ProcThread::Begin(void)",
+          "address": "0x0018D918",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_0018D918.s",
+          "scratch": "jaCgP"
+        }
+      ]
+    },
+    {
+      "name": "CameraState_ChangeCamera",
+      "slug": "CameraState_ChangeCamera",
+      "state": "implemented",
+      "source": "src/CameraState_ChangeCamera.cpp",
+      "headers": [
+        "include/CameraState.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001949D8",
+          "source_name": "CameraState::ChangeCamera",
+          "reference_label": "CameraState_ChangeCamera",
+          "cxx_symbol": "_ZN11CameraState12ChangeCameraEiPKc",
+          "retail_name": "CameraState::ChangeCamera(int,const char*)",
+          "address": "0x001949D8",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_001949D8.s",
+          "scratch": "aQKcI"
+        }
+      ]
+    },
+    {
+      "name": "CameraState_ChangeToFocus",
+      "slug": "CameraState_ChangeToFocus",
+      "state": "implemented",
+      "source": "src/CameraState_ChangeToFocus.cpp",
+      "headers": [
+        "include/CameraState.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001949DC",
+          "source_name": "CameraState::ChangeToFocus",
+          "reference_label": "CameraState_ChangeToFocus",
+          "cxx_symbol": "_ZN11CameraState13ChangeToFocusEi",
+          "retail_name": "CameraState::ChangeToFocus(int)",
+          "address": "0x001949DC",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_001949DC.s",
+          "scratch": "Q4qXs"
+        }
+      ]
+    },
+    {
+      "name": "CameraState_ChangeToWinCut",
+      "slug": "CameraState_ChangeToWinCut",
+      "state": "implemented",
+      "source": "src/CameraState_ChangeToWinCut.cpp",
+      "headers": [
+        "include/CameraState.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001949E4",
+          "source_name": "CameraState::ChangeToWinCut",
+          "reference_label": "CameraState_ChangeToWinCut",
+          "cxx_symbol": "_ZN11CameraState14ChangeToWinCutEi",
+          "retail_name": "CameraState::ChangeToWinCut(int)",
+          "address": "0x001949E4",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_001949E4.s",
+          "scratch": "GparO"
+        }
+      ]
+    },
+    {
+      "name": "CameraState_ChangeToDeathCut",
+      "slug": "CameraState_ChangeToDeathCut",
+      "state": "implemented",
+      "source": "src/CameraState_ChangeToDeathCut.cpp",
+      "headers": [
+        "include/CameraState.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001949E8",
+          "source_name": "CameraState::ChangeToDeathCut",
+          "reference_label": "CameraState_ChangeToDeathCut",
+          "cxx_symbol": "_ZN11CameraState16ChangeToDeathCutEi",
+          "retail_name": "CameraState::ChangeToDeathCut(int)",
+          "address": "0x001949E8",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_001949E8.s",
+          "scratch": "DrfHP"
+        }
+      ]
+    },
+    {
+      "name": "FieldRender_OnUpdate",
+      "slug": "FieldRender_OnUpdate",
+      "state": "implemented",
+      "source": "src/FieldRender_OnUpdate.cpp",
+      "headers": [
+        "include/FieldRender.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00198EE8",
+          "source_name": "FieldRender::OnUpdate",
+          "reference_label": "FieldRender_OnUpdate",
+          "cxx_symbol": "_ZN11FieldRender8OnUpdateER11RenderState",
+          "retail_name": "FieldRender::OnUpdate(RenderState&)",
+          "address": "0x00198EE8",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_00198EE8.s",
+          "scratch": "OH7gc"
+        }
+      ]
+    },
+    {
+      "name": "FieldRender_OnDrawOpa",
+      "slug": "FieldRender_OnDrawOpa",
+      "state": "implemented",
+      "source": "src/FieldRender_OnDrawOpa.cpp",
+      "headers": [
+        "include/FieldRender.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00198EEC",
+          "source_name": "FieldRender::OnDrawOpa",
+          "reference_label": "FieldRender_OnDrawOpa",
+          "cxx_symbol": "_ZN11FieldRender9OnDrawOpaER11RenderState",
+          "retail_name": "FieldRender::OnDrawOpa(RenderState&)",
+          "address": "0x00198EEC",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_00198EEC.s",
+          "scratch": "ydLR0"
+        }
+      ]
+    },
+    {
+      "name": "FieldRender_OnDrawXlu",
+      "slug": "FieldRender_OnDrawXlu",
+      "state": "implemented",
+      "source": "src/FieldRender_OnDrawXlu.cpp",
+      "headers": [
+        "include/FieldRender.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00198EF0",
+          "source_name": "FieldRender::OnDrawXlu",
+          "reference_label": "FieldRender_OnDrawXlu",
+          "cxx_symbol": "_ZN11FieldRender9OnDrawXluER11RenderState",
+          "retail_name": "FieldRender::OnDrawXlu(RenderState&)",
+          "address": "0x00198EF0",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_00198EF0.s",
+          "scratch": "w6WJw"
+        }
+      ]
+    },
+    {
+      "name": "ShadowActor_OnUpdate",
+      "slug": "ShadowActor_OnUpdate",
+      "state": "implemented",
+      "source": "src/ShadowActor_OnUpdate.cpp",
+      "headers": [
+        "include/ShadowActor.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001A4AB0",
+          "source_name": "ShadowActor::OnUpdate",
+          "reference_label": "ShadowActor_OnUpdate",
+          "cxx_symbol": "_ZN11ShadowActor8OnUpdateER11RenderState",
+          "retail_name": "ShadowActor::OnUpdate(RenderState&)",
+          "address": "0x001A4AB0",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_001A4AB0.s",
+          "scratch": "oH2ws"
+        }
+      ]
+    },
+    {
+      "name": "ShadowActor_OnDrawOpa",
+      "slug": "ShadowActor_OnDrawOpa",
+      "state": "implemented",
+      "source": "src/ShadowActor_OnDrawOpa.cpp",
+      "headers": [
+        "include/ShadowActor.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001A4AB4",
+          "source_name": "ShadowActor::OnDrawOpa",
+          "reference_label": "ShadowActor_OnDrawOpa",
+          "cxx_symbol": "_ZN11ShadowActor9OnDrawOpaER11RenderState",
+          "retail_name": "ShadowActor::OnDrawOpa(RenderState&)",
+          "address": "0x001A4AB4",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_001A4AB4.s",
+          "scratch": "Z5Wm4"
+        }
+      ]
+    },
+    {
+      "name": "ShadowActor_OnDrawXlu",
+      "slug": "ShadowActor_OnDrawXlu",
+      "state": "implemented",
+      "source": "src/ShadowActor_OnDrawXlu.cpp",
+      "headers": [
+        "include/ShadowActor.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001A4AB8",
+          "source_name": "ShadowActor::OnDrawXlu",
+          "reference_label": "ShadowActor_OnDrawXlu",
+          "cxx_symbol": "_ZN11ShadowActor9OnDrawXluER11RenderState",
+          "retail_name": "ShadowActor::OnDrawXlu(RenderState&)",
+          "address": "0x001A4AB8",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_001A4AB8.s",
+          "scratch": "1Jyg3"
+        }
+      ]
     }
   ]
 }

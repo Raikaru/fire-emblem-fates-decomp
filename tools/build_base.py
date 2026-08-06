@@ -64,7 +64,8 @@ def locate_compiler(project: dict[str, Any]) -> str:
 
     raise RuntimeError(
         "ARMCC 4.1 is required to build source objects. Set "
-        f"{executable_env} to armcc.exe or {home_env} to the compiler root."
+        f"{executable_env} to armcc.exe, {home_env} to the compiler root, "
+        "or install tools/armcc/4.1/b713."
     )
 
 

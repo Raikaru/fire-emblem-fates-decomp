@@ -211,6 +211,8 @@ def generate_target_objects(
             [
                 clang,
                 "--target=arm-none-eabi",
+                "-mcpu=mpcore",
+                "-mfpu=vfpv2",
                 "-c",
                 "-x",
                 "assembler",

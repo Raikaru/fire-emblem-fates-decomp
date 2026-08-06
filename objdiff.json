@@ -45,6 +45,14 @@
       "base_path": "build/tu-base/BattleWorld_OnPreDraw.o"
     },
     {
+      "name": "CameraState_ChangeCamera",
+      "target_path": "build/tu-targets/CameraState_ChangeCamera.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      }
+    },
+    {
       "name": "CameraState_ChangeInput",
       "target_path": "build/tu-targets/CameraState_ChangeInput.o",
       "metadata": {
@@ -54,6 +62,22 @@
       "base_path": "build/tu-base/CameraState_ChangeInput.o"
     },
     {
+      "name": "CameraState_ChangeToDeathCut",
+      "target_path": "build/tu-targets/CameraState_ChangeToDeathCut.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      }
+    },
+    {
+      "name": "CameraState_ChangeToFocus",
+      "target_path": "build/tu-targets/CameraState_ChangeToFocus.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      }
+    },
+    {
       "name": "CameraState_ChangeToNormal",
       "target_path": "build/tu-targets/CameraState_ChangeToNormal.o",
       "metadata": {
@@ -61,6 +85,38 @@
         "complete": false
       },
       "base_path": "build/tu-base/CameraState_ChangeToNormal.o"
+    },
+    {
+      "name": "CameraState_ChangeToWinCut",
+      "target_path": "build/tu-targets/CameraState_ChangeToWinCut.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      }
+    },
+    {
+      "name": "FieldRender_OnDrawOpa",
+      "target_path": "build/tu-targets/FieldRender_OnDrawOpa.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      }
+    },
+    {
+      "name": "FieldRender_OnDrawXlu",
+      "target_path": "build/tu-targets/FieldRender_OnDrawXlu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      }
+    },
+    {
+      "name": "FieldRender_OnUpdate",
+      "target_path": "build/tu-targets/FieldRender_OnUpdate.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      }
     },
     {
       "name": "GameDialog_PoseUpdateItem",
@@ -133,6 +189,46 @@
         "complete": false
       },
       "base_path": "build/tu-base/ProcMyRoom_ExitUnitMenu.o"
+    },
+    {
+      "name": "ProcThread",
+      "target_path": "build/tu-targets/ProcThread.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      }
+    },
+    {
+      "name": "ProcThread_Begin",
+      "target_path": "build/tu-targets/ProcThread_Begin.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      }
+    },
+    {
+      "name": "ShadowActor_OnDrawOpa",
+      "target_path": "build/tu-targets/ShadowActor_OnDrawOpa.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      }
+    },
+    {
+      "name": "ShadowActor_OnDrawXlu",
+      "target_path": "build/tu-targets/ShadowActor_OnDrawXlu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      }
+    },
+    {
+      "name": "ShadowActor_OnUpdate",
+      "target_path": "build/tu-targets/ShadowActor_OnUpdate.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      }
     },
     {
       "name": "AABB",
@@ -5855,8 +5951,8 @@
       }
     },
     {
-      "name": "ProcThread",
-      "target_path": "build/tu-targets/ProcThread.o",
+      "name": "ProcThread.inventory",
+      "target_path": "build/tu-targets/ProcThread.inventory.o",
       "metadata": {
         "auto_generated": true,
         "complete": false
