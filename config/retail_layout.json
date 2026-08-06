@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "source": "build/verify/exefs/code.bin",
+  "image_base": "0x00100000",
+  "image_size": "0x005FF000",
+  "regions": [
+    {
+      "name": "text",
+      "address": "0x00100000",
+      "file_offset": "0x00000000",
+      "size": "0x0051011C",
+      "max_size": "0x00511000",
+      "flags": "rx"
+    },
+    {
+      "name": "ro",
+      "address": "0x00611000",
+      "file_offset": "0x00511000",
+      "size": "0x000A23B0",
+      "max_size": "0x000A3000",
+      "flags": "r"
+    },
+    {
+      "name": "data",
+      "address": "0x006B4000",
+      "file_offset": "0x005B4000",
+      "size": "0x0004AF50",
+      "max_size": "0x0004B000",
+      "flags": "rw"
+    },
+    {
+      "name": "bss",
+      "address": "0x006FF000",
+      "file_offset": null,
+      "size": "0x0007BE28",
+      "max_size": "0x0007C000",
+      "flags": "rwz"
+    }
+  ],
+  "alignment": 4096
+}

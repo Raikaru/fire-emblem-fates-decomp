@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "source": "build/verify/exefs/code.bin and build/verify/symbols.json",
+  "symbols": [
+    {
+      "name": "Proc::FindByDesc",
+      "address": "0x003D277C",
+      "kind": "function",
+      "signature": "ProcInst *(const ProcDesc *)"
+    },
+    {
+      "name": "Proc::FindByName",
+      "address": "0x003D27D0",
+      "kind": "function",
+      "signature": "ProcInst *(const char *)"
+    },
+    {
+      "name": "ProcInst::Delete",
+      "address": "0x0011D300",
+      "kind": "function",
+      "signature": "void(void)"
+    },
+    {
+      "name": "ProcGameInfo::Resume",
+      "address": "0x001BBDE8",
+      "kind": "function",
+      "signature": "void(void)"
+    },
+    {
+      "name": "ProcInst::Jump",
+      "address": "0x004EDFCC",
+      "kind": "function",
+      "signature": "void(int)"
+    },
+    {
+      "name": "g_DishWindow",
+      "address": "0x00620CD4",
+      "kind": "object",
+      "section": "ro",
+      "type": "const char[11]",
+      "value": "DishWindow",
+      "evidence": {
+        "function": "0x0017D054",
+        "literal_pool": "0x0017D090"
+      }
+    },
+    {
+      "name": "g_MI_MealYes_ProcDesc",
+      "address": "0x0070BED0",
+      "kind": "object",
+      "section": "bss",
+      "type": "ProcDesc",
+      "evidence": {
+        "function": "0x0017D054",
+        "literal_pool": "0x0017D094"
+      }
+    },
+    {
+      "name": "g_MI_ScoutNo_ProcDesc",
+      "address": "0x0070CC10",
+      "kind": "object",
+      "section": "bss",
+      "type": "ProcDesc",
+      "evidence": {
+        "function": "0x0017D0A8",
+        "literal_pool": "0x0017D0CC"
+      }
+    }
+  ]
+}

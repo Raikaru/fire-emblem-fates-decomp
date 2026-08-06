@@ -57,6 +57,9 @@ jobs:
       - name: Extract retail evidence and regenerate inventory
         shell: pwsh
         run: .\tools\bootstrap.ps1 -Rom $env:FATES_ROM_PATH -SkipSetup -SkipGhidra
+      - name: Validate recovered retail layout and ABI anchors
+        shell: pwsh
+        run: .\.venv\Scripts\python.exe tools\validate_retail_layout.py
       - name: Build source-backed objects
         shell: pwsh
         run: .\.venv\Scripts\python.exe tools\build_base.py

@@ -41,6 +41,14 @@ Bootstrap extracts ExeFS and debug StackTrace files, generates the retail
 symbol/disassembly evidence, regenerates the complete TU inventory, and checks
 that every StackTrace entry is represented exactly once.
 
+`config/retail_layout.json` records the recovered text, rodata, data, and bss
+virtual regions, packed file offsets, sizes, and alignment. The currently
+proven game-owned function/data anchors are in
+`config/retail_symbols.json`; `tools/validate_retail_layout.py` checks their
+literal-pool addresses and the `DishWindow` string against the extracted
+retail image. These are link-layout foundations, not a claim that every class
+or global declaration has been recovered.
+
 ## Build and matching report
 
 ```powershell
