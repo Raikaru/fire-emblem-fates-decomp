@@ -54,6 +54,14 @@ def locate_compiler(project: dict[str, Any]) -> str:
         found = shutil.which(name)
         if found:
             return found
+
+    version = str(compiler.get("version", "")).strip()
+    build = str(compiler.get("build", "")).strip().lstrip("b")
+    if version and build:
+        local = ROOT / "tools" / "armcc" / version / f"b{build}" / relative
+        if local.is_file():
+            return str(local)
+
     raise RuntimeError(
         "ARMCC 4.1 is required to build source objects. Set "
         f"{executable_env} to armcc.exe or {home_env} to the compiler root."

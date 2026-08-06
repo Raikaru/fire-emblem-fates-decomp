@@ -9,12 +9,12 @@
     "note": "StackTrace does not preserve original source-file boundaries; inventory units are logical decomp groups."
   },
   "compiler": "armcc_41_713",
-  "flags": "-O2 --cpp --arm",
+  "flags": "-O2 --cpp --arm --cpu MPCore",
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 6,
-  "translation_unit_count": 998,
+  "implemented_function_count": 13,
+  "translation_unit_count": 1005,
   "translation_units": [
     {
       "name": "ActFuncRange",
@@ -58,6 +58,75 @@
           "size": 4,
           "reference_assembly": "asm/retail/fn_00169DB8.s",
           "scratch": "LAQgb"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "BattleWorld_OnPreDraw",
+      "slug": "BattleWorld_OnPreDraw",
+      "state": "implemented",
+      "source": "src/BattleWorld_OnPreDraw.cpp",
+      "headers": [
+        "include/BattleWorld.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00193B78",
+          "source_name": "BattleWorld::OnPreDraw",
+          "reference_label": "BattleWorld_OnPreDraw",
+          "cxx_symbol": "_ZN11BattleWorld9OnPreDrawEv",
+          "retail_name": "BattleWorld::OnPreDraw(void)",
+          "address": "0x00193B78",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_00193B78.s",
+          "scratch": "oqsqN"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "CameraState_ChangeInput",
+      "slug": "CameraState_ChangeInput",
+      "state": "implemented",
+      "source": "src/CameraState_ChangeInput.cpp",
+      "headers": [
+        "include/CameraState.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001949D4",
+          "source_name": "CameraState::ChangeInput",
+          "reference_label": "CameraState_ChangeInput",
+          "cxx_symbol": "_ZN11CameraState11ChangeInputEv",
+          "retail_name": "CameraState::ChangeInput(void)",
+          "address": "0x001949D4",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_001949D4.s",
+          "scratch": "XDgii"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "CameraState_ChangeToNormal",
+      "slug": "CameraState_ChangeToNormal",
+      "state": "implemented",
+      "source": "src/CameraState_ChangeToNormal.cpp",
+      "headers": [
+        "include/CameraState.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001949E0",
+          "source_name": "CameraState::ChangeToNormal",
+          "reference_label": "CameraState_ChangeToNormal",
+          "cxx_symbol": "_ZN11CameraState14ChangeToNormalEv",
+          "retail_name": "CameraState::ChangeToNormal(void)",
+          "address": "0x001949E0",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_001949E0.s",
+          "scratch": "iR4oj"
         }
       ],
       "function_count": 1
@@ -150,6 +219,98 @@
           "size": 44,
           "reference_assembly": "asm/retail/fn_0017D0A8.s",
           "scratch": "oZcun"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "ProcDining_NoMeal",
+      "slug": "ProcDining_NoMeal",
+      "state": "implemented",
+      "source": "src/ProcDining_NoMeal.cpp",
+      "headers": [
+        "include/ProcDining.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00180304",
+          "source_name": "ProcDining::NoMeal",
+          "reference_label": "ProcDining_NoMeal",
+          "cxx_symbol": "_ZN10ProcDining6NoMealEv",
+          "retail_name": "ProcDining::NoMeal(void)",
+          "address": "0x00180304",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_00180304.s",
+          "scratch": "KeBQI"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "ProcMyRoom_DamageEnd",
+      "slug": "ProcMyRoom_DamageEnd",
+      "state": "implemented",
+      "source": "src/ProcMyRoom_DamageEnd.cpp",
+      "headers": [
+        "include/ProcMyRoom.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0018D664",
+          "source_name": "ProcMyRoom::DamageEnd",
+          "reference_label": "ProcMyRoom_DamageEnd",
+          "cxx_symbol": "_ZN10ProcMyRoom9DamageEndEv",
+          "retail_name": "ProcMyRoom::DamageEnd(void)",
+          "address": "0x0018D664",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_0018D664.s",
+          "scratch": "qQSow"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "ProcMyRoom_DirtyEnd",
+      "slug": "ProcMyRoom_DirtyEnd",
+      "state": "implemented",
+      "source": "src/ProcMyRoom_DirtyEnd.cpp",
+      "headers": [
+        "include/ProcMyRoom.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0018D4C0",
+          "source_name": "ProcMyRoom::DirtyEnd",
+          "reference_label": "ProcMyRoom_DirtyEnd",
+          "cxx_symbol": "_ZN10ProcMyRoom8DirtyEndEv",
+          "retail_name": "ProcMyRoom::DirtyEnd(void)",
+          "address": "0x0018D4C0",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_0018D4C0.s",
+          "scratch": "Z3Y1w"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "ProcMyRoom_ExitUnitMenu",
+      "slug": "ProcMyRoom_ExitUnitMenu",
+      "state": "implemented",
+      "source": "src/ProcMyRoom_ExitUnitMenu.cpp",
+      "headers": [
+        "include/ProcMyRoom.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0018BD84",
+          "source_name": "ProcMyRoom::ExitUnitMenu",
+          "reference_label": "ProcMyRoom_ExitUnitMenu",
+          "cxx_symbol": "_ZN10ProcMyRoom12ExitUnitMenuEv",
+          "retail_name": "ProcMyRoom::ExitUnitMenu(void)",
+          "address": "0x0018BD84",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_0018BD84.s",
+          "scratch": "Kyyg6"
         }
       ],
       "function_count": 1
@@ -2128,7 +2289,7 @@
       "name": "BattleWorld",
       "slug": "BattleWorld",
       "state": "inventory",
-      "function_count": 16,
+      "function_count": 15,
       "function_labels": [
         "fn_00177FAC",
         "fn_001780D8",
@@ -2140,7 +2301,6 @@
         "fn_00193AB8",
         "fn_00193B38",
         "fn_00193B48",
-        "fn_00193B78",
         "fn_00193B7C",
         "fn_00193D24",
         "fn_00193D34",
@@ -2539,12 +2699,10 @@
       "name": "CameraState",
       "slug": "CameraState",
       "state": "inventory",
-      "function_count": 10,
+      "function_count": 8,
       "function_labels": [
-        "fn_001949D4",
         "fn_001949D8",
         "fn_001949DC",
-        "fn_001949E0",
         "fn_001949E4",
         "fn_001949E8",
         "fn_001949EC",
@@ -10042,7 +10200,7 @@
       "name": "ProcDining",
       "slug": "ProcDining",
       "state": "inventory",
-      "function_count": 47,
+      "function_count": 46,
       "function_labels": [
         "fn_0017DDD0",
         "fn_0017DE14",
@@ -10077,7 +10235,6 @@
         "fn_00180168",
         "fn_001802F4",
         "fn_001802FC",
-        "fn_00180304",
         "fn_00180308",
         "fn_00180464",
         "fn_001804F4",
@@ -10624,7 +10781,7 @@
       "name": "ProcMyRoom",
       "slug": "ProcMyRoom",
       "state": "inventory",
-      "function_count": 49,
+      "function_count": 46,
       "function_labels": [
         "fn_0018BACC",
         "fn_0018BADC",
@@ -10632,7 +10789,6 @@
         "fn_0018BB70",
         "fn_0018BB84",
         "fn_0018BB94",
-        "fn_0018BD84",
         "fn_0018BD88",
         "fn_0018BD98",
         "fn_0018BEA4",
@@ -10664,12 +10820,10 @@
         "fn_0018D060",
         "fn_0018D304",
         "fn_0018D488",
-        "fn_0018D4C0",
         "fn_0018D4C4",
         "fn_0018D4D0",
         "fn_0018D5D8",
         "fn_0018D650",
-        "fn_0018D664",
         "fn_0018D668",
         "fn_001C8F80",
         "fn_001E5028",

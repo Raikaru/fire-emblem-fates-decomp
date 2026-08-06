@@ -22,3 +22,4 @@ __pycache__/
 !/tools/ghidra/ghidra_scripts/
 !/tools/ghidra/ghidra_scripts/**
 /tools/m2c/
+/tools/armcc/

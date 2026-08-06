@@ -254,7 +254,12 @@ def build_objdiff(
             "tools/**/*.py",
             "project.json",
         ],
-        "ignore_patterns": ["build/**/*", ".venv/**/*", "tools/m2c/**/*"],
+        "ignore_patterns": [
+            "build/**/*",
+            ".venv/**/*",
+            "tools/m2c/**/*",
+            "tools/armcc/**/*",
+        ],
         "units": [unit_config(unit) for unit in units],
     }
 

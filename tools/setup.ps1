@@ -87,6 +87,14 @@ if ($null -eq $armObjdump) {
     Write-Host "ARM disassembler: $($armObjdump.Source)"
 }
 
+$armcc = Join-Path $Tools "armcc/4.1/b713/bin/armcc.exe"
+if (Test-Path $armcc) {
+    Write-Host "ARMCC 4.1 b713: $armcc"
+    Write-Host "Set ARMCC_HOME to $(Join-Path $Tools 'armcc/4.1/b713') for builds."
+} else {
+    Write-Warning "ARMCC 4.1 b713 is optional for extraction, but required for local source-object builds. Place the authorized compiler under tools/armcc/4.1/b713 or set FATES_ARMCC."
+}
+
 Write-Host "CTRTool: $((Join-Path $Tools 'ctrtool/ctrtool.exe'))"
 Write-Host "m2c: $((Join-Path $Root '.venv/Scripts/m2c.exe'))"
 Write-Host "objdiff: $objdiffGui"

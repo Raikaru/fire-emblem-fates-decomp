@@ -132,6 +132,160 @@
           "scratch": "LAQgb"
         }
       ]
+    },
+    {
+      "name": "ProcDining_NoMeal",
+      "slug": "ProcDining_NoMeal",
+      "state": "implemented",
+      "source": "src/ProcDining_NoMeal.cpp",
+      "headers": [
+        "include/ProcDining.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00180304",
+          "source_name": "ProcDining::NoMeal",
+          "reference_label": "ProcDining_NoMeal",
+          "cxx_symbol": "_ZN10ProcDining6NoMealEv",
+          "retail_name": "ProcDining::NoMeal(void)",
+          "address": "0x00180304",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_00180304.s",
+          "scratch": "KeBQI"
+        }
+      ]
+    },
+    {
+      "name": "ProcMyRoom_ExitUnitMenu",
+      "slug": "ProcMyRoom_ExitUnitMenu",
+      "state": "implemented",
+      "source": "src/ProcMyRoom_ExitUnitMenu.cpp",
+      "headers": [
+        "include/ProcMyRoom.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0018BD84",
+          "source_name": "ProcMyRoom::ExitUnitMenu",
+          "reference_label": "ProcMyRoom_ExitUnitMenu",
+          "cxx_symbol": "_ZN10ProcMyRoom12ExitUnitMenuEv",
+          "retail_name": "ProcMyRoom::ExitUnitMenu(void)",
+          "address": "0x0018BD84",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_0018BD84.s",
+          "scratch": "Kyyg6"
+        }
+      ]
+    },
+    {
+      "name": "ProcMyRoom_DirtyEnd",
+      "slug": "ProcMyRoom_DirtyEnd",
+      "state": "implemented",
+      "source": "src/ProcMyRoom_DirtyEnd.cpp",
+      "headers": [
+        "include/ProcMyRoom.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0018D4C0",
+          "source_name": "ProcMyRoom::DirtyEnd",
+          "reference_label": "ProcMyRoom_DirtyEnd",
+          "cxx_symbol": "_ZN10ProcMyRoom8DirtyEndEv",
+          "retail_name": "ProcMyRoom::DirtyEnd(void)",
+          "address": "0x0018D4C0",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_0018D4C0.s",
+          "scratch": "Z3Y1w"
+        }
+      ]
+    },
+    {
+      "name": "ProcMyRoom_DamageEnd",
+      "slug": "ProcMyRoom_DamageEnd",
+      "state": "implemented",
+      "source": "src/ProcMyRoom_DamageEnd.cpp",
+      "headers": [
+        "include/ProcMyRoom.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0018D664",
+          "source_name": "ProcMyRoom::DamageEnd",
+          "reference_label": "ProcMyRoom_DamageEnd",
+          "cxx_symbol": "_ZN10ProcMyRoom9DamageEndEv",
+          "retail_name": "ProcMyRoom::DamageEnd(void)",
+          "address": "0x0018D664",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_0018D664.s",
+          "scratch": "qQSow"
+        }
+      ]
+    },
+    {
+      "name": "BattleWorld_OnPreDraw",
+      "slug": "BattleWorld_OnPreDraw",
+      "state": "implemented",
+      "source": "src/BattleWorld_OnPreDraw.cpp",
+      "headers": [
+        "include/BattleWorld.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00193B78",
+          "source_name": "BattleWorld::OnPreDraw",
+          "reference_label": "BattleWorld_OnPreDraw",
+          "cxx_symbol": "_ZN11BattleWorld9OnPreDrawEv",
+          "retail_name": "BattleWorld::OnPreDraw(void)",
+          "address": "0x00193B78",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_00193B78.s",
+          "scratch": "oqsqN"
+        }
+      ]
+    },
+    {
+      "name": "CameraState_ChangeInput",
+      "slug": "CameraState_ChangeInput",
+      "state": "implemented",
+      "source": "src/CameraState_ChangeInput.cpp",
+      "headers": [
+        "include/CameraState.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001949D4",
+          "source_name": "CameraState::ChangeInput",
+          "reference_label": "CameraState_ChangeInput",
+          "cxx_symbol": "_ZN11CameraState11ChangeInputEv",
+          "retail_name": "CameraState::ChangeInput(void)",
+          "address": "0x001949D4",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_001949D4.s",
+          "scratch": "XDgii"
+        }
+      ]
+    },
+    {
+      "name": "CameraState_ChangeToNormal",
+      "slug": "CameraState_ChangeToNormal",
+      "state": "implemented",
+      "source": "src/CameraState_ChangeToNormal.cpp",
+      "headers": [
+        "include/CameraState.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001949E0",
+          "source_name": "CameraState::ChangeToNormal",
+          "reference_label": "CameraState_ChangeToNormal",
+          "cxx_symbol": "_ZN11CameraState14ChangeToNormalEv",
+          "retail_name": "CameraState::ChangeToNormal(void)",
+          "address": "0x001949E0",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_001949E0.s",
+          "scratch": "iR4oj"
+        }
+      ]
     }
   ]
 }

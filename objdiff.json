@@ -13,7 +13,8 @@
   "ignore_patterns": [
     "build/**/*",
     ".venv/**/*",
-    "tools/m2c/**/*"
+    "tools/m2c/**/*",
+    "tools/armcc/**/*"
   ],
   "units": [
     {
@@ -22,7 +23,8 @@
       "metadata": {
         "auto_generated": false,
         "complete": false
-      }
+      },
+      "base_path": "build/tu-base/ActFuncRange.o"
     },
     {
       "name": "AutoCamera_Leave",
@@ -30,7 +32,35 @@
       "metadata": {
         "auto_generated": false,
         "complete": false
-      }
+      },
+      "base_path": "build/tu-base/AutoCamera_Leave.o"
+    },
+    {
+      "name": "BattleWorld_OnPreDraw",
+      "target_path": "build/tu-targets/BattleWorld_OnPreDraw.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/BattleWorld_OnPreDraw.o"
+    },
+    {
+      "name": "CameraState_ChangeInput",
+      "target_path": "build/tu-targets/CameraState_ChangeInput.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/CameraState_ChangeInput.o"
+    },
+    {
+      "name": "CameraState_ChangeToNormal",
+      "target_path": "build/tu-targets/CameraState_ChangeToNormal.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/CameraState_ChangeToNormal.o"
     },
     {
       "name": "GameDialog_PoseUpdateItem",
@@ -38,7 +68,8 @@
       "metadata": {
         "auto_generated": false,
         "complete": false
-      }
+      },
+      "base_path": "build/tu-base/GameDialog_PoseUpdateItem.o"
     },
     {
       "name": "MI_MealYes",
@@ -46,7 +77,8 @@
       "metadata": {
         "auto_generated": false,
         "complete": false
-      }
+      },
+      "base_path": "build/tu-base/MI_MealYes.o"
     },
     {
       "name": "MI_MealYes_ACall",
@@ -54,7 +86,8 @@
       "metadata": {
         "auto_generated": false,
         "complete": false
-      }
+      },
+      "base_path": "build/tu-base/MI_MealYes_ACall.o"
     },
     {
       "name": "MI_ScoutNo_ACall",
@@ -62,7 +95,44 @@
       "metadata": {
         "auto_generated": false,
         "complete": false
-      }
+      },
+      "base_path": "build/tu-base/MI_ScoutNo_ACall.o"
+    },
+    {
+      "name": "ProcDining_NoMeal",
+      "target_path": "build/tu-targets/ProcDining_NoMeal.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcDining_NoMeal.o"
+    },
+    {
+      "name": "ProcMyRoom_DamageEnd",
+      "target_path": "build/tu-targets/ProcMyRoom_DamageEnd.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcMyRoom_DamageEnd.o"
+    },
+    {
+      "name": "ProcMyRoom_DirtyEnd",
+      "target_path": "build/tu-targets/ProcMyRoom_DirtyEnd.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcMyRoom_DirtyEnd.o"
+    },
+    {
+      "name": "ProcMyRoom_ExitUnitMenu",
+      "target_path": "build/tu-targets/ProcMyRoom_ExitUnitMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcMyRoom_ExitUnitMenu.o"
     },
     {
       "name": "AABB",
