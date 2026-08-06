@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 5,
-  "translation_unit_count": 997,
+  "implemented_function_count": 6,
+  "translation_unit_count": 998,
   "translation_units": [
     {
       "name": "ActFuncRange",
@@ -35,6 +35,29 @@
           "size": 32,
           "reference_assembly": "asm/retail/fn_005090E4.s",
           "scratch": "T3Afu"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "AutoCamera_Leave",
+      "slug": "AutoCamera_Leave",
+      "state": "implemented",
+      "source": "src/AutoCamera_Leave.cpp",
+      "headers": [
+        "include/AutoCamera.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00169DB8",
+          "source_name": "AutoCamera::Leave",
+          "reference_label": "AutoCamera_Leave",
+          "cxx_symbol": "_ZN10AutoCamera5LeaveEv",
+          "retail_name": "AutoCamera::Leave(void)",
+          "address": "0x00169DB8",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_00169DB8.s",
+          "scratch": "LAQgb"
         }
       ],
       "function_count": 1
@@ -1471,14 +1494,13 @@
       "name": "AutoCamera",
       "slug": "AutoCamera",
       "state": "inventory",
-      "function_count": 17,
+      "function_count": 16,
       "function_labels": [
         "fn_00169B4C",
         "fn_00169B64",
         "fn_00169B90",
         "fn_00169BA8",
         "fn_00169BC0",
-        "fn_00169DB8",
         "fn_00169DBC",
         "fn_00169DC8",
         "fn_00169E38",

@@ -25,6 +25,14 @@
       }
     },
     {
+      "name": "AutoCamera_Leave",
+      "target_path": "build/tu-targets/AutoCamera_Leave.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      }
+    },
+    {
       "name": "GameDialog_PoseUpdateItem",
       "target_path": "build/tu-targets/GameDialog_PoseUpdateItem.o",
       "metadata": {

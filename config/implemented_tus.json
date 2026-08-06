@@ -110,6 +110,28 @@
           "scratch": "qXjl5"
         }
       ]
+    },
+    {
+      "name": "AutoCamera_Leave",
+      "slug": "AutoCamera_Leave",
+      "state": "implemented",
+      "source": "src/AutoCamera_Leave.cpp",
+      "headers": [
+        "include/AutoCamera.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00169DB8",
+          "source_name": "AutoCamera::Leave",
+          "reference_label": "AutoCamera_Leave",
+          "cxx_symbol": "_ZN10AutoCamera5LeaveEv",
+          "retail_name": "AutoCamera::Leave(void)",
+          "address": "0x00169DB8",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_00169DB8.s",
+          "scratch": "LAQgb"
+        }
+      ]
     }
   ]
 }
