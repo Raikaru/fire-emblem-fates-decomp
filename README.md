@@ -141,17 +141,14 @@ repository and USA version once at
 does not require a repository secret or API key. Decomp.dev then reads the
 objdiff `measures` block from default-branch workflow artifacts.
 
-The supplied compiler archive contains ARMCC front ends but no `armlink.exe`.
-`armlink` is distributed as part of the ARM Compiler/RVDS toolchain rather than
-as a standalone compiler download. `tools/setup.ps1` reports
-`FATES_ARMLINK`, `ARMCC_HOME/bin/armlink.exe`, and the canonical
-`tools/armcc/4.1/b713/bin/armlink.exe` locations. It also labels an optional
-ARM Compiler 5.06 linker at `tools/armcc/5.06/b960/tree/bin/armlink.exe` as
-auxiliary; that build is not compatible with the exact ARMCC 4.1 b713 target.
-Arm's legacy download page requires an Arm ID/login and license acceptance; a
-true full-game final link therefore still needs an authorized full toolchain
-plus the recovered data/ABI/section declarations. The current source-object
-and CCI checks deliberately do not claim that missing step.
+The canonical tool bundle now includes the exact ARMCC 4.1 b713 linker at
+`tools/armcc/4.1/b713/bin/armlink.exe`. It reports `ARM Linker, 4.1 [Build
+713]`; the binary was recovered from the Nintendo ARMCC 4.1 b713 package. The
+compiler archive's nested MSI/CAB layout is not needed after this extraction.
+`tools/setup.ps1` still reports `FATES_ARMLINK`, `ARMCC_HOME/bin/armlink.exe`,
+and the canonical project path. The ARM Compiler 5.06 linker at
+`tools/armcc/5.06/b960/tree/bin/armlink.exe` remains auxiliary and must not be
+used for exact ARMCC 4.1 b713 matching.
 
 ## External tool sources
 
