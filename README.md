@@ -150,6 +150,11 @@ and the canonical project path. The ARM Compiler 5.06 linker at
 `tools/armcc/5.06/b960/tree/bin/armlink.exe` remains auxiliary and must not be
 used for exact ARMCC 4.1 b713 matching.
 
+After licensing, a true full-game final link still needs the recovered
+data/ABI/section declarations and the complete linker script/region map. The
+current source-object and CCI checks deliberately do not claim that missing
+reconstruction.
+
 ## External tool sources
 
 - [3dstool v1.2.6](https://github.com/dnasdw/3dstool/releases/tag/v1.2.6)
