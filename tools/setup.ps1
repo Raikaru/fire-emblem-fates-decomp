@@ -104,6 +104,24 @@ if (Test-Path $armcc) {
 } else {
     Write-Warning "ARMCC 4.1 b713 is optional for extraction, but required for local source-object builds. Place the authorized compiler under tools/armcc/4.1/b713 or set FATES_ARMCC."
 }
+$armlink = $null
+if ($env:FATES_ARMLINK) {
+    $armlink = $env:FATES_ARMLINK
+} elseif ($env:ARMCC_HOME) {
+    $armlink = Join-Path $env:ARMCC_HOME "bin/armlink.exe"
+} else {
+    $armlink = Join-Path $Tools "armcc/4.1/b713/bin/armlink.exe"
+}
+if (Test-Path $armlink) {
+    Write-Host "armlink: $armlink"
+} else {
+    $auxiliaryArmlink = Join-Path $Tools "armcc/5.06/b960/tree/bin/armlink.exe"
+    if (Test-Path $auxiliaryArmlink) {
+        Write-Warning "Found ARM Compiler 5.06 armlink at $auxiliaryArmlink; it is not the ARMCC 4.1 b713 linker required for an exact final link."
+    } else {
+        Write-Warning "armlink.exe is not installed. Source-object builds can proceed with ARMCC 4.1, but a final linked code.bin requires the authorized matching ARMCC/RVDS linker."
+    }
+}
 
 Write-Host "CTRTool: $((Join-Path $Tools 'ctrtool/ctrtool.exe'))"
 Write-Host "3dstool: $((Join-Path $Tools '3dstool/3dstool.exe'))"

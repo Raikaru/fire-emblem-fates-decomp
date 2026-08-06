@@ -117,11 +117,15 @@ repacked CCI payload.
 
 The supplied compiler archive contains ARMCC front ends but no `armlink.exe`.
 `armlink` is distributed as part of the ARM Compiler/RVDS toolchain rather than
-as a standalone compiler download. Arm's legacy download page requires an Arm
-ID/login and license acceptance; a true full-game final link therefore still
-needs an authorized full toolchain plus the recovered data/ABI/section
-declarations. The current source-object and CCI checks deliberately do not
-claim that missing step.
+as a standalone compiler download. `tools/setup.ps1` reports
+`FATES_ARMLINK`, `ARMCC_HOME/bin/armlink.exe`, and the canonical
+`tools/armcc/4.1/b713/bin/armlink.exe` locations. It also labels an optional
+ARM Compiler 5.06 linker at `tools/armcc/5.06/b960/tree/bin/armlink.exe` as
+auxiliary; that build is not compatible with the exact ARMCC 4.1 b713 target.
+Arm's legacy download page requires an Arm ID/login and license acceptance; a
+true full-game final link therefore still needs an authorized full toolchain
+plus the recovered data/ABI/section declarations. The current source-object
+and CCI checks deliberately do not claim that missing step.
 
 ## External tool sources
 
