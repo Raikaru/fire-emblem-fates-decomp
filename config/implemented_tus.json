@@ -66,6 +66,28 @@
           "scratch": "fvH7p"
         }
       ]
+    },
+    {
+      "name": "MI_ScoutNo_ACall",
+      "slug": "MI_ScoutNo_ACall",
+      "state": "implemented",
+      "source": "src/MI_ScoutNo_ACall.cpp",
+      "headers": [
+        "include/MI_ScoutNo.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0017D0A8",
+          "source_name": "MI_ScoutNo::ACall",
+          "reference_label": "MI_ScoutNo_ACall",
+          "cxx_symbol": "_ZN10MI_ScoutNo5ACallEv",
+          "retail_name": "MI_ScoutNo::ACall(void)",
+          "address": "0x0017D0A8",
+          "size": 44,
+          "reference_assembly": "asm/retail/fn_0017D0A8.s",
+          "scratch": "oZcun"
+        }
+      ]
     }
   ]
 }

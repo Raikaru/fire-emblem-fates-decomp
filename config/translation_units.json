@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 3,
-  "translation_unit_count": 995,
+  "implemented_function_count": 4,
+  "translation_unit_count": 996,
   "translation_units": [
     {
       "name": "ActFuncRange",
@@ -81,6 +81,29 @@
           "size": 72,
           "reference_assembly": "asm/retail/fn_0017D054.s",
           "scratch": "fvH7p"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "MI_ScoutNo_ACall",
+      "slug": "MI_ScoutNo_ACall",
+      "state": "implemented",
+      "source": "src/MI_ScoutNo_ACall.cpp",
+      "headers": [
+        "include/MI_ScoutNo.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0017D0A8",
+          "source_name": "MI_ScoutNo::ACall",
+          "reference_label": "MI_ScoutNo_ACall",
+          "cxx_symbol": "_ZN10MI_ScoutNo5ACallEv",
+          "retail_name": "MI_ScoutNo::ACall(void)",
+          "address": "0x0017D0A8",
+          "size": 44,
+          "reference_assembly": "asm/retail/fn_0017D0A8.s",
+          "scratch": "oZcun"
         }
       ],
       "function_count": 1
@@ -8147,9 +8170,8 @@
       "name": "MI_ScoutNo",
       "slug": "MI_ScoutNo",
       "state": "inventory",
-      "function_count": 3,
+      "function_count": 2,
       "function_labels": [
-        "fn_0017D0A8",
         "fn_0017D0D4",
         "fn_0017D0E0"
       ]
