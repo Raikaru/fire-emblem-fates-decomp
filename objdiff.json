@@ -36,6 +36,60 @@
       "base_path": "build/tu-base/AutoCamera_Leave.o"
     },
     {
+      "name": "BasicMenuItem_OnSelect",
+      "target_path": "build/tu-targets/BasicMenuItem_OnSelect.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/BasicMenuItem_OnSelect.o"
+    },
+    {
+      "name": "BasicMenuItem_Tick",
+      "target_path": "build/tu-targets/BasicMenuItem_Tick.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/BasicMenuItem_Tick.o"
+    },
+    {
+      "name": "BasicMenu_Activate",
+      "target_path": "build/tu-targets/BasicMenu_Activate.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/BasicMenu_Activate.o"
+    },
+    {
+      "name": "BasicMenu_AfterBuild",
+      "target_path": "build/tu-targets/BasicMenu_AfterBuild.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/BasicMenu_AfterBuild.o"
+    },
+    {
+      "name": "BasicMenu_BeforeTick",
+      "target_path": "build/tu-targets/BasicMenu_BeforeTick.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/BasicMenu_BeforeTick.o"
+    },
+    {
+      "name": "BasicMenu_Tick",
+      "target_path": "build/tu-targets/BasicMenu_Tick.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/BasicMenu_Tick.o"
+    },
+    {
       "name": "BattleWorld_OnPreDraw",
       "target_path": "build/tu-targets/BattleWorld_OnPreDraw.o",
       "metadata": {
@@ -45,12 +99,49 @@
       "base_path": "build/tu-base/BattleWorld_OnPreDraw.o"
     },
     {
+      "name": "BloodNode_OnDrawOpa",
+      "target_path": "build/tu-targets/BloodNode_OnDrawOpa.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/BloodNode_OnDrawOpa.o"
+    },
+    {
+      "name": "BloodNode_OnUpdate",
+      "target_path": "build/tu-targets/BloodNode_OnUpdate.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/BloodNode_OnUpdate.o"
+    },
+    {
+      "name": "BossEncounterCamera_Enter",
+      "target_path": "build/tu-targets/BossEncounterCamera_Enter.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/BossEncounterCamera_Enter.o"
+    },
+    {
+      "name": "BossEncounterCamera_Leave",
+      "target_path": "build/tu-targets/BossEncounterCamera_Leave.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/BossEncounterCamera_Leave.o"
+    },
+    {
       "name": "CameraState_ChangeCamera",
       "target_path": "build/tu-targets/CameraState_ChangeCamera.o",
       "metadata": {
         "auto_generated": false,
         "complete": false
-      }
+      },
+      "base_path": "build/tu-base/CameraState_ChangeCamera.o"
     },
     {
       "name": "CameraState_ChangeInput",
@@ -67,7 +158,8 @@
       "metadata": {
         "auto_generated": false,
         "complete": false
-      }
+      },
+      "base_path": "build/tu-base/CameraState_ChangeToDeathCut.o"
     },
     {
       "name": "CameraState_ChangeToFocus",
@@ -75,7 +167,8 @@
       "metadata": {
         "auto_generated": false,
         "complete": false
-      }
+      },
+      "base_path": "build/tu-base/CameraState_ChangeToFocus.o"
     },
     {
       "name": "CameraState_ChangeToNormal",
@@ -92,7 +185,26 @@
       "metadata": {
         "auto_generated": false,
         "complete": false
-      }
+      },
+      "base_path": "build/tu-base/CameraState_ChangeToWinCut.o"
+    },
+    {
+      "name": "DummyItem_Draw",
+      "target_path": "build/tu-targets/DummyItem_Draw.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/DummyItem_Draw.o"
+    },
+    {
+      "name": "DummyItem_OnSelect",
+      "target_path": "build/tu-targets/DummyItem_OnSelect.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/DummyItem_OnSelect.o"
     },
     {
       "name": "FieldRender_OnDrawOpa",
@@ -100,7 +212,8 @@
       "metadata": {
         "auto_generated": false,
         "complete": false
-      }
+      },
+      "base_path": "build/tu-base/FieldRender_OnDrawOpa.o"
     },
     {
       "name": "FieldRender_OnDrawXlu",
@@ -108,7 +221,8 @@
       "metadata": {
         "auto_generated": false,
         "complete": false
-      }
+      },
+      "base_path": "build/tu-base/FieldRender_OnDrawXlu.o"
     },
     {
       "name": "FieldRender_OnUpdate",
@@ -116,7 +230,26 @@
       "metadata": {
         "auto_generated": false,
         "complete": false
-      }
+      },
+      "base_path": "build/tu-base/FieldRender_OnUpdate.o"
+    },
+    {
+      "name": "FixedCamera_Enter",
+      "target_path": "build/tu-targets/FixedCamera_Enter.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/FixedCamera_Enter.o"
+    },
+    {
+      "name": "FixedCamera_Leave",
+      "target_path": "build/tu-targets/FixedCamera_Leave.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/FixedCamera_Leave.o"
     },
     {
       "name": "GameDialog_PoseUpdateItem",
@@ -196,7 +329,8 @@
       "metadata": {
         "auto_generated": false,
         "complete": false
-      }
+      },
+      "base_path": "build/tu-base/ProcThread.o"
     },
     {
       "name": "ProcThread_Begin",
@@ -204,7 +338,8 @@
       "metadata": {
         "auto_generated": false,
         "complete": false
-      }
+      },
+      "base_path": "build/tu-base/ProcThread_Begin.o"
     },
     {
       "name": "ShadowActor_OnDrawOpa",
@@ -212,7 +347,8 @@
       "metadata": {
         "auto_generated": false,
         "complete": false
-      }
+      },
+      "base_path": "build/tu-base/ShadowActor_OnDrawOpa.o"
     },
     {
       "name": "ShadowActor_OnDrawXlu",
@@ -220,7 +356,8 @@
       "metadata": {
         "auto_generated": false,
         "complete": false
-      }
+      },
+      "base_path": "build/tu-base/ShadowActor_OnDrawXlu.o"
     },
     {
       "name": "ShadowActor_OnUpdate",
@@ -228,7 +365,116 @@
       "metadata": {
         "auto_generated": false,
         "complete": false
-      }
+      },
+      "base_path": "build/tu-base/ShadowActor_OnUpdate.o"
+    },
+    {
+      "name": "ShadowRender_OnDrawOpa",
+      "target_path": "build/tu-targets/ShadowRender_OnDrawOpa.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ShadowRender_OnDrawOpa.o"
+    },
+    {
+      "name": "ShadowRender_OnUpdate",
+      "target_path": "build/tu-targets/ShadowRender_OnUpdate.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ShadowRender_OnUpdate.o"
+    },
+    {
+      "name": "TPSCamera_Enter",
+      "target_path": "build/tu-targets/TPSCamera_Enter.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/TPSCamera_Enter.o"
+    },
+    {
+      "name": "TPSCamera_Leave",
+      "target_path": "build/tu-targets/TPSCamera_Leave.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/TPSCamera_Leave.o"
+    },
+    {
+      "name": "ToggleButton_OnEnable",
+      "target_path": "build/tu-targets/ToggleButton_OnEnable.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ToggleButton_OnEnable.o"
+    },
+    {
+      "name": "ToggleButton_OnToggle",
+      "target_path": "build/tu-targets/ToggleButton_OnToggle.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ToggleButton_OnToggle.o"
+    },
+    {
+      "name": "ToggleButton_OnTrigger",
+      "target_path": "build/tu-targets/ToggleButton_OnTrigger.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ToggleButton_OnTrigger.o"
+    },
+    {
+      "name": "TouchButtonCallback_OnEnable",
+      "target_path": "build/tu-targets/TouchButtonCallback_OnEnable.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/TouchButtonCallback_OnEnable.o"
+    },
+    {
+      "name": "TouchButtonCallback_OnToggle",
+      "target_path": "build/tu-targets/TouchButtonCallback_OnToggle.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/TouchButtonCallback_OnToggle.o"
+    },
+    {
+      "name": "TouchButtonCallback_OnTrigger",
+      "target_path": "build/tu-targets/TouchButtonCallback_OnTrigger.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/TouchButtonCallback_OnTrigger.o"
+    },
+    {
+      "name": "ZoomInCamera_Enter",
+      "target_path": "build/tu-targets/ZoomInCamera_Enter.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ZoomInCamera_Enter.o"
+    },
+    {
+      "name": "ZoomInCamera_Leave",
+      "target_path": "build/tu-targets/ZoomInCamera_Leave.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ZoomInCamera_Leave.o"
     },
     {
       "name": "AABB",
@@ -7321,14 +7567,6 @@
     {
       "name": "TouchButton",
       "target_path": "build/tu-targets/TouchButton.o",
-      "metadata": {
-        "auto_generated": true,
-        "complete": false
-      }
-    },
-    {
-      "name": "TouchButtonCallback",
-      "target_path": "build/tu-targets/TouchButtonCallback.o",
       "metadata": {
         "auto_generated": true,
         "complete": false

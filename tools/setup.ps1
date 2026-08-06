@@ -25,6 +25,7 @@ function Download-Verified([string]$Url, [string]$Path, [string]$Sha256) {
 
 Ensure-Directory $Tools
 Ensure-Directory (Join-Path $Tools "ctrtool")
+Ensure-Directory (Join-Path $Tools "3dstool")
 Ensure-Directory (Join-Path $Tools "objdiff")
 Ensure-Directory (Join-Path $Tools "ghidra")
 
@@ -35,6 +36,15 @@ Download-Verified `
     "8031dff3be72d0adb250fae1f969f27627e12a89ebc6dd074a15a75f87ddc949"
 if (!(Test-Path (Join-Path $Tools "ctrtool/ctrtool.exe"))) {
     Expand-Archive -Force $ctrZip (Join-Path $Tools "ctrtool")
+}
+
+$threeDsZip = Join-Path $Tools "3dstool/3dstool.zip"
+Download-Verified `
+    "https://github.com/dnasdw/3dstool/releases/download/v1.2.6/3dstool.zip" `
+    $threeDsZip `
+    "481e20f445eb2f0f506d0d88cd750385bc8377670d681d6f66f584a176027806"
+if (!(Test-Path (Join-Path $Tools "3dstool/3dstool.exe"))) {
+    Expand-Archive -Force $threeDsZip (Join-Path $Tools "3dstool")
 }
 
 $objdiffGui = Join-Path $Tools "objdiff/objdiff.exe"
@@ -96,6 +106,7 @@ if (Test-Path $armcc) {
 }
 
 Write-Host "CTRTool: $((Join-Path $Tools 'ctrtool/ctrtool.exe'))"
+Write-Host "3dstool: $((Join-Path $Tools '3dstool/3dstool.exe'))"
 Write-Host "m2c: $((Join-Path $Root '.venv/Scripts/m2c.exe'))"
 Write-Host "objdiff: $objdiffGui"
 if (!$SkipGhidra) {

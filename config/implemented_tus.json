@@ -550,6 +550,578 @@
           "scratch": "1Jyg3"
         }
       ]
+    },
+    {
+      "name": "ToggleButton_OnEnable",
+      "slug": "ToggleButton_OnEnable",
+      "state": "implemented",
+      "source": "src/ToggleButton_OnEnable.cpp",
+      "headers": [
+        "include/ToggleButton.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001C0C28",
+          "source_name": "ToggleButton::OnEnable",
+          "reference_label": "ToggleButton_OnEnable",
+          "cxx_symbol": "_ZN12ToggleButton8OnEnableEv",
+          "retail_name": "ToggleButton::OnEnable(void)",
+          "address": "0x001C0C28",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_001C0C28.s",
+          "scratch": "mmzUB"
+        }
+      ]
+    },
+    {
+      "name": "ToggleButton_OnToggle",
+      "slug": "ToggleButton_OnToggle",
+      "state": "implemented",
+      "source": "src/ToggleButton_OnToggle.cpp",
+      "headers": [
+        "include/ToggleButton.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001C0C2C",
+          "source_name": "ToggleButton::OnToggle",
+          "reference_label": "ToggleButton_OnToggle",
+          "cxx_symbol": "_ZN12ToggleButton8OnToggleEv",
+          "retail_name": "ToggleButton::OnToggle(void)",
+          "address": "0x001C0C2C",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_001C0C2C.s",
+          "scratch": "zAUM2"
+        }
+      ]
+    },
+    {
+      "name": "ToggleButton_OnTrigger",
+      "slug": "ToggleButton_OnTrigger",
+      "state": "implemented",
+      "source": "src/ToggleButton_OnTrigger.cpp",
+      "headers": [
+        "include/ToggleButton.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001C0C64",
+          "source_name": "ToggleButton::OnTrigger",
+          "reference_label": "ToggleButton_OnTrigger",
+          "cxx_symbol": "_ZN12ToggleButton9OnTriggerEv",
+          "retail_name": "ToggleButton::OnTrigger(void)",
+          "address": "0x001C0C64",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_001C0C64.s",
+          "scratch": "FMtku"
+        }
+      ]
+    },
+    {
+      "name": "TouchButtonCallback_OnEnable",
+      "slug": "TouchButtonCallback_OnEnable",
+      "state": "implemented",
+      "source": "src/TouchButtonCallback_OnEnable.cpp",
+      "headers": [
+        "include/TouchButtonCallback.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00216DAC",
+          "source_name": "TouchButtonCallback::OnEnable",
+          "reference_label": "TouchButtonCallback_OnEnable",
+          "cxx_symbol": "_ZN19TouchButtonCallback8OnEnableEv",
+          "retail_name": "TouchButtonCallback::OnEnable(void)",
+          "address": "0x00216DAC",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_00216DAC.s",
+          "scratch": "0Dug1"
+        }
+      ]
+    },
+    {
+      "name": "TouchButtonCallback_OnToggle",
+      "slug": "TouchButtonCallback_OnToggle",
+      "state": "implemented",
+      "source": "src/TouchButtonCallback_OnToggle.cpp",
+      "headers": [
+        "include/TouchButtonCallback.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00216DB0",
+          "source_name": "TouchButtonCallback::OnToggle",
+          "reference_label": "TouchButtonCallback_OnToggle",
+          "cxx_symbol": "_ZN19TouchButtonCallback8OnToggleEv",
+          "retail_name": "TouchButtonCallback::OnToggle(void)",
+          "address": "0x00216DB0",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_00216DB0.s",
+          "scratch": "GktKq"
+        }
+      ]
+    },
+    {
+      "name": "TouchButtonCallback_OnTrigger",
+      "slug": "TouchButtonCallback_OnTrigger",
+      "state": "implemented",
+      "source": "src/TouchButtonCallback_OnTrigger.cpp",
+      "headers": [
+        "include/TouchButtonCallback.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00216DB4",
+          "source_name": "TouchButtonCallback::OnTrigger",
+          "reference_label": "TouchButtonCallback_OnTrigger",
+          "cxx_symbol": "_ZN19TouchButtonCallback9OnTriggerEv",
+          "retail_name": "TouchButtonCallback::OnTrigger(void)",
+          "address": "0x00216DB4",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_00216DB4.s",
+          "scratch": "TFuO7"
+        }
+      ]
+    },
+    {
+      "name": "BasicMenu_AfterBuild",
+      "slug": "BasicMenu_AfterBuild",
+      "state": "implemented",
+      "source": "src/BasicMenu_AfterBuild.cpp",
+      "headers": [
+        "include/BasicMenu.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004F84C4",
+          "source_name": "BasicMenu::AfterBuild",
+          "reference_label": "BasicMenu_AfterBuild",
+          "cxx_symbol": "_ZN9BasicMenu10AfterBuildEv",
+          "retail_name": "BasicMenu::AfterBuild(void)",
+          "address": "0x004F84C4",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_004F84C4.s",
+          "scratch": "dOn14"
+        }
+      ]
+    },
+    {
+      "name": "BasicMenu_BeforeTick",
+      "slug": "BasicMenu_BeforeTick",
+      "state": "implemented",
+      "source": "src/BasicMenu_BeforeTick.cpp",
+      "headers": [
+        "include/BasicMenu.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004F84C8",
+          "source_name": "BasicMenu::BeforeTick",
+          "reference_label": "BasicMenu_BeforeTick",
+          "cxx_symbol": "_ZN9BasicMenu10BeforeTickEv",
+          "retail_name": "BasicMenu::BeforeTick(void)",
+          "address": "0x004F84C8",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_004F84C8.s",
+          "scratch": "qsVu3"
+        }
+      ]
+    },
+    {
+      "name": "BasicMenu_Tick",
+      "slug": "BasicMenu_Tick",
+      "state": "implemented",
+      "source": "src/BasicMenu_Tick.cpp",
+      "headers": [
+        "include/BasicMenu.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004F9A7C",
+          "source_name": "BasicMenu::Tick",
+          "reference_label": "BasicMenu_Tick",
+          "cxx_symbol": "_ZN9BasicMenu4TickEv",
+          "retail_name": "BasicMenu::Tick(void)",
+          "address": "0x004F9A7C",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_004F9A7C.s",
+          "scratch": "jbh1P"
+        }
+      ]
+    },
+    {
+      "name": "BasicMenu_Activate",
+      "slug": "BasicMenu_Activate",
+      "state": "implemented",
+      "source": "src/BasicMenu_Activate.cpp",
+      "headers": [
+        "include/BasicMenu.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004FAFFC",
+          "source_name": "BasicMenu::Activate",
+          "reference_label": "BasicMenu_Activate",
+          "cxx_symbol": "_ZN9BasicMenu8ActivateEv",
+          "retail_name": "BasicMenu::Activate(void)",
+          "address": "0x004FAFFC",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_004FAFFC.s",
+          "scratch": "umhjz"
+        }
+      ]
+    },
+    {
+      "name": "BasicMenuItem_Tick",
+      "slug": "BasicMenuItem_Tick",
+      "state": "implemented",
+      "source": "src/BasicMenuItem_Tick.cpp",
+      "headers": [
+        "include/BasicMenuItem.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001C69CC",
+          "source_name": "BasicMenuItem::Tick",
+          "reference_label": "BasicMenuItem_Tick",
+          "cxx_symbol": "_ZN13BasicMenuItem4TickEv",
+          "retail_name": "BasicMenuItem::Tick(void)",
+          "address": "0x001C69CC",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_001C69CC.s",
+          "scratch": "sjN8f"
+        }
+      ]
+    },
+    {
+      "name": "BasicMenuItem_OnSelect",
+      "slug": "BasicMenuItem_OnSelect",
+      "state": "implemented",
+      "source": "src/BasicMenuItem_OnSelect.cpp",
+      "headers": [
+        "include/BasicMenuItem.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001C6AD8",
+          "source_name": "BasicMenuItem::OnSelect",
+          "reference_label": "BasicMenuItem_OnSelect",
+          "cxx_symbol": "_ZN13BasicMenuItem8OnSelectEv",
+          "retail_name": "BasicMenuItem::OnSelect(void)",
+          "address": "0x001C6AD8",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_001C6AD8.s",
+          "scratch": "mbkta"
+        }
+      ]
+    },
+    {
+      "name": "DummyItem_Draw",
+      "slug": "DummyItem_Draw",
+      "state": "implemented",
+      "source": "src/DummyItem_Draw.cpp",
+      "headers": [
+        "include/DummyItem.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004FD19C",
+          "source_name": "DummyItem::Draw",
+          "reference_label": "DummyItem_Draw",
+          "cxx_symbol": "_ZN9DummyItem4DrawEv",
+          "retail_name": "DummyItem::Draw(void)",
+          "address": "0x004FD19C",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_004FD19C.s",
+          "scratch": "mPqOm"
+        }
+      ]
+    },
+    {
+      "name": "DummyItem_OnSelect",
+      "slug": "DummyItem_OnSelect",
+      "state": "implemented",
+      "source": "src/DummyItem_OnSelect.cpp",
+      "headers": [
+        "include/DummyItem.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004FD1A0",
+          "source_name": "DummyItem::OnSelect",
+          "reference_label": "DummyItem_OnSelect",
+          "cxx_symbol": "_ZN9DummyItem8OnSelectEv",
+          "retail_name": "DummyItem::OnSelect(void)",
+          "address": "0x004FD1A0",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_004FD1A0.s",
+          "scratch": "YNZfN"
+        }
+      ]
+    },
+    {
+      "name": "BossEncounterCamera_Enter",
+      "slug": "BossEncounterCamera_Enter",
+      "state": "implemented",
+      "source": "src/BossEncounterCamera_Enter.cpp",
+      "headers": [
+        "include/BossEncounterCamera.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_002143F4",
+          "source_name": "BossEncounterCamera::Enter",
+          "reference_label": "BossEncounterCamera_Enter",
+          "cxx_symbol": "_ZN19BossEncounterCamera5EnterEv",
+          "retail_name": "BossEncounterCamera::Enter(void)",
+          "address": "0x002143F4",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_002143F4.s",
+          "scratch": "YqGEb"
+        }
+      ]
+    },
+    {
+      "name": "BossEncounterCamera_Leave",
+      "slug": "BossEncounterCamera_Leave",
+      "state": "implemented",
+      "source": "src/BossEncounterCamera_Leave.cpp",
+      "headers": [
+        "include/BossEncounterCamera.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_002143F8",
+          "source_name": "BossEncounterCamera::Leave",
+          "reference_label": "BossEncounterCamera_Leave",
+          "cxx_symbol": "_ZN19BossEncounterCamera6LeaveEv",
+          "retail_name": "BossEncounterCamera::Leave(void)",
+          "address": "0x002143F8",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_002143F8.s",
+          "scratch": "L2r6S"
+        }
+      ]
+    },
+    {
+      "name": "FixedCamera_Enter",
+      "slug": "FixedCamera_Enter",
+      "state": "implemented",
+      "source": "src/FixedCamera_Enter.cpp",
+      "headers": [
+        "include/FixedCamera.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00199BBC",
+          "source_name": "FixedCamera::Enter",
+          "reference_label": "FixedCamera_Enter",
+          "cxx_symbol": "_ZN11FixedCamera5EnterEv",
+          "retail_name": "FixedCamera::Enter(void)",
+          "address": "0x00199BBC",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_00199BBC.s",
+          "scratch": "cZCJ8"
+        }
+      ]
+    },
+    {
+      "name": "FixedCamera_Leave",
+      "slug": "FixedCamera_Leave",
+      "state": "implemented",
+      "source": "src/FixedCamera_Leave.cpp",
+      "headers": [
+        "include/FixedCamera.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00199BC0",
+          "source_name": "FixedCamera::Leave",
+          "reference_label": "FixedCamera_Leave",
+          "cxx_symbol": "_ZN11FixedCamera6LeaveEv",
+          "retail_name": "FixedCamera::Leave(void)",
+          "address": "0x00199BC0",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_00199BC0.s",
+          "scratch": "Qp4cR"
+        }
+      ]
+    },
+    {
+      "name": "TPSCamera_Enter",
+      "slug": "TPSCamera_Enter",
+      "state": "implemented",
+      "source": "src/TPSCamera_Enter.cpp",
+      "headers": [
+        "include/TPSCamera.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00503FC0",
+          "source_name": "TPSCamera::Enter",
+          "reference_label": "TPSCamera_Enter",
+          "cxx_symbol": "_ZN9TPSCamera5EnterEv",
+          "retail_name": "TPSCamera::Enter(void)",
+          "address": "0x00503FC0",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_00503FC0.s",
+          "scratch": "a9i1E"
+        }
+      ]
+    },
+    {
+      "name": "TPSCamera_Leave",
+      "slug": "TPSCamera_Leave",
+      "state": "implemented",
+      "source": "src/TPSCamera_Leave.cpp",
+      "headers": [
+        "include/TPSCamera.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00503FC4",
+          "source_name": "TPSCamera::Leave",
+          "reference_label": "TPSCamera_Leave",
+          "cxx_symbol": "_ZN9TPSCamera6LeaveEv",
+          "retail_name": "TPSCamera::Leave(void)",
+          "address": "0x00503FC4",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_00503FC4.s",
+          "scratch": "AQ83C"
+        }
+      ]
+    },
+    {
+      "name": "ZoomInCamera_Enter",
+      "slug": "ZoomInCamera_Enter",
+      "state": "implemented",
+      "source": "src/ZoomInCamera_Enter.cpp",
+      "headers": [
+        "include/ZoomInCamera.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001C5C58",
+          "source_name": "ZoomInCamera::Enter",
+          "reference_label": "ZoomInCamera_Enter",
+          "cxx_symbol": "_ZN12ZoomInCamera5EnterEv",
+          "retail_name": "ZoomInCamera::Enter(void)",
+          "address": "0x001C5C58",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_001C5C58.s",
+          "scratch": "oPHRu"
+        }
+      ]
+    },
+    {
+      "name": "ZoomInCamera_Leave",
+      "slug": "ZoomInCamera_Leave",
+      "state": "implemented",
+      "source": "src/ZoomInCamera_Leave.cpp",
+      "headers": [
+        "include/ZoomInCamera.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001C5C5C",
+          "source_name": "ZoomInCamera::Leave",
+          "reference_label": "ZoomInCamera_Leave",
+          "cxx_symbol": "_ZN12ZoomInCamera6LeaveEv",
+          "retail_name": "ZoomInCamera::Leave(void)",
+          "address": "0x001C5C5C",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_001C5C5C.s",
+          "scratch": "Vfdsk"
+        }
+      ]
+    },
+    {
+      "name": "BloodNode_OnUpdate",
+      "slug": "BloodNode_OnUpdate",
+      "state": "implemented",
+      "source": "src/BloodNode_OnUpdate.cpp",
+      "headers": [
+        "include/BloodNode.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004FC618",
+          "source_name": "BloodNode::OnUpdate",
+          "reference_label": "BloodNode_OnUpdate",
+          "cxx_symbol": "_ZN9BloodNode8OnUpdateER11RenderState",
+          "retail_name": "BloodNode::OnUpdate(RenderState&)",
+          "address": "0x004FC618",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_004FC618.s",
+          "scratch": "lIRBy"
+        }
+      ]
+    },
+    {
+      "name": "BloodNode_OnDrawOpa",
+      "slug": "BloodNode_OnDrawOpa",
+      "state": "implemented",
+      "source": "src/BloodNode_OnDrawOpa.cpp",
+      "headers": [
+        "include/BloodNode.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004FC61C",
+          "source_name": "BloodNode::OnDrawOpa",
+          "reference_label": "BloodNode_OnDrawOpa",
+          "cxx_symbol": "_ZN9BloodNode9OnDrawOpaER11RenderState",
+          "retail_name": "BloodNode::OnDrawOpa(RenderState&)",
+          "address": "0x004FC61C",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_004FC61C.s",
+          "scratch": "wceTG"
+        }
+      ]
+    },
+    {
+      "name": "ShadowRender_OnUpdate",
+      "slug": "ShadowRender_OnUpdate",
+      "state": "implemented",
+      "source": "src/ShadowRender_OnUpdate.cpp",
+      "headers": [
+        "include/ShadowRender.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001BE9F4",
+          "source_name": "ShadowRender::OnUpdate",
+          "reference_label": "ShadowRender_OnUpdate",
+          "cxx_symbol": "_ZN12ShadowRender8OnUpdateER11RenderState",
+          "retail_name": "ShadowRender::OnUpdate(RenderState&)",
+          "address": "0x001BE9F4",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_001BE9F4.s",
+          "scratch": "dQ6m2"
+        }
+      ]
+    },
+    {
+      "name": "ShadowRender_OnDrawOpa",
+      "slug": "ShadowRender_OnDrawOpa",
+      "state": "implemented",
+      "source": "src/ShadowRender_OnDrawOpa.cpp",
+      "headers": [
+        "include/ShadowRender.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001BE9F8",
+          "source_name": "ShadowRender::OnDrawOpa",
+          "reference_label": "ShadowRender_OnDrawOpa",
+          "cxx_symbol": "_ZN12ShadowRender9OnDrawOpaER11RenderState",
+          "retail_name": "ShadowRender::OnDrawOpa(RenderState&)",
+          "address": "0x001BE9F8",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_001BE9F8.s",
+          "scratch": "IJyb5"
+        }
+      ]
     }
   ]
 }

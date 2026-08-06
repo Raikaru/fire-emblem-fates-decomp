@@ -69,9 +69,12 @@ jobs:
       - name: Generate progress report
         shell: pwsh
         run: .\tools\objdiff\objdiff-cli.exe report generate -p . -o build\verify\Fates_report.json -f json
-      - name: Validate relocation-free code reconstruction
+      - name: Validate relocation-aware code reconstruction
         shell: pwsh
         run: .\.venv\Scripts\python.exe tools\patch_retail_code.py
+      - name: Repack and verify CCI payload
+        shell: pwsh
+        run: .\.venv\Scripts\python.exe tools\repack_cci.py --rom $env:FATES_ROM_PATH
       - name: Upload Decomp.dev report
         uses: actions/upload-artifact@v4
         with:
