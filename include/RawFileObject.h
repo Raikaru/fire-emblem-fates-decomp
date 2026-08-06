@@ -3,6 +3,7 @@
 
 struct RawFileObject {
     void Setup(void);
+    void Cleanup(void);
 };
 
 #endif

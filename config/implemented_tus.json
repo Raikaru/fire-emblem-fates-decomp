@@ -1794,6 +1794,132 @@
           "reference_assembly": "asm/retail/fn_0020CC40.s"
         }
       ]
+    },
+    {
+      "name": "RawFileObject_Cleanup",
+      "slug": "RawFileObject_Cleanup",
+      "state": "implemented",
+      "source": "src/RawFileObject_Cleanup.cpp",
+      "headers": [
+        "include/RawFileObject.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001CAA8C",
+          "source_name": "RawFileObject::Cleanup",
+          "reference_label": "RawFileObject_Cleanup",
+          "cxx_symbol": "_ZN13RawFileObject7CleanupEv",
+          "retail_name": "RawFileObject::Cleanup(void)",
+          "address": "0x001CAA8C",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_001CAA8C.s"
+        }
+      ]
+    },
+    {
+      "name": "MoLiveReaderCtr_Release",
+      "slug": "MoLiveReaderCtr_Release",
+      "state": "implemented",
+      "source": "src/MoLiveReaderCtr_Release.cpp",
+      "headers": [
+        "include/MoLiveReaderCtr.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E3BFC",
+          "source_name": "MoLiveReaderCtr::Release",
+          "reference_label": "MoLiveReaderCtr_Release",
+          "cxx_symbol": "_ZN15MoLiveReaderCtr7ReleaseEv",
+          "retail_name": "MoLiveReaderCtr::Release(void)",
+          "address": "0x001E3BFC",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_001E3BFC.s"
+        }
+      ]
+    },
+    {
+      "name": "LeaveMenuSequence_Exit",
+      "slug": "LeaveMenuSequence_Exit",
+      "state": "implemented",
+      "source": "src/LeaveMenuSequence_Exit.cpp",
+      "headers": [
+        "include/LeaveMenuSequence.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00203620",
+          "source_name": "LeaveMenuSequence::Exit",
+          "reference_label": "LeaveMenuSequence_Exit",
+          "cxx_symbol": "_ZN17LeaveMenuSequence4ExitEv",
+          "retail_name": "LeaveMenuSequence::Exit(void)",
+          "address": "0x00203620",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_00203620.s"
+        }
+      ]
+    },
+    {
+      "name": "GameEffectManager_Persistent",
+      "slug": "GameEffectManager_Persistent",
+      "state": "implemented",
+      "source": "src/GameEffectManager_Persistent.cpp",
+      "headers": [
+        "include/GameEffectManager.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00202D0C",
+          "source_name": "GameEffectManager::Persistent",
+          "reference_label": "GameEffectManager_Persistent",
+          "cxx_symbol": "_ZN17GameEffectManager10PersistentEv",
+          "retail_name": "GameEffectManager::Persistent(void)",
+          "address": "0x00202D0C",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_00202D0C.s"
+        }
+      ]
+    },
+    {
+      "name": "ChapterFileMenu_DrawBackCursor",
+      "slug": "ChapterFileMenu_DrawBackCursor",
+      "state": "implemented",
+      "source": "src/ChapterFileMenu_DrawBackCursor.cpp",
+      "headers": [
+        "include/ChapterFileMenu.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001D8798",
+          "source_name": "ChapterFileMenu::DrawBackCursor",
+          "reference_label": "ChapterFileMenu_DrawBackCursor",
+          "cxx_symbol": "_ZN15ChapterFileMenu14DrawBackCursorEv",
+          "retail_name": "ChapterFileMenu::DrawBackCursor(void)",
+          "address": "0x001D8798",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_001D8798.s"
+        }
+      ]
+    },
+    {
+      "name": "ProcSpa_InitCounterSeq",
+      "slug": "ProcSpa_InitCounterSeq",
+      "state": "implemented",
+      "source": "src/ProcSpa_InitCounterSeq.cpp",
+      "headers": [
+        "include/ProcSpa.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004DD6A4",
+          "source_name": "ProcSpa::InitCounterSeq",
+          "reference_label": "ProcSpa_InitCounterSeq",
+          "cxx_symbol": "_ZN7ProcSpa14InitCounterSeqEv",
+          "retail_name": "ProcSpa::InitCounterSeq(void)",
+          "address": "0x004DD6A4",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_004DD6A4.s"
+        }
+      ]
     }
   ]
 }

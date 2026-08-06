@@ -225,6 +225,15 @@
       "base_path": "build/tu-base/CameraState_ChangeToWinCut.o"
     },
     {
+      "name": "ChapterFileMenu_DrawBackCursor",
+      "target_path": "build/tu-targets/ChapterFileMenu_DrawBackCursor.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ChapterFileMenu_DrawBackCursor.o"
+    },
+    {
       "name": "CutSceneMain_Tick",
       "target_path": "build/tu-targets/CutSceneMain_Tick.o",
       "metadata": {
@@ -333,6 +342,15 @@
       "base_path": "build/tu-base/GameDialog_PoseUpdateItem.o"
     },
     {
+      "name": "GameEffectManager_Persistent",
+      "target_path": "build/tu-targets/GameEffectManager_Persistent.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/GameEffectManager_Persistent.o"
+    },
+    {
       "name": "GameMessage_SEClose",
       "target_path": "build/tu-targets/GameMessage_SEClose.o",
       "metadata": {
@@ -349,6 +367,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/JobIntroWaitCamera_Leave.o"
+    },
+    {
+      "name": "LeaveMenuSequence_Exit",
+      "target_path": "build/tu-targets/LeaveMenuSequence_Exit.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/LeaveMenuSequence_Exit.o"
     },
     {
       "name": "MI_JailPrisonerMenu_Empty_OnSelect",
@@ -394,6 +421,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/MapFileMenu_DrawBackCursor.o"
+    },
+    {
+      "name": "MoLiveReaderCtr_Release",
+      "target_path": "build/tu-targets/MoLiveReaderCtr_Release.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/MoLiveReaderCtr_Release.o"
     },
     {
       "name": "MovieViewer_Finalize",
@@ -477,6 +513,15 @@
       "base_path": "build/tu-base/ProcMyRoom_ExitUnitMenu.o"
     },
     {
+      "name": "ProcSpa_InitCounterSeq",
+      "target_path": "build/tu-targets/ProcSpa_InitCounterSeq.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcSpa_InitCounterSeq.o"
+    },
+    {
       "name": "ProcThread",
       "target_path": "build/tu-targets/ProcThread.o",
       "metadata": {
@@ -493,6 +538,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/ProcThread_Begin.o"
+    },
+    {
+      "name": "RawFileObject_Cleanup",
+      "target_path": "build/tu-targets/RawFileObject_Cleanup.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/RawFileObject_Cleanup.o"
     },
     {
       "name": "RawFileObject_Setup",

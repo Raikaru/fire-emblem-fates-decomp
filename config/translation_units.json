@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 83,
-  "translation_unit_count": 1073,
+  "implemented_function_count": 89,
+  "translation_unit_count": 1079,
   "translation_units": [
     {
       "name": "ActFuncRange",
@@ -542,6 +542,28 @@
       "function_count": 1
     },
     {
+      "name": "ChapterFileMenu_DrawBackCursor",
+      "slug": "ChapterFileMenu_DrawBackCursor",
+      "state": "implemented",
+      "source": "src/ChapterFileMenu_DrawBackCursor.cpp",
+      "headers": [
+        "include/ChapterFileMenu.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001D8798",
+          "source_name": "ChapterFileMenu::DrawBackCursor",
+          "reference_label": "ChapterFileMenu_DrawBackCursor",
+          "cxx_symbol": "_ZN15ChapterFileMenu14DrawBackCursorEv",
+          "retail_name": "ChapterFileMenu::DrawBackCursor(void)",
+          "address": "0x001D8798",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_001D8798.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "CutSceneMain_Tick",
       "slug": "CutSceneMain_Tick",
       "state": "implemented",
@@ -814,6 +836,28 @@
       "function_count": 1
     },
     {
+      "name": "GameEffectManager_Persistent",
+      "slug": "GameEffectManager_Persistent",
+      "state": "implemented",
+      "source": "src/GameEffectManager_Persistent.cpp",
+      "headers": [
+        "include/GameEffectManager.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00202D0C",
+          "source_name": "GameEffectManager::Persistent",
+          "reference_label": "GameEffectManager_Persistent",
+          "cxx_symbol": "_ZN17GameEffectManager10PersistentEv",
+          "retail_name": "GameEffectManager::Persistent(void)",
+          "address": "0x00202D0C",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_00202D0C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "GameMessage_SEClose",
       "slug": "GameMessage_SEClose",
       "state": "implemented",
@@ -853,6 +897,28 @@
           "address": "0x0020CC40",
           "size": 4,
           "reference_assembly": "asm/retail/fn_0020CC40.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "LeaveMenuSequence_Exit",
+      "slug": "LeaveMenuSequence_Exit",
+      "state": "implemented",
+      "source": "src/LeaveMenuSequence_Exit.cpp",
+      "headers": [
+        "include/LeaveMenuSequence.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00203620",
+          "source_name": "LeaveMenuSequence::Exit",
+          "reference_label": "LeaveMenuSequence_Exit",
+          "cxx_symbol": "_ZN17LeaveMenuSequence4ExitEv",
+          "retail_name": "LeaveMenuSequence::Exit(void)",
+          "address": "0x00203620",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_00203620.s"
         }
       ],
       "function_count": 1
@@ -966,6 +1032,28 @@
           "address": "0x0019EE08",
           "size": 4,
           "reference_assembly": "asm/retail/fn_0019EE08.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "MoLiveReaderCtr_Release",
+      "slug": "MoLiveReaderCtr_Release",
+      "state": "implemented",
+      "source": "src/MoLiveReaderCtr_Release.cpp",
+      "headers": [
+        "include/MoLiveReaderCtr.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E3BFC",
+          "source_name": "MoLiveReaderCtr::Release",
+          "reference_label": "MoLiveReaderCtr_Release",
+          "cxx_symbol": "_ZN15MoLiveReaderCtr7ReleaseEv",
+          "retail_name": "MoLiveReaderCtr::Release(void)",
+          "address": "0x001E3BFC",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_001E3BFC.s"
         }
       ],
       "function_count": 1
@@ -1173,6 +1261,28 @@
       "function_count": 1
     },
     {
+      "name": "ProcSpa_InitCounterSeq",
+      "slug": "ProcSpa_InitCounterSeq",
+      "state": "implemented",
+      "source": "src/ProcSpa_InitCounterSeq.cpp",
+      "headers": [
+        "include/ProcSpa.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004DD6A4",
+          "source_name": "ProcSpa::InitCounterSeq",
+          "reference_label": "ProcSpa_InitCounterSeq",
+          "cxx_symbol": "_ZN7ProcSpa14InitCounterSeqEv",
+          "retail_name": "ProcSpa::InitCounterSeq(void)",
+          "address": "0x004DD6A4",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_004DD6A4.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "ProcThread",
       "slug": "ProcThread",
       "state": "implemented",
@@ -1214,6 +1324,28 @@
           "size": 4,
           "reference_assembly": "asm/retail/fn_0018D918.s",
           "scratch": "jaCgP"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "RawFileObject_Cleanup",
+      "slug": "RawFileObject_Cleanup",
+      "state": "implemented",
+      "source": "src/RawFileObject_Cleanup.cpp",
+      "headers": [
+        "include/RawFileObject.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001CAA8C",
+          "source_name": "RawFileObject::Cleanup",
+          "reference_label": "RawFileObject_Cleanup",
+          "cxx_symbol": "_ZN13RawFileObject7CleanupEv",
+          "retail_name": "RawFileObject::Cleanup(void)",
+          "address": "0x001CAA8C",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_001CAA8C.s"
         }
       ],
       "function_count": 1
@@ -4528,10 +4660,9 @@
       "name": "ChapterFileMenu",
       "slug": "ChapterFileMenu",
       "state": "inventory",
-      "function_count": 12,
+      "function_count": 11,
       "function_labels": [
         "fn_001D8668",
-        "fn_001D8798",
         "fn_001D879C",
         "fn_001D8818",
         "fn_001D8E40",
@@ -7255,9 +7386,8 @@
       "name": "GameEffectManager",
       "slug": "GameEffectManager",
       "state": "inventory",
-      "function_count": 6,
+      "function_count": 5,
       "function_labels": [
-        "fn_00202D0C",
         "fn_00202D10",
         "fn_00202E4C",
         "fn_00202F00",
@@ -8965,13 +9095,12 @@
       "name": "LeaveMenuSequence",
       "slug": "LeaveMenuSequence",
       "state": "inventory",
-      "function_count": 7,
+      "function_count": 6,
       "function_labels": [
         "fn_00202FB4",
         "fn_00203214",
         "fn_00203298",
         "fn_002032C8",
-        "fn_00203620",
         "fn_00203624",
         "fn_00203720"
       ]
@@ -10512,13 +10641,12 @@
       "name": "MoLiveReaderCtr",
       "slug": "MoLiveReaderCtr",
       "state": "inventory",
-      "function_count": 8,
+      "function_count": 7,
       "function_labels": [
         "fn_001E3B98",
         "fn_001E3BA8",
         "fn_001E3BB0",
         "fn_001E3BC0",
-        "fn_001E3BFC",
         "fn_0050BC88",
         "fn_0050BC98",
         "fn_0050BCA8"
@@ -12470,7 +12598,7 @@
       "name": "ProcSpa",
       "slug": "ProcSpa",
       "state": "inventory",
-      "function_count": 87,
+      "function_count": 86,
       "function_labels": [
         "fn_001E0AF8",
         "fn_0020B450",
@@ -12494,7 +12622,6 @@
         "fn_004DD190",
         "fn_004DD38C",
         "fn_004DD610",
-        "fn_004DD6A4",
         "fn_004DD6A8",
         "fn_004DD6D8",
         "fn_004DD8BC",
@@ -12803,9 +12930,8 @@
       "name": "RawFileObject",
       "slug": "RawFileObject",
       "state": "inventory",
-      "function_count": 5,
+      "function_count": 4,
       "function_labels": [
-        "fn_001CAA8C",
         "fn_001CAA90",
         "fn_0050A51C",
         "fn_0050A52C",
