@@ -6,31 +6,36 @@
       "name": "Proc::FindByDesc",
       "address": "0x003D277C",
       "kind": "function",
-      "signature": "ProcInst *(const ProcDesc *)"
+      "signature": "ProcInst *(const ProcDesc *)",
+      "link_name": "_ZN4Proc10FindByDescEPK8ProcDesc"
     },
     {
       "name": "Proc::FindByName",
       "address": "0x003D27D0",
       "kind": "function",
-      "signature": "ProcInst *(const char *)"
+      "signature": "ProcInst *(const char *)",
+      "link_name": "_ZN4Proc10FindByNameEPKc"
     },
     {
       "name": "ProcInst::Delete",
       "address": "0x0011D300",
       "kind": "function",
-      "signature": "void(void)"
+      "signature": "void(void)",
+      "link_name": "_ZN8ProcInst6DeleteEv"
     },
     {
       "name": "ProcGameInfo::Resume",
       "address": "0x001BBDE8",
       "kind": "function",
-      "signature": "void(void)"
+      "signature": "void(void)",
+      "link_name": "_ZN12ProcGameInfo6ResumeEv"
     },
     {
       "name": "ProcInst::Jump",
       "address": "0x004EDFCC",
       "kind": "function",
-      "signature": "void(int)"
+      "signature": "void(int)",
+      "link_name": "_ZN8ProcInst4JumpEi"
     },
     {
       "name": "g_DishWindow",

@@ -75,6 +75,9 @@ jobs:
       - name: Build progress dashboard
         shell: pwsh
         run: .\.venv\Scripts\python.exe tools\build_dashboard.py
+      - name: Resolve source relocations against retail anchors
+        shell: pwsh
+        run: .\.venv\Scripts\python.exe tools\resolve_source_relocations.py
       - name: Validate relocation-aware code reconstruction
         shell: pwsh
         run: .\.venv\Scripts\python.exe tools\patch_retail_code.py

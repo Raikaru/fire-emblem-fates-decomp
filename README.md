@@ -73,6 +73,13 @@ Source objects are emitted under `build/tu-base/`. Generated retail target
 objects are under `build/tu-targets/`; both locations are ignored. The
 objdiff report is suitable for upload to Decomp.dev.
 
+`tools/resolve_source_relocations.py` resolves the ten `.text` ARM relocations
+in the current source-backed functions against the recovered retail anchors and
+writes `build/relinked/source-linked-code.bin`. It verifies the resolved source
+bytes, rather than copying retail relocation words. The output remains an
+intermediate image because unimplemented code and unrecovered data still use the
+retail base.
+
 `tools/patch_retail_code.py` performs the current safe code reconstruction
 check. It compares every non-relocation source `.text` byte with retail and
 validates relocation slots against the retail link before writing a code.bin
