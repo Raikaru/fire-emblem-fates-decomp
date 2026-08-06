@@ -25,6 +25,14 @@
       }
     },
     {
+      "name": "GameDialog_PoseUpdateItem",
+      "target_path": "build/tu-targets/GameDialog_PoseUpdateItem.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      }
+    },
+    {
       "name": "MI_MealYes",
       "target_path": "build/tu-targets/MI_MealYes.o",
       "metadata": {

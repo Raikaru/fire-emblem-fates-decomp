@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 4,
-  "translation_unit_count": 996,
+  "implemented_function_count": 5,
+  "translation_unit_count": 997,
   "translation_units": [
     {
       "name": "ActFuncRange",
@@ -35,6 +35,29 @@
           "size": 32,
           "reference_assembly": "asm/retail/fn_005090E4.s",
           "scratch": "T3Afu"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "GameDialog_PoseUpdateItem",
+      "slug": "GameDialog_PoseUpdateItem",
+      "state": "implemented",
+      "source": "src/GameDialog_PoseUpdateItem.cpp",
+      "headers": [
+        "include/GameDialog.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0017A03C",
+          "source_name": "GameDialog::PoseUpdateItem",
+          "reference_label": "GameDialog_PoseUpdateItem",
+          "cxx_symbol": "_ZN10GameDialog14PoseUpdateItemEv",
+          "retail_name": "GameDialog::PoseUpdateItem(void)",
+          "address": "0x0017A03C",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_0017A03C.s",
+          "scratch": "qXjl5"
         }
       ],
       "function_count": 1
@@ -5376,10 +5399,9 @@
       "name": "GameDialog",
       "slug": "GameDialog",
       "state": "inventory",
-      "function_count": 12,
+      "function_count": 11,
       "function_labels": [
         "fn_0017A02C",
-        "fn_0017A03C",
         "fn_0017A040",
         "fn_0017A07C",
         "fn_0017A0A8",

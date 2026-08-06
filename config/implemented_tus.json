@@ -88,6 +88,28 @@
           "scratch": "oZcun"
         }
       ]
+    },
+    {
+      "name": "GameDialog_PoseUpdateItem",
+      "slug": "GameDialog_PoseUpdateItem",
+      "state": "implemented",
+      "source": "src/GameDialog_PoseUpdateItem.cpp",
+      "headers": [
+        "include/GameDialog.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0017A03C",
+          "source_name": "GameDialog::PoseUpdateItem",
+          "reference_label": "GameDialog_PoseUpdateItem",
+          "cxx_symbol": "_ZN10GameDialog14PoseUpdateItemEv",
+          "retail_name": "GameDialog::PoseUpdateItem(void)",
+          "address": "0x0017A03C",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_0017A03C.s",
+          "scratch": "qXjl5"
+        }
+      ]
     }
   ]
 }
