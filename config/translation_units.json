@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 89,
-  "translation_unit_count": 1079,
+  "implemented_function_count": 95,
+  "translation_unit_count": 1085,
   "translation_units": [
     {
       "name": "ActFuncRange",
@@ -880,6 +880,72 @@
       "function_count": 1
     },
     {
+      "name": "IState_Enter",
+      "slug": "IState_Enter",
+      "state": "implemented",
+      "source": "src/IState_Enter.cpp",
+      "headers": [
+        "include/IState.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00445BD0",
+          "source_name": "IState::Enter",
+          "reference_label": "IState_Enter",
+          "cxx_symbol": "_ZN6IState5EnterEv",
+          "retail_name": "IState::Enter(void)",
+          "address": "0x00445BD0",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_00445BD0.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "IState_Leave",
+      "slug": "IState_Leave",
+      "state": "implemented",
+      "source": "src/IState_Leave.cpp",
+      "headers": [
+        "include/IState.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00445BD4",
+          "source_name": "IState::Leave",
+          "reference_label": "IState_Leave",
+          "cxx_symbol": "_ZN6IState5LeaveEv",
+          "retail_name": "IState::Leave(void)",
+          "address": "0x00445BD4",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_00445BD4.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "IState_Tick",
+      "slug": "IState_Tick",
+      "state": "implemented",
+      "source": "src/IState_Tick.cpp",
+      "headers": [
+        "include/IState.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00445BCC",
+          "source_name": "IState::Tick",
+          "reference_label": "IState_Tick",
+          "cxx_symbol": "_ZN6IState4TickEv",
+          "retail_name": "IState::Tick(void)",
+          "address": "0x00445BCC",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_00445BCC.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "JobIntroWaitCamera_Leave",
       "slug": "JobIntroWaitCamera_Leave",
       "state": "implemented",
@@ -1143,6 +1209,50 @@
           "size": 4,
           "reference_assembly": "asm/retail/fn_00180304.s",
           "scratch": "KeBQI"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "ProcInst_Dispose",
+      "slug": "ProcInst_Dispose",
+      "state": "implemented",
+      "source": "src/ProcInst_Dispose.cpp",
+      "headers": [
+        "include/ProcInst.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004EE170",
+          "source_name": "ProcInst::Dispose",
+          "reference_label": "ProcInst_Dispose",
+          "cxx_symbol": "_ZN8ProcInst7DisposeEv",
+          "retail_name": "ProcInst::Dispose(void)",
+          "address": "0x004EE170",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_004EE170.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "ProcInst_Persistent",
+      "slug": "ProcInst_Persistent",
+      "state": "implemented",
+      "source": "src/ProcInst_Persistent.cpp",
+      "headers": [
+        "include/ProcInst.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004EDEF8",
+          "source_name": "ProcInst::Persistent",
+          "reference_label": "ProcInst_Persistent",
+          "cxx_symbol": "_ZN8ProcInst10PersistentEv",
+          "retail_name": "ProcInst::Persistent(void)",
+          "address": "0x004EDEF8",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_004EDEF8.s"
         }
       ],
       "function_count": 1
@@ -1615,6 +1725,28 @@
           "address": "0x001BF398",
           "size": 4,
           "reference_assembly": "asm/retail/fn_001BF398.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "StealthCaptureNode_Draw",
+      "slug": "StealthCaptureNode_Draw",
+      "state": "implemented",
+      "source": "src/StealthCaptureNode_Draw.cpp",
+      "headers": [
+        "include/StealthCaptureNode.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00211FAC",
+          "source_name": "StealthCaptureNode::Draw",
+          "reference_label": "StealthCaptureNode_Draw",
+          "cxx_symbol": "_ZN18StealthCaptureNode4DrawEv",
+          "retail_name": "StealthCaptureNode::Draw(void)",
+          "address": "0x00211FAC",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_00211FAC.s"
         }
       ],
       "function_count": 1
@@ -8516,11 +8648,8 @@
       "name": "IState",
       "slug": "IState",
       "state": "inventory",
-      "function_count": 7,
+      "function_count": 4,
       "function_labels": [
-        "fn_00445BCC",
-        "fn_00445BD0",
-        "fn_00445BD4",
         "fn_00445C10",
         "fn_00445C4C",
         "fn_00445C70",
@@ -12070,7 +12199,7 @@
       "name": "ProcInst",
       "slug": "ProcInst",
       "state": "inventory",
-      "function_count": 19,
+      "function_count": 17,
       "function_labels": [
         "fn_00109AC4",
         "fn_0010A0F4",
@@ -12080,11 +12209,9 @@
         "fn_0011D268",
         "fn_0011D300",
         "fn_0011D318",
-        "fn_004EDEF8",
         "fn_004EDFCC",
         "fn_004EE098",
         "fn_004EE0BC",
-        "fn_004EE170",
         "fn_004EE200",
         "fn_004EE290",
         "fn_004EE2DC",
@@ -13909,11 +14036,10 @@
       "name": "StealthCaptureNode",
       "slug": "StealthCaptureNode",
       "state": "inventory",
-      "function_count": 6,
+      "function_count": 5,
       "function_labels": [
         "fn_00211E8C",
         "fn_00211EE4",
-        "fn_00211FAC",
         "fn_00211FB8",
         "fn_00212118",
         "fn_002124B4"

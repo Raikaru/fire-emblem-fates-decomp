@@ -1920,6 +1920,132 @@
           "reference_assembly": "asm/retail/fn_004DD6A4.s"
         }
       ]
+    },
+    {
+      "name": "ProcInst_Dispose",
+      "slug": "ProcInst_Dispose",
+      "state": "implemented",
+      "source": "src/ProcInst_Dispose.cpp",
+      "headers": [
+        "include/ProcInst.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004EE170",
+          "source_name": "ProcInst::Dispose",
+          "reference_label": "ProcInst_Dispose",
+          "cxx_symbol": "_ZN8ProcInst7DisposeEv",
+          "retail_name": "ProcInst::Dispose(void)",
+          "address": "0x004EE170",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_004EE170.s"
+        }
+      ]
+    },
+    {
+      "name": "ProcInst_Persistent",
+      "slug": "ProcInst_Persistent",
+      "state": "implemented",
+      "source": "src/ProcInst_Persistent.cpp",
+      "headers": [
+        "include/ProcInst.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004EDEF8",
+          "source_name": "ProcInst::Persistent",
+          "reference_label": "ProcInst_Persistent",
+          "cxx_symbol": "_ZN8ProcInst10PersistentEv",
+          "retail_name": "ProcInst::Persistent(void)",
+          "address": "0x004EDEF8",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_004EDEF8.s"
+        }
+      ]
+    },
+    {
+      "name": "StealthCaptureNode_Draw",
+      "slug": "StealthCaptureNode_Draw",
+      "state": "implemented",
+      "source": "src/StealthCaptureNode_Draw.cpp",
+      "headers": [
+        "include/StealthCaptureNode.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00211FAC",
+          "source_name": "StealthCaptureNode::Draw",
+          "reference_label": "StealthCaptureNode_Draw",
+          "cxx_symbol": "_ZN18StealthCaptureNode4DrawEv",
+          "retail_name": "StealthCaptureNode::Draw(void)",
+          "address": "0x00211FAC",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_00211FAC.s"
+        }
+      ]
+    },
+    {
+      "name": "IState_Enter",
+      "slug": "IState_Enter",
+      "state": "implemented",
+      "source": "src/IState_Enter.cpp",
+      "headers": [
+        "include/IState.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00445BD0",
+          "source_name": "IState::Enter",
+          "reference_label": "IState_Enter",
+          "cxx_symbol": "_ZN6IState5EnterEv",
+          "retail_name": "IState::Enter(void)",
+          "address": "0x00445BD0",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_00445BD0.s"
+        }
+      ]
+    },
+    {
+      "name": "IState_Leave",
+      "slug": "IState_Leave",
+      "state": "implemented",
+      "source": "src/IState_Leave.cpp",
+      "headers": [
+        "include/IState.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00445BD4",
+          "source_name": "IState::Leave",
+          "reference_label": "IState_Leave",
+          "cxx_symbol": "_ZN6IState5LeaveEv",
+          "retail_name": "IState::Leave(void)",
+          "address": "0x00445BD4",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_00445BD4.s"
+        }
+      ]
+    },
+    {
+      "name": "IState_Tick",
+      "slug": "IState_Tick",
+      "state": "implemented",
+      "source": "src/IState_Tick.cpp",
+      "headers": [
+        "include/IState.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00445BCC",
+          "source_name": "IState::Tick",
+          "reference_label": "IState_Tick",
+          "cxx_symbol": "_ZN6IState4TickEv",
+          "retail_name": "IState::Tick(void)",
+          "address": "0x00445BCC",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_00445BCC.s"
+        }
+      ]
     }
   ]
 }

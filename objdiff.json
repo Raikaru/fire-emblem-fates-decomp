@@ -360,6 +360,33 @@
       "base_path": "build/tu-base/GameMessage_SEClose.o"
     },
     {
+      "name": "IState_Enter",
+      "target_path": "build/tu-targets/IState_Enter.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/IState_Enter.o"
+    },
+    {
+      "name": "IState_Leave",
+      "target_path": "build/tu-targets/IState_Leave.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/IState_Leave.o"
+    },
+    {
+      "name": "IState_Tick",
+      "target_path": "build/tu-targets/IState_Tick.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/IState_Tick.o"
+    },
+    {
       "name": "JobIntroWaitCamera_Leave",
       "target_path": "build/tu-targets/JobIntroWaitCamera_Leave.o",
       "metadata": {
@@ -466,6 +493,24 @@
         "complete": false
       },
       "base_path": "build/tu-base/ProcDining_NoMeal.o"
+    },
+    {
+      "name": "ProcInst_Dispose",
+      "target_path": "build/tu-targets/ProcInst_Dispose.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcInst_Dispose.o"
+    },
+    {
+      "name": "ProcInst_Persistent",
+      "target_path": "build/tu-targets/ProcInst_Persistent.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcInst_Persistent.o"
     },
     {
       "name": "ProcInst_Tick",
@@ -655,6 +700,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/SoundPrivate_OnPlugHeadphoneChange.o"
+    },
+    {
+      "name": "StealthCaptureNode_Draw",
+      "target_path": "build/tu-targets/StealthCaptureNode_Draw.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/StealthCaptureNode_Draw.o"
     },
     {
       "name": "TPSCamera_Enter",

@@ -3,6 +3,8 @@
 
 struct ProcInst {
     void Tick(void);
+    void Dispose(void);
+    void Persistent(void);
 };
 
 #endif
