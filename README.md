@@ -51,6 +51,16 @@ that every StackTrace entry is represented exactly once.
   -p . -o build\verify\Fates_report.json -f json
 ```
 
+The self-contained progress dashboard can be generated from the same evidence:
+
+```powershell
+.\.venv\Scripts\python.exe tools\build_dashboard.py
+```
+
+It writes `build/dashboard/index.html` with implementation coverage, current
+objdiff metrics, the implemented-function list, and a size-ranked exploration
+queue for the remaining inventory.
+
 Source objects are emitted under `build/tu-base/`. Generated retail target
 objects are under `build/tu-targets/`; both locations are ignored. The
 objdiff report is suitable for upload to Decomp.dev.
