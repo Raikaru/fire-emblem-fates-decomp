@@ -8,6 +8,7 @@ struct CameraState {
     void ChangeToNormal(void);
     void ChangeToWinCut(int);
     void ChangeToDeathCut(int);
+    void ChangeCut(void);
 };
 
 #endif

@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 57,
-  "translation_unit_count": 1048,
+  "implemented_function_count": 58,
+  "translation_unit_count": 1049,
   "translation_units": [
     {
       "name": "ActFuncRange",
@@ -334,6 +334,28 @@
           "size": 4,
           "reference_assembly": "asm/retail/fn_001949D8.s",
           "scratch": "aQKcI"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "CameraState_ChangeCut",
+      "slug": "CameraState_ChangeCut",
+      "state": "implemented",
+      "source": "src/CameraState_ChangeCut.cpp",
+      "headers": [
+        "include/CameraState.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00194D9C",
+          "source_name": "CameraState::ChangeCut",
+          "reference_label": "CameraState_ChangeCut",
+          "cxx_symbol": "_ZN11CameraState9ChangeCutEv",
+          "retail_name": "CameraState::ChangeCut(void)",
+          "address": "0x00194D9C",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_00194D9C.s"
         }
       ],
       "function_count": 1
@@ -3695,11 +3717,10 @@
       "name": "CameraState",
       "slug": "CameraState",
       "state": "inventory",
-      "function_count": 4,
+      "function_count": 3,
       "function_labels": [
         "fn_001949EC",
         "fn_00194AEC",
-        "fn_00194D9C",
         "fn_00194DA0"
       ]
     },

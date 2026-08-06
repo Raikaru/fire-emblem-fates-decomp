@@ -1248,6 +1248,27 @@
           "reference_assembly": "asm/retail/fn_0034A178.s"
         }
       ]
+    },
+    {
+      "name": "CameraState_ChangeCut",
+      "slug": "CameraState_ChangeCut",
+      "state": "implemented",
+      "source": "src/CameraState_ChangeCut.cpp",
+      "headers": [
+        "include/CameraState.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00194D9C",
+          "source_name": "CameraState::ChangeCut",
+          "reference_label": "CameraState_ChangeCut",
+          "cxx_symbol": "_ZN11CameraState9ChangeCutEv",
+          "retail_name": "CameraState::ChangeCut(void)",
+          "address": "0x00194D9C",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_00194D9C.s"
+        }
+      ]
     }
   ]
 }

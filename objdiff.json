@@ -144,6 +144,15 @@
       "base_path": "build/tu-base/CameraState_ChangeCamera.o"
     },
     {
+      "name": "CameraState_ChangeCut",
+      "target_path": "build/tu-targets/CameraState_ChangeCut.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/CameraState_ChangeCut.o"
+    },
+    {
       "name": "CameraState_ChangeInput",
       "target_path": "build/tu-targets/CameraState_ChangeInput.o",
       "metadata": {

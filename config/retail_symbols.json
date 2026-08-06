@@ -38,6 +38,13 @@
       "link_name": "_ZN8ProcInst4JumpEi"
     },
     {
+      "name": "CameraState::ChangeCut",
+      "address": "0x00194D9C",
+      "kind": "function",
+      "signature": "void(void)",
+      "link_name": "_ZN11CameraState9ChangeCutEv"
+    },
+    {
       "name": "g_DishWindow",
       "address": "0x00620CD4",
       "kind": "object",
