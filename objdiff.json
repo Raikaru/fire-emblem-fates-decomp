@@ -27,6 +27,15 @@
       "base_path": "build/tu-base/ActFuncRange.o"
     },
     {
+      "name": "ActionBattleToEv_Enter",
+      "target_path": "build/tu-targets/ActionBattleToEv_Enter.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ActionBattleToEv_Enter.o"
+    },
+    {
       "name": "AutoCamera_Leave",
       "target_path": "build/tu-targets/AutoCamera_Leave.o",
       "metadata": {
@@ -306,6 +315,15 @@
       "base_path": "build/tu-base/FixedCamera_Leave.o"
     },
     {
+      "name": "FontObject_Cleanup",
+      "target_path": "build/tu-targets/FontObject_Cleanup.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/FontObject_Cleanup.o"
+    },
+    {
       "name": "GameDialog_PoseUpdateItem",
       "target_path": "build/tu-targets/GameDialog_PoseUpdateItem.o",
       "metadata": {
@@ -378,6 +396,15 @@
       "base_path": "build/tu-base/MovieViewer_Initialize.o"
     },
     {
+      "name": "ProcAcceShop_MyRoomSwimAccePresent",
+      "target_path": "build/tu-targets/ProcAcceShop_MyRoomSwimAccePresent.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcAcceShop_MyRoomSwimAccePresent.o"
+    },
+    {
       "name": "ProcDining_NoMeal",
       "target_path": "build/tu-targets/ProcDining_NoMeal.o",
       "metadata": {
@@ -385,6 +412,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/ProcDining_NoMeal.o"
+    },
+    {
+      "name": "ProcJobGroup_EndGroup",
+      "target_path": "build/tu-targets/ProcJobGroup_EndGroup.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcJobGroup_EndGroup.o"
     },
     {
       "name": "ProcMyRoom_DamageEnd",
@@ -439,6 +475,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/RawFileObject_Setup.o"
+    },
+    {
+      "name": "RelianceRecallMenu_AfterBuild",
+      "target_path": "build/tu-targets/RelianceRecallMenu_AfterBuild.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/RelianceRecallMenu_AfterBuild.o"
     },
     {
       "name": "ShadowActor_OnDrawOpa",
@@ -592,6 +637,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/TouchButtonCallback_OnTrigger.o"
+    },
+    {
+      "name": "WaitingCamera_Leave",
+      "target_path": "build/tu-targets/WaitingCamera_Leave.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/WaitingCamera_Leave.o"
     },
     {
       "name": "ZoomInCamera_Enter",

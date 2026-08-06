@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 71,
-  "translation_unit_count": 1061,
+  "implemented_function_count": 77,
+  "translation_unit_count": 1067,
   "translation_units": [
     {
       "name": "ActFuncRange",
@@ -35,6 +35,28 @@
           "size": 32,
           "reference_assembly": "asm/retail/fn_005090E4.s",
           "scratch": "T3Afu"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "ActionBattleToEv_Enter",
+      "slug": "ActionBattleToEv_Enter",
+      "state": "implemented",
+      "source": "src/ActionBattleToEv_Enter.cpp",
+      "headers": [
+        "include/ActionBattleToEv.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E97E4",
+          "source_name": "ActionBattleToEv::Enter",
+          "reference_label": "ActionBattleToEv_Enter",
+          "cxx_symbol": "_ZN16ActionBattleToEv5EnterEv",
+          "retail_name": "ActionBattleToEv::Enter(void)",
+          "address": "0x001E97E4",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_001E97E4.s"
         }
       ],
       "function_count": 1
@@ -747,6 +769,28 @@
       "function_count": 1
     },
     {
+      "name": "FontObject_Cleanup",
+      "slug": "FontObject_Cleanup",
+      "state": "implemented",
+      "source": "src/FontObject_Cleanup.cpp",
+      "headers": [
+        "include/FontObject.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00178820",
+          "source_name": "FontObject::Cleanup",
+          "reference_label": "FontObject_Cleanup",
+          "cxx_symbol": "_ZN10FontObject7CleanupEv",
+          "retail_name": "FontObject::Cleanup(void)",
+          "address": "0x00178820",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_00178820.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "GameDialog_PoseUpdateItem",
       "slug": "GameDialog_PoseUpdateItem",
       "state": "implemented",
@@ -927,6 +971,28 @@
       "function_count": 1
     },
     {
+      "name": "ProcAcceShop_MyRoomSwimAccePresent",
+      "slug": "ProcAcceShop_MyRoomSwimAccePresent",
+      "state": "implemented",
+      "source": "src/ProcAcceShop_MyRoomSwimAccePresent.cpp",
+      "headers": [
+        "include/ProcAcceShop.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001B9CE0",
+          "source_name": "ProcAcceShop::MyRoomSwimAccePresent",
+          "reference_label": "ProcAcceShop_MyRoomSwimAccePresent",
+          "cxx_symbol": "_ZN12ProcAcceShop21MyRoomSwimAccePresentEv",
+          "retail_name": "ProcAcceShop::MyRoomSwimAccePresent(void)",
+          "address": "0x001B9CE0",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_001B9CE0.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "ProcDining_NoMeal",
       "slug": "ProcDining_NoMeal",
       "state": "implemented",
@@ -945,6 +1011,28 @@
           "size": 4,
           "reference_assembly": "asm/retail/fn_00180304.s",
           "scratch": "KeBQI"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "ProcJobGroup_EndGroup",
+      "slug": "ProcJobGroup_EndGroup",
+      "state": "implemented",
+      "source": "src/ProcJobGroup_EndGroup.cpp",
+      "headers": [
+        "include/ProcJobGroup.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001BD2EC",
+          "source_name": "ProcJobGroup::EndGroup",
+          "reference_label": "ProcJobGroup_EndGroup",
+          "cxx_symbol": "_ZN12ProcJobGroup8EndGroupEv",
+          "retail_name": "ProcJobGroup::EndGroup(void)",
+          "address": "0x001BD2EC",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_001BD2EC.s"
         }
       ],
       "function_count": 1
@@ -1082,6 +1170,28 @@
           "address": "0x001CAA88",
           "size": 4,
           "reference_assembly": "asm/retail/fn_001CAA88.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "RelianceRecallMenu_AfterBuild",
+      "slug": "RelianceRecallMenu_AfterBuild",
+      "state": "implemented",
+      "source": "src/RelianceRecallMenu_AfterBuild.cpp",
+      "headers": [
+        "include/RelianceRecallMenu.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00210A94",
+          "source_name": "RelianceRecallMenu::AfterBuild",
+          "reference_label": "RelianceRecallMenu_AfterBuild",
+          "cxx_symbol": "_ZN18RelianceRecallMenu10AfterBuildEv",
+          "retail_name": "RelianceRecallMenu::AfterBuild(void)",
+          "address": "0x00210A94",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_00210A94.s"
         }
       ],
       "function_count": 1
@@ -1469,6 +1579,28 @@
           "size": 4,
           "reference_assembly": "asm/retail/fn_00216DB4.s",
           "scratch": "TFuO7"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "WaitingCamera_Leave",
+      "slug": "WaitingCamera_Leave",
+      "state": "implemented",
+      "source": "src/WaitingCamera_Leave.cpp",
+      "headers": [
+        "include/WaitingCamera.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001CBD78",
+          "source_name": "WaitingCamera::Leave",
+          "reference_label": "WaitingCamera_Leave",
+          "cxx_symbol": "_ZN13WaitingCamera5LeaveEv",
+          "retail_name": "WaitingCamera::Leave(void)",
+          "address": "0x001CBD78",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_001CBD78.s"
         }
       ],
       "function_count": 1
@@ -2363,10 +2495,9 @@
       "name": "ActionBattleToEv",
       "slug": "ActionBattleToEv",
       "state": "inventory",
-      "function_count": 3,
+      "function_count": 2,
       "function_labels": [
         "fn_001E9590",
-        "fn_001E97E4",
         "fn_001E97E8"
       ]
     },
@@ -6566,10 +6697,9 @@
       "name": "FontObject",
       "slug": "FontObject",
       "state": "inventory",
-      "function_count": 5,
+      "function_count": 4,
       "function_labels": [
         "fn_001785A4",
-        "fn_00178820",
         "fn_00178824",
         "fn_00178834",
         "fn_005061E0"
@@ -11344,7 +11474,7 @@
       "name": "ProcAcceShop",
       "slug": "ProcAcceShop",
       "state": "inventory",
-      "function_count": 44,
+      "function_count": 43,
       "function_labels": [
         "fn_001B776C",
         "fn_001B77B0",
@@ -11377,7 +11507,6 @@
         "fn_001B9AD0",
         "fn_001B9C90",
         "fn_001B9CA4",
-        "fn_001B9CE0",
         "fn_001B9CE4",
         "fn_001B9CF4",
         "fn_001B9DA0",
@@ -11783,7 +11912,7 @@
       "name": "ProcJobGroup",
       "slug": "ProcJobGroup",
       "state": "inventory",
-      "function_count": 14,
+      "function_count": 13,
       "function_labels": [
         "fn_001780B8",
         "fn_001BCE34",
@@ -11791,7 +11920,6 @@
         "fn_001BCFA8",
         "fn_001BD2C8",
         "fn_001BD2E4",
-        "fn_001BD2EC",
         "fn_001BD2F0",
         "fn_001BD2F4",
         "fn_001BD380",
@@ -12699,10 +12827,9 @@
       "name": "RelianceRecallMenu",
       "slug": "RelianceRecallMenu",
       "state": "inventory",
-      "function_count": 13,
+      "function_count": 12,
       "function_labels": [
         "fn_00125C64",
-        "fn_00210A94",
         "fn_00210A98",
         "fn_00210BC8",
         "fn_00210C70",
@@ -15795,12 +15922,11 @@
       "name": "WaitingCamera",
       "slug": "WaitingCamera",
       "state": "inventory",
-      "function_count": 7,
+      "function_count": 6,
       "function_labels": [
         "fn_001CBCC8",
         "fn_001CBD14",
         "fn_001CBD70",
-        "fn_001CBD78",
         "fn_001CBD7C",
         "fn_001CBDAC",
         "fn_0050A54C"

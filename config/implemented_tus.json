@@ -1542,6 +1542,132 @@
           "reference_assembly": "asm/retail/fn_001CAA88.s"
         }
       ]
+    },
+    {
+      "name": "WaitingCamera_Leave",
+      "slug": "WaitingCamera_Leave",
+      "state": "implemented",
+      "source": "src/WaitingCamera_Leave.cpp",
+      "headers": [
+        "include/WaitingCamera.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001CBD78",
+          "source_name": "WaitingCamera::Leave",
+          "reference_label": "WaitingCamera_Leave",
+          "cxx_symbol": "_ZN13WaitingCamera5LeaveEv",
+          "retail_name": "WaitingCamera::Leave(void)",
+          "address": "0x001CBD78",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_001CBD78.s"
+        }
+      ]
+    },
+    {
+      "name": "ProcAcceShop_MyRoomSwimAccePresent",
+      "slug": "ProcAcceShop_MyRoomSwimAccePresent",
+      "state": "implemented",
+      "source": "src/ProcAcceShop_MyRoomSwimAccePresent.cpp",
+      "headers": [
+        "include/ProcAcceShop.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001B9CE0",
+          "source_name": "ProcAcceShop::MyRoomSwimAccePresent",
+          "reference_label": "ProcAcceShop_MyRoomSwimAccePresent",
+          "cxx_symbol": "_ZN12ProcAcceShop21MyRoomSwimAccePresentEv",
+          "retail_name": "ProcAcceShop::MyRoomSwimAccePresent(void)",
+          "address": "0x001B9CE0",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_001B9CE0.s"
+        }
+      ]
+    },
+    {
+      "name": "RelianceRecallMenu_AfterBuild",
+      "slug": "RelianceRecallMenu_AfterBuild",
+      "state": "implemented",
+      "source": "src/RelianceRecallMenu_AfterBuild.cpp",
+      "headers": [
+        "include/RelianceRecallMenu.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00210A94",
+          "source_name": "RelianceRecallMenu::AfterBuild",
+          "reference_label": "RelianceRecallMenu_AfterBuild",
+          "cxx_symbol": "_ZN18RelianceRecallMenu10AfterBuildEv",
+          "retail_name": "RelianceRecallMenu::AfterBuild(void)",
+          "address": "0x00210A94",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_00210A94.s"
+        }
+      ]
+    },
+    {
+      "name": "ProcJobGroup_EndGroup",
+      "slug": "ProcJobGroup_EndGroup",
+      "state": "implemented",
+      "source": "src/ProcJobGroup_EndGroup.cpp",
+      "headers": [
+        "include/ProcJobGroup.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001BD2EC",
+          "source_name": "ProcJobGroup::EndGroup",
+          "reference_label": "ProcJobGroup_EndGroup",
+          "cxx_symbol": "_ZN12ProcJobGroup8EndGroupEv",
+          "retail_name": "ProcJobGroup::EndGroup(void)",
+          "address": "0x001BD2EC",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_001BD2EC.s"
+        }
+      ]
+    },
+    {
+      "name": "FontObject_Cleanup",
+      "slug": "FontObject_Cleanup",
+      "state": "implemented",
+      "source": "src/FontObject_Cleanup.cpp",
+      "headers": [
+        "include/FontObject.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00178820",
+          "source_name": "FontObject::Cleanup",
+          "reference_label": "FontObject_Cleanup",
+          "cxx_symbol": "_ZN10FontObject7CleanupEv",
+          "retail_name": "FontObject::Cleanup(void)",
+          "address": "0x00178820",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_00178820.s"
+        }
+      ]
+    },
+    {
+      "name": "ActionBattleToEv_Enter",
+      "slug": "ActionBattleToEv_Enter",
+      "state": "implemented",
+      "source": "src/ActionBattleToEv_Enter.cpp",
+      "headers": [
+        "include/ActionBattleToEv.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E97E4",
+          "source_name": "ActionBattleToEv::Enter",
+          "reference_label": "ActionBattleToEv_Enter",
+          "cxx_symbol": "_ZN16ActionBattleToEv5EnterEv",
+          "retail_name": "ActionBattleToEv::Enter(void)",
+          "address": "0x001E97E4",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_001E97E4.s"
+        }
+      ]
     }
   ]
 }
