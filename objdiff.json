@@ -135,6 +135,15 @@
       "base_path": "build/tu-base/BossEncounterCamera_Leave.o"
     },
     {
+      "name": "CameraParam_Destructor",
+      "target_path": "build/tu-targets/CameraParam_Destructor.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/CameraParam_Destructor.o"
+    },
+    {
       "name": "CameraState_ChangeCamera",
       "target_path": "build/tu-targets/CameraState_ChangeCamera.o",
       "metadata": {

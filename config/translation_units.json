@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 58,
-  "translation_unit_count": 1049,
+  "implemented_function_count": 59,
+  "translation_unit_count": 1050,
   "translation_units": [
     {
       "name": "ActFuncRange",
@@ -311,6 +311,28 @@
           "size": 4,
           "reference_assembly": "asm/retail/fn_002143F8.s",
           "scratch": "L2r6S"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "CameraParam_Destructor",
+      "slug": "CameraParam_Destructor",
+      "state": "implemented",
+      "source": "src/CameraParam_Destructor.cpp",
+      "headers": [
+        "include/CameraParam.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001949D0",
+          "source_name": "CameraParam::~CameraParam",
+          "reference_label": "CameraParam_Destructor",
+          "cxx_symbol": "_ZN11CameraParamD1Ev",
+          "retail_name": "CameraParam::~CameraParam(void)",
+          "address": "0x001949D0",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_001949D0.s"
         }
       ],
       "function_count": 1
@@ -3675,7 +3697,7 @@
       "name": "CameraParam",
       "slug": "CameraParam",
       "state": "inventory",
-      "function_count": 11,
+      "function_count": 10,
       "function_labels": [
         "fn_0011F780",
         "fn_001943A4",
@@ -3686,7 +3708,6 @@
         "fn_00194834",
         "fn_001948F8",
         "fn_0019495C",
-        "fn_001949D0",
         "fn_00507E4C"
       ]
     },
