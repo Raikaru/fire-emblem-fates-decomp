@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 59,
-  "translation_unit_count": 1050,
+  "implemented_function_count": 65,
+  "translation_unit_count": 1055,
   "translation_units": [
     {
       "name": "ActFuncRange",
@@ -498,6 +498,28 @@
       "function_count": 1
     },
     {
+      "name": "CutSceneMain_Tick",
+      "slug": "CutSceneMain_Tick",
+      "state": "implemented",
+      "source": "src/CutSceneMain_Tick.cpp",
+      "headers": [
+        "include/CutSceneMain.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001AD96C",
+          "source_name": "CutSceneMain::Tick",
+          "reference_label": "CutSceneMain_Tick",
+          "cxx_symbol": "_ZN12CutSceneMain4TickEv",
+          "retail_name": "CutSceneMain::Tick(void)",
+          "address": "0x001AD96C",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_001AD96C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "DummyItem_Draw",
       "slug": "DummyItem_Draw",
       "state": "implemented",
@@ -704,6 +726,28 @@
       "function_count": 1
     },
     {
+      "name": "GameMessage_SEClose",
+      "slug": "GameMessage_SEClose",
+      "state": "implemented",
+      "source": "src/GameMessage_SEClose.cpp",
+      "headers": [
+        "include/GameMessage.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0019AD08",
+          "source_name": "GameMessage::SEClose",
+          "reference_label": "GameMessage_SEClose",
+          "cxx_symbol": "_ZN11GameMessage7SECloseEv",
+          "retail_name": "GameMessage::SEClose(void)",
+          "address": "0x0019AD08",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_0019AD08.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "MI_MealYes",
       "slug": "MI_MealYes",
       "state": "implemented",
@@ -768,6 +812,50 @@
           "size": 44,
           "reference_assembly": "asm/retail/fn_0017D0A8.s",
           "scratch": "oZcun"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "MovieViewer_Finalize",
+      "slug": "MovieViewer_Finalize",
+      "state": "implemented",
+      "source": "src/MovieViewer_Finalize.cpp",
+      "headers": [
+        "include/MovieViewer.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0019FD80",
+          "source_name": "MovieViewer::Finalize",
+          "reference_label": "MovieViewer_Finalize",
+          "cxx_symbol": "_ZN11MovieViewer8FinalizeEv",
+          "retail_name": "MovieViewer::Finalize(void)",
+          "address": "0x0019FD80",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_0019FD80.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "MovieViewer_Initialize",
+      "slug": "MovieViewer_Initialize",
+      "state": "implemented",
+      "source": "src/MovieViewer_Initialize.cpp",
+      "headers": [
+        "include/MovieViewer.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0019FBC8",
+          "source_name": "MovieViewer::Initialize",
+          "reference_label": "MovieViewer_Initialize",
+          "cxx_symbol": "_ZN11MovieViewer10InitializeEv",
+          "retail_name": "MovieViewer::Initialize(void)",
+          "address": "0x0019FBC8",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_0019FBC8.s"
         }
       ],
       "function_count": 1
@@ -980,6 +1068,28 @@
       "function_count": 1
     },
     {
+      "name": "ShadowGauss_Draw",
+      "slug": "ShadowGauss_Draw",
+      "state": "implemented",
+      "source": "src/ShadowGauss_Draw.cpp",
+      "headers": [
+        "include/ShadowGauss.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001A4B98",
+          "source_name": "ShadowGauss::Draw",
+          "reference_label": "ShadowGauss_Draw",
+          "cxx_symbol": "_ZN11ShadowGauss4DrawEv",
+          "retail_name": "ShadowGauss::Draw(void)",
+          "address": "0x001A4B98",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_001A4B98.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "ShadowRender_OnDrawOpa",
       "slug": "ShadowRender_OnDrawOpa",
       "state": "implemented",
@@ -1021,6 +1131,28 @@
           "size": 4,
           "reference_assembly": "asm/retail/fn_001BE9F4.s",
           "scratch": "dQ6m2"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "SortieTest_Initialize",
+      "slug": "SortieTest_Initialize",
+      "state": "implemented",
+      "source": "src/SortieTest_Initialize.cpp",
+      "headers": [
+        "include/SortieTest.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0018DE50",
+          "source_name": "SortieTest::Initialize",
+          "reference_label": "SortieTest_Initialize",
+          "cxx_symbol": "_ZN10SortieTest10InitializeEv",
+          "retail_name": "SortieTest::Initialize(void)",
+          "address": "0x0018DE50",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_0018DE50.s"
         }
       ],
       "function_count": 1
@@ -4652,11 +4784,10 @@
       "name": "CutSceneMain",
       "slug": "CutSceneMain",
       "state": "inventory",
-      "function_count": 5,
+      "function_count": 4,
       "function_labels": [
         "fn_00173758",
         "fn_001AD93C",
-        "fn_001AD96C",
         "fn_001AD970",
         "fn_001ADAA8"
       ]
@@ -7014,7 +7145,7 @@
       "name": "GameMessage",
       "slug": "GameMessage",
       "state": "inventory",
-      "function_count": 24,
+      "function_count": 23,
       "function_labels": [
         "fn_0011B0D0",
         "fn_0019A4B4",
@@ -7035,7 +7166,6 @@
         "fn_0019AC98",
         "fn_0019ACDC",
         "fn_0019ACF8",
-        "fn_0019AD08",
         "fn_0019AD0C",
         "fn_0019AD64",
         "fn_0019AE08",
@@ -10196,12 +10326,10 @@
       "name": "MovieViewer",
       "slug": "MovieViewer",
       "state": "inventory",
-      "function_count": 6,
+      "function_count": 4,
       "function_labels": [
-        "fn_0019FBC8",
         "fn_0019FBCC",
         "fn_0019FD74",
-        "fn_0019FD80",
         "fn_0019FD84",
         "fn_0042023C"
       ]
@@ -12814,9 +12942,8 @@
       "name": "ShadowGauss",
       "slug": "ShadowGauss",
       "state": "inventory",
-      "function_count": 4,
+      "function_count": 3,
       "function_labels": [
-        "fn_001A4B98",
         "fn_001A4B9C",
         "fn_001A4CA0",
         "fn_00203F90"
@@ -12951,15 +13078,6 @@
       "function_labels": [
         "fn_002118E0",
         "fn_00211BC4"
-      ]
-    },
-    {
-      "name": "SortieTest",
-      "slug": "SortieTest",
-      "state": "inventory",
-      "function_count": 1,
-      "function_labels": [
-        "fn_0018DE50"
       ]
     },
     {

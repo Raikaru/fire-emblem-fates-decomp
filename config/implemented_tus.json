@@ -1290,6 +1290,132 @@
           "reference_assembly": "asm/retail/fn_001949D0.s"
         }
       ]
+    },
+    {
+      "name": "SortieTest_Initialize",
+      "slug": "SortieTest_Initialize",
+      "state": "implemented",
+      "source": "src/SortieTest_Initialize.cpp",
+      "headers": [
+        "include/SortieTest.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0018DE50",
+          "source_name": "SortieTest::Initialize",
+          "reference_label": "SortieTest_Initialize",
+          "cxx_symbol": "_ZN10SortieTest10InitializeEv",
+          "retail_name": "SortieTest::Initialize(void)",
+          "address": "0x0018DE50",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_0018DE50.s"
+        }
+      ]
+    },
+    {
+      "name": "GameMessage_SEClose",
+      "slug": "GameMessage_SEClose",
+      "state": "implemented",
+      "source": "src/GameMessage_SEClose.cpp",
+      "headers": [
+        "include/GameMessage.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0019AD08",
+          "source_name": "GameMessage::SEClose",
+          "reference_label": "GameMessage_SEClose",
+          "cxx_symbol": "_ZN11GameMessage7SECloseEv",
+          "retail_name": "GameMessage::SEClose(void)",
+          "address": "0x0019AD08",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_0019AD08.s"
+        }
+      ]
+    },
+    {
+      "name": "MovieViewer_Initialize",
+      "slug": "MovieViewer_Initialize",
+      "state": "implemented",
+      "source": "src/MovieViewer_Initialize.cpp",
+      "headers": [
+        "include/MovieViewer.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0019FBC8",
+          "source_name": "MovieViewer::Initialize",
+          "reference_label": "MovieViewer_Initialize",
+          "cxx_symbol": "_ZN11MovieViewer10InitializeEv",
+          "retail_name": "MovieViewer::Initialize(void)",
+          "address": "0x0019FBC8",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_0019FBC8.s"
+        }
+      ]
+    },
+    {
+      "name": "MovieViewer_Finalize",
+      "slug": "MovieViewer_Finalize",
+      "state": "implemented",
+      "source": "src/MovieViewer_Finalize.cpp",
+      "headers": [
+        "include/MovieViewer.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0019FD80",
+          "source_name": "MovieViewer::Finalize",
+          "reference_label": "MovieViewer_Finalize",
+          "cxx_symbol": "_ZN11MovieViewer8FinalizeEv",
+          "retail_name": "MovieViewer::Finalize(void)",
+          "address": "0x0019FD80",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_0019FD80.s"
+        }
+      ]
+    },
+    {
+      "name": "ShadowGauss_Draw",
+      "slug": "ShadowGauss_Draw",
+      "state": "implemented",
+      "source": "src/ShadowGauss_Draw.cpp",
+      "headers": [
+        "include/ShadowGauss.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001A4B98",
+          "source_name": "ShadowGauss::Draw",
+          "reference_label": "ShadowGauss_Draw",
+          "cxx_symbol": "_ZN11ShadowGauss4DrawEv",
+          "retail_name": "ShadowGauss::Draw(void)",
+          "address": "0x001A4B98",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_001A4B98.s"
+        }
+      ]
+    },
+    {
+      "name": "CutSceneMain_Tick",
+      "slug": "CutSceneMain_Tick",
+      "state": "implemented",
+      "source": "src/CutSceneMain_Tick.cpp",
+      "headers": [
+        "include/CutSceneMain.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001AD96C",
+          "source_name": "CutSceneMain::Tick",
+          "reference_label": "CutSceneMain_Tick",
+          "cxx_symbol": "_ZN12CutSceneMain4TickEv",
+          "retail_name": "CutSceneMain::Tick(void)",
+          "address": "0x001AD96C",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_001AD96C.s"
+        }
+      ]
     }
   ]
 }

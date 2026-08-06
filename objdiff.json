@@ -207,6 +207,15 @@
       "base_path": "build/tu-base/CameraState_ChangeToWinCut.o"
     },
     {
+      "name": "CutSceneMain_Tick",
+      "target_path": "build/tu-targets/CutSceneMain_Tick.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/CutSceneMain_Tick.o"
+    },
+    {
       "name": "DummyItem_Draw",
       "target_path": "build/tu-targets/DummyItem_Draw.o",
       "metadata": {
@@ -288,6 +297,15 @@
       "base_path": "build/tu-base/GameDialog_PoseUpdateItem.o"
     },
     {
+      "name": "GameMessage_SEClose",
+      "target_path": "build/tu-targets/GameMessage_SEClose.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/GameMessage_SEClose.o"
+    },
+    {
       "name": "MI_MealYes",
       "target_path": "build/tu-targets/MI_MealYes.o",
       "metadata": {
@@ -313,6 +331,24 @@
         "complete": false
       },
       "base_path": "build/tu-base/MI_ScoutNo_ACall.o"
+    },
+    {
+      "name": "MovieViewer_Finalize",
+      "target_path": "build/tu-targets/MovieViewer_Finalize.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/MovieViewer_Finalize.o"
+    },
+    {
+      "name": "MovieViewer_Initialize",
+      "target_path": "build/tu-targets/MovieViewer_Initialize.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/MovieViewer_Initialize.o"
     },
     {
       "name": "ProcDining_NoMeal",
@@ -396,6 +432,15 @@
       "base_path": "build/tu-base/ShadowActor_OnUpdate.o"
     },
     {
+      "name": "ShadowGauss_Draw",
+      "target_path": "build/tu-targets/ShadowGauss_Draw.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ShadowGauss_Draw.o"
+    },
+    {
       "name": "ShadowRender_OnDrawOpa",
       "target_path": "build/tu-targets/ShadowRender_OnDrawOpa.o",
       "metadata": {
@@ -412,6 +457,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/ShadowRender_OnUpdate.o"
+    },
+    {
+      "name": "SortieTest_Initialize",
+      "target_path": "build/tu-targets/SortieTest_Initialize.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/SortieTest_Initialize.o"
     },
     {
       "name": "TPSCamera_Enter",
@@ -6767,14 +6821,6 @@
     {
       "name": "SkillIndexProvider",
       "target_path": "build/tu-targets/SkillIndexProvider.o",
-      "metadata": {
-        "auto_generated": true,
-        "complete": false
-      }
-    },
-    {
-      "name": "SortieTest",
-      "target_path": "build/tu-targets/SortieTest.o",
       "metadata": {
         "auto_generated": true,
         "complete": false
