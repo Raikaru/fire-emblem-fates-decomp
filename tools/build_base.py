@@ -1,0 +1,156 @@
+#!/usr/bin/env python3
+"""Build source-backed ARMCC objects for objdiff."""
+
+from __future__ import annotations
+
+import argparse
+import json
+import os
+from pathlib import Path
+import shlex
+import shutil
+import subprocess
+from typing import Any
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def resolve(path: Path) -> Path:
+    return path if path.is_absolute() else ROOT / path
+
+
+def load_json(path: Path) -> dict[str, Any]:
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def locate_compiler(project: dict[str, Any]) -> str:
+    compiler = project["compiler"]
+    toolchain = compiler.get("toolchain", {})
+    executable_env = str(toolchain.get("executable_env", "FATES_ARMCC"))
+    explicit = os.environ.get(executable_env)
+    if explicit:
+        direct = Path(explicit)
+        if direct.is_file():
+            return str(direct)
+        found = shutil.which(explicit)
+        if found:
+            return found
+        raise RuntimeError(
+            f"{executable_env} points to {explicit!r}, but that executable was not found"
+        )
+
+    home_env = str(toolchain.get("home_env", "ARMCC_HOME"))
+    home = os.environ.get(home_env)
+    relative = Path(str(toolchain.get("relative_executable", "bin/armcc.exe")))
+    if home:
+        candidate = Path(home) / relative
+        if candidate.is_file():
+            return str(candidate)
+        raise RuntimeError(
+            f"{home_env} points to {home!r}, but {candidate} was not found"
+        )
+
+    for name in ("armcc.exe", "armcc"):
+        found = shutil.which(name)
+        if found:
+            return found
+    raise RuntimeError(
+        "ARMCC 4.1 is required to build source objects. Set "
+        f"{executable_env} to armcc.exe or {home_env} to the compiler root."
+    )
+
+
+def implemented_units(registry: dict[str, Any]) -> list[dict[str, Any]]:
+    units = []
+    for unit in registry.get("translation_units", []):
+        if unit.get("state") != "implemented":
+            continue
+        if not unit.get("source"):
+            raise ValueError(f"implemented TU {unit.get('name')} has no source")
+        units.append(unit)
+    return units
+
+
+def command_for(
+    compiler: str, flags: str, source: Path, output: Path
+) -> list[str]:
+    return [
+        compiler,
+        *shlex.split(flags),
+        "-I",
+        str(ROOT / "include"),
+        "-c",
+        str(source),
+        "-o",
+        str(output),
+    ]
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--project", type=Path, default=ROOT / "project.json"
+    )
+    parser.add_argument(
+        "--implemented",
+        type=Path,
+        default=ROOT / "config/implemented_tus.json",
+    )
+    parser.add_argument(
+        "--output-dir", type=Path, default=ROOT / "build/tu-base"
+    )
+    parser.add_argument(
+        "--unit",
+        action="append",
+        help="build only this TU name or slug; repeat for multiple units",
+    )
+    parser.add_argument(
+        "--dry-run",
+        action="store_true",
+        help="print compiler commands without requiring ARMCC",
+    )
+    args = parser.parse_args()
+
+    project = load_json(resolve(args.project))
+    registry = load_json(resolve(args.implemented))
+    units = implemented_units(registry)
+    selected = set(args.unit or [])
+    if selected:
+        known = {str(unit["name"]) for unit in units} | {
+            str(unit.get("slug", "")) for unit in units
+        }
+        unknown = selected - known
+        if unknown:
+            raise ValueError(f"unknown implemented TU(s): {', '.join(sorted(unknown))}")
+        units = [
+            unit
+            for unit in units
+            if str(unit["name"]) in selected or str(unit.get("slug", "")) in selected
+        ]
+
+    compiler = "<ARMCC>" if args.dry_run else locate_compiler(project)
+    flags = str(project["compiler"]["flags"])
+    output_dir = resolve(args.output_dir)
+    output_dir.mkdir(parents=True, exist_ok=True)
+
+    for unit in units:
+        source = resolve(Path(str(unit["source"])))
+        if not source.is_file():
+            raise FileNotFoundError(f"{unit['name']}: source file not found: {source}")
+        output = output_dir / f"{unit.get('slug', unit['name'])}.o"
+        command = command_for(compiler, flags, source, output)
+        print(shlex.join(command))
+        if not args.dry_run:
+            subprocess.run(command, check=True, cwd=ROOT)
+
+    if not args.dry_run:
+        print(f"built {len(units)} source object(s) in {output_dir}")
+    return 0
+
+
+if __name__ == "__main__":
+    try:
+        raise SystemExit(main())
+    except (OSError, RuntimeError, ValueError, json.JSONDecodeError) as error:
+        print(f"build_base: {error}")
+        raise SystemExit(1)

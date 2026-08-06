@@ -228,6 +228,20 @@ def generate_target_objects(
 def build_objdiff(
     units: list[dict[str, Any]], target_paths: dict[str, str]
 ) -> dict[str, Any]:
+    def unit_config(unit: dict[str, Any]) -> dict[str, Any]:
+        config: dict[str, Any] = {
+            "name": unit["name"],
+            "target_path": target_paths.get(unit["name"]),
+            "metadata": {
+                "auto_generated": unit["state"] == "inventory",
+                "complete": False,
+            },
+        }
+        base_path = ROOT / f"build/tu-base/{unit['slug']}.o"
+        if unit["state"] == "implemented" and base_path.is_file():
+            config["base_path"] = base_path.relative_to(ROOT).as_posix()
+        return config
+
     return {
         "$schema": "https://raw.githubusercontent.com/encounter/objdiff/main/config.schema.json",
         "build_target": False,
@@ -241,17 +255,7 @@ def build_objdiff(
             "project.json",
         ],
         "ignore_patterns": ["build/**/*", ".venv/**/*", "tools/m2c/**/*"],
-        "units": [
-            {
-                "name": unit["name"],
-                "target_path": target_paths.get(unit["name"]),
-                "metadata": {
-                    "auto_generated": unit["state"] == "inventory",
-                    "complete": False,
-                },
-            }
-            for unit in units
-        ],
+        "units": [unit_config(unit) for unit in units],
     }
 
 

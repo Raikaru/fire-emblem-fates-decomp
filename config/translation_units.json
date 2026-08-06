@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 2,
-  "translation_unit_count": 994,
+  "implemented_function_count": 3,
+  "translation_unit_count": 995,
   "translation_units": [
     {
       "name": "ActFuncRange",
@@ -58,6 +58,29 @@
           "size": 8,
           "reference_assembly": "asm/retail/fn_0017D09C.s",
           "scratch": "Xjddb"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "MI_MealYes_ACall",
+      "slug": "MI_MealYes_ACall",
+      "state": "implemented",
+      "source": "src/MI_MealYes_ACall.cpp",
+      "headers": [
+        "include/MI_MealYes.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0017D054",
+          "source_name": "MI_MealYes::ACall",
+          "reference_label": "MI_MealYes_ACall",
+          "cxx_symbol": "_ZN10MI_MealYes5ACallEv",
+          "retail_name": "MI_MealYes::ACall(void)",
+          "address": "0x0017D054",
+          "size": 72,
+          "reference_assembly": "asm/retail/fn_0017D054.s",
+          "scratch": "fvH7p"
         }
       ],
       "function_count": 1
@@ -8053,9 +8076,8 @@
       "name": "MI_MealYes.inventory",
       "slug": "MI_MealYes.inventory",
       "state": "inventory",
-      "function_count": 2,
+      "function_count": 1,
       "function_labels": [
-        "fn_0017D054",
         "fn_0017D0A4"
       ]
     },

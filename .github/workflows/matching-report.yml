@@ -1,0 +1,76 @@
+name: Matching report
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  static:
+    name: Static project checks
+    runs-on: windows-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Check Python syntax
+        shell: pwsh
+        run: |
+          Get-ChildItem tools/*.py, tools/scripts/*.py | ForEach-Object {
+            python -m py_compile $_.FullName
+          }
+      - name: Check base-build command generation
+        shell: pwsh
+        run: |
+          python tools/build_base.py --dry-run
+
+  matching:
+    name: ARMCC matching report
+    runs-on: [self-hosted, Windows, fates-armcc]
+    needs: static
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Check runner prerequisites
+        shell: pwsh
+        run: |
+          if (-not $env:FATES_ROM_PATH) {
+            throw "FATES_ROM_PATH must point to the local retail CCI on the self-hosted runner"
+          }
+          if (-not (Test-Path $env:FATES_ROM_PATH)) {
+            throw "Retail CCI not found at $env:FATES_ROM_PATH"
+          }
+          if (-not $env:FATES_ARMCC -and -not $env:ARMCC_HOME) {
+            throw "Set FATES_ARMCC or ARMCC_HOME on the self-hosted runner"
+          }
+      - name: Install project tools
+        shell: pwsh
+        run: .\tools\setup.ps1 -SkipGhidra
+      - name: Extract retail evidence and regenerate inventory
+        shell: pwsh
+        run: .\tools\bootstrap.ps1 -Rom $env:FATES_ROM_PATH -SkipSetup -SkipGhidra
+      - name: Build source-backed objects
+        shell: pwsh
+        run: .\.venv\Scripts\python.exe tools\build_base.py
+      - name: Regenerate objdiff configuration
+        shell: pwsh
+        run: .\.venv\Scripts\python.exe tools\generate_tu_inventory.py
+      - name: Validate inventory
+        shell: pwsh
+        run: .\.venv\Scripts\python.exe tools\verify_tus.py
+      - name: Generate progress report
+        shell: pwsh
+        run: .\tools\objdiff\objdiff-cli.exe report generate -p . -o build\verify\Fates_report.json -f json
+      - name: Upload Decomp.dev report
+        uses: actions/upload-artifact@v4
+        with:
+          name: Fates_report
+          path: build/verify/Fates_report.json
+          if-no-files-found: error

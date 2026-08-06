@@ -44,6 +44,28 @@
           "scratch": "Xjddb"
         }
       ]
+    },
+    {
+      "name": "MI_MealYes_ACall",
+      "slug": "MI_MealYes_ACall",
+      "state": "implemented",
+      "source": "src/MI_MealYes_ACall.cpp",
+      "headers": [
+        "include/MI_MealYes.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0017D054",
+          "source_name": "MI_MealYes::ACall",
+          "reference_label": "MI_MealYes_ACall",
+          "cxx_symbol": "_ZN10MI_MealYes5ACallEv",
+          "retail_name": "MI_MealYes::ACall(void)",
+          "address": "0x0017D054",
+          "size": 72,
+          "reference_assembly": "asm/retail/fn_0017D054.s",
+          "scratch": "fvH7p"
+        }
+      ]
     }
   ]
 }

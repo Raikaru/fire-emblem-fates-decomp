@@ -33,6 +33,14 @@
       }
     },
     {
+      "name": "MI_MealYes_ACall",
+      "target_path": "build/tu-targets/MI_MealYes_ACall.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      }
+    },
+    {
       "name": "AABB",
       "target_path": "build/tu-targets/AABB.o",
       "metadata": {
