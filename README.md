@@ -115,6 +115,13 @@ It extracts evidence, builds source objects, validates inventory, produces the
 objdiff artifact, checks relocation-aware code reconstruction, and verifies the
 repacked CCI payload.
 
+The matching job also uploads `build/verify/Fates_report.json` as the
+`us_report` artifact expected by [Decomp.dev](https://decomp.dev). Register the
+repository and USA version once at
+[`decomp.dev/manage/new`](https://decomp.dev/manage/new); the artifact upload
+does not require a repository secret or API key. Decomp.dev then reads the
+objdiff `measures` block from default-branch workflow artifacts.
+
 The supplied compiler archive contains ARMCC front ends but no `armlink.exe`.
 `armlink` is distributed as part of the ARM Compiler/RVDS toolchain rather than
 as a standalone compiler download. `tools/setup.ps1` reports

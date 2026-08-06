@@ -86,3 +86,12 @@ jobs:
             build/verify/Fates_report.json
             build/dashboard/index.html
           if-no-files-found: error
+
+      # decomp.dev scrapes a <version>_report artifact from the default branch.
+      # The USA title uses the stable "us" version slug.
+      - name: Upload decomp.dev report
+        uses: actions/upload-artifact@v4
+        with:
+          name: us_report
+          path: build/verify/Fates_report.json
+          if-no-files-found: error
