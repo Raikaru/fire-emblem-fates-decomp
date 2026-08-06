@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 51,
-  "translation_unit_count": 1042,
+  "implemented_function_count": 57,
+  "translation_unit_count": 1048,
   "translation_units": [
     {
       "name": "ActFuncRange",
@@ -495,6 +495,28 @@
           "size": 4,
           "reference_assembly": "asm/retail/fn_004FD1A0.s",
           "scratch": "YNZfN"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "FieldPlant_OnDrawXlu",
+      "slug": "FieldPlant_OnDrawXlu",
+      "state": "implemented",
+      "source": "src/FieldPlant_OnDrawXlu.cpp",
+      "headers": [
+        "include/FieldPlant.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00176B28",
+          "source_name": "FieldPlant::OnDrawXlu",
+          "reference_label": "FieldPlant_OnDrawXlu",
+          "cxx_symbol": "_ZN10FieldPlant9OnDrawXluER11RenderState",
+          "retail_name": "FieldPlant::OnDrawXlu(RenderState&)",
+          "address": "0x00176B28",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_00176B28.s"
         }
       ],
       "function_count": 1
@@ -1185,6 +1207,116 @@
           "size": 4,
           "reference_assembly": "asm/retail/fn_001C5C5C.s",
           "scratch": "Vfdsk"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "map_GridRender_OnDrawOpa",
+      "slug": "map_GridRender_OnDrawOpa",
+      "state": "implemented",
+      "source": "src/map_GridRender_OnDrawOpa.cpp",
+      "headers": [
+        "include/MapRender.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0034A15C",
+          "source_name": "map::GridRender::OnDrawOpa",
+          "reference_label": "map_GridRender_OnDrawOpa",
+          "cxx_symbol": "_ZN3map10GridRender9OnDrawOpaER11RenderState",
+          "retail_name": "map::GridRender::OnDrawOpa(RenderState&)",
+          "address": "0x0034A15C",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_0034A15C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "map_GridRender_OnDrawXlu",
+      "slug": "map_GridRender_OnDrawXlu",
+      "state": "implemented",
+      "source": "src/map_GridRender_OnDrawXlu.cpp",
+      "headers": [
+        "include/MapRender.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0034A160",
+          "source_name": "map::GridRender::OnDrawXlu",
+          "reference_label": "map_GridRender_OnDrawXlu",
+          "cxx_symbol": "_ZN3map10GridRender9OnDrawXluER11RenderState",
+          "retail_name": "map::GridRender::OnDrawXlu(RenderState&)",
+          "address": "0x0034A160",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_0034A160.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "map_GridRender_OnUpdate",
+      "slug": "map_GridRender_OnUpdate",
+      "state": "implemented",
+      "source": "src/map_GridRender_OnUpdate.cpp",
+      "headers": [
+        "include/MapRender.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0034A158",
+          "source_name": "map::GridRender::OnUpdate",
+          "reference_label": "map_GridRender_OnUpdate",
+          "cxx_symbol": "_ZN3map10GridRender8OnUpdateER11RenderState",
+          "retail_name": "map::GridRender::OnUpdate(RenderState&)",
+          "address": "0x0034A158",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_0034A158.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "map_IconRender_OnDrawOpa",
+      "slug": "map_IconRender_OnDrawOpa",
+      "state": "implemented",
+      "source": "src/map_IconRender_OnDrawOpa.cpp",
+      "headers": [
+        "include/MapRender.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0034A178",
+          "source_name": "map::IconRender::OnDrawOpa",
+          "reference_label": "map_IconRender_OnDrawOpa",
+          "cxx_symbol": "_ZN3map10IconRender9OnDrawOpaER11RenderState",
+          "retail_name": "map::IconRender::OnDrawOpa(RenderState&)",
+          "address": "0x0034A178",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_0034A178.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "map_IconRender_OnUpdate",
+      "slug": "map_IconRender_OnUpdate",
+      "state": "implemented",
+      "source": "src/map_IconRender_OnUpdate.cpp",
+      "headers": [
+        "include/MapRender.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0034A174",
+          "source_name": "map::IconRender::OnUpdate",
+          "reference_label": "map_IconRender_OnUpdate",
+          "cxx_symbol": "_ZN3map10IconRender8OnUpdateER11RenderState",
+          "retail_name": "map::IconRender::OnUpdate(RenderState&)",
+          "address": "0x0034A174",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_0034A174.s"
         }
       ],
       "function_count": 1
@@ -5577,14 +5709,13 @@
       "name": "FieldPlant",
       "slug": "FieldPlant",
       "state": "inventory",
-      "function_count": 8,
+      "function_count": 7,
       "function_labels": [
         "fn_00175BC0",
         "fn_00175D70",
         "fn_00175F50",
         "fn_001762BC",
         "fn_00176ADC",
-        "fn_00176B28",
         "fn_00176B2C",
         "fn_00176CB0"
       ]
@@ -22827,7 +22958,7 @@
       "name": "map",
       "slug": "map_37745ed7",
       "state": "inventory",
-      "function_count": 1654,
+      "function_count": 1649,
       "function_labels": [
         "fn_00176E20",
         "fn_0017AB50",
@@ -22863,12 +22994,7 @@
         "fn_00349F18",
         "fn_00349F50",
         "fn_0034A074",
-        "fn_0034A158",
-        "fn_0034A15C",
-        "fn_0034A160",
         "fn_0034A164",
-        "fn_0034A174",
-        "fn_0034A178",
         "fn_0034A17C",
         "fn_0034A31C",
         "fn_0034A32C",

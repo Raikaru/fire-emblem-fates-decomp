@@ -207,6 +207,15 @@
       "base_path": "build/tu-base/DummyItem_OnSelect.o"
     },
     {
+      "name": "FieldPlant_OnDrawXlu",
+      "target_path": "build/tu-targets/FieldPlant_OnDrawXlu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/FieldPlant_OnDrawXlu.o"
+    },
+    {
       "name": "FieldRender_OnDrawOpa",
       "target_path": "build/tu-targets/FieldRender_OnDrawOpa.o",
       "metadata": {
@@ -475,6 +484,51 @@
         "complete": false
       },
       "base_path": "build/tu-base/ZoomInCamera_Leave.o"
+    },
+    {
+      "name": "map_GridRender_OnDrawOpa",
+      "target_path": "build/tu-targets/map_GridRender_OnDrawOpa.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/map_GridRender_OnDrawOpa.o"
+    },
+    {
+      "name": "map_GridRender_OnDrawXlu",
+      "target_path": "build/tu-targets/map_GridRender_OnDrawXlu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/map_GridRender_OnDrawXlu.o"
+    },
+    {
+      "name": "map_GridRender_OnUpdate",
+      "target_path": "build/tu-targets/map_GridRender_OnUpdate.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/map_GridRender_OnUpdate.o"
+    },
+    {
+      "name": "map_IconRender_OnDrawOpa",
+      "target_path": "build/tu-targets/map_IconRender_OnDrawOpa.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/map_IconRender_OnDrawOpa.o"
+    },
+    {
+      "name": "map_IconRender_OnUpdate",
+      "target_path": "build/tu-targets/map_IconRender_OnUpdate.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/map_IconRender_OnUpdate.o"
     },
     {
       "name": "AABB",
