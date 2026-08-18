@@ -41979,6 +41979,111 @@
           "reference_assembly": "asm/retail/fn_0053F278.s"
         }
       ]
+    },
+    {
+      "name": "live2d_ByteBuffer_rollback",
+      "slug": "live2d_ByteBuffer_rollback",
+      "state": "implemented",
+      "source": "src/live2d_ByteBuffer_rollback.cpp",
+      "headers": [
+        "include/live2d_ByteBuffer.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0049F440",
+          "source_name": "live2d::ByteBuffer::rollback(int)",
+          "reference_label": "live2d_ByteBuffer_rollback",
+          "cxx_symbol": "_ZN6live2d10ByteBuffer8rollbackEi",
+          "retail_name": "live2d::ByteBuffer::rollback(int)",
+          "address": "0x0049F440",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_0049F440.s"
+        }
+      ]
+    },
+    {
+      "name": "live2d_MHPageHeaderTmp_getPtr",
+      "slug": "live2d_MHPageHeaderTmp_getPtr",
+      "state": "implemented",
+      "source": "src/live2d_MHPageHeaderTmp_getPtr.cpp",
+      "headers": [
+        "include/live2d_MHPageHeaderTmp.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004A60D4",
+          "source_name": "live2d::MHPageHeaderTmp::getPtr(int)",
+          "reference_label": "live2d_MHPageHeaderTmp_getPtr",
+          "cxx_symbol": "_ZN6live2d15MHPageHeaderTmp6getPtrEi",
+          "retail_name": "live2d::MHPageHeaderTmp::getPtr(int)",
+          "address": "0x004A60D4",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_004A60D4.s"
+        }
+      ]
+    },
+    {
+      "name": "live2d_MHBin_getChunkSize",
+      "slug": "live2d_MHBin_getChunkSize",
+      "state": "implemented",
+      "source": "src/live2d_MHBin_getChunkSize.cpp",
+      "headers": [
+        "include/live2d_MHBin.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004A8BA8",
+          "source_name": "live2d::MHBin::getChunkSize(unsigned int)",
+          "reference_label": "live2d_MHBin_getChunkSize",
+          "cxx_symbol": "_ZN6live2d5MHBin12getChunkSizeEj",
+          "retail_name": "live2d::MHBin::getChunkSize(unsigned int)",
+          "address": "0x004A8BA8",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_004A8BA8.s"
+        }
+      ]
+    },
+    {
+      "name": "debug_MenuItem_GetWidth",
+      "slug": "debug_MenuItem_GetWidth",
+      "state": "implemented",
+      "source": "src/debug_MenuItem_GetWidth.cpp",
+      "headers": [
+        "include/debug_MenuItem.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0053D36C",
+          "source_name": "debug::MenuItem::GetWidth(void) const",
+          "reference_label": "debug_MenuItem_GetWidth",
+          "cxx_symbol": "_ZNK5debug8MenuItem8GetWidthEv",
+          "retail_name": "debug::MenuItem::GetWidth(void) const",
+          "address": "0x0053D36C",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_0053D36C.s"
+        }
+      ]
+    },
+    {
+      "name": "AccessorSetupMethods_ISFont_GetGlyphMaxWidth",
+      "slug": "AccessorSetupMethods_ISFont_GetGlyphMaxWidth",
+      "state": "implemented",
+      "source": "src/AccessorSetupMethods_ISFont_GetGlyphMaxWidth.cpp",
+      "headers": [
+        "include/AccessorSetupMethods.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0053D734",
+          "source_name": "ISFont::GetGlyphMaxWidth(void) const",
+          "reference_label": "ISFont_GetGlyphMaxWidth",
+          "cxx_symbol": "_ZNK6ISFont16GetGlyphMaxWidthEv",
+          "retail_name": "ISFont::GetGlyphMaxWidth(void) const",
+          "address": "0x0053D734",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_0053D734.s"
+        }
+      ]
     }
   ]
 }

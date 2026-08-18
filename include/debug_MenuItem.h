@@ -3,19 +3,28 @@
 
 namespace debug {
 struct MenuItem {
+    struct Data {
+        unsigned char padding[0x34];
+        signed short width;
+    };
+
+    unsigned char padding[0x10];
+    Data *data;
+
     int ACall(void);
     int BCall(void);
+    void DrawWindow(int x, int y) const;
+    int GetHelp(void) const;
+    int GetHeight(void) const;
+    int GetWidth(void) const __attribute__((noinline,used));
+    int GetNextOffsetX(void) const;
+    int IsEnable(void) const;
+    int IsSelectable(void) const;
+    int IsVisible(void) const;
     int LCall(void);
     int RCall(void);
     int XCall(void);
     int YCall(void);
-    int IsSelectable(void) const;
-    int GetNextOffsetX(void) const;
-    int GetHelp(void) const;
-    int IsEnable(void) const;
-    int GetHeight(void) const;
-    int IsVisible(void) const;
-    void DrawWindow(int x, int y) const;
 };
 }
 

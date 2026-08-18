@@ -18,11 +18,14 @@ struct CastleDataHolder {
 struct ISFont {
     unsigned char padding[4];
     struct Sheet {
-        unsigned short padding[0xd];
+        unsigned short padding[6];
+        unsigned short glyphMaxWidth;
+        unsigned short padding2[6];
         unsigned short value1a;
     };
     Sheet *value4;
     unsigned int GetSheetCount(void) const __attribute__((noinline,used));
+    unsigned short GetGlyphMaxWidth(void) const __attribute__((noinline,used));
 };
 
 namespace nn {

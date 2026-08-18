@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 2014,
-  "translation_unit_count": 2930,
+  "implemented_function_count": 2019,
+  "translation_unit_count": 2935,
   "translation_units": [
     {
       "name": "AICannon_GetExclusive",
@@ -536,6 +536,28 @@
           "address": "0x00212BF8",
           "size": 8,
           "reference_assembly": "asm/retail/fn_00212BF8.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "AccessorSetupMethods_ISFont_GetGlyphMaxWidth",
+      "slug": "AccessorSetupMethods_ISFont_GetGlyphMaxWidth",
+      "state": "implemented",
+      "source": "src/AccessorSetupMethods_ISFont_GetGlyphMaxWidth.cpp",
+      "headers": [
+        "include/AccessorSetupMethods.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0053D734",
+          "source_name": "ISFont::GetGlyphMaxWidth(void) const",
+          "reference_label": "ISFont_GetGlyphMaxWidth",
+          "cxx_symbol": "_ZNK6ISFont16GetGlyphMaxWidthEv",
+          "retail_name": "ISFont::GetGlyphMaxWidth(void) const",
+          "address": "0x0053D734",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_0053D734.s"
         }
       ],
       "function_count": 1
@@ -16183,6 +16205,28 @@
       "function_count": 1
     },
     {
+      "name": "debug_MenuItem_GetWidth",
+      "slug": "debug_MenuItem_GetWidth",
+      "state": "implemented",
+      "source": "src/debug_MenuItem_GetWidth.cpp",
+      "headers": [
+        "include/debug_MenuItem.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0053D36C",
+          "source_name": "debug::MenuItem::GetWidth(void) const",
+          "reference_label": "debug_MenuItem_GetWidth",
+          "cxx_symbol": "_ZNK5debug8MenuItem8GetWidthEv",
+          "retail_name": "debug::MenuItem::GetWidth(void) const",
+          "address": "0x0053D36C",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_0053D36C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "debug_MenuItem_IsEnable",
       "slug": "debug_MenuItem_IsEnable",
       "state": "implemented",
@@ -28732,6 +28776,28 @@
       "function_count": 1
     },
     {
+      "name": "live2d_ByteBuffer_rollback",
+      "slug": "live2d_ByteBuffer_rollback",
+      "state": "implemented",
+      "source": "src/live2d_ByteBuffer_rollback.cpp",
+      "headers": [
+        "include/live2d_ByteBuffer.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0049F440",
+          "source_name": "live2d::ByteBuffer::rollback(int)",
+          "reference_label": "live2d_ByteBuffer_rollback",
+          "cxx_symbol": "_ZN6live2d10ByteBuffer8rollbackEi",
+          "retail_name": "live2d::ByteBuffer::rollback(int)",
+          "address": "0x0049F440",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_0049F440.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "live2d_DDTexture_getType",
       "slug": "live2d_DDTexture_getType",
       "state": "implemented",
@@ -28886,6 +28952,28 @@
       "function_count": 1
     },
     {
+      "name": "live2d_MHBin_getChunkSize",
+      "slug": "live2d_MHBin_getChunkSize",
+      "state": "implemented",
+      "source": "src/live2d_MHBin_getChunkSize.cpp",
+      "headers": [
+        "include/live2d_MHBin.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004A8BA8",
+          "source_name": "live2d::MHBin::getChunkSize(unsigned int)",
+          "reference_label": "live2d_MHBin_getChunkSize",
+          "cxx_symbol": "_ZN6live2d5MHBin12getChunkSizeEj",
+          "retail_name": "live2d::MHBin::getChunkSize(unsigned int)",
+          "address": "0x004A8BA8",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_004A8BA8.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "live2d_MHPageHeaderFixed_free_exe",
       "slug": "live2d_MHPageHeaderFixed_free_exe",
       "state": "implemented",
@@ -28903,6 +28991,28 @@
           "address": "0x004A6950",
           "size": 4,
           "reference_assembly": "asm/retail/fn_004A6950.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "live2d_MHPageHeaderTmp_getPtr",
+      "slug": "live2d_MHPageHeaderTmp_getPtr",
+      "state": "implemented",
+      "source": "src/live2d_MHPageHeaderTmp_getPtr.cpp",
+      "headers": [
+        "include/live2d_MHPageHeaderTmp.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004A60D4",
+          "source_name": "live2d::MHPageHeaderTmp::getPtr(int)",
+          "reference_label": "live2d_MHPageHeaderTmp_getPtr",
+          "cxx_symbol": "_ZN6live2d15MHPageHeaderTmp6getPtrEi",
+          "retail_name": "live2d::MHPageHeaderTmp::getPtr(int)",
+          "address": "0x004A60D4",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_004A60D4.s"
         }
       ],
       "function_count": 1
@@ -49962,7 +50072,7 @@
       "name": "ISFont",
       "slug": "ISFont",
       "state": "inventory",
-      "function_count": 10,
+      "function_count": 9,
       "function_labels": [
         "fn_00112B2C",
         "fn_00445AFC",
@@ -49971,7 +50081,6 @@
         "fn_0053D6CC",
         "fn_0053D708",
         "fn_0053D720",
-        "fn_0053D734",
         "fn_0053D740",
         "fn_0053D748"
       ]
@@ -61084,7 +61193,7 @@
       "name": "debug",
       "slug": "debug",
       "state": "inventory",
-      "function_count": 34,
+      "function_count": 33,
       "function_labels": [
         "fn_00421114",
         "fn_004211D0",
@@ -61118,8 +61227,7 @@
         "fn_0053D210",
         "fn_0053D21C",
         "fn_0053D288",
-        "fn_0053D298",
-        "fn_0053D36C"
+        "fn_0053D298"
       ]
     },
     {
@@ -63781,7 +63889,7 @@
       "name": "live2d",
       "slug": "live2d",
       "state": "inventory",
-      "function_count": 355,
+      "function_count": 352,
       "function_labels": [
         "fn_0049E014",
         "fn_0049E08C",
@@ -63803,7 +63911,6 @@
         "fn_0049F1B8",
         "fn_0049F3D4",
         "fn_0049F438",
-        "fn_0049F440",
         "fn_0049F450",
         "fn_0049F56C",
         "fn_0049F668",
@@ -63917,7 +64024,6 @@
         "fn_004A5F80",
         "fn_004A5FA8",
         "fn_004A5FB8",
-        "fn_004A60D4",
         "fn_004A60E4",
         "fn_004A6160",
         "fn_004A6178",
@@ -63970,7 +64076,6 @@
         "fn_004A8B18",
         "fn_004A8B5C",
         "fn_004A8B84",
-        "fn_004A8BA8",
         "fn_004A8BB8",
         "fn_004A8C50",
         "fn_004A8C6C",

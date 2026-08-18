@@ -216,6 +216,15 @@
       "base_path": "build/tu-base/AcceShopTopMenuItem_BuildAttribute.o"
     },
     {
+      "name": "AccessorSetupMethods_ISFont_GetGlyphMaxWidth",
+      "target_path": "build/tu-targets/AccessorSetupMethods_ISFont_GetGlyphMaxWidth.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/AccessorSetupMethods_ISFont_GetGlyphMaxWidth.o"
+    },
+    {
       "name": "AccessoryAcitonData_Finalize",
       "target_path": "build/tu-targets/AccessoryAcitonData_Finalize.o",
       "metadata": {
@@ -6480,6 +6489,15 @@
       "base_path": "build/tu-base/debug_MenuItem_GetNextOffsetX.o"
     },
     {
+      "name": "debug_MenuItem_GetWidth",
+      "target_path": "build/tu-targets/debug_MenuItem_GetWidth.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/debug_MenuItem_GetWidth.o"
+    },
+    {
       "name": "debug_MenuItem_IsEnable",
       "target_path": "build/tu-targets/debug_MenuItem_IsEnable.o",
       "metadata": {
@@ -11601,6 +11619,15 @@
       "base_path": "build/tu-base/live2d_Boolean_isStatic.o"
     },
     {
+      "name": "live2d_ByteBuffer_rollback",
+      "target_path": "build/tu-targets/live2d_ByteBuffer_rollback.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/live2d_ByteBuffer_rollback.o"
+    },
+    {
       "name": "live2d_DDTexture_getType",
       "target_path": "build/tu-targets/live2d_DDTexture_getType.o",
       "metadata": {
@@ -11664,6 +11691,15 @@
       "base_path": "build/tu-base/live2d_Live2DModel3DS_getDrawParam.o"
     },
     {
+      "name": "live2d_MHBin_getChunkSize",
+      "target_path": "build/tu-targets/live2d_MHBin_getChunkSize.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/live2d_MHBin_getChunkSize.o"
+    },
+    {
       "name": "live2d_MHPageHeaderFixed_free_exe",
       "target_path": "build/tu-targets/live2d_MHPageHeaderFixed_free_exe.o",
       "metadata": {
@@ -11671,6 +11707,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/live2d_MHPageHeaderFixed_free_exe.o"
+    },
+    {
+      "name": "live2d_MHPageHeaderTmp_getPtr",
+      "target_path": "build/tu-targets/live2d_MHPageHeaderTmp_getPtr.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/live2d_MHPageHeaderTmp_getPtr.o"
     },
     {
       "name": "live2d_Map_size",
