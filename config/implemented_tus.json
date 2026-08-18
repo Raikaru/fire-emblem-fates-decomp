@@ -42799,6 +42799,90 @@
           "reference_assembly": "asm/retail/fn_00523C24.s"
         }
       ]
+    },
+    {
+      "name": "anonymous_ItemBuyMenuItem_GetStock",
+      "slug": "anonymous_ItemBuyMenuItem_GetStock",
+      "state": "implemented",
+      "source": "src/anonymous_ItemBuyMenuItem_GetStock.cpp",
+      "headers": [
+        "include/Wave73TinyMethods.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00528470",
+          "source_name": "anonymous_namespace::ItemBuyMenuItem::GetStock(void) const",
+          "reference_label": "anonymous_namespace_ItemBuyMenuItem_GetStock",
+          "cxx_symbol": "_ZNK19anonymous_namespace15ItemBuyMenuItem8GetStockEv",
+          "retail_name": "anonymous_namespace::ItemBuyMenuItem::GetStock(void) const",
+          "address": "0x00528470",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_00528470.s"
+        }
+      ]
+    },
+    {
+      "name": "Unit_GetHasEquipSkillNum",
+      "slug": "Unit_GetHasEquipSkillNum",
+      "state": "implemented",
+      "source": "src/Unit_GetHasEquipSkillNum.cpp",
+      "headers": [
+        "include/vps_wave11_unit_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00530B90",
+          "source_name": "Unit::GetHasEquipSkillNum(void) const",
+          "reference_label": "Unit_GetHasEquipSkillNum",
+          "cxx_symbol": "_ZNK4Unit19GetHasEquipSkillNumEv",
+          "retail_name": "Unit::GetHasEquipSkillNum(void) const",
+          "address": "0x00530B90",
+          "size": 76,
+          "reference_assembly": "asm/retail/fn_00530B90.s"
+        }
+      ]
+    },
+    {
+      "name": "game_packet_SearchResultMetaBinary_IsEmpty",
+      "slug": "game_packet_SearchResultMetaBinary_IsEmpty",
+      "state": "implemented",
+      "source": "src/game_packet_SearchResultMetaBinary_IsEmpty.cpp",
+      "headers": [
+        "include/vps_wave11_packet_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00535018",
+          "source_name": "game::packet::SearchResultMetaBinary::IsEmpty(void) const",
+          "reference_label": "game_packet_SearchResultMetaBinary_IsEmpty",
+          "cxx_symbol": "_ZNK4game6packet22SearchResultMetaBinary7IsEmptyEv",
+          "retail_name": "game::packet::SearchResultMetaBinary::IsEmpty(void) const",
+          "address": "0x00535018",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_00535018.s"
+        }
+      ]
+    },
+    {
+      "name": "game_packet_Castle_IsEqualPacket",
+      "slug": "game_packet_Castle_IsEqualPacket",
+      "state": "implemented",
+      "source": "src/game_packet_Castle_IsEqualPacket.cpp",
+      "headers": [
+        "include/vps_wave11_packet_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00535BA8",
+          "source_name": "game::packet::Castle::IsEqualPacket(const game::packet::Castle&) const",
+          "reference_label": "game_packet_Castle_IsEqualPacket",
+          "cxx_symbol": "_ZNK4game6packet6Castle13IsEqualPacketERKS1_",
+          "retail_name": "game::packet::Castle::IsEqualPacket(const game::packet::Castle&) const",
+          "address": "0x00535BA8",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_00535BA8.s"
+        }
+      ]
     }
   ]
 }

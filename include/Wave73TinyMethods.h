@@ -67,9 +67,17 @@ struct MIMassageName {
 
 namespace anonymous_namespace {
 struct ItemBuyMenuItem {
+    struct Stock {
+        unsigned char padding[2];
+        unsigned char value;
+    };
+
     unsigned char pad[0x3a];
     unsigned char unitItem[1];
+    unsigned char padding2[5];
+    Stock *stock;
     void *GetUnitItem(void) const __attribute__((noinline,used));
+    int GetStock(void) const __attribute__((noinline,used));
 };
 }
 

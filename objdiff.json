@@ -5463,6 +5463,15 @@
       "base_path": "build/tu-base/Unit_GetDoubleMovePower.o"
     },
     {
+      "name": "Unit_GetHasEquipSkillNum",
+      "target_path": "build/tu-targets/Unit_GetHasEquipSkillNum.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Unit_GetHasEquipSkillNum.o"
+    },
+    {
       "name": "VariableSizeFlagManager_Serialize",
       "target_path": "build/tu-targets/VariableSizeFlagManager_Serialize.o",
       "metadata": {
@@ -5668,6 +5677,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/anonymous_Forget_GetMenu.o"
+    },
+    {
+      "name": "anonymous_ItemBuyMenuItem_GetStock",
+      "target_path": "build/tu-targets/anonymous_ItemBuyMenuItem_GetStock.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/anonymous_ItemBuyMenuItem_GetStock.o"
     },
     {
       "name": "anonymous_ItemBuyMenuItem_GetUnitItem",
@@ -11214,6 +11232,15 @@
       "base_path": "build/tu-base/game_menu_SplitMenu_DrawBackCursorDirect.o"
     },
     {
+      "name": "game_packet_Castle_IsEqualPacket",
+      "target_path": "build/tu-targets/game_packet_Castle_IsEqualPacket.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/game_packet_Castle_IsEqualPacket.o"
+    },
+    {
       "name": "game_packet_FamilyParent_Clear",
       "target_path": "build/tu-targets/game_packet_FamilyParent_Clear.o",
       "metadata": {
@@ -11221,6 +11248,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/game_packet_FamilyParent_Clear.o"
+    },
+    {
+      "name": "game_packet_SearchResultMetaBinary_IsEmpty",
+      "target_path": "build/tu-targets/game_packet_SearchResultMetaBinary_IsEmpty.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/game_packet_SearchResultMetaBinary_IsEmpty.o"
     },
     {
       "name": "game_packet_Team_Input_Data_Data",
