@@ -36,6 +36,15 @@
       "base_path": "build/tu-base/AICannon_GetNum.o"
     },
     {
+      "name": "AICannon_GetTrick",
+      "target_path": "build/tu-targets/AICannon_GetTrick.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/AICannon_GetTrick.o"
+    },
+    {
       "name": "AICannon_IsEnable",
       "target_path": "build/tu-targets/AICannon_IsEnable.o",
       "metadata": {
@@ -79,6 +88,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/AIThink_ActiveCauseEverytime.o"
+    },
+    {
+      "name": "AIValue_GetArgument",
+      "target_path": "build/tu-targets/AIValue_GetArgument.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/AIValue_GetArgument.o"
     },
     {
       "name": "AIValue_Predicates",
@@ -513,6 +531,15 @@
       "base_path": "build/tu-base/AnimCtrl_OnStopAnim.o"
     },
     {
+      "name": "AnimObj_GetEndFrame",
+      "target_path": "build/tu-targets/AnimObj_GetEndFrame.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/AnimObj_GetEndFrame.o"
+    },
+    {
       "name": "AnimObj_IsFinished",
       "target_path": "build/tu-targets/AnimObj_IsFinished.o",
       "metadata": {
@@ -520,6 +547,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/AnimObj_IsFinished.o"
+    },
+    {
+      "name": "AnimObj_IsLoop",
+      "target_path": "build/tu-targets/AnimObj_IsLoop.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/AnimObj_IsLoop.o"
     },
     {
       "name": "AnimObj_IsRewound",
@@ -1971,6 +2007,15 @@
       "base_path": "build/tu-base/FileBase_GetFileData.o"
     },
     {
+      "name": "FileBase_GetFilePath",
+      "target_path": "build/tu-targets/FileBase_GetFilePath.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/FileBase_GetFilePath.o"
+    },
+    {
       "name": "FileBase_GetFileSize",
       "target_path": "build/tu-targets/FileBase_GetFileSize.o",
       "metadata": {
@@ -1978,6 +2023,24 @@
         "complete": false
       },
       "base_path": "build/tu-base/FileBase_GetFileSize.o"
+    },
+    {
+      "name": "FileBase_IsAsyncLoading",
+      "target_path": "build/tu-targets/FileBase_IsAsyncLoading.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/FileBase_IsAsyncLoading.o"
+    },
+    {
+      "name": "FileBase_IsDone",
+      "target_path": "build/tu-targets/FileBase_IsDone.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/FileBase_IsDone.o"
     },
     {
       "name": "FileBase_SetFileCache",
@@ -2725,6 +2788,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/IActionState_IsAttackState.o"
+    },
+    {
+      "name": "ICamera_GetRotateDeg",
+      "target_path": "build/tu-targets/ICamera_GetRotateDeg.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ICamera_GetRotateDeg.o"
     },
     {
       "name": "ICamera_SetFrustum",

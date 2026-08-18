@@ -318,6 +318,15 @@ struct NexCommonSetting {
 struct AnimObj {
     unsigned char padding[0x12];
     unsigned short flags;
+    struct Frame {
+        unsigned char padding[4];
+        unsigned char loop;
+        unsigned char padding2[3];
+        float endFrame;
+    };
+    Frame *frame;
+    float GetEndFrame(void) const __attribute__((noinline,used));
+    int IsLoop(void) const __attribute__((noinline,used));
     int IsFinished(void) const __attribute__((noinline,used));
     int IsRewound(void) const __attribute__((noinline,used));
 };

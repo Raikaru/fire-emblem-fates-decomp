@@ -43639,6 +43639,174 @@
           "reference_assembly": "asm/retail/fn_004BF8DC.s"
         }
       ]
+    },
+    {
+      "name": "AIValue_GetArgument",
+      "slug": "AIValue_GetArgument",
+      "state": "implemented",
+      "source": "src/AIValue_GetArgument.cpp",
+      "headers": [
+        "include/vps_wave16_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00543E0C",
+          "source_name": "AIValue::GetArgument(AIValue::Order::Type,Unit*) const",
+          "reference_label": "AIValue_GetArgument",
+          "cxx_symbol": "_ZNK7AIValue11GetArgumentENS_5Order4TypeEP4Unit",
+          "retail_name": "AIValue::GetArgument(AIValue::Order::Type,Unit*) const",
+          "address": "0x00543E0C",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_00543E0C.s"
+        }
+      ]
+    },
+    {
+      "name": "AnimObj_GetEndFrame",
+      "slug": "AnimObj_GetEndFrame",
+      "state": "implemented",
+      "source": "src/AnimObj_GetEndFrame.cpp",
+      "headers": [
+        "include/vps_wave16_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00543E90",
+          "source_name": "AnimObj::GetEndFrame(void) const",
+          "reference_label": "AnimObj_GetEndFrame",
+          "cxx_symbol": "_ZNK7AnimObj11GetEndFrameEv",
+          "retail_name": "AnimObj::GetEndFrame(void) const",
+          "address": "0x00543E90",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_00543E90.s"
+        }
+      ]
+    },
+    {
+      "name": "AnimObj_IsLoop",
+      "slug": "AnimObj_IsLoop",
+      "state": "implemented",
+      "source": "src/AnimObj_IsLoop.cpp",
+      "headers": [
+        "include/vps_wave16_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00543EA8",
+          "source_name": "AnimObj::IsLoop(void) const",
+          "reference_label": "AnimObj_IsLoop",
+          "cxx_symbol": "_ZNK7AnimObj6IsLoopEv",
+          "retail_name": "AnimObj::IsLoop(void) const",
+          "address": "0x00543EA8",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_00543EA8.s"
+        }
+      ]
+    },
+    {
+      "name": "ICamera_GetRotateDeg",
+      "slug": "ICamera_GetRotateDeg",
+      "state": "implemented",
+      "source": "src/ICamera_GetRotateDeg.cpp",
+      "headers": [
+        "include/vps_wave16_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00544400",
+          "source_name": "ICamera::GetRotateDeg(void) const",
+          "reference_label": "ICamera_GetRotateDeg",
+          "cxx_symbol": "_ZNK7ICamera12GetRotateDegEv",
+          "retail_name": "ICamera::GetRotateDeg(void) const",
+          "address": "0x00544400",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_00544400.s"
+        }
+      ]
+    },
+    {
+      "name": "AICannon_GetTrick",
+      "slug": "AICannon_GetTrick",
+      "state": "implemented",
+      "source": "src/AICannon_GetTrick.cpp",
+      "headers": [
+        "include/vps_wave16_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00545400",
+          "source_name": "AICannon::GetTrick(int) const",
+          "reference_label": "AICannon_GetTrick",
+          "cxx_symbol": "_ZNK8AICannon8GetTrickEi",
+          "retail_name": "AICannon::GetTrick(int) const",
+          "address": "0x00545400",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_00545400.s"
+        }
+      ]
+    },
+    {
+      "name": "FileBase_GetFilePath",
+      "slug": "FileBase_GetFilePath",
+      "state": "implemented",
+      "source": "src/FileBase_GetFilePath.cpp",
+      "headers": [
+        "include/vps_wave16_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00545DA0",
+          "source_name": "FileBase::GetFilePath(void) const",
+          "reference_label": "FileBase_GetFilePath",
+          "cxx_symbol": "_ZNK8FileBase11GetFilePathEv",
+          "retail_name": "FileBase::GetFilePath(void) const",
+          "address": "0x00545DA0",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_00545DA0.s"
+        }
+      ]
+    },
+    {
+      "name": "FileBase_IsAsyncLoading",
+      "slug": "FileBase_IsAsyncLoading",
+      "state": "implemented",
+      "source": "src/FileBase_IsAsyncLoading.cpp",
+      "headers": [
+        "include/vps_wave16_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00545DD0",
+          "source_name": "FileBase::IsAsyncLoading(void) const",
+          "reference_label": "FileBase_IsAsyncLoading",
+          "cxx_symbol": "_ZNK8FileBase14IsAsyncLoadingEv",
+          "retail_name": "FileBase::IsAsyncLoading(void) const",
+          "address": "0x00545DD0",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_00545DD0.s"
+        }
+      ]
+    },
+    {
+      "name": "FileBase_IsDone",
+      "slug": "FileBase_IsDone",
+      "state": "implemented",
+      "source": "src/FileBase_IsDone.cpp",
+      "headers": [
+        "include/vps_wave16_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00545DF4",
+          "source_name": "FileBase::IsDone(void) const",
+          "reference_label": "FileBase_IsDone",
+          "cxx_symbol": "_ZNK8FileBase6IsDoneEv",
+          "retail_name": "FileBase::IsDone(void) const",
+          "address": "0x00545DF4",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_00545DF4.s"
+        }
+      ]
     }
   ]
 }

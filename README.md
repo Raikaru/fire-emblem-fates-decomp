@@ -19,9 +19,9 @@ reconstructed.
   reconstruction, and a Nintendo-signed repacked CCI are not yet complete.
 
 The numbers below are the values observed from the current registries and
-`config/implemented_tus.json`: 2,057 implemented TUs and 2,093 implemented
-functions; the regenerated manifest holds 3,009 logical TUs (952 inventory +
-2,057 implemented). Keep both registries synchronized by running the
+`config/implemented_tus.json`: 2,065 implemented TUs and 2,101 implemented
+functions; the regenerated manifest holds 3,017 logical TUs (952 inventory +
+2,065 implemented). Keep both registries synchronized by running the
 documented inventory pipeline; do not hand-edit generated files.
 
 ## Toolchain
@@ -111,14 +111,15 @@ generating the inventory rewrites the shared manifest and `objdiff.json`; run
 it only as part of the pipeline. `verify_tus.py` checks the manifest against
 retail symbols, and the objdiff CLI produces `build/verify/Fates_report.json`.
 The current report's `measures` block reports 26,117 code-bearing functions,
-1,753 matched (6.7121%), 19,396 matched code bytes (0.3654%), and a 0.4223%
+1,758 matched (6.7312%), 19,552 matched code bytes (0.3683%), and a 0.4267%
 fuzzy-match score. These values are regenerated artifacts, not estimates.
-Fourteen VPS batches now cover 97 compact accessors across `FileBase`,
+Fifteen VPS batches now cover 105 compact accessors across `FileBase`,
 `VertexBuffer`, `TalkLog`, `Model`, `Unit`, Live2D, title, debug, castle,
-network, sound, save, reliance, family, versus, light, sortie menus, and related
-data/range classes. Ninety-one standalone objects are 100% matched in objdiff; six additional functions
+network, sound, save, reliance, family, versus, light, sortie menus, AI, animation,
+camera, and related data/range classes. Ninety-six standalone objects are 100% matched in objdiff; six additional functions
 retain relocation or constant-pool differences in standalone objdiff but are
-byte-identical after canonical ARMCC link validation. The wave objects are
+byte-identical after canonical ARMCC link validation; three wave-16 literal-pool
+functions are also raw-byte exact but remain fuzzy in the object report. The wave objects are
 independently reproducible with ARMCC/WiBo.
 
 The self-contained progress dashboard can be generated from the same evidence:

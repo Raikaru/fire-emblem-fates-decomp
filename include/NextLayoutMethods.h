@@ -40,6 +40,7 @@ struct ICamera {
     float rotY;   // +0x50
     float rotZ;   // +0x54
     float values[4];  // +0x58
+    nn::math::VEC3 GetRotateDeg(void) const __attribute__((noinline,used));
     void SetRotateDeg(const nn::math::VEC3& src) __attribute__((noinline,used));
     void SetFrustum(float a, float b, float c, float d) __attribute__((noinline,used));
 };
