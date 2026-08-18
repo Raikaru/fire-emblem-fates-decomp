@@ -1296,6 +1296,15 @@
       "base_path": "build/tu-base/Castle_M_Traveler_MenuItem_GetName.o"
     },
     {
+      "name": "Castle_NeedSendMessage",
+      "target_path": "build/tu-targets/Castle_NeedSendMessage.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Castle_NeedSendMessage.o"
+    },
+    {
       "name": "Castle_RankingSubMenuItem_BCall",
       "target_path": "build/tu-targets/Castle_RankingSubMenuItem_BCall.o",
       "metadata": {
@@ -3960,6 +3969,15 @@
       "base_path": "build/tu-base/MoLiveReaderCtr_SetPacketSize.o"
     },
     {
+      "name": "MoLive_StreamData_GetFrameInfo",
+      "target_path": "build/tu-targets/MoLive_StreamData_GetFrameInfo.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/MoLive_StreamData_GetFrameInfo.o"
+    },
+    {
       "name": "MoLive_Stream_IsStream",
       "target_path": "build/tu-targets/MoLive_Stream_IsStream.o",
       "metadata": {
@@ -6406,6 +6424,60 @@
         "complete": false
       },
       "base_path": "build/tu-base/castle_SortiePositions_GetNum.o"
+    },
+    {
+      "name": "castle_anonymous_CardListMenu_CardListMenuItem_IsLocked",
+      "target_path": "build/tu-targets/castle_anonymous_CardListMenu_CardListMenuItem_IsLocked.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/castle_anonymous_CardListMenu_CardListMenuItem_IsLocked.o"
+    },
+    {
+      "name": "castle_anonymous_MI_BuildingList_GetLevel",
+      "target_path": "build/tu-targets/castle_anonymous_MI_BuildingList_GetLevel.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/castle_anonymous_MI_BuildingList_GetLevel.o"
+    },
+    {
+      "name": "castle_anonymous_MI_BuildingList_GetUniqueIndex",
+      "target_path": "build/tu-targets/castle_anonymous_MI_BuildingList_GetUniqueIndex.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/castle_anonymous_MI_BuildingList_GetUniqueIndex.o"
+    },
+    {
+      "name": "castle_anonymous_MI_Card_IsLocked",
+      "target_path": "build/tu-targets/castle_anonymous_MI_Card_IsLocked.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/castle_anonymous_MI_Card_IsLocked.o"
+    },
+    {
+      "name": "castle_anonymous_MI_LevelUpBuildingList_GetLevel",
+      "target_path": "build/tu-targets/castle_anonymous_MI_LevelUpBuildingList_GetLevel.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/castle_anonymous_MI_LevelUpBuildingList_GetLevel.o"
+    },
+    {
+      "name": "castle_anonymous_MI_LevelUpBuildingList_GetUniqueIndex",
+      "target_path": "build/tu-targets/castle_anonymous_MI_LevelUpBuildingList_GetUniqueIndex.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/castle_anonymous_MI_LevelUpBuildingList_GetUniqueIndex.o"
     },
     {
       "name": "castle_cut_IsValid",

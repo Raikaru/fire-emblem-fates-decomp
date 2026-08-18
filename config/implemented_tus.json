@@ -42883,6 +42883,174 @@
           "reference_assembly": "asm/retail/fn_00535BA8.s"
         }
       ]
+    },
+    {
+      "name": "Castle_NeedSendMessage",
+      "slug": "Castle_NeedSendMessage",
+      "state": "implemented",
+      "source": "src/Castle_NeedSendMessage.cpp",
+      "headers": [
+        "include/vps_wave12_castle_misc_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0053D4D8",
+          "source_name": "Castle::NeedSendMessage(void) const",
+          "reference_label": "Castle_NeedSendMessage",
+          "cxx_symbol": "_ZNK6Castle15NeedSendMessageEv",
+          "retail_name": "Castle::NeedSendMessage(void) const",
+          "address": "0x0053D4D8",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_0053D4D8.s"
+        }
+      ]
+    },
+    {
+      "name": "MoLive_StreamData_GetFrameInfo",
+      "slug": "MoLive_StreamData_GetFrameInfo",
+      "state": "implemented",
+      "source": "src/MoLive_StreamData_GetFrameInfo.cpp",
+      "headers": [
+        "include/vps_wave12_castle_misc_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0053DBE0",
+          "source_name": "MoLive::StreamData::GetFrameInfo(void) const",
+          "reference_label": "MoLive_StreamData_GetFrameInfo",
+          "cxx_symbol": "_ZNK6MoLive10StreamData12GetFrameInfoEv",
+          "retail_name": "MoLive::StreamData::GetFrameInfo(void) const",
+          "address": "0x0053DBE0",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_0053DBE0.s"
+        }
+      ]
+    },
+    {
+      "name": "castle_anonymous_MI_BuildingList_GetUniqueIndex",
+      "slug": "castle_anonymous_MI_BuildingList_GetUniqueIndex",
+      "state": "implemented",
+      "source": "src/castle_anonymous_MI_BuildingList_GetUniqueIndex.cpp",
+      "headers": [
+        "include/vps_wave12_castle_misc_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0054102C",
+          "source_name": "castle::anonymous_namespace::MI_BuildingList::GetUniqueIndex(void) const",
+          "reference_label": "castle_anonymous_MI_BuildingList_GetUniqueIndex",
+          "cxx_symbol": "_ZNK6castle19anonymous_namespace15MI_BuildingList14GetUniqueIndexEv",
+          "retail_name": "castle::anonymous_namespace::MI_BuildingList::GetUniqueIndex(void) const",
+          "address": "0x0054102C",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_0054102C.s"
+        }
+      ]
+    },
+    {
+      "name": "castle_anonymous_MI_BuildingList_GetLevel",
+      "slug": "castle_anonymous_MI_BuildingList_GetLevel",
+      "state": "implemented",
+      "source": "src/castle_anonymous_MI_BuildingList_GetLevel.cpp",
+      "headers": [
+        "include/vps_wave12_castle_misc_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00541038",
+          "source_name": "castle::anonymous_namespace::MI_BuildingList::GetLevel(void) const",
+          "reference_label": "castle_anonymous_MI_BuildingList_GetLevel",
+          "cxx_symbol": "_ZNK6castle19anonymous_namespace15MI_BuildingList8GetLevelEv",
+          "retail_name": "castle::anonymous_namespace::MI_BuildingList::GetLevel(void) const",
+          "address": "0x00541038",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_00541038.s"
+        }
+      ]
+    },
+    {
+      "name": "castle_anonymous_MI_LevelUpBuildingList_GetUniqueIndex",
+      "slug": "castle_anonymous_MI_LevelUpBuildingList_GetUniqueIndex",
+      "state": "implemented",
+      "source": "src/castle_anonymous_MI_LevelUpBuildingList_GetUniqueIndex.cpp",
+      "headers": [
+        "include/vps_wave12_castle_misc_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00541084",
+          "source_name": "castle::anonymous_namespace::MI_LevelUpBuildingList::GetUniqueIndex(void) const",
+          "reference_label": "castle_anonymous_MI_LevelUpBuildingList_GetUniqueIndex",
+          "cxx_symbol": "_ZNK6castle19anonymous_namespace22MI_LevelUpBuildingList14GetUniqueIndexEv",
+          "retail_name": "castle::anonymous_namespace::MI_LevelUpBuildingList::GetUniqueIndex(void) const",
+          "address": "0x00541084",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_00541084.s"
+        }
+      ]
+    },
+    {
+      "name": "castle_anonymous_MI_LevelUpBuildingList_GetLevel",
+      "slug": "castle_anonymous_MI_LevelUpBuildingList_GetLevel",
+      "state": "implemented",
+      "source": "src/castle_anonymous_MI_LevelUpBuildingList_GetLevel.cpp",
+      "headers": [
+        "include/vps_wave12_castle_misc_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00541090",
+          "source_name": "castle::anonymous_namespace::MI_LevelUpBuildingList::GetLevel(void) const",
+          "reference_label": "castle_anonymous_MI_LevelUpBuildingList_GetLevel",
+          "cxx_symbol": "_ZNK6castle19anonymous_namespace22MI_LevelUpBuildingList8GetLevelEv",
+          "retail_name": "castle::anonymous_namespace::MI_LevelUpBuildingList::GetLevel(void) const",
+          "address": "0x00541090",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_00541090.s"
+        }
+      ]
+    },
+    {
+      "name": "castle_anonymous_CardListMenu_CardListMenuItem_IsLocked",
+      "slug": "castle_anonymous_CardListMenu_CardListMenuItem_IsLocked",
+      "state": "implemented",
+      "source": "src/castle_anonymous_CardListMenu_CardListMenuItem_IsLocked.cpp",
+      "headers": [
+        "include/vps_wave12_castle_misc_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00541338",
+          "source_name": "castle::anonymous_namespace::CardListMenu::CardListMenuItem::IsLocked(void) const",
+          "reference_label": "castle_anonymous_CardListMenu_CardListMenuItem_IsLocked",
+          "cxx_symbol": "_ZNK6castle19anonymous_namespace12CardListMenu16CardListMenuItem8IsLockedEv",
+          "retail_name": "castle::anonymous_namespace::CardListMenu::CardListMenuItem::IsLocked(void) const",
+          "address": "0x00541338",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_00541338.s"
+        }
+      ]
+    },
+    {
+      "name": "castle_anonymous_MI_Card_IsLocked",
+      "slug": "castle_anonymous_MI_Card_IsLocked",
+      "state": "implemented",
+      "source": "src/castle_anonymous_MI_Card_IsLocked.cpp",
+      "headers": [
+        "include/vps_wave12_castle_misc_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00541624",
+          "source_name": "castle::anonymous_namespace::MI_Card::IsLocked(void) const",
+          "reference_label": "castle_anonymous_MI_Card_IsLocked",
+          "cxx_symbol": "_ZNK6castle19anonymous_namespace7MI_Card8IsLockedEv",
+          "retail_name": "castle::anonymous_namespace::MI_Card::IsLocked(void) const",
+          "address": "0x00541624",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_00541624.s"
+        }
+      ]
     }
   ]
 }
