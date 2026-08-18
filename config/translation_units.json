@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 2101,
-  "translation_unit_count": 3017,
+  "implemented_function_count": 2105,
+  "translation_unit_count": 3021,
   "translation_units": [
     {
       "name": "AICannon_GetExclusive",
@@ -10660,6 +10660,28 @@
       "function_count": 1
     },
     {
+      "name": "PartsData_IsChangeHeight",
+      "slug": "PartsData_IsChangeHeight",
+      "state": "implemented",
+      "source": "src/PartsData_IsChangeHeight.cpp",
+      "headers": [
+        "include/vps_wave17_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00549660",
+          "source_name": "PartsData::IsChangeHeight(void) const",
+          "reference_label": "PartsData_IsChangeHeight",
+          "cxx_symbol": "_ZNK9PartsData14IsChangeHeightEv",
+          "retail_name": "PartsData::IsChangeHeight(void) const",
+          "address": "0x00549660",
+          "size": 60,
+          "reference_assembly": "asm/retail/fn_00549660.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "Personality_GetEnhanceCastle",
       "slug": "Personality_GetEnhanceCastle",
       "state": "implemented",
@@ -12017,6 +12039,28 @@
           "address": "0x005497F8",
           "size": 8,
           "reference_assembly": "asm/retail/fn_005497F8.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "SceneNode_IsVisible",
+      "slug": "SceneNode_IsVisible",
+      "state": "implemented",
+      "source": "src/SceneNode_IsVisible.cpp",
+      "headers": [
+        "include/vps_wave17_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00549814",
+          "source_name": "SceneNode::IsVisible(int) const",
+          "reference_label": "SceneNode_IsVisible",
+          "cxx_symbol": "_ZNK9SceneNode9IsVisibleEi",
+          "retail_name": "SceneNode::IsVisible(int) const",
+          "address": "0x00549814",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_00549814.s"
         }
       ],
       "function_count": 1
@@ -13570,6 +13614,50 @@
           "address": "0x001D5F24",
           "size": 20,
           "reference_assembly": "asm/retail/fn_001D5F24.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "UnitActor_GetObjectColor",
+      "slug": "UnitActor_GetObjectColor",
+      "state": "implemented",
+      "source": "src/UnitActor_GetObjectColor.cpp",
+      "headers": [
+        "include/vps_wave17_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0054985C",
+          "source_name": "UnitActor::GetObjectColor(void) const",
+          "reference_label": "UnitActor_GetObjectColor",
+          "cxx_symbol": "_ZNK9UnitActor14GetObjectColorEv",
+          "retail_name": "UnitActor::GetObjectColor(void) const",
+          "address": "0x0054985C",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_0054985C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "UnitActor_GetObjectPos",
+      "slug": "UnitActor_GetObjectPos",
+      "state": "implemented",
+      "source": "src/UnitActor_GetObjectPos.cpp",
+      "headers": [
+        "include/vps_wave17_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0054983C",
+          "source_name": "UnitActor::GetObjectPos(void) const",
+          "reference_label": "UnitActor_GetObjectPos",
+          "cxx_symbol": "_ZNK9UnitActor12GetObjectPosEv",
+          "retail_name": "UnitActor::GetObjectPos(void) const",
+          "address": "0x0054983C",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_0054983C.s"
         }
       ],
       "function_count": 1
@@ -54391,12 +54479,11 @@
       "name": "PartsData",
       "slug": "PartsData",
       "state": "inventory",
-      "function_count": 4,
+      "function_count": 3,
       "function_labels": [
         "fn_00549558",
         "fn_005495BC",
-        "fn_005495FC",
-        "fn_00549660"
+        "fn_005495FC"
       ]
     },
     {
@@ -56364,7 +56451,7 @@
       "name": "SceneNode",
       "slug": "SceneNode",
       "state": "inventory",
-      "function_count": 11,
+      "function_count": 10,
       "function_labels": [
         "fn_00503864",
         "fn_00503890",
@@ -56375,8 +56462,7 @@
         "fn_00503A58",
         "fn_00503AD8",
         "fn_00503B64",
-        "fn_00503BE0",
-        "fn_00549814"
+        "fn_00503BE0"
       ]
     },
     {
@@ -58349,7 +58435,7 @@
       "name": "UnitActor",
       "slug": "UnitActor",
       "state": "inventory",
-      "function_count": 12,
+      "function_count": 10,
       "function_labels": [
         "fn_004F4630",
         "fn_004F4CBC",
@@ -58360,9 +58446,7 @@
         "fn_00504DEC",
         "fn_00504E44",
         "fn_00546EE8",
-        "fn_005471B0",
-        "fn_0054983C",
-        "fn_0054985C"
+        "fn_005471B0"
       ]
     },
     {

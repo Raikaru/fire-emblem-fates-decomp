@@ -43807,6 +43807,90 @@
           "reference_assembly": "asm/retail/fn_00545DF4.s"
         }
       ]
+    },
+    {
+      "name": "PartsData_IsChangeHeight",
+      "slug": "PartsData_IsChangeHeight",
+      "state": "implemented",
+      "source": "src/PartsData_IsChangeHeight.cpp",
+      "headers": [
+        "include/vps_wave17_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00549660",
+          "source_name": "PartsData::IsChangeHeight(void) const",
+          "reference_label": "PartsData_IsChangeHeight",
+          "cxx_symbol": "_ZNK9PartsData14IsChangeHeightEv",
+          "retail_name": "PartsData::IsChangeHeight(void) const",
+          "address": "0x00549660",
+          "size": 60,
+          "reference_assembly": "asm/retail/fn_00549660.s"
+        }
+      ]
+    },
+    {
+      "name": "SceneNode_IsVisible",
+      "slug": "SceneNode_IsVisible",
+      "state": "implemented",
+      "source": "src/SceneNode_IsVisible.cpp",
+      "headers": [
+        "include/vps_wave17_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00549814",
+          "source_name": "SceneNode::IsVisible(int) const",
+          "reference_label": "SceneNode_IsVisible",
+          "cxx_symbol": "_ZNK9SceneNode9IsVisibleEi",
+          "retail_name": "SceneNode::IsVisible(int) const",
+          "address": "0x00549814",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_00549814.s"
+        }
+      ]
+    },
+    {
+      "name": "UnitActor_GetObjectPos",
+      "slug": "UnitActor_GetObjectPos",
+      "state": "implemented",
+      "source": "src/UnitActor_GetObjectPos.cpp",
+      "headers": [
+        "include/vps_wave17_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0054983C",
+          "source_name": "UnitActor::GetObjectPos(void) const",
+          "reference_label": "UnitActor_GetObjectPos",
+          "cxx_symbol": "_ZNK9UnitActor12GetObjectPosEv",
+          "retail_name": "UnitActor::GetObjectPos(void) const",
+          "address": "0x0054983C",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_0054983C.s"
+        }
+      ]
+    },
+    {
+      "name": "UnitActor_GetObjectColor",
+      "slug": "UnitActor_GetObjectColor",
+      "state": "implemented",
+      "source": "src/UnitActor_GetObjectColor.cpp",
+      "headers": [
+        "include/vps_wave17_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0054985C",
+          "source_name": "UnitActor::GetObjectColor(void) const",
+          "reference_label": "UnitActor_GetObjectColor",
+          "cxx_symbol": "_ZNK9UnitActor14GetObjectColorEv",
+          "retail_name": "UnitActor::GetObjectColor(void) const",
+          "address": "0x0054985C",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_0054985C.s"
+        }
+      ]
     }
   ]
 }

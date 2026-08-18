@@ -7,7 +7,11 @@ struct BindManager {
 };
 
 struct SceneNode {
+    unsigned char pad[0x14];
+    unsigned char flags; // +0x14
+
     void SetVisible(int visible, bool enable);
+    bool IsVisible(int bit) const __attribute__((noinline,used));
 };
 
 namespace map {

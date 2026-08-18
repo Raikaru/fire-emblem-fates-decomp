@@ -4239,6 +4239,15 @@
       "base_path": "build/tu-base/PackageObject_IsDelay.o"
     },
     {
+      "name": "PartsData_IsChangeHeight",
+      "target_path": "build/tu-targets/PartsData_IsChangeHeight.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/PartsData_IsChangeHeight.o"
+    },
+    {
       "name": "Personality_GetEnhanceCastle",
       "target_path": "build/tu-targets/Personality_GetEnhanceCastle.o",
       "metadata": {
@@ -4786,6 +4795,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/ResObject_IsDelay.o"
+    },
+    {
+      "name": "SceneNode_IsVisible",
+      "target_path": "build/tu-targets/SceneNode_IsVisible.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/SceneNode_IsVisible.o"
     },
     {
       "name": "SetWholeWaiting",
@@ -5416,6 +5434,24 @@
         "complete": false
       },
       "base_path": "build/tu-base/UniqueIconNode_UniqueIconNode.o"
+    },
+    {
+      "name": "UnitActor_GetObjectColor",
+      "target_path": "build/tu-targets/UnitActor_GetObjectColor.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/UnitActor_GetObjectColor.o"
+    },
+    {
+      "name": "UnitActor_GetObjectPos",
+      "target_path": "build/tu-targets/UnitActor_GetObjectPos.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/UnitActor_GetObjectPos.o"
     },
     {
       "name": "UnitIconCharaMenuItem_GetMenu",
