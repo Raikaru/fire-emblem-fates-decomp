@@ -1899,6 +1899,15 @@
       "base_path": "build/tu-base/FieldViewing_Set.o"
     },
     {
+      "name": "FileBase_GetFileData",
+      "target_path": "build/tu-targets/FileBase_GetFileData.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/FileBase_GetFileData.o"
+    },
+    {
       "name": "FileBase_GetFileSize",
       "target_path": "build/tu-targets/FileBase_GetFileSize.o",
       "metadata": {
@@ -1906,6 +1915,24 @@
         "complete": false
       },
       "base_path": "build/tu-base/FileBase_GetFileSize.o"
+    },
+    {
+      "name": "FileBase_SetFileCache",
+      "target_path": "build/tu-targets/FileBase_SetFileCache.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/FileBase_SetFileCache.o"
+    },
+    {
+      "name": "FileBase_SetFilePrior",
+      "target_path": "build/tu-targets/FileBase_SetFilePrior.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/FileBase_SetFilePrior.o"
     },
     {
       "name": "FileEntry_Destructor",
@@ -4842,6 +4869,15 @@
       "base_path": "build/tu-base/TalkIcon_GetWidth.o"
     },
     {
+      "name": "TalkLog_GetCurrent",
+      "target_path": "build/tu-targets/TalkLog_GetCurrent.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/TalkLog_GetCurrent.o"
+    },
+    {
       "name": "TalkLog_GetMaxLines",
       "target_path": "build/tu-targets/TalkLog_GetMaxLines.o",
       "metadata": {
@@ -5326,6 +5362,24 @@
         "complete": false
       },
       "base_path": "build/tu-base/VectorHandle_GetObjectPos.o"
+    },
+    {
+      "name": "VertexBuffer_GetAddress",
+      "target_path": "build/tu-targets/VertexBuffer_GetAddress.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/VertexBuffer_GetAddress.o"
+    },
+    {
+      "name": "VertexBuffer_GetSize",
+      "target_path": "build/tu-targets/VertexBuffer_GetSize.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/VertexBuffer_GetSize.o"
     },
     {
       "name": "WaitingCamera_CanLookAround",

@@ -41601,6 +41601,132 @@
           "reference_assembly": "asm/retail/fn_00546C88.s"
         }
       ]
+    },
+    {
+      "name": "FileBase_GetFileData",
+      "slug": "FileBase_GetFileData",
+      "state": "implemented",
+      "source": "src/FileBase_GetFileData.cpp",
+      "headers": [
+        "include/FileBase.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0010987C",
+          "source_name": "FileBase::GetFileData(void)",
+          "reference_label": "FileBase_GetFileData",
+          "cxx_symbol": "_ZN8FileBase11GetFileDataEv",
+          "retail_name": "FileBase::GetFileData(void)",
+          "address": "0x0010987C",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_0010987C.s"
+        }
+      ]
+    },
+    {
+      "name": "VertexBuffer_GetAddress",
+      "slug": "VertexBuffer_GetAddress",
+      "state": "implemented",
+      "source": "src/VertexBuffer_GetAddress.cpp",
+      "headers": [
+        "include/VertexBuffer.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0013081C",
+          "source_name": "VertexBuffer::GetAddress(void) const",
+          "reference_label": "VertexBuffer_GetAddress",
+          "cxx_symbol": "_ZNK12VertexBuffer10GetAddressEv",
+          "retail_name": "VertexBuffer::GetAddress(void) const",
+          "address": "0x0013081C",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_0013081C.s"
+        }
+      ]
+    },
+    {
+      "name": "VertexBuffer_GetSize",
+      "slug": "VertexBuffer_GetSize",
+      "state": "implemented",
+      "source": "src/VertexBuffer_GetSize.cpp",
+      "headers": [
+        "include/VertexBuffer.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0013082C",
+          "source_name": "VertexBuffer::GetSize(void) const",
+          "reference_label": "VertexBuffer_GetSize",
+          "cxx_symbol": "_ZNK12VertexBuffer7GetSizeEv",
+          "retail_name": "VertexBuffer::GetSize(void) const",
+          "address": "0x0013082C",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_0013082C.s"
+        }
+      ]
+    },
+    {
+      "name": "TalkLog_GetCurrent",
+      "slug": "TalkLog_GetCurrent",
+      "state": "implemented",
+      "source": "src/TalkLog_GetCurrent.cpp",
+      "headers": [
+        "include/TalkLog.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004E05E8",
+          "source_name": "TalkLog::GetCurrent(void)",
+          "reference_label": "TalkLog_GetCurrent",
+          "cxx_symbol": "_ZN7TalkLog10GetCurrentEv",
+          "retail_name": "TalkLog::GetCurrent(void)",
+          "address": "0x004E05E8",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_004E05E8.s"
+        }
+      ]
+    },
+    {
+      "name": "FileBase_SetFileCache",
+      "slug": "FileBase_SetFileCache",
+      "state": "implemented",
+      "source": "src/FileBase_SetFileCache.cpp",
+      "headers": [
+        "include/FileBase.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004E67E4",
+          "source_name": "FileBase::SetFileCache(FileCache::Level)",
+          "reference_label": "FileBase_SetFileCache",
+          "cxx_symbol": "_ZN8FileBase12SetFileCacheEN9FileCache5LevelE",
+          "retail_name": "FileBase::SetFileCache(FileCache::Level)",
+          "address": "0x004E67E4",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_004E67E4.s"
+        }
+      ]
+    },
+    {
+      "name": "FileBase_SetFilePrior",
+      "slug": "FileBase_SetFilePrior",
+      "state": "implemented",
+      "source": "src/FileBase_SetFilePrior.cpp",
+      "headers": [
+        "include/FileBase.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004E67F4",
+          "source_name": "FileBase::SetFilePrior(FilePrior::Level)",
+          "reference_label": "FileBase_SetFilePrior",
+          "cxx_symbol": "_ZN8FileBase12SetFilePriorEN9FilePrior5LevelE",
+          "retail_name": "FileBase::SetFilePrior(FilePrior::Level)",
+          "address": "0x004E67F4",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_004E67F4.s"
+        }
+      ]
     }
   ]
 }

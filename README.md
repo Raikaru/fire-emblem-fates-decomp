@@ -19,9 +19,9 @@ reconstructed.
   reconstruction, and a Nintendo-signed repacked CCI are not yet complete.
 
 The numbers below are the values observed from the current registries and
-`config/implemented_tus.json`: 1,960 implemented TUs and 1,996 implemented
-functions; the regenerated manifest holds 2,912 logical TUs (952 inventory +
-1,960 implemented). Keep both registries synchronized by running the
+`config/implemented_tus.json`: 1,966 implemented TUs and 2,002 implemented
+functions; the regenerated manifest holds 2,918 logical TUs (952 inventory +
+1,966 implemented). Keep both registries synchronized by running the
 documented inventory pipeline; do not hand-edit generated files.
 
 ## Toolchain
@@ -111,8 +111,11 @@ generating the inventory rewrites the shared manifest and `objdiff.json`; run
 it only as part of the pipeline. `verify_tus.py` checks the manifest against
 retail symbols, and the objdiff CLI produces `build/verify/Fates_report.json`.
 The current report's `measures` block reports 26,117 code-bearing functions,
-1,662 matched (6.3637%), 17,304 matched code bytes (0.3260%), and a 0.3817%
+1,668 matched (6.3866%), 17,396 matched code bytes (0.3277%), and a 0.3834%
 fuzzy-match score. These values are regenerated artifacts, not estimates.
+The six-function VPS wave (`FileBase` data/cache accessors, `VertexBuffer`
+accessors, and `TalkLog::GetCurrent`) is 100% matched in objdiff and was also
+byte-identical across independent ARMCC/WiBo builds on Linux.
 
 The self-contained progress dashboard can be generated from the same evidence:
 
@@ -163,9 +166,10 @@ intermediate audits; they do not yet produce a complete source-built image.
 The current canonical-linker probe is the more precise check because it places
 each implemented function at its retail address and resolves its relocations.
 
-`tools/link_source_probe.py --continue-on-mismatch` currently links 1,959 of
-1,996 implemented functions byte-identically and reports 37 mismatches. The
-exact labels retained as raw-retail fallback by the transitional probe are:
+The retained full `tools/link_source_probe.py --continue-on-mismatch` baseline
+predates the six-function VPS wave: it links 1,959 of the then-1,996
+implemented functions byte-identically and reports 37 mismatches. The exact
+labels retained as raw-retail fallback by that transitional probe are:
 
 ```text
 fn_001938A8  fn_0019B168  fn_001D2968  fn_001D8E44  fn_001D942C
@@ -183,9 +187,10 @@ The canonical run also places the recovered `CastleUserData` float table and
 claim full-game reconstruction: the final link still needs all inventory
 functions and the complete data/ABI/global section declarations.
 
-The verified transitional run in
-`build/relinked/hybrid-link-probe-final-7/hybrid-report.json` places 1,959 of
-the 1,996 implemented functions as source slices (21,084 bytes), places 12
+The verified transitional baseline in
+`build/relinked/hybrid-link-probe-final-7/hybrid-report.json` predates the VPS
+wave and places 1,959 of its 1,996 implemented functions as source slices
+(21,084 bytes), places 12
 source data regions (52 bytes), and leaves the 37 known mismatches in 1,349
 explicitly labelled raw-retail fallback runs (6,259,056 bytes; 99.6643% of the
 source/fallback total). It emits a 0x5FF000-byte `hybrid-code.bin` and

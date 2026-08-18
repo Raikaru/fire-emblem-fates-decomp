@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 1996,
-  "translation_unit_count": 2912,
+  "implemented_function_count": 2002,
+  "translation_unit_count": 2918,
   "translation_units": [
     {
       "name": "AICannon_GetExclusive",
@@ -4812,6 +4812,28 @@
       "function_count": 1
     },
     {
+      "name": "FileBase_GetFileData",
+      "slug": "FileBase_GetFileData",
+      "state": "implemented",
+      "source": "src/FileBase_GetFileData.cpp",
+      "headers": [
+        "include/FileBase.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0010987C",
+          "source_name": "FileBase::GetFileData(void)",
+          "reference_label": "FileBase_GetFileData",
+          "cxx_symbol": "_ZN8FileBase11GetFileDataEv",
+          "retail_name": "FileBase::GetFileData(void)",
+          "address": "0x0010987C",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_0010987C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "FileBase_GetFileSize",
       "slug": "FileBase_GetFileSize",
       "state": "implemented",
@@ -4829,6 +4851,50 @@
           "address": "0x00545DB8",
           "size": 16,
           "reference_assembly": "asm/retail/fn_00545DB8.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "FileBase_SetFileCache",
+      "slug": "FileBase_SetFileCache",
+      "state": "implemented",
+      "source": "src/FileBase_SetFileCache.cpp",
+      "headers": [
+        "include/FileBase.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004E67E4",
+          "source_name": "FileBase::SetFileCache(FileCache::Level)",
+          "reference_label": "FileBase_SetFileCache",
+          "cxx_symbol": "_ZN8FileBase12SetFileCacheEN9FileCache5LevelE",
+          "retail_name": "FileBase::SetFileCache(FileCache::Level)",
+          "address": "0x004E67E4",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_004E67E4.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "FileBase_SetFilePrior",
+      "slug": "FileBase_SetFilePrior",
+      "state": "implemented",
+      "source": "src/FileBase_SetFilePrior.cpp",
+      "headers": [
+        "include/FileBase.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004E67F4",
+          "source_name": "FileBase::SetFilePrior(FilePrior::Level)",
+          "reference_label": "FileBase_SetFilePrior",
+          "cxx_symbol": "_ZN8FileBase12SetFilePriorEN9FilePrior5LevelE",
+          "retail_name": "FileBase::SetFilePrior(FilePrior::Level)",
+          "address": "0x004E67F4",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_004E67F4.s"
         }
       ],
       "function_count": 1
@@ -12161,6 +12227,28 @@
       "function_count": 1
     },
     {
+      "name": "TalkLog_GetCurrent",
+      "slug": "TalkLog_GetCurrent",
+      "state": "implemented",
+      "source": "src/TalkLog_GetCurrent.cpp",
+      "headers": [
+        "include/TalkLog.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004E05E8",
+          "source_name": "TalkLog::GetCurrent(void)",
+          "reference_label": "TalkLog_GetCurrent",
+          "cxx_symbol": "_ZN7TalkLog10GetCurrentEv",
+          "retail_name": "TalkLog::GetCurrent(void)",
+          "address": "0x004E05E8",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_004E05E8.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "TalkLog_GetMaxLines",
       "slug": "TalkLog_GetMaxLines",
       "state": "implemented",
@@ -13350,6 +13438,50 @@
           "address": "0x0050A0C8",
           "size": 12,
           "reference_assembly": "asm/retail/fn_0050A0C8.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "VertexBuffer_GetAddress",
+      "slug": "VertexBuffer_GetAddress",
+      "state": "implemented",
+      "source": "src/VertexBuffer_GetAddress.cpp",
+      "headers": [
+        "include/VertexBuffer.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0013081C",
+          "source_name": "VertexBuffer::GetAddress(void) const",
+          "reference_label": "VertexBuffer_GetAddress",
+          "cxx_symbol": "_ZNK12VertexBuffer10GetAddressEv",
+          "retail_name": "VertexBuffer::GetAddress(void) const",
+          "address": "0x0013081C",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_0013081C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "VertexBuffer_GetSize",
+      "slug": "VertexBuffer_GetSize",
+      "state": "implemented",
+      "source": "src/VertexBuffer_GetSize.cpp",
+      "headers": [
+        "include/VertexBuffer.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0013082C",
+          "source_name": "VertexBuffer::GetSize(void) const",
+          "reference_label": "VertexBuffer_GetSize",
+          "cxx_symbol": "_ZNK12VertexBuffer7GetSizeEv",
+          "retail_name": "VertexBuffer::GetSize(void) const",
+          "address": "0x0013082C",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_0013082C.s"
         }
       ],
       "function_count": 1
@@ -47904,9 +48036,8 @@
       "name": "FileBase",
       "slug": "FileBase",
       "state": "inventory",
-      "function_count": 19,
+      "function_count": 16,
       "function_labels": [
-        "fn_0010987C",
         "fn_00112CA8",
         "fn_00112D20",
         "fn_00112D28",
@@ -47918,8 +48049,6 @@
         "fn_004E667C",
         "fn_004E673C",
         "fn_004E6744",
-        "fn_004E67E4",
-        "fn_004E67F4",
         "fn_004E6804",
         "fn_004E68AC",
         "fn_00545DA0",
@@ -55039,10 +55168,9 @@
       "name": "TalkLog",
       "slug": "TalkLog",
       "state": "inventory",
-      "function_count": 10,
+      "function_count": 9,
       "function_labels": [
         "fn_004E04C0",
-        "fn_004E05E8",
         "fn_004E05F4",
         "fn_004E06D0",
         "fn_004E0740",
@@ -56612,10 +56740,8 @@
       "name": "VertexBuffer",
       "slug": "VertexBuffer",
       "state": "inventory",
-      "function_count": 21,
+      "function_count": 19,
       "function_labels": [
-        "fn_0013081C",
-        "fn_0013082C",
         "fn_001C54C0",
         "fn_001C54E8",
         "fn_001C55A4",
