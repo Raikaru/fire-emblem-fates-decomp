@@ -33,5 +33,28 @@
       "home_env": "ARMCC_HOME",
       "relative_executable": "bin/armcc.exe"
     }
+  },
+  "verify": {
+    "rom_free_gate": "tools/verify_sources.py",
+    "compiler_check": "tools/build_base.py --check",
+    "reproducible_build": "tools/verify_reproducible_build.py",
+    "reproducible_build_example": "python tools/verify_reproducible_build.py --unit AIOrder_AIOrder --unit ActFuncRange --clean",
+    "rom_required": [
+      "tools/scripts/extract.py",
+      "tools/scripts/stacktrace_to_symbols.py",
+      "tools/scripts/disassemble_code.py",
+      "tools/link_source_probe.py",
+      "tools/patch_retail_code.py",
+      "tools/resolve_source_relocations.py",
+      "tools/repack_cci.py"
+    ],
+    "experimental": [
+      "tools/link_source_probe.py",
+      "tools/repack_cci.py",
+      "tools/patch_retail_code.py",
+      "tools/resolve_source_relocations.py",
+      "tools/verify_reproducible_build.py"
+    ],
+    "note": "verify_sources.py runs without the retail CCI, ARMCC, or network; ROM/ARMCC-gated steps are listed in rom_required. verify_reproducible_build.py builds selected units into build/repro-a and build/repro-b and compares code-section SHA-256 hashes without touching build/tu-base."
   }
 }

@@ -3,6 +3,7 @@
 
 struct ProcJobGroup {
     void EndGroup(void);
+    void StopBgm(void);
 };
 
 #endif

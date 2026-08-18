@@ -45,6 +45,136 @@
       "link_name": "_ZN11CameraState9ChangeCutEv"
     },
     {
+      "name": "ProcDining::UnitCommentTalk",
+      "address": "0x0017EBC4",
+      "kind": "function",
+      "signature": "void(int)",
+      "link_name": "_ZN10ProcDining15UnitCommentTalkEi",
+      "evidence": {
+        "source": "StackTrace"
+      }
+    },
+    {
+      "name": "Sound::EnvStop",
+      "address": "0x004202FC",
+      "kind": "function",
+      "signature": "void(int)",
+      "link_name": "_ZN5Sound7EnvStopEi",
+      "evidence": {
+        "source": "StackTrace"
+      }
+    },
+    {
+      "name": "Sound::StopAll",
+      "address": "0x004203A0",
+      "kind": "function",
+      "signature": "void(int)",
+      "link_name": "_ZN5Sound7StopAllEi",
+      "evidence": {
+        "source": "StackTrace"
+      }
+    },
+    {
+      "name": "Sound::BGMStop",
+      "address": "0x00420244",
+      "kind": "function",
+      "signature": "void(int)",
+      "link_name": "_ZN5Sound7BGMStopEi",
+      "evidence": {
+        "source": "StackTrace"
+      }
+    },
+    {
+      "name": "Sound::BGMVolume",
+      "address": "0x00420858",
+      "kind": "function",
+      "signature": "void(int, int)",
+      "link_name": "_ZN5Sound9BGMVolumeEii",
+      "evidence": {
+        "source": "StackTrace"
+      }
+    },
+    {
+      "name": "sut::strncpy",
+      "address": "0x0011B0DC",
+      "kind": "function",
+      "signature": "char *(char *, const char *, unsigned int)",
+      "link_name": "_ZN3sut7strncpyEPcPKcj",
+      "evidence": {
+        "source": "StackTrace"
+      }
+    },
+    {
+      "name": "castle::CastleSound::Pause",
+      "address": "0x0044F2CC",
+      "kind": "function",
+      "signature": "void(int)",
+      "link_name": "_ZN6castle11CastleSound5PauseEi",
+      "evidence": {
+        "source": "StackTrace"
+      }
+    },
+    {
+      "name": "castle::CastleSound::Resume",
+      "address": "0x0044F3CC",
+      "kind": "function",
+      "signature": "void(int)",
+      "link_name": "_ZN6castle11CastleSound6ResumeEi",
+      "evidence": {
+        "source": "StackTrace"
+      }
+    },
+    {
+      "name": "FieldViewing::Set",
+      "address": "0x001B1CA4",
+      "kind": "function",
+      "signature": "void(FieldViewing::Type)",
+      "link_name": "_ZN12FieldViewing3SetENS_4TypeE",
+      "evidence": {
+        "source": "StackTrace"
+      }
+    },
+    {
+      "name": "StateMachine::Clear",
+      "address": "0x001BFE00",
+      "kind": "function",
+      "signature": "void(void)",
+      "link_name": "_ZN12StateMachine5ClearEv",
+      "evidence": {
+        "source": "StackTrace"
+      }
+    },
+    {
+      "name": "Unit::UpdateCloneHP",
+      "address": "0x003D575C",
+      "kind": "function",
+      "signature": "void(void)",
+      "link_name": "_ZN4Unit13UpdateCloneHPEv",
+      "evidence": {
+        "source": "StackTrace"
+      }
+    },
+    {
+      "name": "BattleUtil::ResetUnitIcon",
+      "address": "0x00172A78",
+      "kind": "function",
+      "signature": "void(bool)",
+      "link_name": "_ZN10BattleUtil13ResetUnitIconEb",
+      "evidence": {
+        "source": "StackTrace"
+      }
+    },
+    {
+      "name": "IState::SetStat",
+      "address": "0x00445C10",
+      "kind": "function",
+      "signature": "void(IState::Stat)",
+      "link_name": "_ZN6IState7SetStatENS_4StatE",
+      "evidence": {
+        "source": "StackTrace"
+      }
+    },
+    {
       "name": "g_DishWindow",
       "address": "0x00620CD4",
       "kind": "object",
@@ -76,6 +206,918 @@
       "evidence": {
         "function": "0x0017D0A8",
         "literal_pool": "0x0017D0CC"
+      }
+    },
+    {
+      "name": "g_EstablishmentEvaluationVisit",
+      "address": "0x00612508",
+      "kind": "object",
+      "section": "ro",
+      "type": "const int",
+      "value": 1,
+      "evidence": {
+        "function": "0x00536364",
+        "literal_pool": "0x00536370"
+      }
+    },
+    {
+      "name": "g_BattleWinEvaluationBattle",
+      "address": "0x0061250C",
+      "kind": "object",
+      "section": "ro",
+      "type": "const int",
+      "value": 1,
+      "evidence": {
+        "function": "0x005365FC",
+        "literal_pool": "0x00536608"
+      }
+    },
+    {
+      "name": "g_CannonRoot",
+      "address": "0x006D7B90",
+      "kind": "object",
+      "section": "data",
+      "type": "CannonRoot",
+      "evidence": {
+        "function": "0x0035471C",
+        "literal_pool": "0x00354730"
+      }
+    },
+    {
+      "name": "g_RestTimeData",
+      "address": "0x006DCA88",
+      "kind": "object",
+      "section": "data",
+      "type": "RestTimeData",
+      "evidence": {
+        "function": "0x003A6558",
+        "literal_pool": "0x003A6568"
+      }
+    },
+    {
+      "name": "g_FieldWorld",
+      "address": "0x006BE404",
+      "kind": "object",
+      "section": "data",
+      "type": "FieldWorld *",
+      "evidence": {
+        "function": "0x00177BA0",
+        "literal_pool": "0x00177BB0"
+      }
+    },
+    {
+      "name": "g_GameBackupNormalizeAddContentOccurred",
+      "address": "0x006DA020",
+      "kind": "object",
+      "section": "data",
+      "type": "signed char",
+      "evidence": {
+        "function": "0x00179000",
+        "literal_pool": "0x0017900C"
+      }
+    },
+    {
+      "name": "g_GameProfileExpressionNames",
+      "address": "0x006DA204",
+      "kind": "object",
+      "section": "data",
+      "type": "const char *[5]",
+      "evidence": {
+        "function": "0x0019B370",
+        "literal_pool": "0x0019B384"
+      }
+    },
+    {
+      "name": "g_MiniMapInfoData",
+      "address": "0x0068D068",
+      "kind": "object",
+      "section": "ro",
+      "type": "const unsigned char[]",
+      "evidence": {
+        "function": "0x0019FBB8",
+        "literal_pool": "0x0019FBC4"
+      }
+    },
+    {
+      "name": "g_PersonalityInitData",
+      "address": "0x006D3B98",
+      "kind": "object",
+      "section": "data",
+      "type": "PersonalityInitData",
+      "evidence": {
+        "function": "0x001A0B0C",
+        "literal_pool": "0x001A0B18"
+      }
+    },
+    {
+      "name": "unit::Item::Clear",
+      "address": "0x004199AC",
+      "kind": "function",
+      "signature": "void(void)",
+      "link_name": "_ZN4unit4Item5ClearEv",
+      "evidence": {
+        "source": "StackTrace"
+      }
+    },
+    {
+      "name": "operator delete",
+      "address": "0x002FDCE4",
+      "kind": "function",
+      "signature": "void(void*)",
+      "link_name": "_ZdlPv",
+      "evidence": {
+        "source": "StackTrace"
+      }
+    },
+    {
+      "name": "Live2DVoice::IsReservePrepared",
+      "address": "0x0019E260",
+      "kind": "function",
+      "signature": "bool(void)",
+      "link_name": "_ZN11Live2DVoice17IsReservePreparedEv",
+      "evidence": {
+        "source": "StackTrace",
+        "relocation": {
+          "referencing_function": "fn_00183104",
+          "offset_in_function": "0xC",
+          "type": "R_ARM_CALL",
+          "target": "0x0019E260"
+        }
+      }
+    },
+    {
+      "name": "Live2DVoice::IsPlay",
+      "address": "0x0019E3B8",
+      "kind": "function",
+      "signature": "bool(void)",
+      "link_name": "_ZN11Live2DVoice6IsPlayEv",
+      "evidence": {
+        "source": "StackTrace",
+        "relocation": {
+          "referencing_function": "fn_00187BA8",
+          "offset_in_function": "0x8",
+          "type": "R_ARM_CALL",
+          "target": "0x0019E3B8"
+        }
+      }
+    },
+    {
+      "name": "ObjectManager::Get",
+      "address": "0x001C9B78",
+      "kind": "function",
+      "signature": "Object *(const GameHandle &)",
+      "link_name": "_ZN13ObjectManager3GetERK10GameHandle",
+      "evidence": {
+        "source": "StackTrace",
+        "relocation": {
+          "referencing_function": "fn_00506730",
+          "offset_in_function": "0x4",
+          "type": "R_ARM_CALL",
+          "target": "0x001C9B78"
+        }
+      }
+    },
+    {
+      "name": "sut::snprintf",
+      "address": "0x0010FBF8",
+      "kind": "function",
+      "signature": "int(char *, unsigned int, const char *, ...)",
+      "link_name": "_ZN3sut8snprintfEPcjPKcz",
+      "evidence": {
+        "source": "StackTrace",
+        "relocation": {
+          "referencing_function": "fn_00508818",
+          "offset_in_function": "0x28",
+          "type": "R_ARM_CALL",
+          "target": "0x0010FBF8"
+        }
+      }
+    },
+    {
+      "name": "Mess::Get",
+      "address": "0x003D1CEC",
+      "kind": "function",
+      "signature": "const char *(const char *)",
+      "link_name": "_ZN4Mess3GetEPKc",
+      "evidence": {
+        "source": "StackTrace",
+        "relocation": {
+          "referencing_function": "fn_00508710",
+          "offset_in_function": "0xC",
+          "type": "R_ARM_JUMP24",
+          "target": "0x003D1CEC"
+        }
+      }
+    },
+    {
+      "name": "Person::TryGet",
+      "address": "0x0044A964",
+      "kind": "function",
+      "signature": "Person *(unsigned short)",
+      "link_name": "_ZN6Person6TryGetEt",
+      "evidence": {
+        "source": "StackTrace",
+        "relocation": {
+          "referencing_function": "fn_00508DB8",
+          "offset_in_function": "0x18",
+          "type": "R_ARM_CALL",
+          "target": "0x0044A964"
+        }
+      }
+    },
+    {
+      "name": "Stream::WriteBlock",
+      "address": "0x0044B9D0",
+      "kind": "function",
+      "signature": "void(const void *, unsigned int)",
+      "link_name": "_ZN6Stream10WriteBlockEPKvj",
+      "evidence": {
+        "source": "StackTrace",
+        "relocation": {
+          "referencing_function": "fn_005086C0",
+          "offset_in_function": "0x28",
+          "type": "R_ARM_JUMP24",
+          "target": "0x0044B9D0"
+        }
+      }
+    },
+    {
+      "name": "Stream::WriteShort",
+      "address": "0x0044BBE8",
+      "kind": "function",
+      "signature": "void(unsigned short)",
+      "link_name": "_ZN6Stream10WriteShortEt",
+      "evidence": {
+        "source": "StackTrace",
+        "relocation": {
+          "referencing_function": "fn_005086C0",
+          "offset_in_function": "0x14",
+          "type": "R_ARM_CALL",
+          "target": "0x0044BBE8"
+        }
+      }
+    },
+    {
+      "name": "Stream::WriteByte",
+      "address": "0x0044C3DC",
+      "kind": "function",
+      "signature": "void(unsigned char)",
+      "link_name": "_ZN6Stream9WriteByteEh",
+      "evidence": {
+        "source": "StackTrace",
+        "relocation": {
+          "referencing_function": "fn_00508A18",
+          "offset_in_function": "0x14",
+          "type": "R_ARM_CALL",
+          "target": "0x0044C3DC"
+        }
+      }
+    },
+    {
+      "name": "Stream::WriteLong",
+      "address": "0x0044C41C",
+      "kind": "function",
+      "signature": "void(unsigned int)",
+      "link_name": "_ZN6Stream9WriteLongEj",
+      "evidence": {
+        "source": "StackTrace",
+        "relocation": {
+          "referencing_function": "fn_00507748",
+          "offset_in_function": "0x18",
+          "type": "R_ARM_CALL",
+          "target": "0x0044C41C"
+        }
+      }
+    },
+    {
+      "name": "ProcInst::Next",
+      "address": "0x004EE098",
+      "kind": "function",
+      "signature": "ProcInst *(void)",
+      "link_name": "_ZN8ProcInst4NextEv",
+      "evidence": {
+        "source": "StackTrace",
+        "relocation": {
+          "referencing_function": "fn_00187BA8",
+          "offset_in_function": "0x1C",
+          "type": "R_ARM_JUMP24",
+          "target": "0x004EE098"
+        }
+      }
+    },
+    {
+      "name": "ProcInst::NextImm",
+      "address": "0x004EE290",
+      "kind": "function",
+      "signature": "ProcInst *(void)",
+      "link_name": "_ZN8ProcInst7NextImmEv",
+      "evidence": {
+        "source": "StackTrace",
+        "relocation": {
+          "referencing_function": "fn_00180F60",
+          "offset_in_function": "0x20",
+          "type": "R_ARM_JUMP24",
+          "target": "0x004EE290"
+        }
+      }
+    },
+    {
+      "name": "UnitPool::Get",
+      "address": "0x004F6174",
+      "kind": "function",
+      "signature": "Unit *(int)",
+      "link_name": "_ZN8UnitPool3GetEi",
+      "evidence": {
+        "source": "StackTrace",
+        "relocation": {
+          "referencing_function": "fn_005261DC",
+          "offset_in_function": "0x4",
+          "type": "R_ARM_JUMP24",
+          "target": "0x004F6174"
+        }
+      }
+    },
+    {
+      "name": "GameProfile::Serialize",
+      "address": "0x005086C0",
+      "kind": "function",
+      "signature": "void(Stream *) const",
+      "link_name": "_ZNK11GameProfile9SerializeEP6Stream",
+      "evidence": {
+        "source": "StackTrace",
+        "relocation": {
+          "referencing_function": "fn_00508A18",
+          "offset_in_function": "0x94",
+          "type": "R_ARM_CALL",
+          "target": "0x005086C0"
+        }
+      }
+    },
+    {
+      "name": "unit::Identifier::Serialize",
+      "address": "0x0053AA40",
+      "kind": "function",
+      "signature": "void(Stream *) const",
+      "link_name": "_ZNK4unit10Identifier9SerializeEP6Stream",
+      "evidence": {
+        "source": "StackTrace",
+        "relocation": {
+          "referencing_function": "fn_00508A18",
+          "offset_in_function": "0x7C",
+          "type": "R_ARM_CALL",
+          "target": "0x0053AA40"
+        }
+      }
+    },
+    {
+      "name": "unit::Edit::Serialize",
+      "address": "0x0053AC88",
+      "kind": "function",
+      "signature": "void(Stream *) const",
+      "link_name": "_ZNK4unit4Edit9SerializeEP6Stream",
+      "evidence": {
+        "source": "StackTrace",
+        "relocation": {
+          "referencing_function": "fn_00508A18",
+          "offset_in_function": "0x88",
+          "type": "R_ARM_CALL",
+          "target": "0x0053AC88"
+        }
+      }
+    },
+    {
+      "name": "Person::GetName",
+      "address": "0x0053ED88",
+      "kind": "function",
+      "signature": "const char *(void) const",
+      "link_name": "_ZNK6Person7GetNameEv",
+      "evidence": {
+        "source": "StackTrace",
+        "relocation": {
+          "referencing_function": "fn_00508DB8",
+          "offset_in_function": "0x2C",
+          "type": "R_ARM_JUMP24",
+          "target": "0x0053ED88"
+        }
+      }
+    },
+    {
+      "name": "IdentHash::GetIdent",
+      "address": "0x00127330",
+      "kind": "function",
+      "signature": "unsigned int(const char *) const",
+      "link_name": "_ZNK9IdentHash8GetIdentEPKc",
+      "evidence": {
+        "source": "StackTrace",
+        "relocation": {
+          "referencing_function": "fn_00508890",
+          "offset_in_function": "0x14",
+          "type": "R_ARM_CALL",
+          "target": "0x00127330"
+        }
+      }
+    },
+    {
+      "name": "IdentHash::GetSurely",
+      "address": "0x00549484",
+      "kind": "function",
+      "signature": "const char *(const char *) const",
+      "link_name": "_ZNK9IdentHash9GetSurelyEPKc",
+      "evidence": {
+        "source": "StackTrace",
+        "relocation": {
+          "referencing_function": "fn_00508800",
+          "offset_in_function": "0x10",
+          "type": "R_ARM_JUMP24",
+          "target": "0x00549484"
+        }
+      }
+    },
+    {
+      "name": "UniqueArchiveObject::GetSurely",
+      "address": "0x0054947C",
+      "kind": "function",
+      "signature": "const char *(const char *) const",
+      "link_name": "_ZNK19UniqueArchiveObject9GetSurelyEPKc",
+      "evidence": {
+        "source": "StackTrace",
+        "relocation": {
+          "referencing_function": "fn_00508724",
+          "offset_in_function": "0x14",
+          "type": "R_ARM_JUMP24",
+          "target": "0x0054947C"
+        }
+      }
+    },
+    {
+      "name": "unit::Identifier::IsEqual",
+      "address": "0x0053A960",
+      "kind": "function",
+      "signature": "bool(const unit::Identifier *) const",
+      "link_name": "_ZNK4unit10Identifier7IsEqualEPKS0_",
+      "evidence": {
+        "source": "StackTrace",
+        "relocation": {
+          "referencing_function": "fn_00508978",
+          "offset_in_function": "0x20",
+          "type": "R_ARM_CALL",
+          "target": "0x0053A960"
+        }
+      }
+    },
+    {
+      "name": "g_GameProfileRouteFlags",
+      "address": "0x00641248",
+      "kind": "object",
+      "section": "ro",
+      "type": "const unsigned short[3]",
+      "value": [
+        16,
+        32,
+        64
+      ],
+      "evidence": {
+        "function": "fn_00508620",
+        "literal_pool": "0x0050863C"
+      }
+    },
+    {
+      "name": "g_MapDataFileFileList",
+      "address": "0x00611F30",
+      "kind": "object",
+      "section": "ro",
+      "type": "const char[9]",
+      "value": "FileList",
+      "evidence": {
+        "function": "fn_00508724",
+        "literal_pool": "0x0050873C"
+      }
+    },
+    {
+      "name": "g_MapDataFilePartsList",
+      "address": "0x00611F18",
+      "kind": "object",
+      "section": "ro",
+      "type": "const char[10]",
+      "value": "PartsList",
+      "evidence": {
+        "function": "fn_00508740",
+        "literal_pool": "0x00508758"
+      }
+    },
+    {
+      "name": "g_MapDataFileReferList",
+      "address": "0x00611F24",
+      "kind": "object",
+      "section": "ro",
+      "type": "const char[10]",
+      "value": "ReferList",
+      "evidence": {
+        "function": "fn_0050875C",
+        "literal_pool": "0x00508774"
+      }
+    },
+    {
+      "name": "g_pLilith",
+      "address": "0x006D1FEC",
+      "kind": "object",
+      "section": "data",
+      "type": "castle::Lilith *",
+      "evidence": {
+        "function": "fn_00491A38",
+        "literal_pool": "0x00491A44"
+      }
+    },
+    {
+      "name": "FaceInstance::Free",
+      "address": "0x001B0F80",
+      "kind": "function",
+      "signature": "void(void)",
+      "link_name": "_ZN12FaceInstance4FreeEv",
+      "evidence": {
+        "source": "StackTrace",
+        "relocation": {
+          "referencing_function": "fn_001B0F80",
+          "offset_in_function": "0x0",
+          "type": "R_ARM_CALL",
+          "target": "0x001B0F80"
+        }
+      }
+    },
+    {
+      "name": "map::SequenceHelper::GoldGainSilent",
+      "address": "0x0035EA70",
+      "kind": "function",
+      "signature": "void(Force::Type, int)",
+      "link_name": "_ZN3map14SequenceHelper18GoldGainSilentImplE5Forcei",
+      "evidence": {
+        "source": "StackTrace",
+        "relocation": {
+          "referencing_function": "fn_0035EA70",
+          "offset_in_function": "0x0",
+          "type": "R_ARM_CALL",
+          "target": "0x0035EA70"
+        }
+      }
+    },
+    {
+      "name": "map::anonymous_namespace::CreateItemMenuAttackImpl",
+      "address": "0x00374568",
+      "kind": "function",
+      "signature": "void(ProcInst *, map::Mind::Type)",
+      "link_name": "_ZN3map24CreateItemMenuAttackImplEP8ProcInstNS_8MindTypeE",
+      "evidence": {
+        "source": "StackTrace",
+        "relocation": {
+          "referencing_function": "fn_00374568",
+          "offset_in_function": "0x0",
+          "type": "R_ARM_CALL",
+          "target": "0x00374568"
+        }
+      }
+    },
+    {
+      "name": "BasicMenuPosition::Reset",
+      "address": "0x001F89E0",
+      "kind": "function",
+      "signature": "void(void)",
+      "link_name": "_ZN17BasicMenuPosition5ResetEv",
+      "evidence": {
+        "source": "StackTrace",
+        "relocation": {
+          "referencing_function": "fn_00482CB8",
+          "offset_in_function": "0x8",
+          "type": "R_ARM_CALL",
+          "target": "0x001F89E0"
+        }
+      }
+    },
+    {
+      "name": "link::BossSeq::ChangeBind",
+      "address": "0x003FEE68",
+      "kind": "function",
+      "signature": "void(ProcInst *, link::BossSeq::Mode)",
+      "link_name": "_ZN4link7BossSeq10ChangeBindEP8ProcInsti",
+      "evidence": {
+        "source": "StackTrace",
+        "relocation": {
+          "referencing_function": "fn_004857A4",
+          "offset_in_function": "0xC",
+          "type": "R_ARM_CALL",
+          "target": "0x003FEE68"
+        }
+      }
+    },
+    {
+      "name": "g_basicMenuPosition",
+      "address": "0x00708244",
+      "kind": "object",
+      "section": "bss",
+      "type": "BasicMenuPosition",
+      "evidence": {
+        "function": "fn_00482CB8",
+        "literal_pool": "0x00482CCC"
+      }
+    },
+    {
+      "name": "UnitPool::GetPlayer",
+      "address": "0x004F6340",
+      "kind": "function",
+      "signature": "Unit *(void)",
+      "link_name": "_ZN8UnitPool9GetPlayerEv",
+      "evidence": {
+        "source": "StackTrace",
+        "relocation": {
+          "referencing_function": "fn_003D5FD0",
+          "offset_in_function": "0x8",
+          "type": "R_ARM_CALL",
+          "target": "0x004F6340"
+        }
+      }
+    },
+    {
+      "name": "operator new",
+      "address": "0x00113B6C",
+      "kind": "function",
+      "signature": "void *(unsigned int, const std::nothrow_t &)",
+      "link_name": "_ZnwjRKSt9nothrow_t",
+      "evidence": {
+        "source": "StackTrace",
+        "relocation": {
+          "referencing_function": "fn_003D43A8",
+          "offset_in_function": "0xC",
+          "type": "R_ARM_CALL",
+          "target": "0x00113B6C"
+        }
+      }
+    },
+    {
+      "name": "map::Actor::Actor",
+      "address": "0x0038ECD0",
+      "kind": "function",
+      "signature": "map::Actor::Actor(Unit *)",
+      "link_name": "_ZN3map5ActorC1EP4Unit",
+      "evidence": {
+        "source": "StackTrace",
+        "relocation": {
+          "referencing_function": "fn_003D43A8",
+          "offset_in_function": "0x18",
+          "type": "R_ARM_CALL",
+          "target": "0x0038ECD0"
+        }
+      }
+    },
+    {
+      "name": "Unit::operator=",
+      "address": "0x003D9604",
+      "kind": "function",
+      "signature": "Unit &(const Unit &)",
+      "link_name": "_ZN4UnitaSERKS_",
+      "evidence": {
+        "source": "StackTrace",
+        "relocation": {
+          "referencing_function": "fn_003D77D4",
+          "offset_in_function": "0x8",
+          "type": "R_ARM_JUMP24",
+          "target": "0x003D9604"
+        }
+      }
+    },
+    {
+      "name": "CommonWaitMessage::Close",
+      "address": "0x00202844",
+      "kind": "function",
+      "signature": "void(bool)",
+      "link_name": "_ZN17CommonWaitMessage5CloseEb",
+      "evidence": {
+        "source": "StackTrace",
+        "relocation": {
+          "referencing_function": "fn_003A566C",
+          "offset_in_function": "0x4",
+          "type": "R_ARM_JUMP24",
+          "target": "0x00202844"
+        }
+      }
+    },
+    {
+      "name": "game::graphics::NameWindow::Draw",
+      "address": "0x00536E50",
+      "kind": "function",
+      "signature": "void(void) const",
+      "link_name": "_ZNK4game8graphics10NameWindow4DrawEv",
+      "evidence": {
+        "source": "StackTrace",
+        "relocation": {
+          "referencing_function": "fn_003E12DC",
+          "offset_in_function": "0x4",
+          "type": "R_ARM_JUMP24",
+          "target": "0x00536E50"
+        }
+      }
+    },
+    {
+      "name": "g_CastleUserDataTimeHourTable",
+      "address": "0x006124BC",
+      "kind": "object",
+      "section": "ro",
+      "type": "const float[4]",
+      "value": [
+        1086324736,
+        1094713344,
+        1100218368,
+        1101529088
+      ],
+      "evidence": {
+        "source": "retail literal pool",
+        "function": "fn_00540A48",
+        "literal_pool": "0x00540A5C"
+      }
+    },
+    {
+      "name": "live2d::LDString::LDString",
+      "address": "0x004ABBA0",
+      "kind": "function",
+      "signature": "live2d::LDString(const char *, int)",
+      "link_name": "_ZN6live2d6HelperEPKci",
+      "evidence": {
+        "source": "StackTrace",
+        "note": "retail StackTrace name is live2d::LDString::LDString(const char*,live2d::MemoryParam*); decomp source spells this target live2d::Helper(const char*,int)",
+        "relocation": {
+          "referencing_function": "fn_00543C90",
+          "offset_in_function": "0x8",
+          "type": "R_ARM_JUMP24",
+          "target": "0x004ABBA0"
+        }
+      }
+    },
+    {
+      "name": "link::match::Game::IsMaster",
+      "address": "0x003ED4A4",
+      "kind": "function",
+      "signature": "bool(void)",
+      "link_name": "_ZN6versus8IsParentEv",
+      "evidence": {
+        "source": "StackTrace",
+        "note": "retail StackTrace name is link::match::Game::IsMaster(void); versus::Config getters dispatch through versus::IsParent which lands at this retail function",
+        "relocation": {
+          "referencing_function": "fn_00543D6C",
+          "offset_in_function": "0x8",
+          "type": "R_ARM_CALL",
+          "target": "0x003ED4A4"
+        }
+      }
+    },
+    {
+      "name": "Job::Get",
+      "address": "0x00341AA4",
+      "kind": "function",
+      "signature": "unsigned short(unsigned short)",
+      "link_name": "_ZN2ai7JobByIdEt",
+      "evidence": {
+        "source": "StackTrace",
+        "note": "retail StackTrace name is Job::Get(unsigned short); ai::AIValue::GetJob tail-calls ai::JobById which is this retail function",
+        "relocation": {
+          "referencing_function": "fn_00543E3C",
+          "offset_in_function": "0x4",
+          "type": "R_ARM_JUMP24",
+          "target": "0x00341AA4"
+        }
+      }
+    },
+    {
+      "name": "Person::Get",
+      "address": "0x0044A6F8",
+      "kind": "function",
+      "signature": "int(unsigned short)",
+      "link_name": "_ZN8reliance10PersonByIdEt",
+      "evidence": {
+        "source": "StackTrace",
+        "note": "retail StackTrace name is Person::Get(unsigned short); reliance::Reliance::GetPerson tail-calls reliance::PersonById which is this retail function",
+        "relocation": {
+          "referencing_function": "fn_005468BC",
+          "offset_in_function": "0x4",
+          "type": "R_ARM_JUMP24",
+          "target": "0x0044A6F8"
+        }
+      }
+    },
+    {
+      "name": "CounterScene::~CounterScene",
+      "address": "0x001AD520",
+      "kind": "function",
+      "signature": "void(void)",
+      "link_name": "_ZN12CounterSceneD1Ev",
+      "evidence": {
+        "source": "build/verify/symbols.json",
+        "label": "fn_001AD520",
+        "size": 36,
+        "variant": "D1 base destructor anchor"
+      }
+    },
+    {
+      "name": "ToggleButton::~ToggleButton",
+      "address": "0x001C0D4C",
+      "kind": "function",
+      "signature": "void(void)",
+      "link_name": "_ZN12ToggleButtonD1Ev",
+      "evidence": {
+        "source": "build/verify/symbols.json",
+        "label": "fn_001C0D4C",
+        "size": 56,
+        "variant": "D1 base destructor anchor"
+      }
+    },
+    {
+      "name": "UnitMenuItem::~UnitMenuItem",
+      "address": "0x001C5484",
+      "kind": "function",
+      "signature": "void(void)",
+      "link_name": "_ZN13UnitMenuItemD1Ev",
+      "evidence": {
+        "source": "build/verify/symbols.json",
+        "label": "fn_001C5484",
+        "size": 60,
+        "variant": "D1 base destructor anchor"
+      }
+    },
+    {
+      "name": "UnitMenu::~UnitMenu",
+      "address": "0x004F5AB8",
+      "kind": "function",
+      "signature": "void(void)",
+      "link_name": "_ZN8UnitMenuD1Ev",
+      "evidence": {
+        "source": "build/verify/symbols.json",
+        "label": "fn_004F5AB8",
+        "size": 4,
+        "variant": "D1 base destructor thunk"
+      }
+    },
+    {
+      "name": "BasicMenu::~BasicMenu",
+      "address": "0x004FBAA0",
+      "kind": "function",
+      "signature": "void(void)",
+      "link_name": "_ZN9BasicMenuD1Ev",
+      "evidence": {
+        "source": "build/verify/symbols.json",
+        "label": "fn_004FBAA0",
+        "size": 252,
+        "variant": "D1 base destructor anchor"
+      }
+    },
+    {
+      "name": "FieldWorld::Draw",
+      "address": "0x00177FB0",
+      "kind": "function",
+      "signature": "void(void)",
+      "link_name": "_ZN10FieldWorld4DrawEv",
+      "evidence": {
+        "source": "build/verify/symbols.json",
+        "label": "fn_00177FB0",
+        "size": 244
+      }
+    },
+    {
+      "name": "FieldWorld::Tick",
+      "address": "0x001780DC",
+      "kind": "function",
+      "signature": "void(void)",
+      "link_name": "_ZN10FieldWorld4TickEv",
+      "evidence": {
+        "source": "build/verify/symbols.json",
+        "label": "fn_001780DC",
+        "size": 16
+      }
+    },
+    {
+      "name": "g_CapabilityNames",
+      "address": "0x006D377C",
+      "kind": "object",
+      "signature": "const char *const []",
+      "link_name": "g_CapabilityNames",
+      "evidence": {
+        "source": "build/verify/exefs/code.bin",
+        "relocation": {
+          "referencing_function": "fn_00173BD8",
+          "target": "0x006D377C",
+          "type": "R_ARM_ABS32"
+        }
+      }
+    },
+    {
+      "name": "g_FieldViewing",
+      "address": "0x006BE3C0",
+      "kind": "object",
+      "signature": "unsigned char",
+      "link_name": "g_FieldViewing",
+      "evidence": {
+        "source": "build/verify/exefs/code.bin",
+        "relocation": {
+          "referencing_function": "fn_001B1CA4",
+          "target": "0x006BE3C0",
+          "type": "R_ARM_ABS32"
+        }
       }
     }
   ]

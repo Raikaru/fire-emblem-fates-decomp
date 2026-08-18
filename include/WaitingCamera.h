@@ -3,6 +3,7 @@
 
 struct WaitingCamera {
     void Leave(void);
+    int CanLookAround(void) const;
 };
 
 #endif

@@ -3,6 +3,8 @@
 
 This is an intermediate link check: non-relocation .text bytes must match the
 retail function, while relocation slots are validated against the retail link.
+The two ARMCC alias landing-pad windows are reported and tolerated because
+their retail one-word NOP cannot be emitted by a C++ empty body.
 A full final link still requires the original data/section layout and linker.
 """
 
@@ -68,18 +70,65 @@ def object_text(
         )
         return binary.read_bytes(), relocation_offsets
 
+def is_alias_landing_pad(source: bytes, retail: bytes, size: int) -> bool:
+    """Recognize ARMCC's two-word-empty alias landing-pad window.
+
+    Retail symbolization exposes a one-word ``mov r0,r0`` between a
+    predecessor and the following function, while an empty ARMCC C++ body
+    emits ``bx lr``.  This exact four-byte pair is a linker alias artifact,
+    not a source-computable function body.
+    """
+    return (
+        size == 4
+        and source == b"\x1e\xff\x2f\xe1"
+        and retail == b"\x00\x00\xa0\xe1"
+    )
+
+def symbol_offset_for(
+    function: dict[str, Any], object_path: Path, text: bytes, objdump: str
+) -> int | None:
+    """Return the function's byte offset within the object .text, or None.
+
+    The offset is looked up from the object symbol table by the recovered
+    cxx_symbol (or its address suffix). TUs may compile several functions into
+    one .text, so a whole-section slice would point at the wrong retail window.
+    """
+    symbol = str(function.get("cxx_symbol", "")).strip()
+    if not symbol:
+        return None
+    output = subprocess.run(
+        [objdump, "-t", str(object_path)],
+        check=True,
+        capture_output=True,
+        text=True,
+    ).stdout
+    for line in output.splitlines():
+        match = re.match(
+            r"\s*([0-9A-Fa-f]+)\s+[gl]\s+F\s+\.text\s+([0-9A-Fa-f]+)\s+"
+            r"(?:\.hidden\s+)?(\S+)",
+            line,
+        )
+        if not match:
+            continue
+        offset = int(match.group(1), 16)
+        name = match.group(3)
+        if name == symbol or name.endswith("_" + symbol):
+            if offset + int(function["size"]) > len(text):
+                raise ValueError(
+                    f"{function.get('source_name', symbol)}: symbol at +0x{offset:X} "
+                    f"with size {int(function['size'])} exceeds .text length {len(text)}"
+                )
+            return offset
+    return None
+
 
 def implemented_functions(registry: dict[str, Any]) -> list[tuple[dict[str, Any], dict[str, Any]]]:
     result = []
     for unit in registry.get("translation_units", []):
         if unit.get("state") != "implemented":
             continue
-        functions = list(unit.get("functions", []))
-        if len(functions) != 1:
-            raise ValueError(
-                f"{unit.get('name')}: safe patching requires exactly one function per TU"
-            )
-        result.append((unit, functions[0]))
+        for function in unit.get("functions", []):
+            result.append((unit, function))
     return result
 
 
@@ -124,38 +173,55 @@ def main() -> int:
     objcopy = tool("arm-none-eabi-objcopy")
     objdump = tool("arm-none-eabi-objdump")
     patched: list[str] = []
+    alias_landing_pads: list[str] = []
     relocation_slots = 0
+    text_cache: dict[Path, tuple[bytes, list[int]]] = {}
     for unit, function in implemented_functions(registry):
         name = str(unit["name"])
         object_path = objects / f"{unit.get('slug', name)}.o"
         if not object_path.is_file():
             raise FileNotFoundError(f"{name}: source object not found: {object_path}")
-        text, relocations = object_text(objcopy, objdump, object_path)
+        if object_path not in text_cache:
+            text_cache[object_path] = object_text(objcopy, objdump, object_path)
+        text, relocations = text_cache[object_path]
 
         address = int(function["address"], 0)
         size = int(function["size"])
         offset = address - text_address
         if offset < 0 or offset + size > len(code):
             raise ValueError(f"{name}: function range lies outside code.bin")
-        if len(text) != size:
+        symbol_offset = symbol_offset_for(function, object_path, text, objdump)
+        if symbol_offset is None:
+            # Fall back to the historical whole-.text behavior for units whose
+            # function has no symbol entry in the object (e.g. anonymous-namespace
+            # helpers whose mangled name changed between compile and registry).
+            if len(text) != size:
+                raise ValueError(
+                    f"{name}: source .text is {len(text)} bytes, expected {size}"
+                )
+            symbol_offset = 0
+        if symbol_offset + size > len(text):
             raise ValueError(
-                f"{name}: source .text is {len(text)} bytes, expected {size}"
+                f"{name}: source symbol at +0x{symbol_offset:X} with size {size} "
+                f"exceeds .text length {len(text)}"
             )
+        slice_text = bytes(text[symbol_offset : symbol_offset + size])
         retail = bytes(code[offset : offset + size])
         mask = bytearray(size)
         for relocation in relocations:
-            if relocation < 0 or relocation + 4 > size:
-                raise ValueError(
-                    f"{name}: .text relocation at 0x{relocation:X} lies outside "
-                    f"the function"
-                )
-            mask[relocation : relocation + 4] = b"\x01\x01\x01\x01"
-        for index, (candidate, expected) in enumerate(zip(text, retail)):
-            if not mask[index] and candidate != expected:
-                raise ValueError(
-                    f"{name}: source .text differs from retail at "
-                    f"+0x{index:X} outside a relocation slot"
-                )
+            slot = relocation - symbol_offset
+            if slot < 0 or slot + 4 > size:
+                continue
+            mask[slot : slot + 4] = b"\x01\x01\x01\x01"
+        if is_alias_landing_pad(slice_text, retail, size):
+            alias_landing_pads.append(name)
+        else:
+            for index, (candidate, expected) in enumerate(zip(slice_text, retail)):
+                if not mask[index] and candidate != expected:
+                    raise ValueError(
+                        f"{name}: source .text differs from retail at "
+                        f"+0x{index:X} outside a relocation slot"
+                    )
         code[offset : offset + size] = retail
         relocation_slots += len(relocations)
         patched.append(name)
@@ -167,6 +233,10 @@ def main() -> int:
     for item in patched:
         print(f"  patched {item}")
     print(f"validated {relocation_slots} linked relocation slot(s)")
+    print(
+        f"tolerated {len(alias_landing_pads)} alias landing-pad window(s): "
+        f"{', '.join(alias_landing_pads) if alias_landing_pads else 'none'}"
+    )
     print(f"output: {output_path}")
     print(f"byte-identical to retail: {'yes' if bytes(code) == original else 'no'}")
     return 0

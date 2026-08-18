@@ -7,6 +7,15 @@
       "known_size": null,
       "fields": [
         {
+          "name": "vtable",
+          "offset": "0x000",
+          "type": "const ProcInstVtable *",
+          "evidence": {
+            "function": "0x0011D268",
+            "instruction": "ldr r0, [r4]"
+          }
+        },
+        {
           "name": "proc_desc",
           "offset": "0x004",
           "type": "const ProcDesc *",
@@ -16,12 +25,111 @@
           }
         },
         {
+          "name": "proc_desc_cursor",
+          "offset": "0x008",
+          "type": "const ProcDesc *",
+          "evidence": {
+            "function": "0x00109AC4",
+            "instruction": "ldr r0, [r4, #8] @ 00109B38: current descriptor cursor; advanced by 0x14 per descriptor and dispatched on opcode byte; also str r1, [r0, #8] @ 0010A278 in Create"
+          }
+        },
+        {
+          "name": "name",
+          "offset": "0x00C",
+          "type": "const char *",
+          "evidence": {
+            "function": "0x0010A1F4",
+            "instruction": "str r2, [r0, #0xc]"
+          }
+        },
+        {
+          "name": "parent",
+          "offset": "0x010",
+          "type": "ProcInst *",
+          "evidence": {
+            "function": "0x0010A1F4",
+            "instruction": "str ip, [r0, #0x10]"
+          }
+        },
+        {
+          "name": "first_child",
+          "offset": "0x014",
+          "type": "ProcInst *",
+          "evidence": {
+            "function": "0x0010A1F4",
+            "instruction": "str r0, [ip, #0x14]"
+          }
+        },
+        {
+          "name": "prev_sibling",
+          "offset": "0x018",
+          "type": "ProcInst *",
+          "evidence": {
+            "function": "0x0010A1F4",
+            "instruction": "str r0, [r4, #0x18]"
+          }
+        },
+        {
+          "name": "next_sibling",
+          "offset": "0x01C",
+          "type": "ProcInst *",
+          "evidence": {
+            "function": "0x0010A0F4",
+            "instruction": "ldr r0, [r4, #0x1c]"
+          }
+        },
+        {
+          "name": "cached_args",
+          "offset": "0x020",
+          "type": "unsigned int[2]",
+          "evidence": {
+            "function": "0x0010A1F4",
+            "instruction": "str r4, [r0, #0x20] @ 0010A270 and str ip, [r0, #0x24] @ 0010A274: args[0]/args[1] copied from ProcDesc+0x08/0x0C at Create; read back as a pair (ldm r3, {r1, r2} from inst+0x20 @ 00109F18) by opcode 0x0E handler"
+          }
+        },
+        {
+          "name": "flags",
+          "offset": "0x028",
+          "type": "unsigned char",
+          "evidence": {
+            "function": "0x0011D300",
+            "instruction": "ldrb r1, [r0, #0x28]"
+          }
+        },
+        {
+          "name": "child_count",
+          "offset": "0x029",
+          "type": "unsigned char",
+          "evidence": {
+            "function": "0x0011D268",
+            "instruction": "ldrb r1, [r0, #0x29]"
+          }
+        },
+        {
+          "name": "tick_countdown",
+          "offset": "0x02A",
+          "type": "short",
+          "evidence": {
+            "function": "0x00109AC4",
+            "instruction": "ldrsh r1, [r4, #0x2a]"
+          }
+        },
+        {
           "name": "name_hash",
           "offset": "0x02C",
           "type": "int",
           "evidence": {
             "function": "0x003D27D0",
             "instruction": "ldr r1, [r0, #0x2c]"
+          }
+        },
+        {
+          "name": "callback_flags",
+          "offset": "0x050",
+          "type": "unsigned int",
+          "evidence": {
+            "function": "0x0011D2EC",
+            "instruction": "ldr r1, [r1, #0x50]"
           }
         },
         {
@@ -36,10 +144,87 @@
       ]
     },
     {
+      "name": "FrameManager::LayoutItemIconText",
+      "known_size": null,
+      "fields": [
+        {
+          "name": "position_x",
+          "offset": "0x010",
+          "type": "int",
+          "evidence": {
+            "function": "0x001B20CC",
+            "instruction": "str r1, [r0, #0x10]"
+          }
+        }
+      ]
+    },
+    {
+      "name": "TalkUtil::MovableObject",
+      "known_size": null,
+      "fields": [
+        {
+          "name": "position_x",
+          "offset": "0x00C",
+          "type": "float",
+          "evidence": {
+            "function": "0x004F2384",
+            "instruction": "vstr s0, [r0, #0xc]"
+          }
+        }
+      ]
+    },
+    {
       "name": "ProcDesc",
       "known_size": null,
-      "fields": [],
-      "note": "The descriptor addresses are recovered; descriptor field layout is not yet proven."
+      "element_stride": "0x014",
+      "fields": [
+        {
+          "name": "opcode",
+          "offset": "0x000",
+          "type": "unsigned char",
+          "evidence": {
+            "function": "0x00109AC4",
+            "instruction": "ldrb r0, [r0]  @ 00109B3C: opcode byte loaded from ProcInst::proc_desc (ProcInst+0x08); compared to 0x19 and used to index the dispatch table"
+          }
+        },
+        {
+          "name": "arg",
+          "offset": "0x004",
+          "type": "int",
+          "evidence": {
+            "function": "0x00109AC4",
+            "instruction": "ldr r1, [r0, #4]  @ 00109BD8: arg loaded from current descriptor for opcode 0x03 (ProcJumpImm); also ldrsb/vldr in 0x05/0x06 handlers, and ldrd r2,r3,[r3,#8] @ 003D2A10"
+          }
+        },
+        {
+          "name": "args",
+          "offset": "0x008",
+          "type": "unsigned int[2]",
+          "evidence": {
+            "function": "0x0010A1F4",
+            "instruction": "ldr r4, [r4, #8] @ 0010A268: first word of the args pair read by ProcInst::Create and stored to ProcInst+0x20; second word read at [r4,#0xc] @ 0010A264 and stored to ProcInst+0x24"
+          }
+        },
+        {
+          "name": "callback",
+          "offset": "0x00C",
+          "type": "ProcCallback *",
+          "evidence": {
+            "function": "0x00109AC4",
+            "instruction": "ldr r1, [r1, #0xc] @ 00109C10: callback invoked as blx r1 with ProcInst* in r0 for opcode 0x15 (ProcCallback)"
+          }
+        },
+        {
+          "name": "member_offset",
+          "offset": "0x010",
+          "type": "unsigned int",
+          "evidence": {
+            "function": "0x00109AC4",
+            "instruction": "ldr r0, [r1, #0x10] @ 00109CCC: bit0 is a flag; add r0, r4, r0, asr #1 @ 00109CD8 selects the target member pointer (offset*2 + base) before indirect call for opcode 0x17"
+          }
+        }
+      ],
+      "note": "Descriptor array elements are 0x14 bytes; first element is pointed to by ProcInst+0x08. Opcode dispatch table at 0x00109B4C covers opcodes 0x00..0x19 (0x1A entries). ProcInst+0x20/0x24 cache args[0]/args[1] copied from ProcDesc+0x08/0x0C at Create; ProcInst+0x08 is the live descriptor cursor advanced by 0x14."
     }
   ]
 }

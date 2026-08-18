@@ -3,6 +3,8 @@
 
 struct ChapterFileMenu {
     void DrawBackCursor(void);
+    void DrawWindowDirect(int, int, int, int);
+    void Pose(void);
 };
 
 #endif

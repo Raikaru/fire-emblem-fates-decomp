@@ -1,15 +1,22 @@
 [CmdletBinding()]
 param(
-    [Parameter(Mandatory = $true)]
     [string]$Rom,
     [switch]$SkipSetup,
     [switch]$FullRomfs,
-    [switch]$SkipGhidra
+    [switch]$SkipGhidra,
+    [switch]$SkipExtract
 )
 
 $ErrorActionPreference = "Stop"
 $Root = (Resolve-Path (Join-Path $PSScriptRoot "..")).Path
-$RomPath = (Resolve-Path $Rom).Path
+if ($SkipExtract) {
+    $RomPath = $null
+} else {
+    if ([string]::IsNullOrWhiteSpace($Rom)) {
+        throw "-Rom is required unless -SkipExtract is used"
+    }
+    $RomPath = (Resolve-Path $Rom).Path
+}
 
 if (!$SkipSetup) {
     $setup = Join-Path $Root "tools/setup.ps1"
@@ -28,17 +35,26 @@ if (!(Test-Path $Python)) {
     throw "Python environment not found at $Python; rerun without -SkipSetup"
 }
 
-$config = Get-Content (Join-Path $Root "project.json") -Raw | ConvertFrom-Json
-$textStart = [Convert]::ToInt32($config.code.text_address, 16)
-$textEnd = $textStart + [Convert]::ToInt32($config.code.text_size, 16)
-$romfsMode = if ($FullRomfs) { "full" } else { "debug" }
-
 function Invoke-ProjectPython([string]$Script, [string[]]$Arguments) {
     & $Python (Join-Path $Root $Script) @Arguments
     if ($LASTEXITCODE -ne 0) {
         throw "$Script failed with exit code $LASTEXITCODE"
     }
 }
+
+if ($SkipExtract) {
+    # ROM-free deterministic gate: verify committed sources, registries,
+    # retail anchors, and generated reports without the retail CCI.
+    Invoke-ProjectPython "tools/verify_sources.py" @()
+    Write-Host "ROM-free verification complete (no extraction performed)."
+    Write-Host "To extract/repack against the retail CCI, rerun without -SkipExtract."
+    return
+}
+
+$config = Get-Content (Join-Path $Root "project.json") -Raw | ConvertFrom-Json
+$textStart = [Convert]::ToInt32($config.code.text_address, 16)
+$textEnd = $textStart + [Convert]::ToInt32($config.code.text_size, 16)
+$romfsMode = if ($FullRomfs) { "full" } else { "debug" }
 
 Invoke-ProjectPython "tools/scripts/extract.py" @(
     "--rom", $RomPath,

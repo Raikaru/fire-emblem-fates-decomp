@@ -6,6 +6,24 @@ functions. `config/implemented_tus.json` records the readable C++ functions;
 the remaining functions stay in the generated inventory until their source is
 reconstructed.
 
+## Status summary
+
+- Complete today: ROM-free source/report verification, source-object builds
+  with ARMCC 4.1 b713, TU inventory generation, objdiff matching report and
+  dashboard, retail layout/ABI anchor validation, canonical-armlink
+  source-link diagnostics, and a verified transitional full-address hybrid
+  image.
+- Blocked today: `tools/patch_retail_code.py` and
+  `tools/resolve_source_relocations.py` abort on known compiler floors
+  (see "Current limits" below); the full all-C++ game link, data-section
+  reconstruction, and a Nintendo-signed repacked CCI are not yet complete.
+
+The numbers below are the values observed from the current registries and
+`config/implemented_tus.json`: 1,960 implemented TUs and 1,996 implemented
+functions; the regenerated manifest holds 2,912 logical TUs (952 inventory +
+1,960 implemented). Keep both registries synchronized by running the
+documented inventory pipeline; do not hand-edit generated files.
+
 ## Toolchain
 
 The target compiler is ARMCC 4.1 build 713 (`armcc_41_713`). The local command
@@ -18,15 +36,15 @@ For a local archive containing the compiler releases:
 
 ```powershell
 New-Item -ItemType Directory -Force tools/armcc | Out-Null
-Copy-Item C:\path\to\armcc.zip tools/armcc\armcc.zip
-Expand-Archive -Force tools/armcc\armcc.zip tools/armcc
+Copy-Item C:\path\to\armcc.zip tools\armcc\armcc.zip
+Expand-Archive -Force tools\armcc\armcc.zip tools\armcc
 ```
 
 `tools/armcc/` is ignored. The setup script installs the open extraction,
 repacking, disassembly, m2c, and objdiff tools. It reports the installed ARMCC
 and 3dstool paths without modifying the compiler installation.
 
-## Clean bootstrap
+## Clean bootstrap (ROM-gated)
 
 Run from PowerShell in the repository root:
 
@@ -39,7 +57,9 @@ Run from PowerShell in the repository root:
 
 Bootstrap extracts ExeFS and debug StackTrace files, generates the retail
 symbol/disassembly evidence, regenerates the complete TU inventory, and checks
-that every StackTrace entry is represented exactly once.
+that every StackTrace entry is represented exactly once. Optional flags:
+`-FullRomfs` extracts the full ROMFS instead of the debug subset, and
+`-SkipExtract` runs the ROM-free verification gate instead of extraction.
 
 `config/retail_layout.json` records the recovered text, rodata, data, and bss
 virtual regions, packed file offsets, sizes, and alignment. The currently
@@ -49,9 +69,24 @@ literal-pool addresses and the `DishWindow` string against the extracted
 retail image. These are link-layout foundations, not a claim that every class
 or global declaration has been recovered.
 `config/abi_layout.json` records only ABI fields directly evidenced by retail
-instructions so far (`ProcInst::proc_desc`, `name_hash`, and `state`); it is
-intentionally incomplete until the remaining class and descriptor layouts are
-recovered.
+instructions so far, including the `ProcInst` descriptor, hierarchy links,
+flags, timing, callback, and state offsets. It is intentionally incomplete
+until the remaining class and descriptor layouts are recovered.
+
+## ROM-free verification (no retail CCI required)
+
+```powershell
+.\.venv\Scripts\python.exe tools\verify_sources.py
+.\.venv\Scripts\python.exe tools\build_base.py --check
+```
+
+`tools/verify_sources.py` validates that every implemented TU's source and
+reference assembly exist, contain the declared names, and agree with the
+committed manifest; it also checks the manifest's internal counts, the retail
+layout/ABI anchors, and (unless `--skip-report` is passed) the existing objdiff
+report and dashboard artifacts. It needs no retail CCI, no ARMCC, and no
+network. `tools/build_base.py --check` verifies ARMCC presence and prints the
+resolved compiler path without building.
 
 ## Build and matching report
 
@@ -63,6 +98,22 @@ recovered.
   -p . -o build\verify\Fates_report.json -f json
 ```
 
+`build_base.py` compiles every implemented TU with the canonical ARMCC flags
+(`-O2 --cpp --arm --cpu MPCore -I include`) into `build/tu-base/`.
+`tools/merge_wave_candidates.py` validates a reviewed wave manifest against
+the retail StackTrace symbols, writes its raw reference assembly, and merges
+the source-backed entries into `config/implemented_tus.json`; it is the
+controlled path for adding a readable source wave.
+`generate_tu_inventory.py` regenerates `config/translation_units.json` and
+`objdiff.json` from the retail symbols and assembles raw retail target objects
+under `build/tu-targets/` (requires a GNU ARM assembler or clang). Note that
+generating the inventory rewrites the shared manifest and `objdiff.json`; run
+it only as part of the pipeline. `verify_tus.py` checks the manifest against
+retail symbols, and the objdiff CLI produces `build/verify/Fates_report.json`.
+The current report's `measures` block reports 26,117 code-bearing functions,
+1,662 matched (6.3637%), 17,304 matched code bytes (0.3260%), and a 0.3817%
+fuzzy-match score. These values are regenerated artifacts, not estimates.
+
 The self-contained progress dashboard can be generated from the same evidence:
 
 ```powershell
@@ -73,27 +124,80 @@ It writes `build/dashboard/index.html` with implementation coverage, current
 objdiff metrics, the implemented-function list, and a size-ranked exploration
 queue for the remaining inventory.
 
-Source objects are emitted under `build/tu-base/`. Generated retail target
-objects are under `build/tu-targets/`; both locations are ignored. The
-objdiff report is suitable for upload to Decomp.dev.
+## Source relocation and canonical-linker probes (ROM-gated, partial)
 
-`tools/resolve_source_relocations.py` resolves the ten `.text` ARM relocations
-in the current source-backed functions against the recovered retail anchors and
-writes `build/relinked/source-linked-code.bin`. It verifies the resolved source
-bytes, rather than copying retail relocation words. The output remains an
-intermediate image because unimplemented code and unrecovered data still use the
-retail base.
+`tools/resolve_source_relocations.py` resolves the source-backed `.text` ARM
+relocations against the recovered retail anchors and writes
+`build/relinked/source-linked-code.bin`; it verifies the resolved source bytes
+rather than copying retail relocation words. The output remains an intermediate
+image because unimplemented code and unrecovered data still use the retail base.
+The current object set carries source `.text` `R_ARM_*` records; this count
+grows as implementations are added. The resolver remains an intermediate
+audit because the source set still contains unrecovered external relocation
+symbols and does not model the canonical linker's alias folding.
 
-`tools/patch_retail_code.py` performs the current safe code reconstruction
-check. It compares every non-relocation source `.text` byte with retail and
-validates relocation slots against the retail link before writing a code.bin
-copy. The resulting file is byte-identical to retail when all validated source
-functions already match. This is not a replacement for reconstructing the
-original data sections and final linker layout.
+`tools/link_source_probe.py` exercises the canonical local ARMCC 4.1 b713
+`armlink.exe` with a generated retail-address scatter file and typed stubs for
+the recovered external symbols, slicing multi-function TUs per symbol. Use
+`--dry-run` to enumerate the planned regions, or `--continue-on-mismatch` to
+report every mismatching linked section instead of stopping at the first one.
+It is a reproducible source-link probe, not the final all-game link.
+
+`tools/hybrid_link_probe.py` is a transitional full-address experiment. It
+places the verified source slices and source literal pools at retail virtual
+addresses, places the recovered source `.data` regions, fills uncovered
+file-backed regions with explicitly labelled raw retail fallback objects,
+rejects overlap or unresolved symbol recovery, and writes `hybrid-linked.axf`,
+`hybrid-code.bin`, and `hybrid-report.json` under the selected output
+directory. Its report must retain `"all_cpp_link": false`; raw fallback is not
+source reconstruction.
+
+`tools/patch_retail_code.py` compares every non-relocation source `.text` byte
+with retail and validates relocation slots against the retail link before
+writing a `code.bin` copy.
+
+## Current limits (honest status)
+
+`tools/patch_retail_code.py` and `tools/resolve_source_relocations.py` remain
+intermediate audits; they do not yet produce a complete source-built image.
+The current canonical-linker probe is the more precise check because it places
+each implemented function at its retail address and resolves its relocations.
+
+`tools/link_source_probe.py --continue-on-mismatch` currently links 1,959 of
+1,996 implemented functions byte-identically and reports 37 mismatches. The
+exact labels retained as raw-retail fallback by the transitional probe are:
+
+```text
+fn_001938A8  fn_0019B168  fn_001D2968  fn_001D8E44  fn_001D942C
+fn_001DA0D8  fn_001E3B98  fn_001E3BB0  fn_0020283C  fn_00202C24
+fn_0020320C  fn_002061B4  fn_0020664C  fn_0020AE0C  fn_0020B30C
+fn_0020E9DC  fn_0020E9E8  fn_00211FB0  fn_0021C1AC  fn_0021C1B8
+fn_0021C418  fn_0021D8C0  fn_00342574  fn_00442494  fn_00445278
+fn_0044598C  fn_00445A30  fn_00449C38  fn_0044A6F0  fn_004514D4
+fn_004543A8  fn_0045A380  fn_004645C0  fn_00493B84  fn_00500114
+fn_00508A18  fn_0054541C
+```
+
+The canonical run also places the recovered `CastleUserData` float table and
+`live2d::NullValue` string literal pools. These checks deliberately do not
+claim full-game reconstruction: the final link still needs all inventory
+functions and the complete data/ABI/global section declarations.
+
+The verified transitional run in
+`build/relinked/hybrid-link-probe-final-7/hybrid-report.json` places 1,959 of
+the 1,996 implemented functions as source slices (21,084 bytes), places 12
+source data regions (52 bytes), and leaves the 37 known mismatches in 1,349
+explicitly labelled raw-retail fallback runs (6,259,056 bytes; 99.6643% of the
+source/fallback total). It emits a 0x5FF000-byte `hybrid-code.bin` and
+`hybrid-linked.axf`; the image compares byte-for-byte with retail
+(`f9bb025d97941e6ddfead7b40aa96cd18d8db4c4e6298207dc2144a57d1f087c`).
+The report intentionally records `"all_cpp_link": false`: this proves the
+address/section mechanism, not completion of the missing inventory source.
 
 ## Repacking a CCI
 
-After producing a rebuilt decompressed `code.bin`:
+After producing a rebuilt decompressed `code.bin` (for example the output of
+`patch_retail_code.py` once the floors above are resolved):
 
 ```powershell
 .\.venv\Scripts\python.exe tools\repack_cci.py `
@@ -102,6 +206,12 @@ After producing a rebuilt decompressed `code.bin`:
   --output build\repacked\fates-rebuilt.cci
 ```
 
+For the verified transitional image, use
+`build\relinked\hybrid-link-probe-final-7\hybrid-code.bin` as `--code` and
+choose a separate output such as `build\repacked\fates-hybrid-final-7.cci`.
+The repacker checks the embedded payload exactly; it does not make the CCI
+container byte-identical to retail.
+
 The script uses 3dstool to extract partition 0 and the reserve partitions,
 replace the decompressed ExeFS code payload, recreate the NCCH with
 `--not-encrypt`, recreate/pad the CCI, then extract the result again. It also
@@ -109,7 +219,27 @@ restores the retail no-crypto NCCH field after verification. It fails unless
 the final decompressed `code.bin` matches the requested payload byte-for-byte.
 The rebuilt NCCH is not Nintendo-signed, so signature verification is expected
 to fail; the unencrypted CCI can nevertheless be loaded by an emulator such as
-Azahar. Hardware acceptance still requires a valid signing path.
+Azahar. Hardware acceptance still requires a valid signing path. The ROM is
+required for repacking; there is no ROM-free path for this step.
+
+## Emulator startup smoke
+
+Azahar's GUI accepts the CCI as a positional argument; this installed build
+has no headless mode. Bound the process and stop it after observing the title
+boot log:
+
+```powershell
+Start-Process -FilePath "C:\Program Files\Azahar\azahar.exe" `
+  -ArgumentList "`"D:\Fire Emblem Fates decomp\build\repacked\fates-hybrid-final-7.cci`""
+Start-Sleep -Seconds 20
+Get-Process azahar | Select-Object Id,Responding,MainWindowTitle
+Stop-Process -Name azahar -Force
+```
+
+Acceptance evidence is a window title containing `Fire Emblem Fates` and
+`%APPDATA%\Azahar\log\azahar_log.txt` entries for `BootGame`, the title
+program ID `0004000000179800`, and service traffic. A forced stop exits with
+code 1; that is expected for this bounded GUI smoke test.
 
 ## Adding a matched function
 
@@ -131,29 +261,29 @@ Azahar. Hardware acceptance still requires a valid signing path.
 self-hosted matching job. The matching runner needs `FATES_ROM_PATH` and either
 `FATES_ARMCC`, `ARMCC_HOME`, or an ignored `tools/armcc/4.1/b713` installation.
 It extracts evidence, builds source objects, validates inventory, produces the
-objdiff artifact, checks relocation-aware code reconstruction, and verifies the
-repacked CCI payload.
+objdiff artifact and dashboard, optionally exercises the canonical and
+transitional hybrid linkers, checks relocation-aware code reconstruction, and
+verifies the repacked CCI payload.
 
 The matching job also uploads `build/verify/Fates_report.json` as the
 `us_report` artifact expected by [Decomp.dev](https://decomp.dev). Register the
 repository and USA version once at
 [`decomp.dev/manage/new`](https://decomp.dev/manage/new); the artifact upload
 does not require a repository secret or API key. Decomp.dev then reads the
-objdiff `measures` block from default-branch workflow artifacts.
+objdiff `measures` block from default-branch workflow artifacts. The artifact
+name is the stable USA version slug `us_report` (the project also uploads the
+report under `Fates_report` for local consumption); change it only if the
+Decomp.dev version slug changes.
 
-The canonical tool bundle now includes the exact ARMCC 4.1 b713 linker at
-`tools/armcc/4.1/b713/bin/armlink.exe`. It reports `ARM Linker, 4.1 [Build
-713]`; the binary was recovered from the Nintendo ARMCC 4.1 b713 package. The
-compiler archive's nested MSI/CAB layout is not needed after this extraction.
-`tools/setup.ps1` still reports `FATES_ARMLINK`, `ARMCC_HOME/bin/armlink.exe`,
-and the canonical project path. The ARM Compiler 5.06 linker at
+`tools/setup.ps1` reports `FATES_ARMLINK`, `ARMCC_HOME/bin/armlink.exe`, and
+the canonical project path. The ARM Compiler 5.06 linker at
 `tools/armcc/5.06/b960/tree/bin/armlink.exe` remains auxiliary and must not be
 used for exact ARMCC 4.1 b713 matching.
 
-After licensing, a true full-game final link still needs the recovered
-data/ABI/section declarations and the complete linker script/region map. The
-current source-object and CCI checks deliberately do not claim that missing
-reconstruction.
+A true full-game final link still needs the recovered data/ABI/section
+declarations, all inventory functions, and the complete linker script/region
+map. The current source-object and CCI checks deliberately do not claim that
+missing reconstruction.
 
 ## External tool sources
 

@@ -1,0 +1,12 @@
+#ifndef FATES_FN_0047A778_PROCDATASTORESENDMSGCORE_ISNEEDTOTREATASUNSENTBYFORCE_H
+#define FATES_FN_0047A778_PROCDATASTORESENDMSGCORE_ISNEEDTOTREATASUNSENTBYFORCE_H
+
+namespace castle {
+namespace {
+struct ProcDataStoreSendMsgCore {
+    int IsNeedToTreatAsUnsentByForce(void);
+};
+}
+}
+
+#endif

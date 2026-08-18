@@ -155,10 +155,16 @@ def function_symbol(unit: dict[str, Any], label: str) -> str:
 
 
 def byte_rows(data: bytes) -> list[str]:
-    return [
-        "    .byte " + ",".join(f"0x{value:02X}" for value in data[offset : offset + 16])
-        for offset in range(0, len(data), 16)
+    word_end = len(data) - (len(data) % 4)
+    rows = [
+        f"    .inst 0x{int.from_bytes(data[offset : offset + 4], 'little'):08X}"
+        for offset in range(0, word_end, 4)
     ]
+    if word_end != len(data):
+        rows.append(
+            "    .byte " + ",".join(f"0x{value:02X}" for value in data[word_end:])
+        )
+    return rows
 
 
 def generate_target_objects(
@@ -167,9 +173,10 @@ def generate_target_objects(
     code_path: Path,
     target_dir: Path,
 ) -> dict[str, str]:
+    assembler = shutil.which("arm-none-eabi-as") or shutil.which("arm-none-eabi-as.exe")
     clang = shutil.which("clang") or shutil.which("clang.exe")
-    if clang is None:
-        raise ValueError("clang is required to generate raw ARM target objects")
+    if assembler is None and clang is None:
+        raise ValueError("GNU ARM assembler or clang is required to generate raw ARM target objects")
     code = code_path.read_bytes()
     project = load_json(ROOT / "project.json")
     text_start = int(project["code"]["text_address"], 0)
@@ -182,7 +189,7 @@ def generate_target_objects(
     for unit in units:
         assembly_path = target_dir / f"{unit['slug']}.s"
         object_path = target_dir / f"{unit['slug']}.o"
-        lines = [".syntax unified", ".arm", ".text"]
+        lines = [".syntax unified", ".arch armv6k", ".arm", ".text"]
         for label in sorted(
             unit_labels(unit), key=lambda item: int(entry_by_label[item]["address"])
         ):
@@ -207,8 +214,17 @@ def generate_target_objects(
                 ]
             )
         assembly_path.write_text("\n".join(lines) + "\n", encoding="utf-8")
-        subprocess.run(
-            [
+        if assembler is not None:
+            command = [
+                assembler,
+                "-march=armv6k",
+                "-mfpu=vfpv2",
+                "-o",
+                str(object_path),
+                str(assembly_path),
+            ]
+        else:
+            command = [
                 clang,
                 "--target=arm-none-eabi",
                 "-mcpu=mpcore",
@@ -219,10 +235,8 @@ def generate_target_objects(
                 str(assembly_path),
                 "-o",
                 str(object_path),
-            ],
-            check=True,
-            cwd=ROOT,
-        )
+            ]
+        subprocess.run(command, check=True, cwd=ROOT)
         target_paths[unit["name"]] = object_path.relative_to(ROOT).as_posix()
     return target_paths
 
@@ -239,9 +253,8 @@ def build_objdiff(
                 "complete": False,
             },
         }
-        base_path = ROOT / f"build/tu-base/{unit['slug']}.o"
-        if unit["state"] == "implemented" and base_path.is_file():
-            config["base_path"] = base_path.relative_to(ROOT).as_posix()
+        if unit["state"] == "implemented":
+            config["base_path"] = f"build/tu-base/{unit['slug']}.o"
         return config
 
     return {

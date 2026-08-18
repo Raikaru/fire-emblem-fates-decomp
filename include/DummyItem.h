@@ -4,6 +4,7 @@
 struct DummyItem {
     void Draw(void);
     void OnSelect(void);
+    int BuildAttribute(void);
 };
 
 #endif

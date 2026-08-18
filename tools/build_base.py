@@ -118,10 +118,32 @@ def main() -> int:
         action="store_true",
         help="print compiler commands without requiring ARMCC",
     )
+    parser.add_argument(
+        "--check",
+        action="store_true",
+        help="verify ARMCC presence and report its resolved path without "
+        "building anything; exits non-zero with an actionable message when "
+        "ARMCC is absent",
+    )
     args = parser.parse_args()
 
     project = load_json(resolve(args.project))
     registry = load_json(resolve(args.implemented))
+
+    if args.check:
+        try:
+            compiler = locate_compiler(project)
+        except RuntimeError as error:
+            print(f"build_base: ARMCC is not available: {error}")
+            print(
+                "Source-object builds require ARMCC 4.1 b713. Provide it via "
+                "FATES_ARMCC (path to armcc.exe), ARMCC_HOME (compiler root), "
+                "or tools/armcc/4.1/b713, then rerun."
+            )
+            return 2
+        print(f"build_base: ARMCC found at {compiler}")
+        return 0
+
     units = implemented_units(registry)
     selected = set(args.unit or [])
     if selected:

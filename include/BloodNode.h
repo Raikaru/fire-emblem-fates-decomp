@@ -4,6 +4,7 @@
 struct RenderState;
 
 struct BloodNode {
+    void Draw(void);
     void OnUpdate(RenderState&);
     void OnDrawOpa(RenderState&);
 };

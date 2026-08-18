@@ -3,6 +3,7 @@
 
 struct MapFileMenu {
     void DrawBackCursor(void);
+    void DrawWindowDirect(int, int, int, int);
 };
 
 #endif

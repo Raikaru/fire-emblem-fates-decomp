@@ -2,11 +2,13 @@
 #define FATES_ACT_FUNC_RANGE_H
 
 struct ActFuncRange {
-    unsigned char pad[4];
+    float lowerLimit;
     float limit;
     unsigned char enabled;
 
     int IsOverRange(float value) const;
+    int IsUnderRange(float value) const;
+    int IsInsideRange(float value) const;
 };
 
 #endif

@@ -1,0 +1,5 @@
+#include "Wave39SoundPointerAccessors.h"
+
+const void *nw::snd::internal::WaveSoundFile::WaveSoundData::GetWaveSoundInfo(void) const {
+    return reinterpret_cast<const unsigned char *>(this) + this->waveSoundInfo;
+}

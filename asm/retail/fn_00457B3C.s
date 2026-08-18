@@ -1,0 +1,11 @@
+.syntax unified
+.text
+.global _fates_text
+_fates_text:
+
+.arm
+fn_00457B3C:
+    mov r1, #0
+    strb r1, [r0]
+    str r1, [r0, #4]
+    bx lr

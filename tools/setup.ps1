@@ -98,11 +98,30 @@ if ($null -eq $armObjdump) {
 }
 
 $armcc = Join-Path $Tools "armcc/4.1/b713/bin/armcc.exe"
-if (Test-Path $armcc) {
+$armccPresent = $false
+if ($env:FATES_ARMCC) {
+    $armccCandidate = $env:FATES_ARMCC
+    if (Test-Path $armccCandidate) {
+        $armcc = $armccCandidate
+        $armccPresent = $true
+    }
+} elseif ($env:ARMCC_HOME) {
+    $armccCandidate = Join-Path $env:ARMCC_HOME "bin/armcc.exe"
+    if (Test-Path $armccCandidate) {
+        $armcc = $armccCandidate
+        $armccPresent = $true
+    }
+} elseif (Test-Path $armcc) {
+    $armccPresent = $true
+}
+if ($armccPresent) {
     Write-Host "ARMCC 4.1 b713: $armcc"
     Write-Host "Set ARMCC_HOME to $(Join-Path $Tools 'armcc/4.1/b713') for builds."
 } else {
-    Write-Warning "ARMCC 4.1 b713 is optional for extraction, but required for local source-object builds. Place the authorized compiler under tools/armcc/4.1/b713 or set FATES_ARMCC."
+    Write-Warning "ARMCC 4.1 b713 is not installed (checked FATES_ARMCC, ARMCC_HOME, and tools/armcc/4.1/b713)."
+    Write-Warning "ARMCC is required for local source-object builds (tools/build_base.py)."
+    Write-Warning "Place the authorized compiler under tools/armcc/4.1/b713 or set FATES_ARMCC/ARMCC_HOME."
+    Write-Host "NOTE: extraction (ctrtool/3dstool), m2c, objdiff, and Ghidra do NOT require ARMCC."
 }
 $armlink = $null
 if ($env:FATES_ARMLINK) {

@@ -41,15 +41,25 @@ def region_for(regions: list[dict[str, Any]], address: int) -> dict[str, Any]:
     raise ValueError(f"address 0x{address:08X} is outside recovered regions")
 
 
-def find_function_entry(entries: list[dict[str, Any]], name: str) -> dict[str, Any]:
+def find_function_entry(
+    entries: list[dict[str, Any]], name: str, address: int
+) -> dict[str, Any]:
     matches = [
         entry
         for entry in entries
         if str(entry.get("name", "")).startswith(name + "(")
     ]
     if len(matches) != 1:
+        address_matches = [
+            entry
+            for entry in matches
+            if number(entry.get("address", 0)) == address
+        ]
+        if len(address_matches) == 1:
+            return address_matches[0]
         raise ValueError(
-            f"expected one StackTrace function beginning {name!r}, found {len(matches)}"
+            f"expected one StackTrace function beginning {name!r}, found "
+            f"{len(matches)} without a unique 0x{address:08X} match"
         )
     return matches[0]
 
@@ -181,7 +191,7 @@ def validate(
             )
 
         if symbol.get("kind") == "function":
-            entry = find_function_entry(entries, name)
+            entry = find_function_entry(entries, name, address)
             if number(entry["address"]) != address:
                 raise ValueError(
                     f"{name}: StackTrace address 0x{number(entry['address']):08X} "
@@ -211,7 +221,21 @@ def validate(
             if region.get("file_offset") is None:
                 raise ValueError(f"{name}: byte value cannot be checked in bss")
             offset = number(region["file_offset"]) + address - number(region["address"])
-            expected = str(value).encode("ascii") + b"\0"
+            if isinstance(value, str):
+                expected = value.encode("ascii") + b"\0"
+            elif isinstance(value, list):
+                type_name = str(symbol.get("type", ""))
+                if "short" in type_name:
+                    fmt, mask = "H", 0xFFFF
+                elif "char" in type_name:
+                    fmt, mask = "B", 0xFF
+                else:
+                    fmt, mask = "I", 0xFFFFFFFF
+                expected = b"".join(
+                    struct.pack(f"<{fmt}", number(item) & mask) for item in value
+                )
+            else:
+                expected = struct.pack("<I", number(value) & 0xFFFFFFFF)
             if code[offset : offset + len(expected)] != expected:
                 raise ValueError(f"{name}: recovered object value does not match code.bin")
         checked_objects += 1

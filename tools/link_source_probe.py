@@ -1,0 +1,1707 @@
+#!/usr/bin/env python3
+"""Link source-backed objects with the canonical ARMCC 4.1 linker.
+
+This is a relocation-aware linker probe, not the final game link. It places
+implemented source functions at their recovered retail addresses and supplies
+only the already-recovered external function/data symbols. Multi-function TUs
+are handled per symbol: each function's .text window is sliced into its own
+probe object in the work directory (see prepare_objects), so the scatter can
+place every function at its own retail address. The source objects used for
+matching are never rewritten. The complete game still needs the remaining
+source, data, ABI, and section layout.
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import os
+from pathlib import Path
+import re
+import shutil
+import subprocess
+import tempfile
+from typing import Any
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def resolve(path: Path) -> Path:
+    return path if path.is_absolute() else ROOT / path
+
+
+def load_json(path: Path) -> dict[str, Any]:
+    return json.loads(resolve(path).read_text(encoding="utf-8"))
+
+
+def tool(name: str) -> str:
+    found = shutil.which(name) or shutil.which(f"{name}.exe")
+    if not found:
+        raise RuntimeError(f"{name} is required for the canonical link probe")
+    return found
+
+
+def armlink_path(project: dict[str, Any]) -> Path:
+    explicit = os.environ.get("FATES_ARMLINK", "").strip()
+    if explicit:
+        candidate = Path(explicit)
+        if candidate.is_file():
+            return candidate
+        found = shutil.which(explicit)
+        if found:
+            return Path(found)
+        raise FileNotFoundError(f"FATES_ARMLINK does not name an executable: {explicit}")
+
+    home = os.environ.get("ARMCC_HOME", "").strip()
+    if home:
+        candidate = Path(home) / "bin" / "armlink.exe"
+        if candidate.is_file():
+            return candidate
+        raise FileNotFoundError(f"ARMCC_HOME does not contain {candidate}")
+
+    configured = project.get("compiler", {}).get("toolchain", {})
+    relative = Path(str(configured.get("relative_linker", "bin/armlink.exe")))
+    version = str(project.get("compiler", {}).get("version", "4.1"))
+    build = str(project.get("compiler", {}).get("build", "713")).lstrip("b")
+    candidate = ROOT / "tools" / "armcc" / version / f"b{build}" / relative
+    if candidate.is_file():
+        return candidate
+    raise FileNotFoundError(
+        f"canonical linker not found at {candidate}; set FATES_ARMLINK or ARMCC_HOME"
+    )
+
+
+def implemented_functions(
+    registry: dict[str, Any], objects: Path
+) -> list[tuple[dict[str, Any], dict[str, Any], Path]]:
+    """Return one (unit, function, object) entry per implemented function.
+
+    Multi-function TUs are supported: every function in the TU gets its own
+    entry so the scatter can place each at its own retail address.
+    """
+    result = []
+    for unit in registry.get("translation_units", []):
+        if unit.get("state") != "implemented":
+            continue
+        functions = list(unit.get("functions", []))
+        if not functions:
+            raise ValueError(f"{unit.get('name')}: implemented TU has no functions")
+        name = str(unit["name"])
+        slug = str(unit.get("slug", name))
+        object_path = objects / f"{slug}.o"
+        if not object_path.is_file():
+            raise FileNotFoundError(f"{name}: source object not found: {object_path}")
+        for function in functions:
+            result.append((unit, function, object_path))
+    result.sort(key=lambda item: int(item[1]["address"], 0))
+    return result
+
+
+def symbol_offset_for(
+    function: dict[str, Any], object_path: Path, text_length: int, objdump: str
+) -> int | None:
+    """Return the function's byte offset within the object .text, or None.
+
+    The offset is looked up from the object symbol table by the recovered
+    cxx_symbol (or its address suffix), mirroring patch_retail_code.py and
+    resolve_source_relocations.py. TUs may compile several functions into one
+    .text, so per-symbol placement requires the offset, not the section base.
+    The source symbol table size (not the registry size) is authoritative for
+    the slice window.
+    """
+    symbol = str(function.get("cxx_symbol", "")).strip()
+    if not symbol:
+        return None
+    output = subprocess.run(
+        [objdump, "-t", str(object_path)],
+        check=True,
+        capture_output=True,
+        text=True,
+    ).stdout
+    for line in output.splitlines():
+        match = re.match(
+            r"\s*([0-9A-Fa-f]+)\s+[gl]\s+F\s+\.text\s+([0-9A-Fa-f]+)\s+"
+            r"(?:\.hidden\s+)?(\S+)",
+            line,
+        )
+        if not match:
+            continue
+        offset = int(match.group(1), 16)
+        symbol_size = int(match.group(2), 16)
+        name = match.group(3)
+        if name == symbol or name.endswith("_" + symbol):
+            if offset + symbol_size > text_length:
+                raise ValueError(
+                    f"{function.get('source_name', symbol)}: symbol at +0x{offset:X} "
+                    f"with size {symbol_size} exceeds .text length {text_length}"
+                )
+            return offset
+    return None
+
+
+def symbol_size_for(
+    function: dict[str, Any], object_path: Path, objdump: str
+) -> int | None:
+    """Return the function's size from the object symbol table, or None.
+
+    The registry ``size`` can be stale (it overreports for some multi-TUs);
+    the source symbol table is authoritative for the slice window.
+    """
+    symbol = str(function.get("cxx_symbol", "")).strip()
+    if not symbol:
+        return None
+    output = subprocess.run(
+        [objdump, "-t", str(object_path)],
+        check=True,
+        capture_output=True,
+        text=True,
+    ).stdout
+    for line in output.splitlines():
+        match = re.match(
+            r"\s*([0-9A-Fa-f]+)\s+[gl]\s+F\s+\.text\s+([0-9A-Fa-f]+)\s+"
+            r"(?:\.hidden\s+)?(\S+)",
+            line,
+        )
+        if not match:
+            continue
+        name = match.group(3)
+        if name == symbol or name.endswith("_" + symbol):
+            return int(match.group(2), 16)
+    return None
+
+
+def text_and_relocations(
+    objdump: str, objcopy: str, object_path: Path
+) -> tuple[bytes, list[tuple[int, str, str]]]:
+    """Return the object .text bytes and its .text relocation records."""
+    output = subprocess.run(
+        [objdump, "-r", str(object_path)],
+        check=True,
+        capture_output=True,
+        text=True,
+    ).stdout
+    relocations: list[tuple[int, str, str]] = []
+    in_text = False
+    for line in output.splitlines():
+        stripped = line.strip()
+        if stripped == "RELOCATION RECORDS FOR [.text]:":
+            in_text = True
+            continue
+        if in_text and stripped.startswith("RELOCATION RECORDS FOR"):
+            break
+        if not in_text:
+            continue
+        match = re.match(r"\s*([0-9A-Fa-f]+)\s+(R_ARM_[A-Z0-9]+)\s+(\S+)", line)
+        if match:
+            relocations.append(
+                (int(match.group(1), 16), match.group(2), match.group(3))
+            )
+
+    with tempfile.TemporaryDirectory(prefix="fates-probe-text-") as directory:
+        binary = Path(directory) / "text.bin"
+        subprocess.run(
+            [objcopy, "-O", "binary", "-j", ".text", str(object_path), str(binary)],
+            check=True,
+            capture_output=True,
+            text=True,
+        )
+        return binary.read_bytes(), relocations
+def relocations_for_section(
+    objdump: str, object_path: Path, section: str
+) -> list[tuple[int, str, str]]:
+    output = subprocess.run(
+        [objdump, "-r", str(object_path)],
+        check=True,
+        capture_output=True,
+        text=True,
+    ).stdout
+    relocations: list[tuple[int, str, str]] = []
+    in_section = False
+    heading = f"RELOCATION RECORDS FOR [{section}]:"
+    for line in output.splitlines():
+        stripped = line.strip()
+        if stripped == heading:
+            in_section = True
+            continue
+        if in_section and stripped.startswith("RELOCATION RECORDS FOR"):
+            break
+        if not in_section:
+            continue
+        match = re.match(r"\s*([0-9A-Fa-f]+)\s+(R_ARM_[A-Z0-9]+)\s+(\S+)", line)
+        if match:
+            relocations.append(
+                (int(match.group(1), 16), match.group(2), match.group(3))
+            )
+    return relocations
+
+
+def function_index(unit: dict[str, Any], function: dict[str, Any]) -> int:
+    functions = list(unit.get("functions", []))
+    for index, candidate in enumerate(functions):
+        if candidate is function or candidate == function:
+            return index
+    raise ValueError(
+        f"{unit.get('name')}: function "
+        f"{function.get('source_name', function.get('cxx_symbol', '?'))} "
+        f"is not listed in its translation unit"
+    )
+
+
+def region_name(unit: dict[str, Any], function: dict[str, Any]) -> str:
+    slug = str(unit.get("slug", unit["name"]))
+    if len(list(unit.get("functions", []))) == 1:
+        return f"ER_{slug}"
+    return f"ER_{slug}_{function_index(unit, function)}"
+
+
+def section_bin_name(unit: dict[str, Any], function: dict[str, Any]) -> str:
+    slug = str(unit.get("slug", unit["name"]))
+    if len(list(unit.get("functions", []))) == 1:
+        return f"{slug}.bin"
+    return f"{slug}_{function_index(unit, function)}.bin"
+
+
+def write_symbol_slice(
+    unit: dict[str, Any],
+    function: dict[str, Any],
+    start: int,
+    size: int,
+    text: bytes,
+    relocations: list[tuple[int, str, str]],
+    assembler: str,
+    objcopy: str,
+    path: Path,
+    data: bytes | None = None,
+    bss_size: int | None = None,
+    data_relocations: list[tuple[int, str, str]] | None = None,
+    constdata: bytes | None = None,
+    constdata_relocations: list[tuple[int, str, str]] | None = None,
+) -> Path:
+    """Write a per-symbol probe object while retaining auxiliary storage."""
+    symbol = str(function.get("cxx_symbol", "")).strip()
+    if not symbol:
+        raise ValueError(f"{unit['name']}: no cxx_symbol for multi-function TU slicing")
+    if start % 4:
+        raise ValueError(
+            f"{unit['name']}: symbol at +0x{start:X} is not 4-byte aligned"
+        )
+    if size % 4:
+        raise ValueError(f"{unit['name']}: function size {size} is not 4-byte aligned")
+    if start + size > len(text):
+        raise ValueError(
+            f"{unit['name']}: symbol at +0x{start:X} with size {size} "
+            f"exceeds .text length {len(text)}"
+        )
+    lines = [
+        ".syntax unified",
+        ".eabi_attribute 24, 1",
+        ".eabi_attribute 25, 1",
+        ".arm",
+        ".text",
+        f".global {symbol}",
+        f".type {symbol}, %function",
+        f"{symbol}:",
+    ]
+    body = text[start : start + size]
+    for offset in range(0, size, 4):
+        word = int.from_bytes(body[offset : offset + 4], "little")
+        lines.append(f".word 0x{word:08X}")
+    for rel_offset, rel_type, rel_symbol in relocations:
+        if start <= rel_offset < start + size:
+            lines.append(f".reloc {rel_offset - start}, {rel_type}, {rel_symbol}")
+    if data is not None:
+        lines.extend(
+            [
+                '.section .data,"aw",%progbits',
+                *[f".byte 0x{byte:02X}" for byte in data],
+            ]
+        )
+        for rel_offset, rel_type, rel_symbol in data_relocations or []:
+            lines.append(f".reloc {rel_offset}, {rel_type}, {rel_symbol}")
+    if bss_size:
+        lines.extend(
+            [
+                '.section .bss,"aw",%nobits',
+                f".space {bss_size}",
+            ]
+        )
+    if constdata is not None:
+        lines.extend(
+            [
+                '.section .constdata,"a",%progbits',
+                *[f".byte 0x{byte:02X}" for byte in constdata],
+            ]
+        )
+        for rel_offset, rel_type, rel_symbol in constdata_relocations or []:
+            lines.append(f".reloc {rel_offset}, {rel_type}, {rel_symbol}")
+    source = path.with_suffix(".s")
+    source.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    subprocess.run(
+        [assembler, str(source), "-o", str(path)],
+        check=True,
+        capture_output=True,
+        text=True,
+    )
+    remove_sections: list[str] = []
+    if data is None:
+        remove_sections.append(".data")
+    if not bss_size:
+        remove_sections.append(".bss")
+    if constdata is None:
+        remove_sections.append(".constdata")
+    if remove_sections:
+        command = [objcopy]
+        for section in remove_sections:
+            command.extend(["--remove-section", section])
+        command.extend([str(path), str(path)])
+        subprocess.run(
+            command,
+            check=True,
+            capture_output=True,
+            text=True,
+        )
+    return path
+
+
+def prepare_objects(
+    implemented: list[tuple[dict[str, Any], dict[str, Any], Path]],
+    objects: Path,
+    work_dir: Path,
+    assembler: str,
+    objcopy: str,
+    objdump: str,
+) -> list[tuple[dict[str, Any], dict[str, Any], Path]]:
+    """Map each implemented function to the object its scatter region uses."""
+    prepared = []
+    text_cache: dict[Path, tuple[bytes, list[tuple[int, str, str]]]] = {}
+    data_cache: dict[Path, bytes | None] = {}
+    bss_cache: dict[Path, int | None] = {}
+    constdata_cache: dict[Path, bytes | None] = {}
+    data_reloc_cache: dict[Path, list[tuple[int, str, str]]] = {}
+    constdata_reloc_cache: dict[Path, list[tuple[int, str, str]]] = {}
+    for unit, function, object_path in implemented:
+        if len(list(unit.get("functions", []))) == 1:
+            prepared.append((unit, function, object_path))
+            continue
+        if object_path not in text_cache:
+            text_cache[object_path] = text_and_relocations(
+                objdump, objcopy, object_path
+            )
+            data_cache[object_path] = section_bytes(
+                objdump, objcopy, object_path, ".data"
+            )
+            bss_cache[object_path] = section_size(objdump, object_path, ".bss")
+            data_reloc_cache[object_path] = relocations_for_section(
+                objdump, object_path, ".data"
+            )
+            constdata_cache[object_path] = section_bytes(
+                objdump, objcopy, object_path, ".constdata"
+            )
+            constdata_reloc_cache[object_path] = relocations_for_section(
+                objdump, object_path, ".constdata"
+            )
+        text, relocations = text_cache[object_path]
+        start = symbol_offset_for(function, object_path, len(text), objdump)
+        if start is None:
+            raise ValueError(
+                f"{unit['name']}: no symbol offset for "
+                f"{function.get('source_name', function.get('cxx_symbol', 'function'))} "
+                f"in multi-function TU; cannot place it at its own retail address"
+            )
+        symbol_size = symbol_size_for(function, object_path, objdump)
+        if symbol_size is None:
+            raise ValueError(
+                f"{unit['name']}: no symbol size for "
+                f"{function.get('source_name', function.get('cxx_symbol', 'function'))} "
+                f"in multi-function TU"
+            )
+        slice_relocations = [
+            relocation
+            for relocation in relocations
+            if start <= relocation[0] < start + symbol_size
+        ]
+        data_referenced = any(
+            relocation[2] in {".data", "data"}
+            for relocation in slice_relocations
+        )
+        bss_referenced = any(
+            relocation[2] in {".bss", "bss"}
+            for relocation in slice_relocations
+        )
+        constdata_referenced = any(
+            relocation[2] in {".constdata", "constdata"}
+            for relocation in slice_relocations
+        )
+        slug = str(unit.get("slug", unit["name"]))
+        index = function_index(unit, function)
+        slice_path = work_dir / f"{slug}_{index}.o"
+        write_symbol_slice(
+            unit,
+            function,
+            start,
+            symbol_size,
+            text,
+            relocations,
+            assembler,
+            objcopy,
+            slice_path,
+            data_cache[object_path] if data_referenced else None,
+            bss_cache[object_path] if bss_referenced else None,
+            data_reloc_cache[object_path] if data_referenced else None,
+            constdata_cache[object_path] if constdata_referenced else None,
+            constdata_reloc_cache[object_path] if constdata_referenced else None,
+        )
+        prepared.append((unit, function, slice_path))
+    return prepared
+
+
+def relative_to_root(path: Path) -> str:
+    try:
+        return path.resolve().relative_to(ROOT).as_posix()
+    except ValueError:
+        return str(path.resolve())
+
+
+def write_symbol_stub(
+    symbols: dict[str, Any],
+    implemented: list[tuple[dict[str, Any], dict[str, Any], Path]],
+    path: Path,
+    extra_symbols: dict[str, int] | None = None,
+) -> Path:
+    implemented_names = {
+        str(function.get("cxx_symbol", ""))
+        for _, function, _ in implemented
+    }
+    defined_names = set(implemented_names)
+    lines = [
+        ".syntax unified",
+        ".eabi_attribute 24, 1",
+        ".eabi_attribute 25, 1",
+        ".arm",
+        ".text",
+        "nop",
+        "",
+    ]
+    count = 0
+    for symbol in symbols.get("symbols", []):
+        kind = str(symbol.get("kind", ""))
+        name = str(symbol.get("link_name", symbol.get("name", ""))).strip()
+        if not name or name in defined_names:
+            continue
+        if kind not in {"function", "object"}:
+            continue
+        address = int(str(symbol["address"]), 0)
+        symbol_type = "%function" if kind == "function" else "%object"
+        lines.extend(
+            [
+                f".global {name}",
+                f".type {name}, {symbol_type}",
+                f".equ {name}, 0x{address:08X}",
+                "",
+            ]
+        )
+        defined_names.add(name)
+        count += 1
+    for name, address in sorted((extra_symbols or {}).items()):
+        if not name or name in defined_names:
+            continue
+        lines.extend(
+            [
+                f".global {name}",
+                f".type {name}, %object",
+                f".equ {name}, 0x{address:08X}",
+                "",
+            ]
+        )
+        defined_names.add(name)
+        count += 1
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text("\n".join(lines), encoding="utf-8")
+    return path
+
+
+def choose_stub_address(
+    text_address: int, text_max_size: int,
+    implemented: list[tuple[dict[str, Any], dict[str, Any], Path]],
+) -> int:
+    occupied = sorted(
+        (int(function["address"], 0), int(function["size"]))
+        for _, function, _ in implemented
+    )
+    candidate = text_address
+    for address, size in occupied:
+        if candidate + 4 <= address:
+            break
+        candidate = max(candidate, address + size)
+    candidate = (candidate + 3) & ~3
+    if candidate + 4 > text_address + text_max_size:
+        raise ValueError("no room for the canonical link symbol stub in text")
+    return candidate
+
+
+def image_file_offset(layout: dict[str, Any], address: int, size: int) -> int:
+    """Map a virtual image address to its decompressed code.bin offset."""
+    for region in layout.get("regions", []):
+        region_address = int(region["address"], 0)
+        file_offset = region.get("file_offset")
+        if file_offset is None:
+            continue
+        region_size = int(region["size"], 0)
+        if region_address <= address and address + size <= region_address + region_size:
+            return int(file_offset, 0) + address - region_address
+    raise ValueError(
+        f"retail image address 0x{address:08X} (+0x{size:X}) has no file-backed region"
+    )
+
+
+def section_bytes(
+    objdump: str, objcopy: str, object_path: Path, section: str
+) -> bytes | None:
+    """Extract one object section, returning None when the section is absent."""
+    headers = subprocess.run(
+        [objdump, "-h", str(object_path)],
+        check=True,
+        capture_output=True,
+        text=True,
+    ).stdout
+    if not re.search(rf"\s{re.escape(section)}\s+[0-9A-Fa-f]+", headers):
+        return None
+    with tempfile.TemporaryDirectory(prefix="fates-section-") as directory:
+        binary = Path(directory) / "section.bin"
+        subprocess.run(
+            [objcopy, "-O", "binary", "-j", section, str(object_path), str(binary)],
+            check=True,
+            capture_output=True,
+            text=True,
+        )
+        return binary.read_bytes()
+def section_size(objdump: str, object_path: Path, section: str) -> int | None:
+    headers = subprocess.run(
+        [objdump, "-h", str(object_path)],
+        check=True,
+        capture_output=True,
+        text=True,
+    ).stdout
+    match = re.search(
+        rf"^\s*\d+\s+{re.escape(section)}\s+([0-9A-Fa-f]+)\b",
+        headers,
+        flags=re.MULTILINE,
+    )
+    return int(match.group(1), 16) if match else None
+
+
+def undefined_symbol_kinds(objdump: str, object_path: Path) -> dict[str, str]:
+    output = subprocess.run(
+        [objdump, "-t", str(object_path)],
+        check=True,
+        capture_output=True,
+        text=True,
+    ).stdout
+    result = {}
+    for line in output.splitlines():
+        fields = line.split()
+        if "*UND*" not in fields:
+            continue
+        kind = next((candidate for candidate in ("F", "O") if candidate in fields), "")
+        result[fields[-1]] = kind
+    return result
+
+
+def undefined_object_symbols(objdump: str, object_path: Path) -> set[str]:
+    return {
+        name
+        for name, kind in undefined_symbol_kinds(objdump, object_path).items()
+        if kind == "O"
+    }
+
+
+def retail_external_symbol_addresses(
+    prepared: list[tuple[dict[str, Any], dict[str, Any], Path]],
+    code: bytes,
+    layout: dict[str, Any],
+    objdump: str,
+    objcopy: str,
+) -> dict[str, int]:
+    """Recover addresses for undefined calls/data used by source objects."""
+    entries_by_path: dict[Path, list[tuple[dict[str, Any], dict[str, Any]]]] = {}
+    for unit, function, object_path in prepared:
+        entries_by_path.setdefault(object_path, []).append((unit, function))
+    addresses: dict[str, int] = {}
+    referenced: set[str] = set()
+    scratch_address = 0x00780000
+    for object_path, entries in entries_by_path.items():
+        text, relocations = text_and_relocations(objdump, objcopy, object_path)
+        undefined = undefined_symbol_kinds(objdump, object_path)
+        if not undefined:
+            continue
+        for unit, function in entries:
+            start = symbol_offset_for(function, object_path, len(text), objdump)
+            if start is None and len(entries) == 1:
+                start = 0
+            if start is None:
+                continue
+            source_size = len(text) - start
+            retail_size = int(function["size"])
+            for rel_offset, rel_type, rel_symbol in relocations:
+                if rel_symbol not in undefined:
+                    continue
+                if rel_offset < start or rel_offset >= start + source_size:
+                    continue
+                if rel_offset + 4 > len(text):
+                    continue
+                referenced.add(rel_symbol)
+                if rel_offset >= start + retail_size:
+                    continue
+                retail_slot = int(function["address"], 0) + rel_offset - start
+                slot_offset = image_file_offset(layout, retail_slot, 4)
+                retail_instruction = int.from_bytes(
+                    code[slot_offset : slot_offset + 4], "little"
+                )
+                if rel_type in {"R_ARM_CALL", "R_ARM_PC24", "R_ARM_JUMP24"}:
+                    if (retail_instruction & 0x0E000000) not in {
+                        0x0A000000,
+                        0x0B000000,
+                    }:
+                        continue
+                    displacement = retail_instruction & 0x00FFFFFF
+                    if displacement & 0x00800000:
+                        displacement -= 0x01000000
+                    address = (
+                        retail_slot + 8 + (displacement << 2)
+                    ) & 0xFFFFFFFF
+                elif rel_type == "R_ARM_ABS32":
+                    source_addend = int.from_bytes(
+                        text[rel_offset : rel_offset + 4], "little"
+                    )
+                    address = (
+                        retail_instruction - source_addend
+                    ) & 0xFFFFFFFF
+                else:
+                    continue
+                old = addresses.get(rel_symbol)
+                if old is not None and old != address:
+                    raise ValueError(
+                        f"conflicting retail address for {rel_symbol}: "
+                        f"0x{old:08X} and 0x{address:08X}"
+                    )
+                addresses[rel_symbol] = address
+    for name in sorted(referenced):
+        if name not in addresses:
+            addresses[name] = scratch_address
+            scratch_address += 4
+    return addresses
+
+
+def source_data_placements(
+    prepared: list[tuple[dict[str, Any], dict[str, Any], Path]],
+    code: bytes,
+    layout: dict[str, Any],
+    objdump: str,
+    objcopy: str,
+    work_dir: Path,
+) -> tuple[
+    list[tuple[dict[str, Any], dict[str, Any], Path]],
+    list[tuple[str, int, str, str, int]],
+    dict[str, int],
+]:
+    """Place or remove source .data/.bss sections for the probe link.
+
+    ARMCC emits a small writable section for singleton definitions and for
+    mistaken namespace-scope copies of external globals.  The former needs
+    its recovered retail address; the latter is dead in the function slice
+    and must be removed.  R_ARM_ABS32 literals inside the retail function
+    provide the address without adding guessed layout metadata.
+    """
+    entries_by_path: dict[Path, list[tuple[dict[str, Any], dict[str, Any]]]] = {}
+    for unit, function, object_path in prepared:
+        entries_by_path.setdefault(object_path, []).append((unit, function))
+
+    section_cache: dict[tuple[Path, str], bytes | None] = {}
+    size_cache: dict[tuple[Path, str], int | None] = {}
+    text_cache: dict[Path, tuple[bytes, list[tuple[int, str, str]]]] = {}
+    data_reloc_cache: dict[Path, list[tuple[int, str, str]]] = {}
+    undefined_cache: dict[Path, set[str]] = {}
+    updated_paths: dict[Path, Path] = {}
+    placements: list[tuple[str, int, str, str, int]] = []
+    extra_symbols: dict[str, int] = {}
+    scratch_address = 0x00780000
+
+    def cached_section(path: Path, section: str) -> bytes | None:
+        key = (path, section)
+        if key not in section_cache:
+            section_cache[key] = section_bytes(objdump, objcopy, path, section)
+        return section_cache[key]
+
+    def cached_size(path: Path, section: str) -> int | None:
+        key = (path, section)
+        if key not in size_cache:
+            size_cache[key] = section_size(objdump, path, section)
+        return size_cache[key]
+
+    for object_path, entries in entries_by_path.items():
+        data = cached_section(object_path, ".data")
+        bss_size = cached_size(object_path, ".bss")
+        if data is None and bss_size is None:
+            continue
+        if object_path not in text_cache:
+            text_cache[object_path] = text_and_relocations(
+                objdump, objcopy, object_path
+            )
+            data_reloc_cache[object_path] = relocations_for_section(
+                objdump, object_path, ".data"
+            )
+        text, relocations = text_cache[object_path]
+        if object_path not in undefined_cache:
+            undefined_cache[object_path] = undefined_object_symbols(
+                objdump, object_path
+            )
+        undefined = undefined_cache[object_path]
+        local_addresses: dict[str, int] = {}
+        local_referenced: set[str] = set()
+        fallback_sections: set[str] = set()
+        external_addresses: dict[str, int] = {}
+        for unit, function in entries:
+            start = symbol_offset_for(function, object_path, len(text), objdump)
+            if start is None and len(entries) == 1:
+                start = 0
+            if start is None:
+                continue
+            retail_size = int(function["size"])
+            for rel_offset, rel_type, rel_symbol in relocations:
+                if rel_type != "R_ARM_ABS32" or rel_offset + 4 > len(text):
+                    continue
+                is_local = rel_symbol in {".data", "data", ".bss", "bss"}
+                is_external = rel_symbol in undefined
+                if not is_local and not is_external:
+                    continue
+                if is_local:
+                    section = ".data" if rel_symbol in {".data", "data"} else ".bss"
+                    local_referenced.add(section)
+                if not start <= rel_offset < start + retail_size:
+                    continue
+                retail_slot = int(function["address"], 0) + rel_offset - start
+                slot_offset = image_file_offset(layout, retail_slot, 4)
+                retail_word = int.from_bytes(
+                    code[slot_offset : slot_offset + 4], "little"
+                )
+                source_addend = int.from_bytes(
+                    text[rel_offset : rel_offset + 4], "little"
+                )
+                retail_address = (retail_word - source_addend) & 0xFFFFFFFF
+                if is_local:
+                    old = local_addresses.get(section)
+                    if old is not None and old != retail_address:
+                        raise ValueError(
+                            f"{unit['name']}: conflicting retail {section} "
+                            f"addresses 0x{old:08X} and 0x{retail_address:08X}"
+                        )
+                    local_addresses[section] = retail_address
+                else:
+                    old = external_addresses.get(rel_symbol)
+                    if old is not None and old != retail_address:
+                        raise ValueError(
+                            f"{unit['name']}: conflicting retail address for "
+                            f"{rel_symbol}: 0x{old:08X} and 0x{retail_address:08X}"
+                        )
+                    external_addresses[rel_symbol] = retail_address
+
+        for section in local_referenced:
+            if section in local_addresses:
+                continue
+            size = len(data) if section == ".data" and data is not None else bss_size
+            size = max(size or 0, 4)
+            local_addresses[section] = scratch_address
+            scratch_address += (size + 3) & ~3
+            fallback_sections.add(section)
+
+        for name, address in external_addresses.items():
+            old = extra_symbols.get(name)
+            if old is not None and old != address:
+                raise ValueError(
+                    f"conflicting retail address for {name}: "
+                    f"0x{old:08X} and 0x{address:08X}"
+                )
+            extra_symbols[name] = address
+
+        if data is not None and ".data" in local_addresses:
+            try:
+                image_file_offset(layout, local_addresses[".data"], len(data))
+            except ValueError:
+                local_addresses[".data"] = scratch_address
+                scratch_address += (max(len(data), 4) + 3) & ~3
+                fallback_sections.add(".data")
+
+        final_path = object_path
+        remove_sections: list[str] = []
+        if data is not None:
+            address = local_addresses.get(".data")
+            if address is None:
+                remove_sections.append(".data")
+            else:
+                if ".data" not in fallback_sections:
+                    retail_offset = image_file_offset(layout, address, len(data))
+                    retail_bytes = code[retail_offset : retail_offset + len(data)]
+                    relocated = {
+                        index
+                        for offset, _, _ in data_reloc_cache[object_path]
+                        if offset < len(data)
+                        for index in range(offset, min(offset + 4, len(data)))
+                    }
+                    source_comparable = bytes(
+                        byte for index, byte in enumerate(data) if index not in relocated
+                    )
+                    retail_comparable = bytes(
+                        byte
+                        for index, byte in enumerate(retail_bytes)
+                        if index not in relocated
+                    )
+                    if retail_comparable != source_comparable:
+                        raise ValueError(
+                            f"{object_path.name}: .data differs at retail "
+                            f"0x{address:08X} outside relocation slots"
+                        )
+                placements.append(
+                    (
+                        f"ER_DATA_{len(placements)}",
+                        address,
+                        object_path.name,
+                        ".data",
+                        len(data),
+                    )
+                )
+        if bss_size is not None:
+            address = local_addresses.get(".bss")
+            if address is None:
+                remove_sections.append(".bss")
+            else:
+                placements.append(
+                    (
+                        f"ER_BSS_{len(placements)}",
+                        address,
+                        object_path.name,
+                        ".bss",
+                        bss_size,
+                    )
+                )
+        if remove_sections:
+            final_path = work_dir / f"{object_path.stem}__data.o"
+            command = [objcopy]
+            for section in sorted(set(remove_sections)):
+                command.extend(["--remove-section", section])
+            command.extend([str(object_path), str(final_path)])
+            subprocess.run(command, check=True, capture_output=True, text=True)
+        updated_paths[object_path] = final_path
+
+    updated_prepared = [
+        (unit, function, updated_paths.get(object_path, object_path))
+        for unit, function, object_path in prepared
+    ]
+    updated_by_name = {
+        original.name: updated_paths[original]
+        for original in updated_paths
+    }
+    updated_placements = [
+        (
+            region,
+            address,
+            updated_by_name.get(object_name, Path(object_name)).name,
+            section,
+            size,
+        )
+        for region, address, object_name, section, size in placements
+    ]
+    return (
+        updated_prepared,
+        sorted(updated_placements, key=lambda item: item[1]),
+        extra_symbols,
+    )
+def bound_overlapping_objects(
+    prepared: list[tuple[dict[str, Any], dict[str, Any], Path]],
+    objdump: str,
+    objcopy: str,
+    assembler: str,
+    work_dir: Path,
+) -> tuple[
+    list[tuple[dict[str, Any], dict[str, Any], Path]],
+    dict[str, int],
+    set[str],
+    dict[str, Path],
+]:
+    """Trim source text that would overlap a following retail region."""
+    ordered = sorted(prepared, key=lambda item: int(item[1]["address"], 0))
+    source_sizes: dict[str, int] = {}
+    region_replacements: dict[str, Path] = {}
+    object_replacements: dict[str, Path] = {}
+    for index, (unit, function, object_path) in enumerate(ordered):
+        region = region_name(unit, function)
+        source_size = section_size(objdump, object_path, ".text")
+        if source_size is None:
+            raise ValueError(f"{unit['name']}: source object has no .text section")
+        source_sizes[region] = source_size
+        if index + 1 >= len(ordered):
+            continue
+        address = int(function["address"], 0)
+        next_address = int(ordered[index + 1][1]["address"], 0)
+        limit = next_address - address
+        if limit <= 0 or source_size <= limit:
+            continue
+        text, relocations = text_and_relocations(objdump, objcopy, object_path)
+        start = symbol_offset_for(function, object_path, len(text), objdump)
+        if start is None and len(list(unit.get("functions", []))) == 1:
+            start = 0
+        if start is None or start + limit > len(text):
+            raise ValueError(
+                f"{unit['name']}: cannot bound source text before "
+                f"0x{next_address:08X}"
+            )
+        generated = work_dir / (
+            f"{object_path.stem}__bounded_{function_index(unit, function)}.o"
+        )
+        write_symbol_slice(
+            unit,
+            function,
+            start,
+            limit,
+            text,
+            relocations,
+            assembler,
+            objcopy,
+            generated,
+            section_bytes(objdump, objcopy, object_path, ".data"),
+            section_size(objdump, object_path, ".bss"),
+            relocations_for_section(objdump, object_path, ".data"),
+            section_bytes(objdump, objcopy, object_path, ".constdata"),
+            relocations_for_section(objdump, object_path, ".constdata"),
+        )
+        region_replacements[region] = generated
+        object_replacements[object_path.name] = generated
+    updated_prepared = [
+        (
+            unit,
+            function,
+            region_replacements.get(region_name(unit, function), object_path),
+        )
+        for unit, function, object_path in prepared
+    ]
+    return (
+        updated_prepared,
+        source_sizes,
+        set(region_replacements),
+        object_replacements,
+    )
+
+
+def write_constdata_object(
+    text: bytes,
+    relocations: list[tuple[int, str, str]],
+    constdata: bytes,
+    symbol: str,
+    addend: int,
+    assembler: str,
+    objcopy: str,
+    path: Path,
+    data: bytes | None = None,
+    bss_size: int | None = None,
+    data_relocations: list[tuple[int, str, str]] | None = None,
+    constdata_relocations: list[tuple[int, str, str]] | None = None,
+) -> Path:
+    """Re-emit text and literal data while retaining auxiliary storage."""
+    lines = [
+        ".syntax unified",
+        ".eabi_attribute 24, 1",
+        ".eabi_attribute 25, 1",
+        ".arm",
+        ".text",
+        f".global {symbol}",
+        f".type {symbol}, %function",
+        f"{symbol}:",
+    ]
+    text_constdata_relocations = {
+        offset
+        for offset, rel_type, rel_symbol in relocations
+        if rel_type == "R_ARM_ABS32" and rel_symbol in {".constdata", "constdata"}
+    }
+    for offset in range(0, len(text), 4):
+        word = int.from_bytes(text[offset : offset + 4], "little")
+        if offset in text_constdata_relocations:
+            word += addend
+        lines.append(f".word 0x{word:08X}")
+    for offset, rel_type, rel_symbol in relocations:
+        lines.append(f".reloc {offset}, {rel_type}, {rel_symbol}")
+    lines.extend(
+        [
+            '.section .constdata,"a",%progbits',
+            *[f".byte 0x{byte:02X}" for byte in constdata],
+        ]
+    )
+    for offset, rel_type, rel_symbol in constdata_relocations or []:
+        lines.append(f".reloc {offset}, {rel_type}, {rel_symbol}")
+    if data is not None:
+        lines.extend(
+            [
+                '.section .data,"aw",%progbits',
+                *[f".byte 0x{byte:02X}" for byte in data],
+            ]
+        )
+        for offset, rel_type, rel_symbol in data_relocations or []:
+            lines.append(f".reloc {offset}, {rel_type}, {rel_symbol}")
+    if bss_size:
+        lines.extend(
+            [
+                '.section .bss,"aw",%nobits',
+                f".space {bss_size}",
+            ]
+        )
+    source = path.with_suffix(".s")
+    source.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    subprocess.run(
+        [assembler, str(source), "-o", str(path)],
+        check=True,
+        capture_output=True,
+        text=True,
+    )
+    remove_sections: list[str] = []
+    if data is None:
+        remove_sections.append(".data")
+    if not bss_size:
+        remove_sections.append(".bss")
+    if remove_sections:
+        command = [objcopy]
+        for section in remove_sections:
+            command.extend(["--remove-section", section])
+        command.extend([str(path), str(path)])
+        subprocess.run(
+            command,
+            check=True,
+            capture_output=True,
+            text=True,
+        )
+    return path
+
+
+def constdata_placements(
+    prepared: list[tuple[dict[str, Any], dict[str, Any], Path]],
+    code: bytes,
+    text_address: int,
+    layout: dict[str, Any],
+    objdump: str,
+    objcopy: str,
+    assembler: str,
+    work_dir: Path,
+) -> tuple[
+    list[tuple[dict[str, Any], dict[str, Any], Path]],
+    list[tuple[str, int, str, int]],
+    dict[str, Path],
+]:
+    """Recover retail addresses for source objects' .constdata sections.
+
+    ARMCC emits a function-local literal section for some otherwise matching
+    functions.  Its R_ARM_ABS32 relocation in .text contains the retail
+    address of that literal, so the retail link itself provides an exact,
+    non-heuristic placement for the section.
+    """
+    data_cache: dict[Path, bytes | None] = {}
+    bss_cache: dict[Path, int | None] = {}
+    data_reloc_cache: dict[Path, list[tuple[int, str, str]]] = {}
+    constdata_reloc_cache: dict[Path, list[tuple[int, str, str]]] = {}
+    section_cache: dict[Path, bytes | None] = {}
+    text_cache: dict[Path, tuple[bytes, list[tuple[int, str, str]]]] = {}
+    symbol_cache: dict[tuple[Path, str], tuple[int, int] | None] = {}
+    placements: dict[Path, tuple[str, int, str, int]] = {}
+    placement_symbols: dict[Path, str] = {}
+    for unit, function, object_path in prepared:
+        if object_path not in section_cache:
+            section_cache[object_path] = section_bytes(
+                objdump, objcopy, object_path, ".constdata"
+            )
+            data_cache[object_path] = section_bytes(
+                objdump, objcopy, object_path, ".data"
+            )
+            bss_cache[object_path] = section_size(objdump, object_path, ".bss")
+            data_reloc_cache[object_path] = relocations_for_section(
+                objdump, object_path, ".data"
+            )
+            constdata_reloc_cache[object_path] = relocations_for_section(
+                objdump, object_path, ".constdata"
+            )
+        constdata = section_cache[object_path]
+        if constdata is None:
+            continue
+        if object_path not in text_cache:
+            text_cache[object_path] = text_and_relocations(
+                objdump, objcopy, object_path
+            )
+        text, relocations = text_cache[object_path]
+        symbol = str(function.get("cxx_symbol", "")).strip()
+        cache_key = (object_path, symbol)
+        if cache_key not in symbol_cache:
+            start = symbol_offset_for(function, object_path, len(text), objdump)
+            size = symbol_size_for(function, object_path, objdump)
+            if len(list(unit.get("functions", []))) == 1:
+                start = 0 if start is None else start
+                size = len(text) if size is None else size
+            symbol_cache[cache_key] = (
+                (start, size) if start is not None and size is not None else None
+            )
+        symbol_info = symbol_cache[cache_key]
+        if symbol_info is None:
+            raise ValueError(
+                f"{unit['name']}: cannot locate {symbol} while placing .constdata"
+            )
+        start, size = symbol_info
+        retail_window = max(size, int(function.get("size", size)))
+        for rel_offset, rel_type, rel_symbol in relocations:
+            if rel_type != "R_ARM_ABS32" or rel_symbol not in {".constdata", "constdata"}:
+                continue
+            if not start <= rel_offset < min(len(text), start + retail_window):
+                continue
+            retail_slot = int(function["address"], 0) + rel_offset - start
+            slot_offset = image_file_offset(layout, retail_slot, 4)
+            retail_word = int.from_bytes(
+                code[slot_offset : slot_offset + 4], "little"
+            )
+            source_addend = int.from_bytes(
+                text[rel_offset : rel_offset + 4], "little"
+            )
+            retail_address = (retail_word - source_addend) & 0xFFFFFFFF
+            const_offset = image_file_offset(layout, retail_address, len(constdata))
+            retail_bytes = code[const_offset : const_offset + len(constdata)]
+            relocated = {
+                index
+                for offset, _, _ in constdata_reloc_cache[object_path]
+                if offset < len(constdata)
+                for index in range(offset, min(offset + 4, len(constdata)))
+            }
+            source_comparable = bytes(
+                byte for index, byte in enumerate(constdata) if index not in relocated
+            )
+            retail_comparable = bytes(
+                byte
+                for index, byte in enumerate(retail_bytes)
+                if index not in relocated
+            )
+            if retail_comparable != source_comparable:
+                raise ValueError(
+                    f"{unit['name']}: .constdata differs at retail "
+                    f"0x{retail_address:08X} outside relocation slots"
+                )
+            region = f"ER_CONSTDATA_{len(placements)}"
+            placements[object_path] = (
+                region,
+                retail_address,
+                object_path.name,
+                len(constdata),
+            )
+            placement_symbols[object_path] = symbol
+    unplaced = [
+        path
+        for path, data in section_cache.items()
+        if data is not None and path not in placements
+    ]
+    updated_paths: dict[Path, Path] = {}
+    for object_path in unplaced:
+        generated = work_dir / f"{object_path.stem}__constdata.o"
+        subprocess.run(
+            [
+                objcopy,
+                "--strip-unneeded",
+                "--remove-section",
+                ".constdata",
+                "--remove-section",
+                ".arm_vfe_vcallinfo.text",
+                str(object_path),
+                str(generated),
+            ],
+            check=True,
+            capture_output=True,
+            text=True,
+        )
+        updated_paths[object_path] = generated
+
+    for object_path, (_, retail_address, _, _) in placements.items():
+        constdata = section_cache[object_path]
+        assert constdata is not None
+        addend = retail_address & 3
+        if addend == 0:
+            updated_paths[object_path] = object_path
+            continue
+        aligned_address = retail_address - addend
+        retail_offset = image_file_offset(
+            layout, aligned_address, addend + len(constdata)
+        )
+        padded_constdata = (
+            code[retail_offset : retail_offset + addend] + constdata
+        )
+        if code[retail_offset : retail_offset + len(padded_constdata)] != padded_constdata:
+            raise ValueError(
+                f"{object_path.name}: retail bytes before .constdata do not "
+                f"support aligned placement at 0x{aligned_address:08X}"
+            )
+        text, relocations = text_cache[object_path]
+        generated = work_dir / f"{object_path.stem}__constdata.o"
+        write_constdata_object(
+            text,
+            relocations,
+            padded_constdata,
+            placement_symbols[object_path],
+            addend,
+            assembler,
+            objcopy,
+            generated,
+            data_cache[object_path],
+            bss_cache[object_path],
+            data_reloc_cache[object_path],
+            [
+                (offset + addend, rel_type, rel_symbol)
+                for offset, rel_type, rel_symbol in constdata_reloc_cache[object_path]
+            ],
+        )
+        updated_paths[object_path] = generated
+
+    updated_prepared = [
+        (unit, function, updated_paths.get(object_path, object_path))
+        for unit, function, object_path in prepared
+    ]
+    updated_placements = []
+    for object_path, (region, retail_address, _, size) in placements.items():
+        generated = updated_paths[object_path]
+        addend = retail_address & 3
+        updated_placements.append(
+            (
+                region,
+                retail_address - addend,
+                generated.name,
+                size + addend,
+            )
+        )
+    object_replacements = {
+        original.name: updated
+        for original, updated in updated_paths.items()
+    }
+    return (
+        updated_prepared,
+        sorted(updated_placements, key=lambda item: item[1]),
+        object_replacements,
+    )
+
+
+def write_scatter(
+    path: Path,
+    text_address: int,
+    text_max_size: int,
+    implemented: list[tuple[dict[str, Any], dict[str, Any], Path]],
+    stub_object: Path,
+    data: list[tuple[str, int, str, str, int]],
+    constdata: list[tuple[str, int, str, int]],
+) -> Path:
+    stub_address = choose_stub_address(text_address, text_max_size, implemented)
+    text_regions: list[tuple[str, int, str, list[str]]] = [
+        (
+            "ER_LINK_STUB",
+            stub_address,
+            stub_object.name,
+            [".text", ".data", ".bss"],
+        )
+    ]
+    for unit, function, object_path in implemented:
+        text_regions.append(
+            (
+                region_name(unit, function),
+                int(function["address"], 0),
+                object_path.name,
+                [".text"],
+            )
+        )
+    text_regions.sort(key=lambda item: item[1])
+
+    load_regions: list[
+        tuple[str, int, int, list[tuple[str, int, str, list[str]]]]
+    ] = [("LR_0", text_address, text_max_size, text_regions)]
+    data_loads: dict[int, tuple[int, list[tuple[str, int, str, list[str]]]]] = {}
+    for region, address, object_name, section, size in data:
+        load_address = address & ~0xFFF
+        load_end = (address + size + 0xFFF) & ~0xFFF
+        existing = data_loads.get(load_address)
+        entry = (region, address, object_name, [section])
+        if existing is None:
+            data_loads[load_address] = (load_end, [entry])
+        else:
+            old_end, regions = existing
+            regions.append(entry)
+            data_loads[load_address] = (max(old_end, load_end), regions)
+    for load_address, (load_end, regions) in data_loads.items():
+        regions.sort(key=lambda item: item[1])
+        load_regions.append(
+            (
+                f"LR_DATA_{load_address:08X}",
+                load_address,
+                load_end - load_address,
+                regions,
+            )
+        )
+
+    constdata_loads: dict[int, tuple[int, list[tuple[str, int, str, list[str]]]]] = {}
+    for region, address, object_name, size in constdata:
+        load_address = address & ~0xFFF
+        load_end = (address + size + 0xFFF) & ~0xFFF
+        existing = constdata_loads.get(load_address)
+        entry = (region, address, object_name, [".constdata"])
+        if existing is None:
+            constdata_loads[load_address] = (load_end, [entry])
+        else:
+            old_end, regions = existing
+            regions.append(entry)
+            constdata_loads[load_address] = (max(old_end, load_end), regions)
+    for load_address, (load_end, regions) in constdata_loads.items():
+        regions.sort(key=lambda item: item[1])
+        load_regions.append(
+            (
+                f"LR_CONSTDATA_{load_address:08X}",
+                load_address,
+                load_end - load_address,
+                regions,
+            )
+        )
+    load_regions.sort(key=lambda item: item[1])
+
+    lines: list[str] = []
+    for load_name, load_address, load_size, regions in load_regions:
+        lines.extend(
+            [
+                f"{load_name} 0x{load_address:08X} 0x{load_size:08X}",
+                "{",
+            ]
+        )
+        for region, address, object_name, sections in regions:
+            lines.extend([f"    {region} 0x{address:08X}", "    {"])
+            for section in sections:
+                lines.append(f"        {object_name} ({section})")
+            lines.append("    }")
+        lines.append("}")
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    return path
+
+
+def dry_run_report(
+    implemented: list[tuple[dict[str, Any], dict[str, Any], Path]],
+    objects: Path,
+    objdump: str,
+    objcopy: str,
+) -> int:
+    """Print the per-symbol scatter plan without assembling or linking."""
+    seen: dict[str, dict[str, Any]] = {}
+    for unit, _, _ in implemented:
+        seen.setdefault(str(unit["name"]), unit)
+    units = sorted(seen.values(), key=lambda unit: str(unit["name"]))
+    multi = [unit for unit in units if len(list(unit.get("functions", []))) > 1]
+    print(f"implemented translation units: {len(units)}")
+    print(f"implemented functions: {len(implemented)}")
+    print(f"multi-function TUs: {len(multi)}")
+    print("per-symbol scatter plan for multi-function TUs:")
+    for unit in multi:
+        name = str(unit["name"])
+        slug = str(unit.get("slug", name))
+        object_path = objects / f"{slug}.o"
+        text = None
+        for function in unit["functions"]:
+            address = int(function["address"], 0)
+            size = int(function["size"])
+            offset = "missing"
+            if function.get("cxx_symbol"):
+                if text is None:
+                    text, _ = text_and_relocations(objdump, objcopy, object_path)
+                start = symbol_offset_for(function, object_path, len(text), objdump)
+                if start is not None:
+                    offset = f"+0x{start:X}"
+            print(
+                f"  {region_name(unit, function)} 0x{address:08X} "
+                f"{offset} ({size}) {function.get('source_name', '')}"
+            )
+    print(
+        f"planned {len(implemented)} function region(s) at retail addresses; "
+        f"multi-function TUs are sliced per symbol"
+    )
+    return 0
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--project", type=Path, default=ROOT / "project.json")
+    parser.add_argument(
+        "--implemented", type=Path, default=ROOT / "config/implemented_tus.json"
+    )
+    parser.add_argument(
+        "--symbols", type=Path, default=ROOT / "config/retail_symbols.json"
+    )
+    parser.add_argument(
+        "--code", type=Path, default=ROOT / "build/verify/exefs/code.bin"
+    )
+    parser.add_argument("--objects", type=Path, default=ROOT / "build/tu-base")
+    parser.add_argument(
+        "--work-dir", type=Path, default=ROOT / "build/relinked/source-link-probe"
+    )
+    parser.add_argument(
+        "--output", type=Path,
+        default=ROOT / "build/relinked/source-link-probe/source-linked.axf",
+    )
+    parser.add_argument(
+        "--dry-run",
+        action="store_true",
+        help="enumerate implemented functions and print the per-symbol scatter "
+        "plan without assembling or linking",
+    )
+    parser.add_argument(
+        "--continue-on-mismatch",
+        action="store_true",
+        help="report every linked source-section mismatch before returning nonzero",
+    )
+    args = parser.parse_args()
+
+    project = load_json(args.project)
+    registry = load_json(args.implemented)
+    symbols = load_json(args.symbols)
+    layout = load_json(ROOT / "config/retail_layout.json")
+    code_path = resolve(args.code)
+    objects = resolve(args.objects)
+    work_dir = resolve(args.work_dir)
+    output = resolve(args.output)
+    code = code_path.read_bytes()
+    text_address = int(project["code"]["text_address"], 0)
+    text_max_size = int(project["code"]["text_max_size"], 0)
+    implemented = implemented_functions(registry, objects)
+    if not implemented:
+        raise ValueError("no implemented source functions found")
+
+    objdump = tool("arm-none-eabi-objdump")
+    objcopy = tool("arm-none-eabi-objcopy")
+    if args.dry_run:
+        return dry_run_report(implemented, objects, objdump, objcopy)
+
+    assembler = tool("arm-none-eabi-as")
+    linker = armlink_path(project)
+    work_dir.mkdir(parents=True, exist_ok=True)
+    prepared = prepare_objects(
+        implemented, objects, work_dir, assembler, objcopy, objdump
+    )
+    extra_symbols = retail_external_symbol_addresses(
+        prepared,
+        code,
+        layout,
+        objdump,
+        objcopy,
+    )
+    prepared, data, data_symbols = source_data_placements(
+        prepared,
+        code,
+        layout,
+        objdump,
+        objcopy,
+        work_dir,
+    )
+    for name, address in data_symbols.items():
+        old = extra_symbols.get(name)
+        if old is not None and old != address:
+            raise ValueError(
+                f"conflicting retail address for {name}: "
+                f"0x{old:08X} and 0x{address:08X}"
+            )
+        extra_symbols[name] = address
+    prepared, source_sizes, bounded, object_replacements = bound_overlapping_objects(
+        prepared,
+        objdump,
+        objcopy,
+        assembler,
+        work_dir,
+    )
+    data = [
+        (
+            region,
+            address,
+            object_replacements.get(object_name, Path(object_name)).name,
+            section,
+            size,
+        )
+        for region, address, object_name, section, size in data
+    ]
+    stub_source = write_symbol_stub(
+        symbols,
+        prepared,
+        work_dir / "link-symbols.s",
+        extra_symbols,
+    )
+    stub_object = work_dir / "link-symbols.o"
+    subprocess.run(
+        [assembler, relative_to_root(stub_source), "-o", relative_to_root(stub_object)],
+        check=True,
+        cwd=ROOT,
+        capture_output=True,
+        text=True,
+    )
+    prepared, constdata, constdata_replacements = constdata_placements(
+        prepared,
+        code,
+        text_address,
+        layout,
+        objdump,
+        objcopy,
+        assembler,
+        work_dir,
+    )
+    data = [
+        (
+            region,
+            address,
+            constdata_replacements.get(object_name, Path(object_name)).name,
+            section,
+            size,
+        )
+        for region, address, object_name, section, size in data
+    ]
+    scatter = write_scatter(
+        work_dir / "source-link.scat",
+        text_address,
+        text_max_size,
+        prepared,
+        stub_object,
+        data,
+        constdata,
+    )
+
+    input_objects = [relative_to_root(object_path) for _, _, object_path in prepared]
+    input_objects.append(relative_to_root(stub_object))
+    via_file = work_dir / "link-inputs.via"
+    via_file.write_text("\n".join(input_objects) + "\n", encoding="utf-8")
+    output.parent.mkdir(parents=True, exist_ok=True)
+    subprocess.run(
+        [
+            str(linker),
+            "--no_debug",
+            "--scatter",
+            relative_to_root(scatter),
+            "--output",
+            relative_to_root(output),
+            "--via",
+            relative_to_root(via_file),
+        ],
+        check=True,
+        cwd=ROOT,
+        capture_output=True,
+        text=True,
+    )
+
+    checked = 0
+    mismatches: list[str] = []
+    linked_auxiliary = [
+        ("data", region, address, size)
+        for region, address, _, _, size in data
+    ] + [
+        ("constdata", region, address, size)
+        for region, address, _, size in constdata
+    ]
+    for kind, region, address, size in linked_auxiliary:
+        try:
+            retail_offset = image_file_offset(layout, address, size)
+        except ValueError:
+            continue
+        section_path = work_dir / f"{region}.bin"
+        subprocess.run(
+            [
+                objcopy,
+                "-O",
+                "binary",
+                "-j",
+                region,
+                relative_to_root(output),
+                relative_to_root(section_path),
+            ],
+            check=True,
+            cwd=ROOT,
+            capture_output=True,
+            text=True,
+        )
+        actual = section_path.read_bytes()
+        expected = code[retail_offset : retail_offset + size]
+        if actual != expected:
+            detail = (
+                f"{kind}:{region} @0x{address:08X} "
+                f"source={len(actual)} retail={len(expected)}"
+            )
+            if args.continue_on_mismatch:
+                mismatches.append(detail)
+                print(f"MISMATCH {detail}")
+                continue
+            raise ValueError(f"canonical link differs for {detail}")
+    for unit, function, _ in prepared:
+        region = region_name(unit, function)
+        section_path = work_dir / section_bin_name(unit, function)
+        subprocess.run(
+            [
+                objcopy,
+                "-O",
+                "binary",
+                "-j",
+                region,
+                relative_to_root(output),
+                relative_to_root(section_path),
+            ],
+            check=True,
+            cwd=ROOT,
+            capture_output=True,
+            text=True,
+        )
+        actual = section_path.read_bytes()
+        address = int(function["address"], 0)
+        offset = address - text_address
+        size = len(actual)
+        retail_size = int(function.get("size", size))
+        if offset < 0 or offset + retail_size > len(code):
+            raise ValueError(f"{unit['name']}: function range lies outside code.bin")
+        expected = code[offset : offset + retail_size]
+        source_size = source_sizes.get(region, len(actual))
+        if region in bounded or actual != expected:
+            first_diff = next(
+                (
+                    index
+                    for index, (candidate, retail) in enumerate(zip(actual, expected))
+                    if candidate != retail
+                ),
+                min(len(actual), len(expected)),
+            )
+            detail = (
+                f"{unit['name']}:{function.get('source_name', region)} "
+                f"@0x{address:08X} source={source_size} retail={len(expected)} "
+                f"first_diff=+0x{first_diff:X}"
+            )
+            if args.continue_on_mismatch:
+                mismatches.append(detail)
+                print(f"MISMATCH {detail}")
+                continue
+            raise ValueError(
+                f"{unit['name']}: canonical link differs at +0x{first_diff:X} "
+                f"(source={source_size}, retail={len(expected)})"
+            )
+        checked += 1
+
+    if mismatches:
+        print(f"canonical linker checked {checked} matching source-backed function(s)")
+        print(f"canonical linker mismatches: {len(mismatches)}")
+        print("byte-identical source sections: no")
+        print(f"output: {output}")
+        return 1
+    print(f"canonical linker checked {checked} source-backed function(s)")
+    print(f"byte-identical source sections: yes ({checked}/{checked})")
+    print(f"output: {output}")
+    return 0
+
+
+if __name__ == "__main__":
+    try:
+        raise SystemExit(main())
+    except subprocess.CalledProcessError as error:
+        detail = (error.stderr or error.stdout or str(error)).strip()
+        print(f"link_source_probe: linker command failed: {detail}")
+        raise SystemExit(1)
+    except (OSError, RuntimeError, ValueError, json.JSONDecodeError) as error:
+        print(f"link_source_probe: {error}")
+        raise SystemExit(1)

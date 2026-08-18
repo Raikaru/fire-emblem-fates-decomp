@@ -1,0 +1,40 @@
+#ifndef FATES_MAP_HP_WINDOW_H
+#define FATES_MAP_HP_WINDOW_H
+
+#include "Unit.h"
+
+namespace map {
+struct HpWindow {
+    void ShowDualGuardGauge(void);
+
+    unsigned char pad[0xad];  // 0x00 - 0xAC
+    unsigned char dualGuardGauge; // 0xAD
+};
+namespace {
+
+struct HpWindowTerrainTarget {
+    unsigned char pad[0xd];  // 0x00 - 0x0C
+    char hp;                 // 0x0D
+    char maxHp;              // 0x0E
+};
+
+struct HpWindowTerrain {
+    void SetHp(int);
+    int GetHp(void);
+    int GetMaxHp(void);
+
+    unsigned char pad[0xe8];            // 0x00 - 0xE7
+    HpWindowTerrainTarget *terrain;     // 0xE8
+};
+
+struct HpWindowUnit {
+    void SetHp(int);
+    int GetHp(void);
+
+    unsigned char pad[0xe0];  // 0x00 - 0xDF
+    Unit *unit;               // 0xE0
+};
+
+}
+}
+#endif

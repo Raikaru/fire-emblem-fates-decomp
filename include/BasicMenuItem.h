@@ -4,6 +4,19 @@
 struct BasicMenuItem {
     void Tick(void);
     void OnSelect(void);
+    const char *GetHelp(void);
+    const char *GetName(void);
+    int CustomCall(void);
+    int BuildBlankH(void);
+    int BuildAttribute(void);
+    int ACall(void);
+    int LCall(void);
+    int RCall(void);
+    int XCall(void);
+    int YCall(void);
+    int BuildH(void);
+    int KeyCall(void);
+    int StartCall(void);
 };
 
 #endif

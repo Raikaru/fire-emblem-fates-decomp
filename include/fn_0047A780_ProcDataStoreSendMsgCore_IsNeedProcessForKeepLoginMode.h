@@ -1,0 +1,12 @@
+#ifndef FATES_FN_0047A780_PROCDATASTORESENDMSGCORE_ISNEEDPROCESSFORKEEPLOGINMODE_H
+#define FATES_FN_0047A780_PROCDATASTORESENDMSGCORE_ISNEEDPROCESSFORKEEPLOGINMODE_H
+
+namespace castle {
+namespace {
+struct ProcDataStoreSendMsgCore {
+    int IsNeedProcessForKeepLoginMode(void);
+};
+}
+}
+
+#endif

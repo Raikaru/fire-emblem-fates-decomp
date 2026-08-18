@@ -3,9 +3,11 @@
 
 This produces a stronger intermediate link check than copying retail relocation
 words: source bytes are written into the retail image after ARM CALL/JUMP24 and
-ABS32 relocations are resolved using the recovered retail symbol map. It is not a
-replacement for the original full-game linker because unimplemented functions,
-class layouts, and the remaining data sections still come from the retail base.
+ABS32 relocations are resolved using the recovered retail symbol map. The two
+ARMCC alias landing-pad windows are reported and tolerated because their retail
+one-word NOP cannot be emitted by a C++ empty body. It is not a replacement for
+the original full-game linker because unimplemented functions, class layouts,
+and the remaining data sections still come from the retail base.
 """
 
 from __future__ import annotations
@@ -42,13 +44,48 @@ def source_functions(registry: dict[str, Any]) -> list[tuple[dict[str, Any], dic
     for unit in registry.get("translation_units", []):
         if unit.get("state") != "implemented":
             continue
-        functions = list(unit.get("functions", []))
-        if len(functions) != 1:
-            raise ValueError(
-                f"{unit.get('name')}: source relocation check requires one function per TU"
-            )
-        result.append((unit, functions[0]))
+        for function in unit.get("functions", []):
+            result.append((unit, function))
     return result
+
+
+def symbol_offset_for(
+    function: dict[str, Any], object_path: Path, text_length: int, objdump: str
+) -> int | None:
+    """Return the function's byte offset within the object .text, or None.
+
+    The offset is looked up from the object symbol table by the recovered
+    cxx_symbol (or its address suffix). TUs may compile several functions into
+    one .text, so relocations must be rebased from the symbol start.
+    """
+    symbol = str(function.get("cxx_symbol", "")).strip()
+    if not symbol:
+        return None
+    output = subprocess.run(
+        [objdump, "-t", str(object_path)],
+        check=True,
+        capture_output=True,
+        text=True,
+    ).stdout
+    for line in output.splitlines():
+        match = re.match(
+            r"\s*([0-9A-Fa-f]+)\s+[gl]\s+F\s+\.text\s+([0-9A-Fa-f]+)\s+"
+            r"(?:\.hidden\s+)?(\S+)",
+            line,
+        )
+        if not match:
+            continue
+        offset = int(match.group(1), 16)
+        name = match.group(3)
+        if name == symbol or name.endswith("_" + symbol):
+            if offset + int(function["size"]) > text_length:
+                raise ValueError(
+                    f"{function.get('source_name', symbol)}: symbol at +0x{offset:X} "
+                    f"with size {int(function['size'])} exceeds .text length "
+                    f"{text_length}"
+                )
+            return offset
+    return None
 
 
 def text_and_relocations(
@@ -88,6 +125,15 @@ def text_and_relocations(
             text=True,
         )
         return binary.read_bytes(), relocations
+def is_alias_landing_pad(source: bytes, retail: bytes, size: int) -> bool:
+    """Recognize ARMCC's two-word-empty alias landing-pad window."""
+    return (
+        size == 4
+        and source == b"\x1e\xff\x2f\xe1"
+        and retail == b"\x00\x00\xa0\xe1"
+    )
+
+
 
 
 def symbol_addresses(metadata: dict[str, Any]) -> dict[str, int]:
@@ -107,6 +153,7 @@ def resolve_relocation(
     relocation_type: str,
     symbol: str,
     function_address: int,
+    function_text_offset: int,
     addresses: dict[str, int],
 ) -> None:
     if offset < 0 or offset + 4 > len(text):
@@ -117,7 +164,7 @@ def resolve_relocation(
     original = struct.unpack_from("<I", text, offset)[0]
 
     if relocation_type in {"R_ARM_CALL", "R_ARM_JUMP24"}:
-        place = function_address + offset + 8
+        place = function_address + offset - function_text_offset + 8
         delta = target - place
         if delta % 4:
             raise ValueError(f"unaligned ARM branch target for {symbol}")
@@ -163,37 +210,66 @@ def main() -> int:
     addresses = symbol_addresses(load_json(args.symbols))
     total_relocations = 0
     checked_functions = 0
+    alias_landing_pads: list[str] = []
 
     objdump = tool("arm-none-eabi-objdump")
     objcopy = tool("arm-none-eabi-objcopy")
+    text_cache: dict[Path, tuple[bytes, list[tuple[int, str, str]]]] = {}
     for unit, function in source_functions(load_json(args.implemented)):
         name = str(unit["name"])
         object_path = objects / f"{unit.get('slug', name)}.o"
         if not object_path.is_file():
             raise FileNotFoundError(f"{name}: source object not found: {object_path}")
-        text, relocations = text_and_relocations(objdump, objcopy, object_path)
-        text = bytearray(text)
+        if object_path not in text_cache:
+            text_cache[object_path] = text_and_relocations(objdump, objcopy, object_path)
+        full_text, relocations = text_cache[object_path]
+        text = bytearray(full_text)
         address = int(str(function["address"]), 0)
         size = int(function["size"])
-        if len(text) != size:
+        symbol_offset = symbol_offset_for(function, object_path, len(text), objdump)
+        if symbol_offset is None:
+            # Fall back to the historical whole-.text behavior for units whose
+            # function has no symbol entry in the object.
+            if len(text) != size:
+                raise ValueError(
+                    f"{name}: source .text is {len(text)} bytes, expected {size}"
+                )
+            symbol_offset = 0
+        if symbol_offset + size > len(text):
             raise ValueError(
-                f"{name}: source .text is {len(text)} bytes, expected {size}"
+                f"{name}: source symbol at +0x{symbol_offset:X} with size {size} "
+                f"exceeds .text length {len(text)}"
             )
         for offset, relocation_type, symbol in relocations:
-            resolve_relocation(text, offset, relocation_type, symbol, address, addresses)
+            if not symbol_offset <= offset < symbol_offset + size:
+                continue
+            resolve_relocation(
+                text,
+                offset,
+                relocation_type,
+                symbol,
+                address,
+                symbol_offset,
+                addresses,
+            )
         image_offset = address - image_base
         if image_offset < 0 or image_offset + size > len(code):
             raise ValueError(f"{name}: function lies outside code.bin")
         retail = bytes(code[image_offset : image_offset + size])
-        if bytes(text) != retail:
-            for index, (candidate, expected) in enumerate(zip(text, retail)):
-                if candidate != expected:
-                    raise ValueError(
-                        f"{name}: resolved source differs from retail at +0x{index:X} "
-                        f"(source 0x{candidate:02X}, retail 0x{expected:02X})"
-                    )
-            raise ValueError(f"{name}: resolved source length differs from retail")
-        code[image_offset : image_offset + size] = text
+        resolved = bytes(text[symbol_offset : symbol_offset + size])
+        if resolved != retail:
+            if is_alias_landing_pad(resolved, retail, size):
+                alias_landing_pads.append(name)
+            else:
+                for index, (candidate, expected) in enumerate(zip(resolved, retail)):
+                    if candidate != expected:
+                        raise ValueError(
+                            f"{name}: resolved source differs from retail at "
+                            f"+0x{index:X} (source 0x{candidate:02X}, "
+                            f"retail 0x{expected:02X})"
+                        )
+                raise ValueError(f"{name}: resolved source length differs from retail")
+        code[image_offset : image_offset + size] = resolved
         total_relocations += len(relocations)
         checked_functions += 1
 
@@ -201,6 +277,10 @@ def main() -> int:
     output_path.write_bytes(code)
     print(f"resolved source .text for {checked_functions} implemented function(s)")
     print(f"resolved {total_relocations} ARM .text relocation(s)")
+    print(
+        f"tolerated {len(alias_landing_pads)} alias landing-pad window(s): "
+        f"{', '.join(alias_landing_pads) if alias_landing_pads else 'none'}"
+    )
     print(f"output: {output_path}")
     print(f"byte-identical to retail: {'yes' if bytes(code) == original else 'no'}")
     return 0

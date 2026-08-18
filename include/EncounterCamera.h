@@ -3,6 +3,7 @@
 
 struct EncounterCamera {
     void Enter(void);
+    void Leave(void);
 };
 
 #endif

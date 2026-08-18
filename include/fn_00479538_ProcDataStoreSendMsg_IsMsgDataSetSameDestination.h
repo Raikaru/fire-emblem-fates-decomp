@@ -1,0 +1,12 @@
+#ifndef FATES_FN_00479538_PROCDATASTORESENDMSG_ISMSGDATASETSAMEDESTINATION_H
+#define FATES_FN_00479538_PROCDATASTORESENDMSG_ISMSGDATASETSAMEDESTINATION_H
+
+namespace castle {
+namespace {
+struct ProcDataStoreSendMsg {
+    int IsMsgDataSetSameDestination(void);
+};
+}
+}
+
+#endif

@@ -1,0 +1,10 @@
+#ifndef FATES_MI_FOOD_MENU_NOTHING_H
+#define FATES_MI_FOOD_MENU_NOTHING_H
+
+struct MI_FoodMenuNothing {
+    char pad[0xc];
+    void* target;
+    int BuildAttribute(void);
+};
+
+#endif

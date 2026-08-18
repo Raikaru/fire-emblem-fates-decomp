@@ -1,0 +1,9 @@
+.syntax unified
+.text
+.global _fates_text
+_fates_text:
+
+.arm
+fn_0047A7C4:
+    @ StackTrace: castle::anonymous_namespace::ProcDataStoreSendMsgCore::End(void)
+    bx lr    @ 0047A7C4

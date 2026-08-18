@@ -3,6 +3,7 @@
 
 struct MI_JailPrisonerMenu_Empty {
     void OnSelect(void);
+    int BuildW(void);
 };
 
 #endif
