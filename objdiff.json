@@ -1404,6 +1404,15 @@
       "base_path": "build/tu-base/ComebackCamera_IsHitPos.o"
     },
     {
+      "name": "Compress_GetOverlapSize",
+      "target_path": "build/tu-targets/Compress_GetOverlapSize.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Compress_GetOverlapSize.o"
+    },
+    {
       "name": "ContentsReader_GetContentID",
       "target_path": "build/tu-targets/ContentsReader_GetContentID.o",
       "metadata": {
@@ -2464,6 +2473,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/HeightData_Clear.o"
+    },
+    {
+      "name": "HeightData_Setup",
+      "target_path": "build/tu-targets/HeightData_Setup.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/HeightData_Setup.o"
     },
     {
       "name": "HelpItemBase_Destructor",
@@ -3931,6 +3949,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/MovieViewer_Initialize.o"
+    },
+    {
+      "name": "MultiSound_GetSoundItem",
+      "target_path": "build/tu-targets/MultiSound_GetSoundItem.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/MultiSound_GetSoundItem.o"
     },
     {
       "name": "MuseumListItem_GetOnNumber",
@@ -6217,6 +6244,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/castle_SortiePositions_GetNum.o"
+    },
+    {
+      "name": "castle_cut_IsValid",
+      "target_path": "build/tu-targets/castle_cut_IsValid.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/castle_cut_IsValid.o"
     },
     {
       "name": "castle_cut_SetupTrade",
@@ -11592,6 +11628,15 @@
       "base_path": "build/tu-base/live2d_MHPageHeaderFixed_free_exe.o"
     },
     {
+      "name": "live2d_Map_size",
+      "target_path": "build/tu-targets/live2d_Map_size.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/live2d_Map_size.o"
+    },
+    {
       "name": "live2d_NullValue_isNull",
       "target_path": "build/tu-targets/live2d_NullValue_isNull.o",
       "metadata": {
@@ -11860,6 +11905,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/map_ProcMoveIntValue_SetValue.o"
+    },
+    {
+      "name": "map_ProcSequenceBattleCommon_IsSkip",
+      "target_path": "build/tu-targets/map_ProcSequenceBattleCommon_IsSkip.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/map_ProcSequenceBattleCommon_IsSkip.o"
     },
     {
       "name": "map_Route_Reset",

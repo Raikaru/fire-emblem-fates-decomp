@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 2002,
-  "translation_unit_count": 2918,
+  "implemented_function_count": 2008,
+  "translation_unit_count": 2924,
   "translation_units": [
     {
       "name": "AICannon_GetExclusive",
@@ -3594,6 +3594,28 @@
       "function_count": 1
     },
     {
+      "name": "Compress_GetOverlapSize",
+      "slug": "Compress_GetOverlapSize",
+      "state": "implemented",
+      "source": "src/Compress_GetOverlapSize.cpp",
+      "headers": [
+        "include/Compress.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00126A5C",
+          "source_name": "Compress::GetOverlapSize(const void*)",
+          "reference_label": "Compress_GetOverlapSize",
+          "cxx_symbol": "_ZN8Compress14GetOverlapSizeEPKv",
+          "retail_name": "Compress::GetOverlapSize(const void*)",
+          "address": "0x00126A5C",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_00126A5C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "ContentsReader_GetContentID",
       "slug": "ContentsReader_GetContentID",
       "state": "implemented",
@@ -6278,6 +6300,28 @@
           "address": "0x0017C584",
           "size": 32,
           "reference_assembly": "asm/retail/fn_0017C584.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "HeightData_Setup",
+      "slug": "HeightData_Setup",
+      "state": "implemented",
+      "source": "src/HeightData_Setup.cpp",
+      "headers": [
+        "include/DirectAccessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0017C5A4",
+          "source_name": "HeightData::Setup(int,int,HeightConst::Layer)",
+          "reference_label": "HeightData_Setup",
+          "cxx_symbol": "_ZN10HeightData5SetupEiiN11HeightConst5LayerE",
+          "retail_name": "HeightData::Setup(int,int,HeightConst::Layer)",
+          "address": "0x0017C5A4",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_0017C5A4.s"
         }
       ],
       "function_count": 1
@@ -9907,6 +9951,28 @@
           "address": "0x0019FBC8",
           "size": 4,
           "reference_assembly": "asm/retail/fn_0019FBC8.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "MultiSound_GetSoundItem",
+      "slug": "MultiSound_GetSoundItem",
+      "state": "implemented",
+      "source": "src/MultiSound_GetSoundItem.cpp",
+      "headers": [
+        "include/MultiSound.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0017D7F0",
+          "source_name": "MultiSound::GetSoundItem(int)",
+          "reference_label": "MultiSound_GetSoundItem",
+          "cxx_symbol": "_ZN10MultiSound12GetSoundItemEi",
+          "retail_name": "MultiSound::GetSoundItem(int)",
+          "address": "0x0017D7F0",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_0017D7F0.s"
         }
       ],
       "function_count": 1
@@ -15540,6 +15606,28 @@
           "address": "0x00540D90",
           "size": 52,
           "reference_assembly": "asm/retail/fn_00540D90.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "castle_cut_IsValid",
+      "slug": "castle_cut_IsValid",
+      "state": "implemented",
+      "source": "src/castle_cut_IsValid.cpp",
+      "headers": [
+        "include/castle_cut.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00469900",
+          "source_name": "castle::cut::IsValid(castle::TimeType)",
+          "reference_label": "castle_cut_IsValid",
+          "cxx_symbol": "_ZN6castle3cut7IsValidENS_8TimeTypeE",
+          "retail_name": "castle::cut::IsValid(castle::TimeType)",
+          "address": "0x00469900",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_00469900.s"
         }
       ],
       "function_count": 1
@@ -28710,6 +28798,28 @@
       "function_count": 1
     },
     {
+      "name": "live2d_Map_size",
+      "slug": "live2d_Map_size",
+      "state": "implemented",
+      "source": "src/live2d_Map_size.cpp",
+      "headers": [
+        "include/live2d_Map.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004A73AC",
+          "source_name": "live2d::Map::size(void)",
+          "reference_label": "live2d_Map_size",
+          "cxx_symbol": "_ZN6live2d3Map4sizeEv",
+          "retail_name": "live2d::Map::size(void)",
+          "address": "0x004A73AC",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_004A73AC.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "live2d_NullValue_isNull",
       "slug": "live2d_NullValue_isNull",
       "state": "implemented",
@@ -29375,6 +29485,28 @@
           "address": "0x003694C8",
           "size": 4,
           "reference_assembly": "asm/retail/fn_003694C8.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "map_ProcSequenceBattleCommon_IsSkip",
+      "slug": "map_ProcSequenceBattleCommon_IsSkip",
+      "state": "implemented",
+      "source": "src/map_ProcSequenceBattleCommon_IsSkip.cpp",
+      "headers": [
+        "include/map_ProcSequenceBattleCommon.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00526188",
+          "source_name": "map::ProcSequenceBattleCommon::IsSkip(void) const",
+          "reference_label": "map_ProcSequenceBattleCommon_IsSkip",
+          "cxx_symbol": "_ZNK3map24ProcSequenceBattleCommon6IsSkipEv",
+          "retail_name": "map::ProcSequenceBattleCommon::IsSkip(void) const",
+          "address": "0x00526188",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_00526188.s"
         }
       ],
       "function_count": 1
@@ -46498,10 +46630,9 @@
       "name": "Compress",
       "slug": "Compress",
       "state": "inventory",
-      "function_count": 3,
+      "function_count": 2,
       "function_labels": [
         "fn_00126A08",
-        "fn_00126A5C",
         "fn_00126A68"
       ]
     },
@@ -49359,9 +49490,8 @@
       "name": "HeightData",
       "slug": "HeightData",
       "state": "inventory",
-      "function_count": 11,
+      "function_count": 10,
       "function_labels": [
-        "fn_0017C5A4",
         "fn_0017C5B4",
         "fn_0017C698",
         "fn_00506828",
@@ -51846,9 +51976,8 @@
       "name": "MultiSound",
       "slug": "MultiSound",
       "state": "inventory",
-      "function_count": 2,
+      "function_count": 1,
       "function_labels": [
-        "fn_0017D7F0",
         "fn_0017D7FC"
       ]
     },
@@ -58367,7 +58496,7 @@
       "name": "castle",
       "slug": "castle_36e473c8",
       "state": "inventory",
-      "function_count": 2404,
+      "function_count": 2403,
       "function_labels": [
         "fn_00105020",
         "fn_00108960",
@@ -59089,7 +59218,6 @@
         "fn_00469878",
         "fn_00469890",
         "fn_004698A0",
-        "fn_00469900",
         "fn_00469910",
         "fn_00469920",
         "fn_00469980",
@@ -63526,7 +63654,7 @@
       "name": "live2d",
       "slug": "live2d",
       "state": "inventory",
-      "function_count": 356,
+      "function_count": 355,
       "function_labels": [
         "fn_0049E014",
         "fn_0049E08C",
@@ -63696,7 +63824,6 @@
         "fn_004A733C",
         "fn_004A7390",
         "fn_004A73A8",
-        "fn_004A73AC",
         "fn_004A73B8",
         "fn_004A7508",
         "fn_004A7518",
@@ -63890,7 +64017,7 @@
       "name": "map",
       "slug": "map_37745ed7",
       "state": "inventory",
-      "function_count": 1541,
+      "function_count": 1540,
       "function_labels": [
         "fn_00176E20",
         "fn_0017AB50",
@@ -65373,7 +65500,6 @@
         "fn_0052603C",
         "fn_005260A0",
         "fn_00526130",
-        "fn_00526188",
         "fn_005261A8",
         "fn_005261E4",
         "fn_005261EC",

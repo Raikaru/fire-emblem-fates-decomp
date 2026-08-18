@@ -417,11 +417,20 @@ struct CastleButton {
     void OnToggle(void) __attribute__((noinline,used));
 };
 
+namespace HeightConst {
+enum Layer {
+    Layer0
+};
+}
+
 struct HeightData {
-    unsigned char padding0[3];
+    unsigned char value0;
+    unsigned char value1;
+    unsigned char value2;
     unsigned char layer;
     unsigned short values[4];
     void Clear(void) __attribute__((noinline,used));
+    void Setup(int first, int second, HeightConst::Layer setupLayer) __attribute__((noinline,used));
 };
 
 struct PolyVertex {

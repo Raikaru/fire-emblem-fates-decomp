@@ -8,6 +8,7 @@ struct ProcSequenceBattleCommon {
     void SkipInputEnable(void);
     void SkipInputDisable(void);
     bool IsShow(void) const;
+    bool IsSkip(void) const __attribute__((noinline,used));
 
     void *vtable;             // 0x00
     unsigned char pad[0x2C];  // 0x04 - 0x2F

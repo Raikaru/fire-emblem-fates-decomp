@@ -19,9 +19,9 @@ reconstructed.
   reconstruction, and a Nintendo-signed repacked CCI are not yet complete.
 
 The numbers below are the values observed from the current registries and
-`config/implemented_tus.json`: 1,966 implemented TUs and 2,002 implemented
-functions; the regenerated manifest holds 2,918 logical TUs (952 inventory +
-1,966 implemented). Keep both registries synchronized by running the
+`config/implemented_tus.json`: 1,972 implemented TUs and 2,008 implemented
+functions; the regenerated manifest holds 2,924 logical TUs (952 inventory +
+1,972 implemented). Keep both registries synchronized by running the
 documented inventory pipeline; do not hand-edit generated files.
 
 ## Toolchain
@@ -111,10 +111,10 @@ generating the inventory rewrites the shared manifest and `objdiff.json`; run
 it only as part of the pipeline. `verify_tus.py` checks the manifest against
 retail symbols, and the objdiff CLI produces `build/verify/Fates_report.json`.
 The current report's `measures` block reports 26,117 code-bearing functions,
-1,668 matched (6.3866%), 17,396 matched code bytes (0.3277%), and a 0.3834%
+1,674 matched (6.4096%), 17,476 matched code bytes (0.3292%), and a 0.3849%
 fuzzy-match score. These values are regenerated artifacts, not estimates.
-The six-function VPS wave (`FileBase` data/cache accessors, `VertexBuffer`
-accessors, and `TalkLog::GetCurrent`) is 100% matched in objdiff and was also
+The two six-function VPS waves (`FileBase`, `VertexBuffer`, `TalkLog`, and
+small direct data/range accessors) are 100% matched in objdiff and were also
 byte-identical across independent ARMCC/WiBo builds on Linux.
 
 The self-contained progress dashboard can be generated from the same evidence:
