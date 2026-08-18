@@ -18,6 +18,7 @@ struct MenuItem {
     int GetHeight(void) const;
     int GetWidth(void) const __attribute__((noinline,used));
     int GetNextOffsetX(void) const;
+    int GetNextOffsetY(void) const;
     int IsEnable(void) const;
     int IsSelectable(void) const;
     int IsVisible(void) const;

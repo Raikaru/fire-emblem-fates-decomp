@@ -216,6 +216,15 @@
       "base_path": "build/tu-base/AcceShopTopMenuItem_BuildAttribute.o"
     },
     {
+      "name": "AccessorSetupMethods_ISFont_GetGlyphHeight",
+      "target_path": "build/tu-targets/AccessorSetupMethods_ISFont_GetGlyphHeight.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/AccessorSetupMethods_ISFont_GetGlyphHeight.o"
+    },
+    {
       "name": "AccessorSetupMethods_ISFont_GetGlyphMaxWidth",
       "target_path": "build/tu-targets/AccessorSetupMethods_ISFont_GetGlyphMaxWidth.o",
       "metadata": {
@@ -223,6 +232,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/AccessorSetupMethods_ISFont_GetGlyphMaxWidth.o"
+    },
+    {
+      "name": "AccessorSetupMethods_ISFont_GetSheetImage",
+      "target_path": "build/tu-targets/AccessorSetupMethods_ISFont_GetSheetImage.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/AccessorSetupMethods_ISFont_GetSheetImage.o"
     },
     {
       "name": "AccessoryAcitonData_Finalize",
@@ -889,6 +907,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/BattleWorld_OnPreDraw.o"
+    },
+    {
+      "name": "Belong_GetName",
+      "target_path": "build/tu-targets/Belong_GetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Belong_GetName.o"
     },
     {
       "name": "BindManager_BindManager_Wave75",
@@ -5724,6 +5751,15 @@
       "base_path": "build/tu-base/castle_Actor_GetColsShape.o"
     },
     {
+      "name": "castle_Actor_GetColsSize",
+      "target_path": "build/tu-targets/castle_Actor_GetColsSize.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/castle_Actor_GetColsSize.o"
+    },
+    {
       "name": "castle_Actor_GetColsType",
       "target_path": "build/tu-targets/castle_Actor_GetColsType.o",
       "metadata": {
@@ -5850,6 +5886,15 @@
       "base_path": "build/tu-base/castle_BuildingDining_PreDestroy.o"
     },
     {
+      "name": "castle_BuildingDispos_Data_GetColsRadius",
+      "target_path": "build/tu-targets/castle_BuildingDispos_Data_GetColsRadius.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/castle_BuildingDispos_Data_GetColsRadius.o"
+    },
+    {
       "name": "castle_BuildingDispos_Data_GetColsShape",
       "target_path": "build/tu-targets/castle_BuildingDispos_Data_GetColsShape.o",
       "metadata": {
@@ -5857,6 +5902,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/castle_BuildingDispos_Data_GetColsShape.o"
+    },
+    {
+      "name": "castle_BuildingDispos_Data_GetFieldObject",
+      "target_path": "build/tu-targets/castle_BuildingDispos_Data_GetFieldObject.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/castle_BuildingDispos_Data_GetFieldObject.o"
     },
     {
       "name": "castle_BuildingDispos_Data_IsColsReflect",
@@ -6487,6 +6541,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/debug_MenuItem_GetNextOffsetX.o"
+    },
+    {
+      "name": "debug_MenuItem_GetNextOffsetY",
+      "target_path": "build/tu-targets/debug_MenuItem_GetNextOffsetY.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/debug_MenuItem_GetNextOffsetY.o"
     },
     {
       "name": "debug_MenuItem_GetWidth",
@@ -11635,6 +11698,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/live2d_DDTexture_getType.o"
+    },
+    {
+      "name": "live2d_Double_toInt",
+      "target_path": "build/tu-targets/live2d_Double_toInt.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/live2d_Double_toInt.o"
     },
     {
       "name": "live2d_DrawParam_setupDraw",
@@ -17134,6 +17206,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/title_BaseMenuItem_GetName.o"
+    },
+    {
+      "name": "title_BaseMenuItem_GetWidth",
+      "target_path": "build/tu-targets/title_BaseMenuItem_GetWidth.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/title_BaseMenuItem_GetWidth.o"
     },
     {
       "name": "title_BaseMenu_CursorOffsetY_Big",

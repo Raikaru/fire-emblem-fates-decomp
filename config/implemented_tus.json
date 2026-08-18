@@ -42084,6 +42084,196 @@
           "reference_assembly": "asm/retail/fn_0053D734.s"
         }
       ]
+    },
+    {
+      "name": "live2d_Double_toInt",
+      "slug": "live2d_Double_toInt",
+      "state": "implemented",
+      "source": "src/live2d_Double_toInt.cpp",
+      "headers": [
+        "include/live2d_Double.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004A8F08",
+          "source_name": "live2d::Double::toInt(int)",
+          "reference_label": "live2d_Double_toInt",
+          "cxx_symbol": "_ZN6live2d6Double5toIntEi",
+          "retail_name": "live2d::Double::toInt(int)",
+          "address": "0x004A8F08",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_004A8F08.s"
+        }
+      ]
+    },
+    {
+      "name": "debug_MenuItem_GetNextOffsetY",
+      "slug": "debug_MenuItem_GetNextOffsetY",
+      "state": "implemented",
+      "source": "src/debug_MenuItem_GetNextOffsetY.cpp",
+      "headers": [
+        "include/debug_MenuItem.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0053D210",
+          "source_name": "debug::MenuItem::GetNextOffsetY(void) const",
+          "reference_label": "debug_MenuItem_GetNextOffsetY",
+          "cxx_symbol": "_ZNK5debug8MenuItem14GetNextOffsetYEv",
+          "retail_name": "debug::MenuItem::GetNextOffsetY(void) const",
+          "address": "0x0053D210",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_0053D210.s"
+        }
+      ]
+    },
+    {
+      "name": "title_BaseMenuItem_GetWidth",
+      "slug": "title_BaseMenuItem_GetWidth",
+      "state": "implemented",
+      "source": "src/title_BaseMenuItem_GetWidth.cpp",
+      "headers": [
+        "include/title_BaseMenuItem.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0053D3B0",
+          "source_name": "title::BaseMenuItem::GetWidth(title::BaseMenu::ITEM_SIZE) const",
+          "reference_label": "title_BaseMenuItem_GetWidth",
+          "cxx_symbol": "_ZNK5title12BaseMenuItem8GetWidthENS_8BaseMenu9ITEM_SIZEE",
+          "retail_name": "title::BaseMenuItem::GetWidth(title::BaseMenu::ITEM_SIZE) const",
+          "address": "0x0053D3B0",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_0053D3B0.s"
+        }
+      ]
+    },
+    {
+      "name": "Belong_GetName",
+      "slug": "Belong_GetName",
+      "state": "implemented",
+      "source": "src/Belong_GetName.cpp",
+      "headers": [
+        "include/BelongNameBand50.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0053D44C",
+          "source_name": "Belong::GetName(void) const",
+          "reference_label": "Belong_GetName",
+          "cxx_symbol": "_ZNK6Belong7GetNameEv",
+          "retail_name": "Belong::GetName(void) const",
+          "address": "0x0053D44C",
+          "size": 8,
+          "reference_assembly": "asm/retail/fn_0053D44C.s"
+        }
+      ]
+    },
+    {
+      "name": "AccessorSetupMethods_ISFont_GetSheetImage",
+      "slug": "AccessorSetupMethods_ISFont_GetSheetImage",
+      "state": "implemented",
+      "source": "src/AccessorSetupMethods_ISFont_GetSheetImage.cpp",
+      "headers": [
+        "include/AccessorSetupMethods.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0053D708",
+          "source_name": "ISFont::GetSheetImage(int) const",
+          "reference_label": "ISFont_GetSheetImage",
+          "cxx_symbol": "_ZNK6ISFont13GetSheetImageEi",
+          "retail_name": "ISFont::GetSheetImage(int) const",
+          "address": "0x0053D708",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_0053D708.s"
+        }
+      ]
+    },
+    {
+      "name": "AccessorSetupMethods_ISFont_GetGlyphHeight",
+      "slug": "AccessorSetupMethods_ISFont_GetGlyphHeight",
+      "state": "implemented",
+      "source": "src/AccessorSetupMethods_ISFont_GetGlyphHeight.cpp",
+      "headers": [
+        "include/AccessorSetupMethods.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0053D720",
+          "source_name": "ISFont::GetGlyphHeight(void) const",
+          "reference_label": "ISFont_GetGlyphHeight",
+          "cxx_symbol": "_ZNK6ISFont14GetGlyphHeightEv",
+          "retail_name": "ISFont::GetGlyphHeight(void) const",
+          "address": "0x0053D720",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_0053D720.s"
+        }
+      ]
+    },
+    {
+      "name": "castle_BuildingDispos_Data_GetColsRadius",
+      "slug": "castle_BuildingDispos_Data_GetColsRadius",
+      "state": "implemented",
+      "source": "src/castle_BuildingDispos_Data_GetColsRadius.cpp",
+      "headers": [
+        "include/castle_BuildingDispos.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0053FC54",
+          "source_name": "castle::BuildingDispos::Data::GetColsRadius(void) const",
+          "reference_label": "castle_BuildingDispos_Data_GetColsRadius",
+          "cxx_symbol": "_ZNK6castle14BuildingDispos4Data13GetColsRadiusEv",
+          "retail_name": "castle::BuildingDispos::Data::GetColsRadius(void) const",
+          "address": "0x0053FC54",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_0053FC54.s"
+        }
+      ]
+    },
+    {
+      "name": "castle_BuildingDispos_Data_GetFieldObject",
+      "slug": "castle_BuildingDispos_Data_GetFieldObject",
+      "state": "implemented",
+      "source": "src/castle_BuildingDispos_Data_GetFieldObject.cpp",
+      "headers": [
+        "include/GetFieldObjectBand50.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0053FCD0",
+          "source_name": "castle::BuildingDispos::Data::GetFieldObject(void) const",
+          "reference_label": "castle_BuildingDispos_Data_GetFieldObject",
+          "cxx_symbol": "_ZNK6castle14BuildingDispos4Data14GetFieldObjectEv",
+          "retail_name": "castle::BuildingDispos::Data::GetFieldObject(void) const",
+          "address": "0x0053FCD0",
+          "size": 8,
+          "reference_assembly": "asm/retail/fn_0053FCD0.s"
+        }
+      ]
+    },
+    {
+      "name": "castle_Actor_GetColsSize",
+      "slug": "castle_Actor_GetColsSize",
+      "state": "implemented",
+      "source": "src/castle_Actor_GetColsSize.cpp",
+      "headers": [
+        "include/castle_Actor.h",
+        "include/MTX.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_005416C8",
+          "source_name": "castle::Actor::GetColsSize(void) const",
+          "reference_label": "castle_Actor_GetColsSize",
+          "cxx_symbol": "_ZNK6castle5Actor11GetColsSizeEv",
+          "retail_name": "castle::Actor::GetColsSize(void) const",
+          "address": "0x005416C8",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_005416C8.s"
+        }
+      ]
     }
   ]
 }

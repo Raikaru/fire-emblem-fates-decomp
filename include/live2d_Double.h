@@ -8,6 +8,7 @@ struct Double : Value {
     unsigned char pad[8];
     double value;
     double toDouble(double);
+    int toInt(int) __attribute__((noinline,used));
 };
 }
 

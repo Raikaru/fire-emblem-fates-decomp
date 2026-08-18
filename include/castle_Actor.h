@@ -1,6 +1,12 @@
 #ifndef FATES_CASTLE_ACTOR_H
 #define FATES_CASTLE_ACTOR_H
 
+namespace nn {
+namespace math {
+struct VEC3;
+}
+}
+
 namespace castle {
 struct Actor {
     unsigned char pad[0x5c];
@@ -13,6 +19,8 @@ struct Actor {
     int GetColsPriority(void) const;
     int GetColsShape(void) const;
     int GetColsType(void) const;
+    nn::math::VEC3 GetColsSize(void) const
+        __attribute__((noinline,used));
     int IsColsEnable(void) const;
     int IsColsReflect(void) const;
 };

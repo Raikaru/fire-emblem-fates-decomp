@@ -19,9 +19,9 @@ reconstructed.
   reconstruction, and a Nintendo-signed repacked CCI are not yet complete.
 
 The numbers below are the values observed from the current registries and
-`config/implemented_tus.json`: 1,983 implemented TUs and 2,019 implemented
-functions; the regenerated manifest holds 2,935 logical TUs (952 inventory +
-1,983 implemented). Keep both registries synchronized by running the
+`config/implemented_tus.json`: 1,992 implemented TUs and 2,028 implemented
+functions; the regenerated manifest holds 2,944 logical TUs (952 inventory +
+1,992 implemented). Keep both registries synchronized by running the
 documented inventory pipeline; do not hand-edit generated files.
 
 ## Toolchain
@@ -111,12 +111,14 @@ generating the inventory rewrites the shared manifest and `objdiff.json`; run
 it only as part of the pipeline. `verify_tus.py` checks the manifest against
 retail symbols, and the objdiff CLI produces `build/verify/Fates_report.json`.
 The current report's `measures` block reports 26,117 code-bearing functions,
-1,685 matched (6.4517%), 17,636 matched code bytes (0.3322%), and a 0.3879%
+1,690 matched (6.4709%), 17,724 matched code bytes (0.3339%), and a 0.3903%
 fuzzy-match score. These values are regenerated artifacts, not estimates.
-The four VPS waves (23 compact accessors across `FileBase`, `VertexBuffer`,
-`TalkLog`, `Model`, `Unit`, Live2D, title, debug, and related data/range
-classes) are 100% matched in objdiff and were also byte-identical across
-independent ARMCC/WiBo builds on Linux.
+The five VPS waves now cover 32 compact accessors across `FileBase`,
+`VertexBuffer`, `TalkLog`, `Model`, `Unit`, Live2D, title, debug, castle, and
+related data/range classes. Twenty-eight standalone objects are 100% matched
+in objdiff; four additional wave-5 functions have raw `.text` bytes matching
+retail but retain branch or PC-relative relocation records for canonical-link
+validation. The wave objects are independently reproducible with ARMCC/WiBo.
 
 The self-contained progress dashboard can be generated from the same evidence:
 
