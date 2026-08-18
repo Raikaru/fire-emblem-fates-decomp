@@ -3114,6 +3114,15 @@
       "base_path": "build/tu-base/LeaveMenuSequence_Exit.o"
     },
     {
+      "name": "LightSet_GetSkyWeight",
+      "target_path": "build/tu-targets/LightSet_GetSkyWeight.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/LightSet_GetSkyWeight.o"
+    },
+    {
       "name": "LightSet_Reset",
       "target_path": "build/tu-targets/LightSet_Reset.o",
       "metadata": {
@@ -4669,6 +4678,24 @@
         "complete": false
       },
       "base_path": "build/tu-base/Reliance_GetLevelPoint.o"
+    },
+    {
+      "name": "Reliance_GetMaxLevel",
+      "target_path": "build/tu-targets/Reliance_GetMaxLevel.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Reliance_GetMaxLevel.o"
+    },
+    {
+      "name": "Reliance_GetMaxPoint",
+      "target_path": "build/tu-targets/Reliance_GetMaxPoint.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Reliance_GetMaxPoint.o"
     },
     {
       "name": "ResObject_GetAlign",

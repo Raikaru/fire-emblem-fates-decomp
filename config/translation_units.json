@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 2075,
-  "translation_unit_count": 2991,
+  "implemented_function_count": 2078,
+  "translation_unit_count": 2994,
   "translation_units": [
     {
       "name": "AICannon_GetExclusive",
@@ -7867,6 +7867,28 @@
       "function_count": 1
     },
     {
+      "name": "LightSet_GetSkyWeight",
+      "slug": "LightSet_GetSkyWeight",
+      "state": "implemented",
+      "source": "src/LightSet_GetSkyWeight.cpp",
+      "headers": [
+        "include/vps_wave14_light_reliance_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0054614C",
+          "source_name": "LightSet::GetSkyWeight(void) const",
+          "reference_label": "LightSet_GetSkyWeight",
+          "cxx_symbol": "_ZNK8LightSet12GetSkyWeightEv",
+          "retail_name": "LightSet::GetSkyWeight(void) const",
+          "address": "0x0054614C",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_0054614C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "LightSet_Reset",
       "slug": "LightSet_Reset",
       "state": "implemented",
@@ -11731,6 +11753,50 @@
           "address": "0x00546864",
           "size": 20,
           "reference_assembly": "asm/retail/fn_00546864.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "Reliance_GetMaxLevel",
+      "slug": "Reliance_GetMaxLevel",
+      "state": "implemented",
+      "source": "src/Reliance_GetMaxLevel.cpp",
+      "headers": [
+        "include/vps_wave14_light_reliance_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_005467F0",
+          "source_name": "Reliance::GetMaxLevel(void) const",
+          "reference_label": "Reliance_GetMaxLevel",
+          "cxx_symbol": "_ZNK8Reliance11GetMaxLevelEv",
+          "retail_name": "Reliance::GetMaxLevel(void) const",
+          "address": "0x005467F0",
+          "size": 68,
+          "reference_assembly": "asm/retail/fn_005467F0.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "Reliance_GetMaxPoint",
+      "slug": "Reliance_GetMaxPoint",
+      "state": "implemented",
+      "source": "src/Reliance_GetMaxPoint.cpp",
+      "headers": [
+        "include/vps_wave14_light_reliance_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00546834",
+          "source_name": "Reliance::GetMaxPoint(void) const",
+          "reference_label": "Reliance_GetMaxPoint",
+          "cxx_symbol": "_ZNK8Reliance11GetMaxPointEv",
+          "retail_name": "Reliance::GetMaxPoint(void) const",
+          "address": "0x00546834",
+          "size": 48,
+          "reference_assembly": "asm/retail/fn_00546834.s"
         }
       ],
       "function_count": 1
@@ -51898,14 +51964,13 @@
       "name": "LightSet",
       "slug": "LightSet",
       "state": "inventory",
-      "function_count": 12,
+      "function_count": 11,
       "function_labels": [
         "fn_004EC200",
         "fn_004EC300",
         "fn_004EC734",
         "fn_004EC940",
         "fn_005460B8",
-        "fn_0054614C",
         "fn_00546164",
         "fn_005461F8",
         "fn_005462C8",
@@ -55513,7 +55578,7 @@
       "name": "Reliance",
       "slug": "Reliance",
       "state": "inventory",
-      "function_count": 12,
+      "function_count": 10,
       "function_labels": [
         "fn_004F0F38",
         "fn_004F0F98",
@@ -55523,8 +55588,6 @@
         "fn_004F11F8",
         "fn_004F1284",
         "fn_004F12D8",
-        "fn_005467F0",
-        "fn_00546834",
         "fn_00546878",
         "fn_005468C4"
       ]
