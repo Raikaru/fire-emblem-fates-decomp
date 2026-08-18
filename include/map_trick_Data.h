@@ -9,6 +9,7 @@ struct Data {
 
     unsigned char pad[0x0c];  // 0x00 - 0x0B
     unsigned char type;       // 0x0C
+    int IsCannon(void) const __attribute__((noinline,used));
 };
 
 struct EnumeratorEnhance {

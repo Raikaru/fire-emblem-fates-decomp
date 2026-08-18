@@ -6003,6 +6003,24 @@
       "base_path": "build/tu-base/castle_CastleBuilding_Data_IsFood.o"
     },
     {
+      "name": "castle_CastleBuilding_Data_IsGolem",
+      "target_path": "build/tu-targets/castle_CastleBuilding_Data_IsGolem.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/castle_CastleBuilding_Data_IsGolem.o"
+    },
+    {
+      "name": "castle_CastleBuilding_Data_IsStatue",
+      "target_path": "build/tu-targets/castle_CastleBuilding_Data_IsStatue.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/castle_CastleBuilding_Data_IsStatue.o"
+    },
+    {
       "name": "castle_CastleBuilding_Data_Predicates",
       "target_path": "build/tu-targets/castle_CastleBuilding_Data_Predicates.o",
       "metadata": {
@@ -6426,6 +6444,15 @@
       "base_path": "build/tu-base/castle_msgdata_BattleWin_GetEvaluationIcon.o"
     },
     {
+      "name": "castle_msgdata_BattleWin_GetSummaryIcon",
+      "target_path": "build/tu-targets/castle_msgdata_BattleWin_GetSummaryIcon.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/castle_msgdata_BattleWin_GetSummaryIcon.o"
+    },
+    {
       "name": "castle_msgdata_Establishment_GetEvaluationVisit",
       "target_path": "build/tu-targets/castle_msgdata_Establishment_GetEvaluationVisit.o",
       "metadata": {
@@ -6534,6 +6561,15 @@
       "base_path": "build/tu-base/debug_MenuItem_GetHelp.o"
     },
     {
+      "name": "debug_MenuItem_GetName",
+      "target_path": "build/tu-targets/debug_MenuItem_GetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/debug_MenuItem_GetName.o"
+    },
+    {
       "name": "debug_MenuItem_GetNextOffsetX",
       "target_path": "build/tu-targets/debug_MenuItem_GetNextOffsetX.o",
       "metadata": {
@@ -6622,6 +6658,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/debug_MenuItem_YCall.o"
+    },
+    {
+      "name": "debug_Menu_IsActive",
+      "target_path": "build/tu-targets/debug_Menu_IsActive.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/debug_Menu_IsActive.o"
     },
     {
       "name": "face_FaceData_GetStandCenterOffset",
@@ -9160,6 +9205,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/fn_0040CAC0.o"
+    },
+    {
+      "name": "fn_0040E72C",
+      "target_path": "build/tu-targets/fn_0040E72C.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/fn_0040E72C.o"
     },
     {
       "name": "fn_0040F51C",
@@ -12202,6 +12256,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/map_sound_Se_AttackNoDamage.o"
+    },
+    {
+      "name": "map_trick_Data_IsCannon",
+      "target_path": "build/tu-targets/map_trick_Data_IsCannon.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/map_trick_Data_IsCannon.o"
     },
     {
       "name": "map_trick_Enumerator_IsExclusion",
@@ -17935,6 +17998,87 @@
         "complete": false
       },
       "base_path": "build/tu-base/versus_Config_getters.o"
+    },
+    {
+      "name": "vps_wave7_CameraBase_IsBlending",
+      "target_path": "build/tu-targets/vps_wave7_CameraBase_IsBlending.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave7_CameraBase_IsBlending.o"
+    },
+    {
+      "name": "vps_wave7_ContentInfo_IsOnDevice",
+      "target_path": "build/tu-targets/vps_wave7_ContentInfo_IsOnDevice.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave7_ContentInfo_IsOnDevice.o"
+    },
+    {
+      "name": "vps_wave7_ContentInfo_IsOwned",
+      "target_path": "build/tu-targets/vps_wave7_ContentInfo_IsOwned.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave7_ContentInfo_IsOwned.o"
+    },
+    {
+      "name": "vps_wave7_ContentSet_GetNumContents",
+      "target_path": "build/tu-targets/vps_wave7_ContentSet_GetNumContents.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave7_ContentSet_GetNumContents.o"
+    },
+    {
+      "name": "vps_wave7_DataStoreSearchParam_IsUse",
+      "target_path": "build/tu-targets/vps_wave7_DataStoreSearchParam_IsUse.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave7_DataStoreSearchParam_IsUse.o"
+    },
+    {
+      "name": "vps_wave7_InetAddress_GetAddress",
+      "target_path": "build/tu-targets/vps_wave7_InetAddress_GetAddress.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave7_InetAddress_GetAddress.o"
+    },
+    {
+      "name": "vps_wave7_InetAddress_IsValidAddress",
+      "target_path": "build/tu-targets/vps_wave7_InetAddress_IsValidAddress.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave7_InetAddress_IsValidAddress.o"
+    },
+    {
+      "name": "vps_wave7_LocalNetwork_GetSessionId",
+      "target_path": "build/tu-targets/vps_wave7_LocalNetwork_GetSessionId.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave7_LocalNetwork_GetSessionId.o"
+    },
+    {
+      "name": "vps_wave7_Transport_GetKeepAliveInterval",
+      "target_path": "build/tu-targets/vps_wave7_Transport_GetKeepAliveInterval.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave7_Transport_GetKeepAliveInterval.o"
     },
     {
       "name": "zActor_GetModelName",

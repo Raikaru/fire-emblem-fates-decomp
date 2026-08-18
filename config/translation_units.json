@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 2028,
-  "translation_unit_count": 2944,
+  "implemented_function_count": 2044,
+  "translation_unit_count": 2960,
   "translation_units": [
     {
       "name": "AICannon_GetExclusive",
@@ -15008,6 +15008,50 @@
       "function_count": 1
     },
     {
+      "name": "castle_CastleBuilding_Data_IsGolem",
+      "slug": "castle_CastleBuilding_Data_IsGolem",
+      "state": "implemented",
+      "source": "src/castle_CastleBuilding_Data_IsGolem.cpp",
+      "headers": [
+        "include/NextLayoutMethods4.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_005409A4",
+          "source_name": "castle::CastleBuilding::Data::IsGolem(void) const",
+          "reference_label": "castle_CastleBuilding_Data_IsGolem",
+          "cxx_symbol": "_ZNK6castle14CastleBuilding4Data7IsGolemEv",
+          "retail_name": "castle::CastleBuilding::Data::IsGolem(void) const",
+          "address": "0x005409A4",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_005409A4.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "castle_CastleBuilding_Data_IsStatue",
+      "slug": "castle_CastleBuilding_Data_IsStatue",
+      "state": "implemented",
+      "source": "src/castle_CastleBuilding_Data_IsStatue.cpp",
+      "headers": [
+        "include/NextLayoutMethods4.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00540A14",
+          "source_name": "castle::CastleBuilding::Data::IsStatue(void) const",
+          "reference_label": "castle_CastleBuilding_Data_IsStatue",
+          "cxx_symbol": "_ZNK6castle14CastleBuilding4Data8IsStatueEv",
+          "retail_name": "castle::CastleBuilding::Data::IsStatue(void) const",
+          "address": "0x00540A14",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_00540A14.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "castle_CastleBuilding_Data_Predicates",
       "slug": "castle_CastleBuilding_Data_Predicates",
       "state": "implemented",
@@ -16052,6 +16096,28 @@
       "function_count": 1
     },
     {
+      "name": "castle_msgdata_BattleWin_GetSummaryIcon",
+      "slug": "castle_msgdata_BattleWin_GetSummaryIcon",
+      "state": "implemented",
+      "source": "src/castle_msgdata_BattleWin_GetSummaryIcon.cpp",
+      "headers": [
+        "include/castle_msgdata_BattleWin.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00542BB0",
+          "source_name": "castle::msgdata::BattleWin::GetSummaryIcon(void) const",
+          "reference_label": "castle_msgdata_BattleWin_GetSummaryIcon",
+          "cxx_symbol": "_ZNK6castle7msgdata9BattleWin14GetSummaryIconEv",
+          "retail_name": "castle::msgdata::BattleWin::GetSummaryIcon(void) const",
+          "address": "0x00542BB0",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_00542BB0.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "castle_msgdata_Establishment_GetEvaluationVisit",
       "slug": "castle_msgdata_Establishment_GetEvaluationVisit",
       "state": "implemented",
@@ -16316,6 +16382,28 @@
       "function_count": 1
     },
     {
+      "name": "debug_MenuItem_GetName",
+      "slug": "debug_MenuItem_GetName",
+      "state": "implemented",
+      "source": "src/debug_MenuItem_GetName.cpp",
+      "headers": [
+        "include/debug_MenuItem.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0053D288",
+          "source_name": "debug::MenuItem::GetName(void) const",
+          "reference_label": "debug_MenuItem_GetName",
+          "cxx_symbol": "_ZNK5debug8MenuItem7GetNameEv",
+          "retail_name": "debug::MenuItem::GetName(void) const",
+          "address": "0x0053D288",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_0053D288.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "debug_MenuItem_GetNextOffsetX",
       "slug": "debug_MenuItem_GetNextOffsetX",
       "state": "implemented",
@@ -16531,6 +16619,28 @@
           "address": "0x00421824",
           "size": 8,
           "reference_assembly": "asm/retail/fn_00421824.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "debug_Menu_IsActive",
+      "slug": "debug_Menu_IsActive",
+      "state": "implemented",
+      "source": "src/debug_Menu_IsActive.cpp",
+      "headers": [
+        "include/debug_Menu.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0053D0AC",
+          "source_name": "debug::Menu::IsActive(void) const",
+          "reference_label": "debug_Menu_IsActive",
+          "cxx_symbol": "_ZNK5debug4Menu8IsActiveEv",
+          "retail_name": "debug::Menu::IsActive(void) const",
+          "address": "0x0053D0AC",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_0053D0AC.s"
         }
       ],
       "function_count": 1
@@ -22752,6 +22862,28 @@
           "address": "0x0040CAC0",
           "size": 4,
           "reference_assembly": "asm/retail/fn_0040CAC0.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "fn_0040E72C",
+      "slug": "fn_0040E72C",
+      "state": "implemented",
+      "source": "src/fn_0040E72C.cpp",
+      "headers": [
+        "include/fn_0040E72C.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0040E72C",
+          "source_name": "link::castle::anonymous_namespace::DataIdData::operator=(const link::castle::anonymous_namespace::DataIdData&)",
+          "reference_label": "link_castle_DataIdData_operator_assign",
+          "cxx_symbol": "_ZN4link6castle39_GLOBAL__N__15_fn_0040E72C_cpp_6724033710DataIdDataaSERKS2_",
+          "retail_name": "link::castle::anonymous_namespace::DataIdData::operator=(const link::castle::anonymous_namespace::DataIdData&)",
+          "address": "0x0040E72C",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_0040E72C.s"
         }
       ],
       "function_count": 1
@@ -30212,6 +30344,28 @@
           "address": "0x00398180",
           "size": 4,
           "reference_assembly": "asm/retail/fn_00398180.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "map_trick_Data_IsCannon",
+      "slug": "map_trick_Data_IsCannon",
+      "state": "implemented",
+      "source": "src/map_trick_Data_IsCannon.cpp",
+      "headers": [
+        "include/map_trick_Data.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00526D80",
+          "source_name": "map::trick::Data::IsCannon(void) const",
+          "reference_label": "map_trick_Data_IsCannon",
+          "cxx_symbol": "_ZNK3map5trick4Data8IsCannonEv",
+          "retail_name": "map::trick::Data::IsCannon(void) const",
+          "address": "0x00526D80",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_00526D80.s"
         }
       ],
       "function_count": 1
@@ -44259,6 +44413,204 @@
         }
       ],
       "function_count": 4
+    },
+    {
+      "name": "vps_wave7_CameraBase_IsBlending",
+      "slug": "vps_wave7_CameraBase_IsBlending",
+      "state": "implemented",
+      "source": "src/vps_wave7_CameraBase_IsBlending.cpp",
+      "headers": [
+        "include/vps_wave7_system_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00536678",
+          "source_name": "game::graphics::CameraBase::IsBlending(void) const",
+          "reference_label": "game_graphics_CameraBase_IsBlending",
+          "cxx_symbol": "_ZNK4game8graphics10CameraBase10IsBlendingEv",
+          "retail_name": "game::graphics::CameraBase::IsBlending(void) const",
+          "address": "0x00536678",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_00536678.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave7_ContentInfo_IsOnDevice",
+      "slug": "vps_wave7_ContentInfo_IsOnDevice",
+      "state": "implemented",
+      "source": "src/vps_wave7_ContentInfo_IsOnDevice.cpp",
+      "headers": [
+        "include/vps_wave7_system_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0050DF5C",
+          "source_name": "nn::ec::CTR::ContentInfo::IsOnDevice(void) const",
+          "reference_label": "nn_ec_CTR_ContentInfo_IsOnDevice",
+          "cxx_symbol": "_ZNK2nn2ec3CTR11ContentInfo10IsOnDeviceEv",
+          "retail_name": "nn::ec::CTR::ContentInfo::IsOnDevice(void) const",
+          "address": "0x0050DF5C",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_0050DF5C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave7_ContentInfo_IsOwned",
+      "slug": "vps_wave7_ContentInfo_IsOwned",
+      "state": "implemented",
+      "source": "src/vps_wave7_ContentInfo_IsOwned.cpp",
+      "headers": [
+        "include/vps_wave7_system_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0050DF6C",
+          "source_name": "nn::ec::CTR::ContentInfo::IsOwned(void) const",
+          "reference_label": "nn_ec_CTR_ContentInfo_IsOwned",
+          "cxx_symbol": "_ZNK2nn2ec3CTR11ContentInfo7IsOwnedEv",
+          "retail_name": "nn::ec::CTR::ContentInfo::IsOwned(void) const",
+          "address": "0x0050DF6C",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_0050DF6C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave7_ContentSet_GetNumContents",
+      "slug": "vps_wave7_ContentSet_GetNumContents",
+      "state": "implemented",
+      "source": "src/vps_wave7_ContentSet_GetNumContents.cpp",
+      "headers": [
+        "include/vps_wave7_system_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0050DB04",
+          "source_name": "nn::ec::CTR::ContentSet::GetNumContents(void) const",
+          "reference_label": "nn_ec_CTR_ContentSet_GetNumContents",
+          "cxx_symbol": "_ZNK2nn2ec3CTR10ContentSet14GetNumContentsEv",
+          "retail_name": "nn::ec::CTR::ContentSet::GetNumContents(void) const",
+          "address": "0x0050DB04",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_0050DB04.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave7_DataStoreSearchParam_IsUse",
+      "slug": "vps_wave7_DataStoreSearchParam_IsUse",
+      "state": "implemented",
+      "source": "src/vps_wave7_DataStoreSearchParam_IsUse.cpp",
+      "headers": [
+        "include/vps_wave7_system_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00539C78",
+          "source_name": "link::castle::DataStoreSearchParam::IsUse(link::castle::DataStoreSearchParam::UseFlag) const",
+          "reference_label": "link_castle_DataStoreSearchParam_IsUse",
+          "cxx_symbol": "_ZNK4link6castle20DataStoreSearchParam5IsUseENS1_7UseFlagE",
+          "retail_name": "link::castle::DataStoreSearchParam::IsUse(link::castle::DataStoreSearchParam::UseFlag) const",
+          "address": "0x00539C78",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_00539C78.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave7_InetAddress_GetAddress",
+      "slug": "vps_wave7_InetAddress_GetAddress",
+      "state": "implemented",
+      "source": "src/vps_wave7_InetAddress_GetAddress.cpp",
+      "headers": [
+        "include/vps_wave7_system_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00511558",
+          "source_name": "nn::nex::InetAddress::GetAddress(void) const",
+          "reference_label": "nn_nex_InetAddress_GetAddress",
+          "cxx_symbol": "_ZNK2nn3nex11InetAddress10GetAddressEv",
+          "retail_name": "nn::nex::InetAddress::GetAddress(void) const",
+          "address": "0x00511558",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_00511558.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave7_InetAddress_IsValidAddress",
+      "slug": "vps_wave7_InetAddress_IsValidAddress",
+      "state": "implemented",
+      "source": "src/vps_wave7_InetAddress_IsValidAddress.cpp",
+      "headers": [
+        "include/vps_wave7_system_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_005158CC",
+          "source_name": "nn::pia::common::InetAddress::IsValidAddress(void) const",
+          "reference_label": "nn_pia_common_InetAddress_IsValidAddress",
+          "cxx_symbol": "_ZNK2nn3pia6common11InetAddress14IsValidAddressEv",
+          "retail_name": "nn::pia::common::InetAddress::IsValidAddress(void) const",
+          "address": "0x005158CC",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_005158CC.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave7_LocalNetwork_GetSessionId",
+      "slug": "vps_wave7_LocalNetwork_GetSessionId",
+      "state": "implemented",
+      "source": "src/vps_wave7_LocalNetwork_GetSessionId.cpp",
+      "headers": [
+        "include/vps_wave7_system_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00514858",
+          "source_name": "nn::pia::local::LocalNetwork::GetSessionId(void) const",
+          "reference_label": "nn_pia_local_LocalNetwork_GetSessionId",
+          "cxx_symbol": "_ZNK2nn3pia5local12LocalNetwork12GetSessionIdEv",
+          "retail_name": "nn::pia::local::LocalNetwork::GetSessionId(void) const",
+          "address": "0x00514858",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_00514858.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave7_Transport_GetKeepAliveInterval",
+      "slug": "vps_wave7_Transport_GetKeepAliveInterval",
+      "state": "implemented",
+      "source": "src/vps_wave7_Transport_GetKeepAliveInterval.cpp",
+      "headers": [
+        "include/vps_wave7_system_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0051A164",
+          "source_name": "nn::pia::transport::Transport::GetKeepAliveInterval(void) const",
+          "reference_label": "nn_pia_transport_Transport_GetKeepAliveInterval",
+          "cxx_symbol": "_ZNK2nn3pia9transport9Transport20GetKeepAliveIntervalEv",
+          "retail_name": "nn::pia::transport::Transport::GetKeepAliveInterval(void) const",
+          "address": "0x0051A164",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_0051A164.s"
+        }
+      ],
+      "function_count": 1
     },
     {
       "name": "zActor_GetModelName",
@@ -58929,7 +59281,7 @@
       "name": "castle",
       "slug": "castle_36e473c8",
       "state": "inventory",
-      "function_count": 2399,
+      "function_count": 2396,
       "function_labels": [
         "fn_00105020",
         "fn_00108960",
@@ -61239,9 +61591,7 @@
         "fn_00540790",
         "fn_00540898",
         "fn_005408A0",
-        "fn_005409A4",
         "fn_005409C0",
-        "fn_00540A14",
         "fn_00540A7C",
         "fn_00540AFC",
         "fn_00540B4C",
@@ -61312,7 +61662,6 @@
         "fn_00542B34",
         "fn_00542B6C",
         "fn_00542BA4",
-        "fn_00542BB0",
         "fn_00542BC4",
         "fn_00542C04",
         "fn_00542C4C",
@@ -61386,7 +61735,7 @@
       "name": "debug",
       "slug": "debug",
       "state": "inventory",
-      "function_count": 32,
+      "function_count": 30,
       "function_labels": [
         "fn_00421114",
         "fn_004211D0",
@@ -61414,11 +61763,9 @@
         "fn_0053CE1C",
         "fn_0053CF18",
         "fn_0053D00C",
-        "fn_0053D0AC",
         "fn_0053D0C8",
         "fn_0053D164",
         "fn_0053D21C",
-        "fn_0053D288",
         "fn_0053D298"
       ]
     },
@@ -61569,7 +61916,7 @@
       "name": "game",
       "slug": "game",
       "state": "inventory",
-      "function_count": 317,
+      "function_count": 316,
       "function_labels": [
         "fn_001C6868",
         "fn_001C6A0C",
@@ -61865,7 +62212,6 @@
         "fn_005365C4",
         "fn_005365E4",
         "fn_0053660C",
-        "fn_00536678",
         "fn_00536688",
         "fn_00536710",
         "fn_00536A94",
@@ -62489,7 +62835,7 @@
       "name": "link",
       "slug": "link",
       "state": "inventory",
-      "function_count": 1584,
+      "function_count": 1582,
       "function_labels": [
         "fn_0010538C",
         "fn_00105450",
@@ -63837,7 +64183,6 @@
         "fn_0040E664",
         "fn_0040E70C",
         "fn_0040E71C",
-        "fn_0040E72C",
         "fn_0040E740",
         "fn_0040E7A4",
         "fn_0040E7C8",
@@ -64030,7 +64375,6 @@
         "fn_00539BD0",
         "fn_00539BF0",
         "fn_00539C04",
-        "fn_00539C78",
         "fn_00539C88",
         "fn_00539D54",
         "fn_00539D5C",
@@ -64440,7 +64784,7 @@
       "name": "map",
       "slug": "map_37745ed7",
       "state": "inventory",
-      "function_count": 1540,
+      "function_count": 1539,
       "function_labels": [
         "fn_00176E20",
         "fn_0017AB50",
@@ -65949,7 +66293,6 @@
         "fn_00526AA0",
         "fn_00526B28",
         "fn_00526BA0",
-        "fn_00526D80",
         "fn_00526D98",
         "fn_005270DC",
         "fn_005270FC",
@@ -66030,7 +66373,7 @@
       "name": "nn",
       "slug": "nn",
       "state": "inventory",
-      "function_count": 5538,
+      "function_count": 5531,
       "function_labels": [
         "fn_00104EC4",
         "fn_00106F2C",
@@ -70967,15 +71310,12 @@
         "fn_00413444",
         "fn_0050DAA8",
         "fn_0050DAF0",
-        "fn_0050DB04",
         "fn_0050DB10",
         "fn_0050DC98",
         "fn_0050DD14",
         "fn_0050DD78",
         "fn_0050DE0C",
         "fn_0050DE7C",
-        "fn_0050DF5C",
-        "fn_0050DF6C",
         "fn_0050DF7C",
         "fn_0050DF8C",
         "fn_0050DFD4",
@@ -71074,7 +71414,6 @@
         "fn_005114E0",
         "fn_005114F0",
         "fn_0051153C",
-        "fn_00511558",
         "fn_00511564",
         "fn_005115BC",
         "fn_005115C8",
@@ -71188,7 +71527,6 @@
         "fn_00514768",
         "fn_00514798",
         "fn_0051482C",
-        "fn_00514858",
         "fn_00514864",
         "fn_005148D4",
         "fn_005149B4",
@@ -71238,7 +71576,6 @@
         "fn_00515844",
         "fn_0051585C",
         "fn_005158B4",
-        "fn_005158CC",
         "fn_005158DC",
         "fn_00515938",
         "fn_00515954",
@@ -71335,7 +71672,6 @@
         "fn_0051A090",
         "fn_0051A0AC",
         "fn_0051A108",
-        "fn_0051A164",
         "fn_0051A170",
         "fn_0051A3DC",
         "fn_0051A3EC",

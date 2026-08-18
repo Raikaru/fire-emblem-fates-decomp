@@ -7,8 +7,10 @@ namespace {
 struct DataIdData {
     unsigned int value0;
     unsigned int value4;
-    unsigned char value8;
-    unsigned char valuec;
+    struct Values {
+        unsigned int value8;
+        unsigned int valuec;
+    } value;
     DataIdData &operator=(const DataIdData &other);
 };
 }

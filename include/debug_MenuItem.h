@@ -16,6 +16,7 @@ struct MenuItem {
     void DrawWindow(int x, int y) const;
     int GetHelp(void) const;
     int GetHeight(void) const;
+    const char *GetName(void) const __attribute__((noinline,used));
     int GetWidth(void) const __attribute__((noinline,used));
     int GetNextOffsetX(void) const;
     int GetNextOffsetY(void) const;
