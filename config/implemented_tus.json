@@ -43051,6 +43051,279 @@
           "reference_assembly": "asm/retail/fn_00541624.s"
         }
       ]
+    },
+    {
+      "name": "versus_Config_Rule_TimeLimit_GetSeconds",
+      "slug": "versus_Config_Rule_TimeLimit_GetSeconds",
+      "state": "implemented",
+      "source": "src/versus_Config_Rule_TimeLimit_GetSeconds.cpp",
+      "headers": [
+        "include/vps_wave13_versus_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004C5438",
+          "source_name": "versus::Config::Rule::TimeLimit::GetSeconds(versus::Config::Rule::TimeLimit::Type)",
+          "reference_label": "versus_Config_Rule_TimeLimit_GetSeconds",
+          "cxx_symbol": "_ZN6versus6Config4Rule9TimeLimit10GetSecondsENS2_4TypeE",
+          "retail_name": "versus::Config::Rule::TimeLimit::GetSeconds(versus::Config::Rule::TimeLimit::Type)",
+          "address": "0x004C5438",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_004C5438.s"
+        }
+      ]
+    },
+    {
+      "name": "unit_Identifier_IsValid",
+      "slug": "unit_Identifier_IsValid",
+      "state": "implemented",
+      "source": "src/unit_Identifier_IsValid.cpp",
+      "headers": [
+        "include/ProfilePool.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0053A9AC",
+          "source_name": "unit::Identifier::IsValid(void) const",
+          "reference_label": "unit_Identifier_IsValid",
+          "cxx_symbol": "_ZNK4unit10Identifier7IsValidEv",
+          "retail_name": "unit::Identifier::IsValid(void) const",
+          "address": "0x0053A9AC",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_0053A9AC.s"
+        }
+      ]
+    },
+    {
+      "name": "unit_Item_IsIntegrate",
+      "slug": "unit_Item_IsIntegrate",
+      "state": "implemented",
+      "source": "src/unit_Item_IsIntegrate.cpp",
+      "headers": [
+        "include/DirectMethods2.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0053AE18",
+          "source_name": "unit::Item::IsIntegrate(const unit::Item*) const",
+          "reference_label": "unit_Item_IsIntegrate",
+          "cxx_symbol": "_ZNK4unit4Item11IsIntegrateEPKS0_",
+          "retail_name": "unit::Item::IsIntegrate(const unit::Item*) const",
+          "address": "0x0053AE18",
+          "size": 48,
+          "reference_assembly": "asm/retail/fn_0053AE18.s"
+        }
+      ]
+    },
+    {
+      "name": "unit_Family_ParentSingle_GetLevelPoint",
+      "slug": "unit_Family_ParentSingle_GetLevelPoint",
+      "state": "implemented",
+      "source": "src/unit_Family_ParentSingle_GetLevelPoint.cpp",
+      "headers": [
+        "include/vps_wave13_family_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0053B698",
+          "source_name": "unit::Family::ParentSingle::GetLevelPoint(int) const",
+          "reference_label": "unit_Family_ParentSingle_GetLevelPoint",
+          "cxx_symbol": "_ZNK4unit6Family12ParentSingle13GetLevelPointEi",
+          "retail_name": "unit::Family::ParentSingle::GetLevelPoint(int) const",
+          "address": "0x0053B698",
+          "size": 52,
+          "reference_assembly": "asm/retail/fn_0053B698.s"
+        }
+      ]
+    },
+    {
+      "name": "unit_Family_ParentSingle_GetLevel",
+      "slug": "unit_Family_ParentSingle_GetLevel",
+      "state": "implemented",
+      "source": "src/unit_Family_ParentSingle_GetLevel.cpp",
+      "headers": [
+        "include/vps_wave13_family_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0053B800",
+          "source_name": "unit::Family::ParentSingle::GetLevel(int) const",
+          "reference_label": "unit_Family_ParentSingle_GetLevel",
+          "cxx_symbol": "_ZNK4unit6Family12ParentSingle8GetLevelEi",
+          "retail_name": "unit::Family::ParentSingle::GetLevel(int) const",
+          "address": "0x0053B800",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_0053B800.s"
+        }
+      ]
+    },
+    {
+      "name": "unit_Family_BrotherSingle_GetLevelPoint",
+      "slug": "unit_Family_BrotherSingle_GetLevelPoint",
+      "state": "implemented",
+      "source": "src/unit_Family_BrotherSingle_GetLevelPoint.cpp",
+      "headers": [
+        "include/vps_wave13_family_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0053B830",
+          "source_name": "unit::Family::BrotherSingle::GetLevelPoint(int) const",
+          "reference_label": "unit_Family_BrotherSingle_GetLevelPoint",
+          "cxx_symbol": "_ZNK4unit6Family13BrotherSingle13GetLevelPointEi",
+          "retail_name": "unit::Family::BrotherSingle::GetLevelPoint(int) const",
+          "address": "0x0053B830",
+          "size": 52,
+          "reference_assembly": "asm/retail/fn_0053B830.s"
+        }
+      ]
+    },
+    {
+      "name": "unit_Family_BrotherSingle_GetLevel",
+      "slug": "unit_Family_BrotherSingle_GetLevel",
+      "state": "implemented",
+      "source": "src/unit_Family_BrotherSingle_GetLevel.cpp",
+      "headers": [
+        "include/vps_wave13_family_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0053B864",
+          "source_name": "unit::Family::BrotherSingle::GetLevel(int) const",
+          "reference_label": "unit_Family_BrotherSingle_GetLevel",
+          "cxx_symbol": "_ZNK4unit6Family13BrotherSingle8GetLevelEi",
+          "retail_name": "unit::Family::BrotherSingle::GetLevel(int) const",
+          "address": "0x0053B864",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_0053B864.s"
+        }
+      ]
+    },
+    {
+      "name": "unit_Family_GetGrandFather",
+      "slug": "unit_Family_GetGrandFather",
+      "state": "implemented",
+      "source": "src/unit_Family_GetGrandFather.cpp",
+      "headers": [
+        "include/vps_wave13_family_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0053BAC8",
+          "source_name": "unit::Family::GetGrandFather(void) const",
+          "reference_label": "unit_Family_GetGrandFather",
+          "cxx_symbol": "_ZNK4unit6Family14GetGrandFatherEv",
+          "retail_name": "unit::Family::GetGrandFather(void) const",
+          "address": "0x0053BAC8",
+          "size": 44,
+          "reference_assembly": "asm/retail/fn_0053BAC8.s"
+        }
+      ]
+    },
+    {
+      "name": "unit_Family_GetGrandMother",
+      "slug": "unit_Family_GetGrandMother",
+      "state": "implemented",
+      "source": "src/unit_Family_GetGrandMother.cpp",
+      "headers": [
+        "include/vps_wave13_family_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0053BAF4",
+          "source_name": "unit::Family::GetGrandMother(void) const",
+          "reference_label": "unit_Family_GetGrandMother",
+          "cxx_symbol": "_ZNK4unit6Family14GetGrandMotherEv",
+          "retail_name": "unit::Family::GetGrandMother(void) const",
+          "address": "0x0053BAF4",
+          "size": 44,
+          "reference_assembly": "asm/retail/fn_0053BAF4.s"
+        }
+      ]
+    },
+    {
+      "name": "unit_Family_GetParent",
+      "slug": "unit_Family_GetParent",
+      "state": "implemented",
+      "source": "src/unit_Family_GetParent.cpp",
+      "headers": [
+        "include/vps_wave13_family_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0053BECC",
+          "source_name": "unit::Family::GetParent(const Unit*) const",
+          "reference_label": "unit_Family_GetParent",
+          "cxx_symbol": "_ZNK4unit6Family9GetParentEPK4Unit",
+          "retail_name": "unit::Family::GetParent(const Unit*) const",
+          "address": "0x0053BECC",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_0053BECC.s"
+        }
+      ]
+    },
+    {
+      "name": "LightSet_GetSkyWeight",
+      "slug": "LightSet_GetSkyWeight",
+      "state": "implemented",
+      "source": "src/LightSet_GetSkyWeight.cpp",
+      "headers": [
+        "include/vps_wave14_light_reliance_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0054614C",
+          "source_name": "LightSet::GetSkyWeight(void) const",
+          "reference_label": "LightSet_GetSkyWeight",
+          "cxx_symbol": "_ZNK8LightSet12GetSkyWeightEv",
+          "retail_name": "LightSet::GetSkyWeight(void) const",
+          "address": "0x0054614C",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_0054614C.s"
+        }
+      ]
+    },
+    {
+      "name": "Reliance_GetMaxLevel",
+      "slug": "Reliance_GetMaxLevel",
+      "state": "implemented",
+      "source": "src/Reliance_GetMaxLevel.cpp",
+      "headers": [
+        "include/vps_wave14_light_reliance_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_005467F0",
+          "source_name": "Reliance::GetMaxLevel(void) const",
+          "reference_label": "Reliance_GetMaxLevel",
+          "cxx_symbol": "_ZNK8Reliance11GetMaxLevelEv",
+          "retail_name": "Reliance::GetMaxLevel(void) const",
+          "address": "0x005467F0",
+          "size": 68,
+          "reference_assembly": "asm/retail/fn_005467F0.s"
+        }
+      ]
+    },
+    {
+      "name": "Reliance_GetMaxPoint",
+      "slug": "Reliance_GetMaxPoint",
+      "state": "implemented",
+      "source": "src/Reliance_GetMaxPoint.cpp",
+      "headers": [
+        "include/vps_wave14_light_reliance_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00546834",
+          "source_name": "Reliance::GetMaxPoint(void) const",
+          "reference_label": "Reliance_GetMaxPoint",
+          "cxx_symbol": "_ZNK8Reliance11GetMaxPointEv",
+          "retail_name": "Reliance::GetMaxPoint(void) const",
+          "address": "0x00546834",
+          "size": 48,
+          "reference_assembly": "asm/retail/fn_00546834.s"
+        }
+      ]
     }
   ]
 }

@@ -44,6 +44,7 @@ namespace unit {
 struct Item {
     unsigned short value0;
     unsigned short value2;
+    bool IsIntegrate(const Item*) const __attribute__((noinline,used));
     void Clear(void) __attribute__((noinline,used));
 };
 

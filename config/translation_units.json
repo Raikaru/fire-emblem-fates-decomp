@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 2065,
-  "translation_unit_count": 2981,
+  "implemented_function_count": 2075,
+  "translation_unit_count": 2991,
   "translation_units": [
     {
       "name": "AICannon_GetExclusive",
@@ -44715,6 +44715,50 @@
       "function_count": 1
     },
     {
+      "name": "unit_Family_BrotherSingle_GetLevel",
+      "slug": "unit_Family_BrotherSingle_GetLevel",
+      "state": "implemented",
+      "source": "src/unit_Family_BrotherSingle_GetLevel.cpp",
+      "headers": [
+        "include/vps_wave13_family_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0053B864",
+          "source_name": "unit::Family::BrotherSingle::GetLevel(int) const",
+          "reference_label": "unit_Family_BrotherSingle_GetLevel",
+          "cxx_symbol": "_ZNK4unit6Family13BrotherSingle8GetLevelEi",
+          "retail_name": "unit::Family::BrotherSingle::GetLevel(int) const",
+          "address": "0x0053B864",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_0053B864.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "unit_Family_BrotherSingle_GetLevelPoint",
+      "slug": "unit_Family_BrotherSingle_GetLevelPoint",
+      "state": "implemented",
+      "source": "src/unit_Family_BrotherSingle_GetLevelPoint.cpp",
+      "headers": [
+        "include/vps_wave13_family_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0053B830",
+          "source_name": "unit::Family::BrotherSingle::GetLevelPoint(int) const",
+          "reference_label": "unit_Family_BrotherSingle_GetLevelPoint",
+          "cxx_symbol": "_ZNK4unit6Family13BrotherSingle13GetLevelPointEi",
+          "retail_name": "unit::Family::BrotherSingle::GetLevelPoint(int) const",
+          "address": "0x0053B830",
+          "size": 52,
+          "reference_assembly": "asm/retail/fn_0053B830.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "unit_Family_BrotherSingle_GetMaxLevel",
       "slug": "unit_Family_BrotherSingle_GetMaxLevel",
       "state": "implemented",
@@ -44759,6 +44803,116 @@
       "function_count": 1
     },
     {
+      "name": "unit_Family_GetGrandFather",
+      "slug": "unit_Family_GetGrandFather",
+      "state": "implemented",
+      "source": "src/unit_Family_GetGrandFather.cpp",
+      "headers": [
+        "include/vps_wave13_family_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0053BAC8",
+          "source_name": "unit::Family::GetGrandFather(void) const",
+          "reference_label": "unit_Family_GetGrandFather",
+          "cxx_symbol": "_ZNK4unit6Family14GetGrandFatherEv",
+          "retail_name": "unit::Family::GetGrandFather(void) const",
+          "address": "0x0053BAC8",
+          "size": 44,
+          "reference_assembly": "asm/retail/fn_0053BAC8.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "unit_Family_GetGrandMother",
+      "slug": "unit_Family_GetGrandMother",
+      "state": "implemented",
+      "source": "src/unit_Family_GetGrandMother.cpp",
+      "headers": [
+        "include/vps_wave13_family_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0053BAF4",
+          "source_name": "unit::Family::GetGrandMother(void) const",
+          "reference_label": "unit_Family_GetGrandMother",
+          "cxx_symbol": "_ZNK4unit6Family14GetGrandMotherEv",
+          "retail_name": "unit::Family::GetGrandMother(void) const",
+          "address": "0x0053BAF4",
+          "size": 44,
+          "reference_assembly": "asm/retail/fn_0053BAF4.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "unit_Family_GetParent",
+      "slug": "unit_Family_GetParent",
+      "state": "implemented",
+      "source": "src/unit_Family_GetParent.cpp",
+      "headers": [
+        "include/vps_wave13_family_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0053BECC",
+          "source_name": "unit::Family::GetParent(const Unit*) const",
+          "reference_label": "unit_Family_GetParent",
+          "cxx_symbol": "_ZNK4unit6Family9GetParentEPK4Unit",
+          "retail_name": "unit::Family::GetParent(const Unit*) const",
+          "address": "0x0053BECC",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_0053BECC.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "unit_Family_ParentSingle_GetLevel",
+      "slug": "unit_Family_ParentSingle_GetLevel",
+      "state": "implemented",
+      "source": "src/unit_Family_ParentSingle_GetLevel.cpp",
+      "headers": [
+        "include/vps_wave13_family_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0053B800",
+          "source_name": "unit::Family::ParentSingle::GetLevel(int) const",
+          "reference_label": "unit_Family_ParentSingle_GetLevel",
+          "cxx_symbol": "_ZNK4unit6Family12ParentSingle8GetLevelEi",
+          "retail_name": "unit::Family::ParentSingle::GetLevel(int) const",
+          "address": "0x0053B800",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_0053B800.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "unit_Family_ParentSingle_GetLevelPoint",
+      "slug": "unit_Family_ParentSingle_GetLevelPoint",
+      "state": "implemented",
+      "source": "src/unit_Family_ParentSingle_GetLevelPoint.cpp",
+      "headers": [
+        "include/vps_wave13_family_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0053B698",
+          "source_name": "unit::Family::ParentSingle::GetLevelPoint(int) const",
+          "reference_label": "unit_Family_ParentSingle_GetLevelPoint",
+          "cxx_symbol": "_ZNK4unit6Family12ParentSingle13GetLevelPointEi",
+          "retail_name": "unit::Family::ParentSingle::GetLevelPoint(int) const",
+          "address": "0x0053B698",
+          "size": 52,
+          "reference_assembly": "asm/retail/fn_0053B698.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "unit_Family_ParentSingle_GetMaxLevel",
       "slug": "unit_Family_ParentSingle_GetMaxLevel",
       "state": "implemented",
@@ -44776,6 +44930,28 @@
           "address": "0x0053B690",
           "size": 8,
           "reference_assembly": "asm/retail/fn_0053B690.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "unit_Identifier_IsValid",
+      "slug": "unit_Identifier_IsValid",
+      "state": "implemented",
+      "source": "src/unit_Identifier_IsValid.cpp",
+      "headers": [
+        "include/ProfilePool.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0053A9AC",
+          "source_name": "unit::Identifier::IsValid(void) const",
+          "reference_label": "unit_Identifier_IsValid",
+          "cxx_symbol": "_ZNK4unit10Identifier7IsValidEv",
+          "retail_name": "unit::Identifier::IsValid(void) const",
+          "address": "0x0053A9AC",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_0053A9AC.s"
         }
       ],
       "function_count": 1
@@ -44803,6 +44979,28 @@
       "function_count": 1
     },
     {
+      "name": "unit_Item_IsIntegrate",
+      "slug": "unit_Item_IsIntegrate",
+      "state": "implemented",
+      "source": "src/unit_Item_IsIntegrate.cpp",
+      "headers": [
+        "include/DirectMethods2.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0053AE18",
+          "source_name": "unit::Item::IsIntegrate(const unit::Item*) const",
+          "reference_label": "unit_Item_IsIntegrate",
+          "cxx_symbol": "_ZNK4unit4Item11IsIntegrateEPKS0_",
+          "retail_name": "unit::Item::IsIntegrate(const unit::Item*) const",
+          "address": "0x0053AE18",
+          "size": 48,
+          "reference_assembly": "asm/retail/fn_0053AE18.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "unit_Record_Clear",
       "slug": "unit_Record_Clear",
       "state": "implemented",
@@ -44820,6 +45018,28 @@
           "address": "0x0041B184",
           "size": 28,
           "reference_assembly": "asm/retail/fn_0041B184.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "versus_Config_Rule_TimeLimit_GetSeconds",
+      "slug": "versus_Config_Rule_TimeLimit_GetSeconds",
+      "state": "implemented",
+      "source": "src/versus_Config_Rule_TimeLimit_GetSeconds.cpp",
+      "headers": [
+        "include/vps_wave13_versus_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004C5438",
+          "source_name": "versus::Config::Rule::TimeLimit::GetSeconds(versus::Config::Rule::TimeLimit::Type)",
+          "reference_label": "versus_Config_Rule_TimeLimit_GetSeconds",
+          "cxx_symbol": "_ZN6versus6Config4Rule9TimeLimit10GetSecondsENS2_4TypeE",
+          "retail_name": "versus::Config::Rule::TimeLimit::GetSeconds(versus::Config::Rule::TimeLimit::Type)",
+          "address": "0x004C5438",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_004C5438.s"
         }
       ],
       "function_count": 1
@@ -76308,7 +76528,7 @@
       "name": "unit",
       "slug": "unit_0df9eea0",
       "state": "inventory",
-      "function_count": 128,
+      "function_count": 119,
       "function_labels": [
         "fn_003D0EA4",
         "fn_003D1138",
@@ -76397,7 +76617,6 @@
         "fn_0041B6F0",
         "fn_0044BBB4",
         "fn_0053A960",
-        "fn_0053A9AC",
         "fn_0053AA40",
         "fn_0053AA74",
         "fn_0053AAA4",
@@ -76407,7 +76626,6 @@
         "fn_0053AC54",
         "fn_0053AC88",
         "fn_0053AD54",
-        "fn_0053AE18",
         "fn_0053AE48",
         "fn_0053AE8C",
         "fn_0053B070",
@@ -76422,19 +76640,12 @@
         "fn_0053B618",
         "fn_0053B630",
         "fn_0053B648",
-        "fn_0053B698",
         "fn_0053B6CC",
         "fn_0053B740",
-        "fn_0053B800",
-        "fn_0053B830",
-        "fn_0053B864",
         "fn_0053B88C",
-        "fn_0053BAC8",
-        "fn_0053BAF4",
         "fn_0053BB20",
         "fn_0053BD5C",
         "fn_0053BDC4",
-        "fn_0053BECC",
         "fn_0053BEF0",
         "fn_0053C05C",
         "fn_0053C0B4"
@@ -76546,7 +76757,7 @@
       "name": "versus",
       "slug": "versus",
       "state": "inventory",
-      "function_count": 199,
+      "function_count": 198,
       "function_labels": [
         "fn_001D06AC",
         "fn_003DDDD8",
@@ -76701,7 +76912,6 @@
         "fn_004C5344",
         "fn_004C5354",
         "fn_004C5400",
-        "fn_004C5438",
         "fn_004C5460",
         "fn_004C54C4",
         "fn_004C5508",

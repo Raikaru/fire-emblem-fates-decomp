@@ -6,6 +6,7 @@ struct Stream;
 namespace unit {
 struct Identifier {
     unsigned int words[4];
+    bool IsValid(void) const __attribute__((noinline,used));
     bool IsEqual(const Identifier*) const __attribute__((noinline,used));
     void Serialize(Stream*) const __attribute__((noinline,used));
 };
