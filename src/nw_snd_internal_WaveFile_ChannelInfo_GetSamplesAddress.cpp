@@ -1,0 +1,7 @@
+#include "vps_wave10_sound_accessors.h"
+
+// Retail symbol: nw::snd::internal::WaveFile::ChannelInfo::GetSamplesAddress(const void *) const
+const void *nw::snd::internal::WaveFile::ChannelInfo::GetSamplesAddress(
+    const void *base) const {
+    return reinterpret_cast<const unsigned char *>(base) + offset;
+}

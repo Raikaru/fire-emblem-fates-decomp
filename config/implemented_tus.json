@@ -42757,6 +42757,48 @@
           "reference_assembly": "asm/retail/fn_00546864.s"
         }
       ]
+    },
+    {
+      "name": "nw_snd_internal_WaveFile_ChannelInfo_GetSamplesAddress",
+      "slug": "nw_snd_internal_WaveFile_ChannelInfo_GetSamplesAddress",
+      "state": "implemented",
+      "source": "src/nw_snd_internal_WaveFile_ChannelInfo_GetSamplesAddress.cpp",
+      "headers": [
+        "include/vps_wave10_sound_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00523ABC",
+          "source_name": "nw::snd::internal::WaveFile::ChannelInfo::GetSamplesAddress(const void *) const",
+          "reference_label": "nw_snd_internal_WaveFile_ChannelInfo_GetSamplesAddress",
+          "cxx_symbol": "_ZNK2nw3snd8internal8WaveFile11ChannelInfo17GetSamplesAddressEPKv",
+          "retail_name": "nw::snd::internal::WaveFile::ChannelInfo::GetSamplesAddress(const void*) const",
+          "address": "0x00523ABC",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_00523ABC.s"
+        }
+      ]
+    },
+    {
+      "name": "nw_snd_WaveSound_IsPrepared",
+      "slug": "nw_snd_WaveSound_IsPrepared",
+      "state": "implemented",
+      "source": "src/nw_snd_WaveSound_IsPrepared.cpp",
+      "headers": [
+        "include/vps_wave10_sound_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00523C24",
+          "source_name": "nw::snd::internal::WaveSound::IsPrepared(void) const",
+          "reference_label": "nw_snd_internal_WaveSound_IsPrepared",
+          "cxx_symbol": "_ZNK2nw3snd8internal9WaveSound10IsPreparedEv",
+          "retail_name": "nw::snd::internal::WaveSound::IsPrepared(void) const",
+          "address": "0x00523C24",
+          "size": 52,
+          "reference_assembly": "asm/retail/fn_00523C24.s"
+        }
+      ]
     }
   ]
 }

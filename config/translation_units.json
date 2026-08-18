@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 2051,
-  "translation_unit_count": 2967,
+  "implemented_function_count": 2053,
+  "translation_unit_count": 2969,
   "translation_units": [
     {
       "name": "AICannon_GetExclusive",
@@ -41833,6 +41833,28 @@
       "function_count": 1
     },
     {
+      "name": "nw_snd_WaveSound_IsPrepared",
+      "slug": "nw_snd_WaveSound_IsPrepared",
+      "state": "implemented",
+      "source": "src/nw_snd_WaveSound_IsPrepared.cpp",
+      "headers": [
+        "include/vps_wave10_sound_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00523C24",
+          "source_name": "nw::snd::internal::WaveSound::IsPrepared(void) const",
+          "reference_label": "nw_snd_internal_WaveSound_IsPrepared",
+          "cxx_symbol": "_ZNK2nw3snd8internal9WaveSound10IsPreparedEv",
+          "retail_name": "nw::snd::internal::WaveSound::IsPrepared(void) const",
+          "address": "0x00523C24",
+          "size": 52,
+          "reference_assembly": "asm/retail/fn_00523C24.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "nw_snd_WaveSound_OnUpdateParam",
       "slug": "nw_snd_WaveSound_OnUpdateParam",
       "state": "implemented",
@@ -41982,6 +42004,28 @@
           "address": "0x0051EC48",
           "size": 24,
           "reference_assembly": "asm/retail/fn_0051EC48.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "nw_snd_internal_WaveFile_ChannelInfo_GetSamplesAddress",
+      "slug": "nw_snd_internal_WaveFile_ChannelInfo_GetSamplesAddress",
+      "state": "implemented",
+      "source": "src/nw_snd_internal_WaveFile_ChannelInfo_GetSamplesAddress.cpp",
+      "headers": [
+        "include/vps_wave10_sound_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00523ABC",
+          "source_name": "nw::snd::internal::WaveFile::ChannelInfo::GetSamplesAddress(const void *) const",
+          "reference_label": "nw_snd_internal_WaveFile_ChannelInfo_GetSamplesAddress",
+          "cxx_symbol": "_ZNK2nw3snd8internal8WaveFile11ChannelInfo17GetSamplesAddressEPKv",
+          "retail_name": "nw::snd::internal::WaveFile::ChannelInfo::GetSamplesAddress(const void*) const",
+          "address": "0x00523ABC",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_00523ABC.s"
         }
       ],
       "function_count": 1
@@ -72064,7 +72108,7 @@
       "name": "nw",
       "slug": "nw",
       "state": "inventory",
-      "function_count": 1099,
+      "function_count": 1097,
       "function_labels": [
         "fn_00107D24",
         "fn_0010ED50",
@@ -73076,12 +73120,10 @@
         "fn_005239B4",
         "fn_005239DC",
         "fn_00523A44",
-        "fn_00523ABC",
         "fn_00523AC8",
         "fn_00523AE8",
         "fn_00523B50",
         "fn_00523BBC",
-        "fn_00523C24",
         "fn_00523C58",
         "fn_00523C64",
         "fn_00523CAC",

@@ -16956,6 +16956,15 @@
       "base_path": "build/tu-base/nw_snd_WaveSound_GetBasicSoundPlayerHandle.o"
     },
     {
+      "name": "nw_snd_WaveSound_IsPrepared",
+      "target_path": "build/tu-targets/nw_snd_WaveSound_IsPrepared.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/nw_snd_WaveSound_IsPrepared.o"
+    },
+    {
       "name": "nw_snd_WaveSound_OnUpdateParam",
       "target_path": "build/tu-targets/nw_snd_WaveSound_OnUpdateParam.o",
       "metadata": {
@@ -17017,6 +17026,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/nw_snd_internal_StreamSound_IsPrepared.o"
+    },
+    {
+      "name": "nw_snd_internal_WaveFile_ChannelInfo_GetSamplesAddress",
+      "target_path": "build/tu-targets/nw_snd_internal_WaveFile_ChannelInfo_GetSamplesAddress.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/nw_snd_internal_WaveFile_ChannelInfo_GetSamplesAddress.o"
     },
     {
       "name": "nw_snd_internal_driver_MultiVoice_GetFormat",

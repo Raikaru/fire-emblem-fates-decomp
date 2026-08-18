@@ -19,9 +19,9 @@ reconstructed.
   reconstruction, and a Nintendo-signed repacked CCI are not yet complete.
 
 The numbers below are the values observed from the current registries and
-`config/implemented_tus.json`: 2,015 implemented TUs and 2,051 implemented
-functions; the regenerated manifest holds 2,967 logical TUs (952 inventory +
-2,015 implemented). Keep both registries synchronized by running the
+`config/implemented_tus.json`: 2,017 implemented TUs and 2,053 implemented
+functions; the regenerated manifest holds 2,969 logical TUs (952 inventory +
+2,017 implemented). Keep both registries synchronized by running the
 documented inventory pipeline; do not hand-edit generated files.
 
 ## Toolchain
@@ -111,11 +111,11 @@ generating the inventory rewrites the shared manifest and `objdiff.json`; run
 it only as part of the pipeline. `verify_tus.py` checks the manifest against
 retail symbols, and the objdiff CLI produces `build/verify/Fates_report.json`.
 The current report's `measures` block reports 26,117 code-bearing functions,
-1,712 matched (6.5551%), 18,136 matched code bytes (0.3416%), and a 0.3982%
+1,714 matched (6.5628%), 18,200 matched code bytes (0.3428%), and a 0.3994%
 fuzzy-match score. These values are regenerated artifacts, not estimates.
-Eight VPS batches now cover 55 compact accessors across `FileBase`,
+Nine VPS batches now cover 57 compact accessors across `FileBase`,
 `VertexBuffer`, `TalkLog`, `Model`, `Unit`, Live2D, title, debug, castle,
-network, sound, save, reliance, and related data/range classes. Fifty
+network, sound, save, reliance, and related data/range classes. Fifty-two
 standalone objects are 100% matched in objdiff; five additional functions
 retain relocation or constant-pool differences in standalone objdiff but are
 byte-identical after canonical ARMCC link validation. The wave objects are
