@@ -10395,6 +10395,33 @@
       "base_path": "build/tu-base/fn_004A8F18.o"
     },
     {
+      "name": "fn_004B17F0_ProcSequence_SetLabelUnitList",
+      "target_path": "build/tu-targets/fn_004B17F0_ProcSequence_SetLabelUnitList.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/fn_004B17F0_ProcSequence_SetLabelUnitList.o"
+    },
+    {
+      "name": "fn_004B1870_ProcSequence_SetLabelUnitSelect",
+      "target_path": "build/tu-targets/fn_004B1870_ProcSequence_SetLabelUnitSelect.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/fn_004B1870_ProcSequence_SetLabelUnitSelect.o"
+    },
+    {
+      "name": "fn_004B187C_ProcSequence_ResetJobIntroTrigger",
+      "target_path": "build/tu-targets/fn_004B187C_ProcSequence_ResetJobIntroTrigger.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/fn_004B187C_ProcSequence_ResetJobIntroTrigger.o"
+    },
+    {
       "name": "fn_004B3488_TopMenuItem_IsSingle",
       "target_path": "build/tu-targets/fn_004B3488_TopMenuItem_IsSingle.o",
       "metadata": {
@@ -10413,6 +10440,15 @@
       "base_path": "build/tu-base/fn_004B3980_TopMenuItem2_IsSingle.o"
     },
     {
+      "name": "fn_004B44C4_TradeItem_GetUnitItem",
+      "target_path": "build/tu-targets/fn_004B44C4_TradeItem_GetUnitItem.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/fn_004B44C4_TradeItem_GetUnitItem.o"
+    },
+    {
       "name": "fn_004B4714_TradeItem_IsSplitWindowTypeDisable",
       "target_path": "build/tu-targets/fn_004B4714_TradeItem_IsSplitWindowTypeDisable.o",
       "metadata": {
@@ -10420,6 +10456,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/fn_004B4714_TradeItem_IsSplitWindowTypeDisable.o"
+    },
+    {
+      "name": "fn_004B471C_TradeItem_IsSplitWindowTypeProvisory",
+      "target_path": "build/tu-targets/fn_004B471C_TradeItem_IsSplitWindowTypeProvisory.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/fn_004B471C_TradeItem_IsSplitWindowTypeProvisory.o"
     },
     {
       "name": "fn_004B50AC",
@@ -17334,6 +17379,42 @@
       "base_path": "build/tu-base/sortie_property_CommonMenuItem_IsSplitWindowTypeDisable.o"
     },
     {
+      "name": "sortie_property_CommonMenu_GetUnit",
+      "target_path": "build/tu-targets/sortie_property_CommonMenu_GetUnit.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/sortie_property_CommonMenu_GetUnit.o"
+    },
+    {
+      "name": "sortie_property_CommonMenu_SetInput",
+      "target_path": "build/tu-targets/sortie_property_CommonMenu_SetInput.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/sortie_property_CommonMenu_SetInput.o"
+    },
+    {
+      "name": "sortie_property_CommonMenu_ShowActiveWindow",
+      "target_path": "build/tu-targets/sortie_property_CommonMenu_ShowActiveWindow.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/sortie_property_CommonMenu_ShowActiveWindow.o"
+    },
+    {
+      "name": "sortie_property_CommonMenu_ShowCursor",
+      "target_path": "build/tu-targets/sortie_property_CommonMenu_ShowCursor.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/sortie_property_CommonMenu_ShowCursor.o"
+    },
+    {
       "name": "sortie_property_PoolMenuItemNone_ACall",
       "target_path": "build/tu-targets/sortie_property_PoolMenuItemNone_ACall.o",
       "metadata": {
@@ -17341,6 +17422,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/sortie_property_PoolMenuItemNone_ACall.o"
+    },
+    {
+      "name": "sortie_property_PoolMenuItemNone_BuildAttribute",
+      "target_path": "build/tu-targets/sortie_property_PoolMenuItemNone_BuildAttribute.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/sortie_property_PoolMenuItemNone_BuildAttribute.o"
     },
     {
       "name": "sortie_property_PoolMenuItem_GetUnit",
@@ -17361,6 +17451,42 @@
       "base_path": "build/tu-base/sortie_skill_CommonMenuItem_IsSplitWindowTypeDisable.o"
     },
     {
+      "name": "sortie_skill_CommonMenu_GetSkill",
+      "target_path": "build/tu-targets/sortie_skill_CommonMenu_GetSkill.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/sortie_skill_CommonMenu_GetSkill.o"
+    },
+    {
+      "name": "sortie_skill_CommonMenu_SetInput",
+      "target_path": "build/tu-targets/sortie_skill_CommonMenu_SetInput.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/sortie_skill_CommonMenu_SetInput.o"
+    },
+    {
+      "name": "sortie_skill_CommonMenu_ShowActiveWindow",
+      "target_path": "build/tu-targets/sortie_skill_CommonMenu_ShowActiveWindow.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/sortie_skill_CommonMenu_ShowActiveWindow.o"
+    },
+    {
+      "name": "sortie_skill_CommonMenu_ShowCursor",
+      "target_path": "build/tu-targets/sortie_skill_CommonMenu_ShowCursor.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/sortie_skill_CommonMenu_ShowCursor.o"
+    },
+    {
       "name": "sortie_skill_CurrentMenu_KeyLeft",
       "target_path": "build/tu-targets/sortie_skill_CurrentMenu_KeyLeft.o",
       "metadata": {
@@ -17377,6 +17503,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/sortie_skill_PoolMenuItemNone_ACall.o"
+    },
+    {
+      "name": "sortie_skill_PoolMenuItemNone_BuildAttribute",
+      "target_path": "build/tu-targets/sortie_skill_PoolMenuItemNone_BuildAttribute.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/sortie_skill_PoolMenuItemNone_BuildAttribute.o"
     },
     {
       "name": "sortie_skill_PoolMenuItemNone_GetSkill",

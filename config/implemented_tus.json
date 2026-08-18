@@ -43324,6 +43324,321 @@
           "reference_assembly": "asm/retail/fn_00546834.s"
         }
       ]
+    },
+    {
+      "name": "fn_004B17F0_ProcSequence_SetLabelUnitList",
+      "slug": "fn_004B17F0_ProcSequence_SetLabelUnitList",
+      "state": "implemented",
+      "source": "src/fn_004B17F0_ProcSequence_SetLabelUnitList.cpp",
+      "headers": [
+        "include/vps_wave15_sortie_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004B17F0",
+          "source_name": "sortie::SequenceProperty::anonymous_namespace::ProcSequence::SetLabelUnitList(void)",
+          "reference_label": "sortie_SequenceProperty_ProcSequence_SetLabelUnitList",
+          "cxx_symbol": "_ZN6sortie16SequenceProperty69_GLOBAL__N__45_fn_004B17F0_ProcSequence_SetLabelUnitList_cpp_a9e1189712ProcSequence16SetLabelUnitListEv",
+          "retail_name": "sortie::SequenceProperty::anonymous_namespace::ProcSequence::SetLabelUnitList(void)",
+          "address": "0x004B17F0",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_004B17F0.s"
+        }
+      ]
+    },
+    {
+      "name": "fn_004B1870_ProcSequence_SetLabelUnitSelect",
+      "slug": "fn_004B1870_ProcSequence_SetLabelUnitSelect",
+      "state": "implemented",
+      "source": "src/fn_004B1870_ProcSequence_SetLabelUnitSelect.cpp",
+      "headers": [
+        "include/vps_wave15_sortie_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004B1870",
+          "source_name": "sortie::SequenceProperty::anonymous_namespace::ProcSequence::SetLabelUnitSelect(void)",
+          "reference_label": "sortie_SequenceProperty_ProcSequence_SetLabelUnitSelect",
+          "cxx_symbol": "_ZN6sortie16SequenceProperty71_GLOBAL__N__47_fn_004B1870_ProcSequence_SetLabelUnitSelect_cpp_aaa8752c12ProcSequence18SetLabelUnitSelectEv",
+          "retail_name": "sortie::SequenceProperty::anonymous_namespace::ProcSequence::SetLabelUnitSelect(void)",
+          "address": "0x004B1870",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_004B1870.s"
+        }
+      ]
+    },
+    {
+      "name": "fn_004B187C_ProcSequence_ResetJobIntroTrigger",
+      "slug": "fn_004B187C_ProcSequence_ResetJobIntroTrigger",
+      "state": "implemented",
+      "source": "src/fn_004B187C_ProcSequence_ResetJobIntroTrigger.cpp",
+      "headers": [
+        "include/vps_wave15_sortie_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004B187C",
+          "source_name": "sortie::SequenceProperty::anonymous_namespace::ProcSequence::ResetJobIntroTrigger(void)",
+          "reference_label": "sortie_SequenceProperty_ProcSequence_ResetJobIntroTrigger",
+          "cxx_symbol": "_ZN6sortie16SequenceProperty73_GLOBAL__N__49_fn_004B187C_ProcSequence_ResetJobIntroTrigger_cpp_5527c2ae12ProcSequence20ResetJobIntroTriggerEv",
+          "retail_name": "sortie::SequenceProperty::anonymous_namespace::ProcSequence::ResetJobIntroTrigger(void)",
+          "address": "0x004B187C",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_004B187C.s"
+        }
+      ]
+    },
+    {
+      "name": "fn_004B44C4_TradeItem_GetUnitItem",
+      "slug": "fn_004B44C4_TradeItem_GetUnitItem",
+      "state": "implemented",
+      "source": "src/fn_004B44C4_TradeItem_GetUnitItem.cpp",
+      "headers": [
+        "include/vps_wave15_sortie_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004B44C4",
+          "source_name": "sortie::anonymous_namespace::TradeItem::GetUnitItem(void)",
+          "reference_label": "sortie_TradeItem_GetUnitItem",
+          "cxx_symbol": "_ZN6sortie61_GLOBAL__N__37_fn_004B44C4_TradeItem_GetUnitItem_cpp_971c66a89TradeItem11GetUnitItemEv",
+          "retail_name": "sortie::anonymous_namespace::TradeItem::GetUnitItem(void)",
+          "address": "0x004B44C4",
+          "size": 52,
+          "reference_assembly": "asm/retail/fn_004B44C4.s"
+        }
+      ]
+    },
+    {
+      "name": "fn_004B471C_TradeItem_IsSplitWindowTypeProvisory",
+      "slug": "fn_004B471C_TradeItem_IsSplitWindowTypeProvisory",
+      "state": "implemented",
+      "source": "src/fn_004B471C_TradeItem_IsSplitWindowTypeProvisory.cpp",
+      "headers": [
+        "include/vps_wave15_sortie_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004B471C",
+          "source_name": "sortie::anonymous_namespace::TradeItem::IsSplitWindowTypeProvisory(void)",
+          "reference_label": "sortie_TradeItem_IsSplitWindowTypeProvisory",
+          "cxx_symbol": "_ZN6sortie76_GLOBAL__N__52_fn_004B471C_TradeItem_IsSplitWindowTypeProvisory_cpp_71647c7c9TradeItem26IsSplitWindowTypeProvisoryEv",
+          "retail_name": "sortie::anonymous_namespace::TradeItem::IsSplitWindowTypeProvisory(void)",
+          "address": "0x004B471C",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_004B471C.s"
+        }
+      ]
+    },
+    {
+      "name": "sortie_skill_CommonMenu_ShowCursor",
+      "slug": "sortie_skill_CommonMenu_ShowCursor",
+      "state": "implemented",
+      "source": "src/sortie_skill_CommonMenu_ShowCursor.cpp",
+      "headers": [
+        "include/sortie_skill_CommonMenu.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004B8340",
+          "source_name": "sortie::skill::CommonMenu::ShowCursor(bool)",
+          "reference_label": "sortie_skill_CommonMenu_ShowCursor",
+          "cxx_symbol": "_ZN6sortie5skill10CommonMenu10ShowCursorEb",
+          "retail_name": "sortie::skill::CommonMenu::ShowCursor(bool)",
+          "address": "0x004B8340",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_004B8340.s"
+        }
+      ]
+    },
+    {
+      "name": "sortie_skill_CommonMenu_ShowActiveWindow",
+      "slug": "sortie_skill_CommonMenu_ShowActiveWindow",
+      "state": "implemented",
+      "source": "src/sortie_skill_CommonMenu_ShowActiveWindow.cpp",
+      "headers": [
+        "include/sortie_skill_CommonMenu.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004B839C",
+          "source_name": "sortie::skill::CommonMenu::ShowActiveWindow(bool)",
+          "reference_label": "sortie_skill_CommonMenu_ShowActiveWindow",
+          "cxx_symbol": "_ZN6sortie5skill10CommonMenu16ShowActiveWindowEb",
+          "retail_name": "sortie::skill::CommonMenu::ShowActiveWindow(bool)",
+          "address": "0x004B839C",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_004B839C.s"
+        }
+      ]
+    },
+    {
+      "name": "sortie_skill_CommonMenu_GetSkill",
+      "slug": "sortie_skill_CommonMenu_GetSkill",
+      "state": "implemented",
+      "source": "src/sortie_skill_CommonMenu_GetSkill.cpp",
+      "headers": [
+        "include/sortie_skill_CommonMenu.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004B8400",
+          "source_name": "sortie::skill::CommonMenu::GetSkill(void)",
+          "reference_label": "sortie_skill_CommonMenu_GetSkill",
+          "cxx_symbol": "_ZN6sortie5skill10CommonMenu8GetSkillEv",
+          "retail_name": "sortie::skill::CommonMenu::GetSkill(void)",
+          "address": "0x004B8400",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_004B8400.s"
+        }
+      ]
+    },
+    {
+      "name": "sortie_skill_CommonMenu_SetInput",
+      "slug": "sortie_skill_CommonMenu_SetInput",
+      "state": "implemented",
+      "source": "src/sortie_skill_CommonMenu_SetInput.cpp",
+      "headers": [
+        "include/sortie_skill_CommonMenu.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004B8458",
+          "source_name": "sortie::skill::CommonMenu::SetInput(bool)",
+          "reference_label": "sortie_skill_CommonMenu_SetInput",
+          "cxx_symbol": "_ZN6sortie5skill10CommonMenu8SetInputEb",
+          "retail_name": "sortie::skill::CommonMenu::SetInput(bool)",
+          "address": "0x004B8458",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_004B8458.s"
+        }
+      ]
+    },
+    {
+      "name": "sortie_skill_PoolMenuItemNone_BuildAttribute",
+      "slug": "sortie_skill_PoolMenuItemNone_BuildAttribute",
+      "state": "implemented",
+      "source": "src/sortie_skill_PoolMenuItemNone_BuildAttribute.cpp",
+      "headers": [
+        "include/sortie_skill_PoolMenuItemNone.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004B94D8",
+          "source_name": "sortie::skill::PoolMenuItemNone::BuildAttribute(void)",
+          "reference_label": "sortie_skill_PoolMenuItemNone_BuildAttribute",
+          "cxx_symbol": "_ZN6sortie5skill16PoolMenuItemNone14BuildAttributeEv",
+          "retail_name": "sortie::skill::PoolMenuItemNone::BuildAttribute(void)",
+          "address": "0x004B94D8",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_004B94D8.s"
+        }
+      ]
+    },
+    {
+      "name": "sortie_property_CommonMenu_ShowCursor",
+      "slug": "sortie_property_CommonMenu_ShowCursor",
+      "state": "implemented",
+      "source": "src/sortie_property_CommonMenu_ShowCursor.cpp",
+      "headers": [
+        "include/sortie_property_CommonMenu.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004BD950",
+          "source_name": "sortie::property::CommonMenu::ShowCursor(bool)",
+          "reference_label": "sortie_property_CommonMenu_ShowCursor",
+          "cxx_symbol": "_ZN6sortie8property10CommonMenu10ShowCursorEb",
+          "retail_name": "sortie::property::CommonMenu::ShowCursor(bool)",
+          "address": "0x004BD950",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_004BD950.s"
+        }
+      ]
+    },
+    {
+      "name": "sortie_property_CommonMenu_ShowActiveWindow",
+      "slug": "sortie_property_CommonMenu_ShowActiveWindow",
+      "state": "implemented",
+      "source": "src/sortie_property_CommonMenu_ShowActiveWindow.cpp",
+      "headers": [
+        "include/sortie_property_CommonMenu.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004BDB98",
+          "source_name": "sortie::property::CommonMenu::ShowActiveWindow(bool)",
+          "reference_label": "sortie_property_CommonMenu_ShowActiveWindow",
+          "cxx_symbol": "_ZN6sortie8property10CommonMenu16ShowActiveWindowEb",
+          "retail_name": "sortie::property::CommonMenu::ShowActiveWindow(bool)",
+          "address": "0x004BDB98",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_004BDB98.s"
+        }
+      ]
+    },
+    {
+      "name": "sortie_property_CommonMenu_GetUnit",
+      "slug": "sortie_property_CommonMenu_GetUnit",
+      "state": "implemented",
+      "source": "src/sortie_property_CommonMenu_GetUnit.cpp",
+      "headers": [
+        "include/sortie_property_CommonMenu.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004BDC04",
+          "source_name": "sortie::property::CommonMenu::GetUnit(void)",
+          "reference_label": "sortie_property_CommonMenu_GetUnit",
+          "cxx_symbol": "_ZN6sortie8property10CommonMenu7GetUnitEv",
+          "retail_name": "sortie::property::CommonMenu::GetUnit(void)",
+          "address": "0x004BDC04",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_004BDC04.s"
+        }
+      ]
+    },
+    {
+      "name": "sortie_property_CommonMenu_SetInput",
+      "slug": "sortie_property_CommonMenu_SetInput",
+      "state": "implemented",
+      "source": "src/sortie_property_CommonMenu_SetInput.cpp",
+      "headers": [
+        "include/sortie_property_CommonMenu.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004BDC80",
+          "source_name": "sortie::property::CommonMenu::SetInput(bool)",
+          "reference_label": "sortie_property_CommonMenu_SetInput",
+          "cxx_symbol": "_ZN6sortie8property10CommonMenu8SetInputEb",
+          "retail_name": "sortie::property::CommonMenu::SetInput(bool)",
+          "address": "0x004BDC80",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_004BDC80.s"
+        }
+      ]
+    },
+    {
+      "name": "sortie_property_PoolMenuItemNone_BuildAttribute",
+      "slug": "sortie_property_PoolMenuItemNone_BuildAttribute",
+      "state": "implemented",
+      "source": "src/sortie_property_PoolMenuItemNone_BuildAttribute.cpp",
+      "headers": [
+        "include/sortie_property_PoolMenuItemNone.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004BF8DC",
+          "source_name": "sortie::property::PoolMenuItemNone::BuildAttribute(void)",
+          "reference_label": "sortie_property_PoolMenuItemNone_BuildAttribute",
+          "cxx_symbol": "_ZN6sortie8property16PoolMenuItemNone14BuildAttributeEv",
+          "retail_name": "sortie::property::PoolMenuItemNone::BuildAttribute(void)",
+          "address": "0x004BF8DC",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_004BF8DC.s"
+        }
+      ]
     }
   ]
 }

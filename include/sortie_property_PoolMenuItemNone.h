@@ -4,7 +4,16 @@
 namespace sortie {
 namespace property {
 struct PoolMenuItemNone {
+    struct Data {
+        unsigned char padding[0x38];
+        int value;
+    };
+
+    unsigned char padding[0xc];
+    const Data *data;
+
     int ACall(void);
+    int BuildAttribute(void);
 };
 }
 }
