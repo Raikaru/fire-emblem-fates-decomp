@@ -42610,6 +42610,153 @@
           "reference_assembly": "asm/retail/fn_00542BB0.s"
         }
       ]
+    },
+    {
+      "name": "nw_snd_internal_StreamSound_IsPrepared",
+      "slug": "nw_snd_internal_StreamSound_IsPrepared",
+      "state": "implemented",
+      "source": "src/nw_snd_internal_StreamSound_IsPrepared.cpp",
+      "headers": [
+        "include/vps_wave9_sound_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0051EC48",
+          "source_name": "nw::snd::internal::StreamSound::IsPrepared(void) const",
+          "reference_label": "nw_snd_internal_StreamSound_IsPrepared",
+          "cxx_symbol": "_ZNK2nw3snd8internal11StreamSound10IsPreparedEv",
+          "retail_name": "nw::snd::internal::StreamSound::IsPrepared(void) const",
+          "address": "0x0051EC48",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_0051EC48.s"
+        }
+      ]
+    },
+    {
+      "name": "nw_snd_internal_GroupFileReader_GetGroupItemExCount",
+      "slug": "nw_snd_internal_GroupFileReader_GetGroupItemExCount",
+      "state": "implemented",
+      "source": "src/nw_snd_internal_GroupFileReader_GetGroupItemExCount.cpp",
+      "headers": [
+        "include/vps_wave9_sound_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0051F51C",
+          "source_name": "nw::snd::internal::GroupFileReader::GetGroupItemExCount(void) const",
+          "reference_label": "nw_snd_internal_GroupFileReader_GetGroupItemExCount",
+          "cxx_symbol": "_ZNK2nw3snd8internal15GroupFileReader19GetGroupItemExCountEv",
+          "retail_name": "nw::snd::internal::GroupFileReader::GetGroupItemExCount(void) const",
+          "address": "0x0051F51C",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_0051F51C.s"
+        }
+      ]
+    },
+    {
+      "name": "nw_snd_internal_StreamSoundFile_ChannelInfo_GetDspAdpcmChannelInfo",
+      "slug": "nw_snd_internal_StreamSoundFile_ChannelInfo_GetDspAdpcmChannelInfo",
+      "state": "implemented",
+      "source": "src/nw_snd_internal_StreamSoundFile_ChannelInfo_GetDspAdpcmChannelInfo.cpp",
+      "headers": [
+        "include/vps_wave9_sound_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0051F728",
+          "source_name": "nw::snd::internal::StreamSoundFile::ChannelInfo::GetDspAdpcmChannelInfo(void) const",
+          "reference_label": "nw_snd_internal_StreamSoundFile_ChannelInfo_GetDspAdpcmChannelInfo",
+          "cxx_symbol": "_ZNK2nw3snd8internal15StreamSoundFile11ChannelInfo22GetDspAdpcmChannelInfoEv",
+          "retail_name": "nw::snd::internal::StreamSoundFile::ChannelInfo::GetDspAdpcmChannelInfo(void) const",
+          "address": "0x0051F728",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_0051F728.s"
+        }
+      ]
+    },
+    {
+      "name": "nw_snd_internal_StreamSoundFile_InfoBlockBody_GetStreamSoundInfo",
+      "slug": "nw_snd_internal_StreamSoundFile_InfoBlockBody_GetStreamSoundInfo",
+      "state": "implemented",
+      "source": "src/nw_snd_internal_StreamSoundFile_InfoBlockBody_GetStreamSoundInfo.cpp",
+      "headers": [
+        "include/vps_wave9_sound_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0051F75C",
+          "source_name": "nw::snd::internal::StreamSoundFile::InfoBlockBody::GetStreamSoundInfo(void) const",
+          "reference_label": "nw_snd_internal_StreamSoundFile_InfoBlockBody_GetStreamSoundInfo",
+          "cxx_symbol": "_ZNK2nw3snd8internal15StreamSoundFile13InfoBlockBody18GetStreamSoundInfoEv",
+          "retail_name": "nw::snd::internal::StreamSoundFile::InfoBlockBody::GetStreamSoundInfo(void) const",
+          "address": "0x0051F75C",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_0051F75C.s"
+        }
+      ]
+    },
+    {
+      "name": "nw_snd_internal_driver_MultiVoice_GetFormat",
+      "slug": "nw_snd_internal_driver_MultiVoice_GetFormat",
+      "state": "implemented",
+      "source": "src/nw_snd_internal_driver_MultiVoice_GetFormat.cpp",
+      "headers": [
+        "include/Wave41SoundDriverMethods.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00521BE8",
+          "source_name": "nw::snd::internal::driver::MultiVoice::GetFormat(void) const",
+          "reference_label": "nw_snd_internal_driver_MultiVoice_GetFormat",
+          "cxx_symbol": "_ZNK2nw3snd8internal6driver10MultiVoice9GetFormatEv",
+          "retail_name": "nw::snd::internal::driver::MultiVoice::GetFormat(void) const",
+          "address": "0x00521BE8",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_00521BE8.s"
+        }
+      ]
+    },
+    {
+      "name": "ExtSave_FileList_GetName",
+      "slug": "ExtSave_FileList_GetName",
+      "state": "implemented",
+      "source": "src/ExtSave_FileList_GetName.cpp",
+      "headers": [
+        "include/ExtSave_FileList.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_005443EC",
+          "source_name": "ExtSave::FileList::GetName(int) const",
+          "reference_label": "ExtSave_FileList_GetName",
+          "cxx_symbol": "_ZNK7ExtSave8FileList7GetNameEi",
+          "retail_name": "ExtSave::FileList::GetName(int) const",
+          "address": "0x005443EC",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_005443EC.s"
+        }
+      ]
+    },
+    {
+      "name": "Reliance_GetLevelPoint",
+      "slug": "Reliance_GetLevelPoint",
+      "state": "implemented",
+      "source": "src/Reliance_GetLevelPoint.cpp",
+      "headers": [
+        "include/reliance_Reliance_GetLevelPoint.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00546864",
+          "source_name": "Reliance::GetLevelPoint(int) const",
+          "reference_label": "Reliance_GetLevelPoint",
+          "cxx_symbol": "_ZNK8Reliance13GetLevelPointEi",
+          "retail_name": "Reliance::GetLevelPoint(int) const",
+          "address": "0x00546864",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_00546864.s"
+        }
+      ]
     }
   ]
 }

@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 2044,
-  "translation_unit_count": 2960,
+  "implemented_function_count": 2051,
+  "translation_unit_count": 2967,
   "translation_units": [
     {
       "name": "AICannon_GetExclusive",
@@ -4561,6 +4561,28 @@
           "address": "0x00507FBC",
           "size": 44,
           "reference_assembly": "asm/retail/fn_00507FBC.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "ExtSave_FileList_GetName",
+      "slug": "ExtSave_FileList_GetName",
+      "state": "implemented",
+      "source": "src/ExtSave_FileList_GetName.cpp",
+      "headers": [
+        "include/ExtSave_FileList.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_005443EC",
+          "source_name": "ExtSave::FileList::GetName(int) const",
+          "reference_label": "ExtSave_FileList_GetName",
+          "cxx_symbol": "_ZNK7ExtSave8FileList7GetNameEi",
+          "retail_name": "ExtSave::FileList::GetName(int) const",
+          "address": "0x005443EC",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_005443EC.s"
         }
       ],
       "function_count": 1
@@ -11643,6 +11665,28 @@
           "address": "0x00222BBC",
           "size": 8,
           "reference_assembly": "asm/retail/fn_00222BBC.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "Reliance_GetLevelPoint",
+      "slug": "Reliance_GetLevelPoint",
+      "state": "implemented",
+      "source": "src/Reliance_GetLevelPoint.cpp",
+      "headers": [
+        "include/reliance_Reliance_GetLevelPoint.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00546864",
+          "source_name": "Reliance::GetLevelPoint(int) const",
+          "reference_label": "Reliance_GetLevelPoint",
+          "cxx_symbol": "_ZNK8Reliance13GetLevelPointEi",
+          "retail_name": "Reliance::GetLevelPoint(int) const",
+          "address": "0x00546864",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_00546864.s"
         }
       ],
       "function_count": 1
@@ -41855,6 +41899,116 @@
       "function_count": 1
     },
     {
+      "name": "nw_snd_internal_GroupFileReader_GetGroupItemExCount",
+      "slug": "nw_snd_internal_GroupFileReader_GetGroupItemExCount",
+      "state": "implemented",
+      "source": "src/nw_snd_internal_GroupFileReader_GetGroupItemExCount.cpp",
+      "headers": [
+        "include/vps_wave9_sound_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0051F51C",
+          "source_name": "nw::snd::internal::GroupFileReader::GetGroupItemExCount(void) const",
+          "reference_label": "nw_snd_internal_GroupFileReader_GetGroupItemExCount",
+          "cxx_symbol": "_ZNK2nw3snd8internal15GroupFileReader19GetGroupItemExCountEv",
+          "retail_name": "nw::snd::internal::GroupFileReader::GetGroupItemExCount(void) const",
+          "address": "0x0051F51C",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_0051F51C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "nw_snd_internal_StreamSoundFile_ChannelInfo_GetDspAdpcmChannelInfo",
+      "slug": "nw_snd_internal_StreamSoundFile_ChannelInfo_GetDspAdpcmChannelInfo",
+      "state": "implemented",
+      "source": "src/nw_snd_internal_StreamSoundFile_ChannelInfo_GetDspAdpcmChannelInfo.cpp",
+      "headers": [
+        "include/vps_wave9_sound_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0051F728",
+          "source_name": "nw::snd::internal::StreamSoundFile::ChannelInfo::GetDspAdpcmChannelInfo(void) const",
+          "reference_label": "nw_snd_internal_StreamSoundFile_ChannelInfo_GetDspAdpcmChannelInfo",
+          "cxx_symbol": "_ZNK2nw3snd8internal15StreamSoundFile11ChannelInfo22GetDspAdpcmChannelInfoEv",
+          "retail_name": "nw::snd::internal::StreamSoundFile::ChannelInfo::GetDspAdpcmChannelInfo(void) const",
+          "address": "0x0051F728",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_0051F728.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "nw_snd_internal_StreamSoundFile_InfoBlockBody_GetStreamSoundInfo",
+      "slug": "nw_snd_internal_StreamSoundFile_InfoBlockBody_GetStreamSoundInfo",
+      "state": "implemented",
+      "source": "src/nw_snd_internal_StreamSoundFile_InfoBlockBody_GetStreamSoundInfo.cpp",
+      "headers": [
+        "include/vps_wave9_sound_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0051F75C",
+          "source_name": "nw::snd::internal::StreamSoundFile::InfoBlockBody::GetStreamSoundInfo(void) const",
+          "reference_label": "nw_snd_internal_StreamSoundFile_InfoBlockBody_GetStreamSoundInfo",
+          "cxx_symbol": "_ZNK2nw3snd8internal15StreamSoundFile13InfoBlockBody18GetStreamSoundInfoEv",
+          "retail_name": "nw::snd::internal::StreamSoundFile::InfoBlockBody::GetStreamSoundInfo(void) const",
+          "address": "0x0051F75C",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_0051F75C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "nw_snd_internal_StreamSound_IsPrepared",
+      "slug": "nw_snd_internal_StreamSound_IsPrepared",
+      "state": "implemented",
+      "source": "src/nw_snd_internal_StreamSound_IsPrepared.cpp",
+      "headers": [
+        "include/vps_wave9_sound_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0051EC48",
+          "source_name": "nw::snd::internal::StreamSound::IsPrepared(void) const",
+          "reference_label": "nw_snd_internal_StreamSound_IsPrepared",
+          "cxx_symbol": "_ZNK2nw3snd8internal11StreamSound10IsPreparedEv",
+          "retail_name": "nw::snd::internal::StreamSound::IsPrepared(void) const",
+          "address": "0x0051EC48",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_0051EC48.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "nw_snd_internal_driver_MultiVoice_GetFormat",
+      "slug": "nw_snd_internal_driver_MultiVoice_GetFormat",
+      "state": "implemented",
+      "source": "src/nw_snd_internal_driver_MultiVoice_GetFormat.cpp",
+      "headers": [
+        "include/Wave41SoundDriverMethods.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00521BE8",
+          "source_name": "nw::snd::internal::driver::MultiVoice::GetFormat(void) const",
+          "reference_label": "nw_snd_internal_driver_MultiVoice_GetFormat",
+          "cxx_symbol": "_ZNK2nw3snd8internal6driver10MultiVoice9GetFormatEv",
+          "retail_name": "nw::snd::internal::driver::MultiVoice::GetFormat(void) const",
+          "address": "0x00521BE8",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_00521BE8.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "nw_ut_Color8_Color8",
       "slug": "nw_ut_Color8_Color8",
       "state": "implemented",
@@ -48244,7 +48398,7 @@
       "name": "ExtSave",
       "slug": "ExtSave",
       "state": "inventory",
-      "function_count": 16,
+      "function_count": 15,
       "function_labels": [
         "fn_0011CB4C",
         "fn_004D9734",
@@ -48260,8 +48414,7 @@
         "fn_004DA1E8",
         "fn_004DA1F8",
         "fn_004DA2A8",
-        "fn_004DA2E4",
-        "fn_005443EC"
+        "fn_004DA2E4"
       ]
     },
     {
@@ -54834,7 +54987,7 @@
       "name": "Reliance",
       "slug": "Reliance",
       "state": "inventory",
-      "function_count": 13,
+      "function_count": 12,
       "function_labels": [
         "fn_004F0F38",
         "fn_004F0F98",
@@ -54846,7 +54999,6 @@
         "fn_004F12D8",
         "fn_005467F0",
         "fn_00546834",
-        "fn_00546864",
         "fn_00546878",
         "fn_005468C4"
       ]
@@ -71912,7 +72064,7 @@
       "name": "nw",
       "slug": "nw",
       "state": "inventory",
-      "function_count": 1104,
+      "function_count": 1099,
       "function_labels": [
         "fn_00107D24",
         "fn_0010ED50",
@@ -72737,7 +72889,6 @@
         "fn_0051EBC0",
         "fn_0051EBEC",
         "fn_0051EC10",
-        "fn_0051EC48",
         "fn_0051EC60",
         "fn_0051EC6C",
         "fn_0051EC88",
@@ -72765,7 +72916,6 @@
         "fn_0051F350",
         "fn_0051F474",
         "fn_0051F4C8",
-        "fn_0051F51C",
         "fn_0051F52C",
         "fn_0051F56C",
         "fn_0051F5C0",
@@ -72776,9 +72926,7 @@
         "fn_0051F6E4",
         "fn_0051F6F8",
         "fn_0051F710",
-        "fn_0051F728",
         "fn_0051F740",
-        "fn_0051F75C",
         "fn_0051F774",
         "fn_0051F790",
         "fn_0051F7C4",
@@ -72896,7 +73044,6 @@
         "fn_00521B38",
         "fn_00521BB4",
         "fn_00521BC8",
-        "fn_00521BE8",
         "fn_00521BFC",
         "fn_00521C38",
         "fn_00521CC8",

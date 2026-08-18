@@ -1800,6 +1800,15 @@
       "base_path": "build/tu-base/EventCamera_IsPlaying.o"
     },
     {
+      "name": "ExtSave_FileList_GetName",
+      "target_path": "build/tu-targets/ExtSave_FileList_GetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ExtSave_FileList_GetName.o"
+    },
+    {
       "name": "FaceAccessoryDataFile_FaceAccessoryDataFile",
       "target_path": "build/tu-targets/FaceAccessoryDataFile_FaceAccessoryDataFile.o",
       "metadata": {
@@ -4633,6 +4642,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/RelianceUnitSelectMenuItem_GetMenu.o"
+    },
+    {
+      "name": "Reliance_GetLevelPoint",
+      "target_path": "build/tu-targets/Reliance_GetLevelPoint.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Reliance_GetLevelPoint.o"
     },
     {
       "name": "ResObject_GetAlign",
@@ -16963,6 +16981,51 @@
         "complete": false
       },
       "base_path": "build/tu-base/nw_snd_internal_CurveSaw.o"
+    },
+    {
+      "name": "nw_snd_internal_GroupFileReader_GetGroupItemExCount",
+      "target_path": "build/tu-targets/nw_snd_internal_GroupFileReader_GetGroupItemExCount.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/nw_snd_internal_GroupFileReader_GetGroupItemExCount.o"
+    },
+    {
+      "name": "nw_snd_internal_StreamSoundFile_ChannelInfo_GetDspAdpcmChannelInfo",
+      "target_path": "build/tu-targets/nw_snd_internal_StreamSoundFile_ChannelInfo_GetDspAdpcmChannelInfo.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/nw_snd_internal_StreamSoundFile_ChannelInfo_GetDspAdpcmChannelInfo.o"
+    },
+    {
+      "name": "nw_snd_internal_StreamSoundFile_InfoBlockBody_GetStreamSoundInfo",
+      "target_path": "build/tu-targets/nw_snd_internal_StreamSoundFile_InfoBlockBody_GetStreamSoundInfo.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/nw_snd_internal_StreamSoundFile_InfoBlockBody_GetStreamSoundInfo.o"
+    },
+    {
+      "name": "nw_snd_internal_StreamSound_IsPrepared",
+      "target_path": "build/tu-targets/nw_snd_internal_StreamSound_IsPrepared.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/nw_snd_internal_StreamSound_IsPrepared.o"
+    },
+    {
+      "name": "nw_snd_internal_driver_MultiVoice_GetFormat",
+      "target_path": "build/tu-targets/nw_snd_internal_driver_MultiVoice_GetFormat.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/nw_snd_internal_driver_MultiVoice_GetFormat.o"
     },
     {
       "name": "nw_ut_Color8_Color8",

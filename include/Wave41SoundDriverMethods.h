@@ -59,6 +59,13 @@ struct StreamSoundPrefetchFileReader {
     StreamSoundPrefetchFileReader(void);
 };
 namespace driver {
+struct MultiVoice {
+    void *voice;
+    unsigned char padding[0x4c];
+    unsigned char format;
+    int GetFormat(void) const __attribute__((noinline,used));
+};
+
 struct SequenceTrack {
     char unused0[0x1c];
     const void *sequenceData;
