@@ -41853,6 +41853,132 @@
           "reference_assembly": "asm/retail/fn_00526188.s"
         }
       ]
+    },
+    {
+      "name": "TalkUtil_MovableObject_SetPosition",
+      "slug": "TalkUtil_MovableObject_SetPosition",
+      "state": "implemented",
+      "source": "src/TalkUtil_MovableObject_SetPosition.cpp",
+      "headers": [
+        "include/TalkUtil.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004F2370",
+          "source_name": "TalkUtil::MovableObject::SetPosition(float,float,float)",
+          "reference_label": "TalkUtil_MovableObject_SetPosition",
+          "cxx_symbol": "_ZN8TalkUtil13MovableObject11SetPositionEfff",
+          "retail_name": "TalkUtil::MovableObject::SetPosition(float,float,float)",
+          "address": "0x004F2370",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_004F2370.s"
+        }
+      ]
+    },
+    {
+      "name": "Unit_GetDoubleMovePower",
+      "slug": "Unit_GetDoubleMovePower",
+      "state": "implemented",
+      "source": "src/Unit_GetDoubleMovePower.cpp",
+      "headers": [
+        "include/Unit.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00530680",
+          "source_name": "Unit::GetDoubleMovePower(const Unit*) const",
+          "reference_label": "Unit_GetDoubleMovePower",
+          "cxx_symbol": "_ZNK4Unit18GetDoubleMovePowerEPKS_",
+          "retail_name": "Unit::GetDoubleMovePower(const Unit*) const",
+          "address": "0x00530680",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_00530680.s"
+        }
+      ]
+    },
+    {
+      "name": "Model_GetBoneCount",
+      "slug": "Model_GetBoneCount",
+      "state": "implemented",
+      "source": "src/Model_GetBoneCount.cpp",
+      "headers": [
+        "include/Model.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0053C570",
+          "source_name": "Model::GetBoneCount(void) const",
+          "reference_label": "Model_GetBoneCount",
+          "cxx_symbol": "_ZNK5Model12GetBoneCountEv",
+          "retail_name": "Model::GetBoneCount(void) const",
+          "address": "0x0053C570",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_0053C570.s"
+        }
+      ]
+    },
+    {
+      "name": "Model_GetMaterialCount",
+      "slug": "Model_GetMaterialCount",
+      "state": "implemented",
+      "source": "src/Model_GetMaterialCount.cpp",
+      "headers": [
+        "include/Model.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0053CAEC",
+          "source_name": "Model::GetMaterialCount(void) const",
+          "reference_label": "Model_GetMaterialCount",
+          "cxx_symbol": "_ZNK5Model16GetMaterialCountEv",
+          "retail_name": "Model::GetMaterialCount(void) const",
+          "address": "0x0053CAEC",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_0053CAEC.s"
+        }
+      ]
+    },
+    {
+      "name": "title_BaseMenu_IsCursorMoving",
+      "slug": "title_BaseMenu_IsCursorMoving",
+      "state": "implemented",
+      "source": "src/title_BaseMenu_IsCursorMoving.cpp",
+      "headers": [
+        "include/title_BaseMenu.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0053D408",
+          "source_name": "title::BaseMenu::IsCursorMoving(void) const",
+          "reference_label": "title_BaseMenu_IsCursorMoving",
+          "cxx_symbol": "_ZNK5title8BaseMenu14IsCursorMovingEv",
+          "retail_name": "title::BaseMenu::IsCursorMoving(void) const",
+          "address": "0x0053D408",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_0053D408.s"
+        }
+      ]
+    },
+    {
+      "name": "castle_EditingGrid_IsMovingBuilding",
+      "slug": "castle_EditingGrid_IsMovingBuilding",
+      "state": "implemented",
+      "source": "src/castle_EditingGrid_IsMovingBuilding.cpp",
+      "headers": [
+        "include/castle_EditingGrid.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0053F278",
+          "source_name": "castle::EditingGrid::IsMovingBuilding(void) const",
+          "reference_label": "castle_EditingGrid_IsMovingBuilding",
+          "cxx_symbol": "_ZNK6castle11EditingGrid16IsMovingBuildingEv",
+          "retail_name": "castle::EditingGrid::IsMovingBuilding(void) const",
+          "address": "0x0053F278",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_0053F278.s"
+        }
+      ]
     }
   ]
 }

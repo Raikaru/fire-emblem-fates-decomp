@@ -1,0 +1,19 @@
+#ifndef FATES_MODEL_H
+#define FATES_MODEL_H
+
+struct Model {
+    struct Data {
+        unsigned char padding[0x38];
+        unsigned short materialCount;
+        unsigned char padding2[0x74 - 0x3a];
+        unsigned short boneCount;
+    };
+
+    unsigned char padding[0x20];
+    Data *data;
+
+    unsigned short GetBoneCount(void) const __attribute__((noinline,used));
+    unsigned short GetMaterialCount(void) const __attribute__((noinline,used));
+};
+
+#endif

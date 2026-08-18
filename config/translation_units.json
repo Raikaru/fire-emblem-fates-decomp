@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 2008,
-  "translation_unit_count": 2924,
+  "implemented_function_count": 2014,
+  "translation_unit_count": 2930,
   "translation_units": [
     {
       "name": "AICannon_GetExclusive",
@@ -9890,6 +9890,50 @@
       "function_count": 1
     },
     {
+      "name": "Model_GetBoneCount",
+      "slug": "Model_GetBoneCount",
+      "state": "implemented",
+      "source": "src/Model_GetBoneCount.cpp",
+      "headers": [
+        "include/Model.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0053C570",
+          "source_name": "Model::GetBoneCount(void) const",
+          "reference_label": "Model_GetBoneCount",
+          "cxx_symbol": "_ZNK5Model12GetBoneCountEv",
+          "retail_name": "Model::GetBoneCount(void) const",
+          "address": "0x0053C570",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_0053C570.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "Model_GetMaterialCount",
+      "slug": "Model_GetMaterialCount",
+      "state": "implemented",
+      "source": "src/Model_GetMaterialCount.cpp",
+      "headers": [
+        "include/Model.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0053CAEC",
+          "source_name": "Model::GetMaterialCount(void) const",
+          "reference_label": "Model_GetMaterialCount",
+          "cxx_symbol": "_ZNK5Model16GetMaterialCountEv",
+          "retail_name": "Model::GetMaterialCount(void) const",
+          "address": "0x0053CAEC",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_0053CAEC.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "MovieBGM_MovieBGM",
       "slug": "MovieBGM_MovieBGM",
       "state": "implemented",
@@ -12359,6 +12403,28 @@
       "function_count": 1
     },
     {
+      "name": "TalkUtil_MovableObject_SetPosition",
+      "slug": "TalkUtil_MovableObject_SetPosition",
+      "state": "implemented",
+      "source": "src/TalkUtil_MovableObject_SetPosition.cpp",
+      "headers": [
+        "include/TalkUtil.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004F2370",
+          "source_name": "TalkUtil::MovableObject::SetPosition(float,float,float)",
+          "reference_label": "TalkUtil_MovableObject_SetPosition",
+          "cxx_symbol": "_ZN8TalkUtil13MovableObject11SetPositionEfff",
+          "retail_name": "TalkUtil::MovableObject::SetPosition(float,float,float)",
+          "address": "0x004F2370",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_004F2370.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "TalkUtil_MovableObject_SetPositionX",
       "slug": "TalkUtil_MovableObject_SetPositionX",
       "state": "implemented",
@@ -13460,6 +13526,28 @@
           "address": "0x001F2FE4",
           "size": 4,
           "reference_assembly": "asm/retail/fn_001F2FE4.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "Unit_GetDoubleMovePower",
+      "slug": "Unit_GetDoubleMovePower",
+      "state": "implemented",
+      "source": "src/Unit_GetDoubleMovePower.cpp",
+      "headers": [
+        "include/Unit.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00530680",
+          "source_name": "Unit::GetDoubleMovePower(const Unit*) const",
+          "reference_label": "Unit_GetDoubleMovePower",
+          "cxx_symbol": "_ZNK4Unit18GetDoubleMovePowerEPKS_",
+          "retail_name": "Unit::GetDoubleMovePower(const Unit*) const",
+          "address": "0x00530680",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_00530680.s"
         }
       ],
       "function_count": 1
@@ -15100,6 +15188,28 @@
           "address": "0x004914FC",
           "size": 8,
           "reference_assembly": "asm/retail/fn_004914FC.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "castle_EditingGrid_IsMovingBuilding",
+      "slug": "castle_EditingGrid_IsMovingBuilding",
+      "state": "implemented",
+      "source": "src/castle_EditingGrid_IsMovingBuilding.cpp",
+      "headers": [
+        "include/castle_EditingGrid.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0053F278",
+          "source_name": "castle::EditingGrid::IsMovingBuilding(void) const",
+          "reference_label": "castle_EditingGrid_IsMovingBuilding",
+          "cxx_symbol": "_ZNK6castle11EditingGrid16IsMovingBuildingEv",
+          "retail_name": "castle::EditingGrid::IsMovingBuilding(void) const",
+          "address": "0x0053F278",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_0053F278.s"
         }
       ],
       "function_count": 1
@@ -42096,6 +42206,28 @@
       "function_count": 1
     },
     {
+      "name": "title_BaseMenu_IsCursorMoving",
+      "slug": "title_BaseMenu_IsCursorMoving",
+      "state": "implemented",
+      "source": "src/title_BaseMenu_IsCursorMoving.cpp",
+      "headers": [
+        "include/title_BaseMenu.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0053D408",
+          "source_name": "title::BaseMenu::IsCursorMoving(void) const",
+          "reference_label": "title_BaseMenu_IsCursorMoving",
+          "cxx_symbol": "_ZNK5title8BaseMenu14IsCursorMovingEv",
+          "retail_name": "title::BaseMenu::IsCursorMoving(void) const",
+          "address": "0x0053D408",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_0053D408.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "title_BaseParamItem_CenterWidth",
       "slug": "title_BaseParamItem_CenterWidth",
       "state": "implemented",
@@ -51778,7 +51910,7 @@
       "name": "Model",
       "slug": "Model",
       "state": "inventory",
-      "function_count": 25,
+      "function_count": 23,
       "function_labels": [
         "fn_0041D264",
         "fn_0041D31C",
@@ -51795,7 +51927,6 @@
         "fn_0041ED20",
         "fn_0041EDB0",
         "fn_0053C534",
-        "fn_0053C570",
         "fn_0053C580",
         "fn_0053C5C8",
         "fn_0053C9BC",
@@ -51803,7 +51934,6 @@
         "fn_0053CA4C",
         "fn_0053CA64",
         "fn_0053CACC",
-        "fn_0053CAEC",
         "fn_0053CAFC"
       ]
     },
@@ -55357,7 +55487,7 @@
       "name": "TalkUtil",
       "slug": "TalkUtil",
       "state": "inventory",
-      "function_count": 40,
+      "function_count": 39,
       "function_labels": [
         "fn_004F1FB4",
         "fn_004F1FDC",
@@ -55369,7 +55499,6 @@
         "fn_004F232C",
         "fn_004F2330",
         "fn_004F2354",
-        "fn_004F2370",
         "fn_004F238C",
         "fn_004F23E8",
         "fn_004F2418",
@@ -56112,7 +56241,7 @@
       "name": "Unit",
       "slug": "Unit",
       "state": "inventory",
-      "function_count": 206,
+      "function_count": 205,
       "function_labels": [
         "fn_003D3914",
         "fn_003D3954",
@@ -56250,7 +56379,6 @@
         "fn_0053055C",
         "fn_0053059C",
         "fn_005305C8",
-        "fn_00530680",
         "fn_0053068C",
         "fn_005306C0",
         "fn_005306C4",
@@ -58496,7 +58624,7 @@
       "name": "castle",
       "slug": "castle_36e473c8",
       "state": "inventory",
-      "function_count": 2403,
+      "function_count": 2402,
       "function_labels": [
         "fn_00105020",
         "fn_00108960",
@@ -60755,7 +60883,6 @@
         "fn_0053F14C",
         "fn_0053F1D4",
         "fn_0053F264",
-        "fn_0053F278",
         "fn_0053F288",
         "fn_0053F368",
         "fn_0053F398",
@@ -74854,7 +74981,7 @@
       "name": "title",
       "slug": "title_3c6de1b7",
       "state": "inventory",
-      "function_count": 248,
+      "function_count": 247,
       "function_labels": [
         "fn_0016EEC8",
         "fn_001C06F4",
@@ -75102,8 +75229,7 @@
         "fn_004FADD0",
         "fn_004FB048",
         "fn_004FB228",
-        "fn_0053D3B0",
-        "fn_0053D408"
+        "fn_0053D3B0"
       ]
     },
     {

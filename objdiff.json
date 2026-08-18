@@ -3924,6 +3924,24 @@
       "base_path": "build/tu-base/MoLive_Stream_IsStream.o"
     },
     {
+      "name": "Model_GetBoneCount",
+      "target_path": "build/tu-targets/Model_GetBoneCount.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Model_GetBoneCount.o"
+    },
+    {
+      "name": "Model_GetMaterialCount",
+      "target_path": "build/tu-targets/Model_GetMaterialCount.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Model_GetMaterialCount.o"
+    },
+    {
       "name": "MovieBGM_MovieBGM",
       "target_path": "build/tu-targets/MovieBGM_MovieBGM.o",
       "metadata": {
@@ -4923,6 +4941,15 @@
       "base_path": "build/tu-base/TalkUtil_MovableObject_GetPosition.o"
     },
     {
+      "name": "TalkUtil_MovableObject_SetPosition",
+      "target_path": "build/tu-targets/TalkUtil_MovableObject_SetPosition.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/TalkUtil_MovableObject_SetPosition.o"
+    },
+    {
       "name": "TalkUtil_MovableObject_SetPositionX",
       "target_path": "build/tu-targets/TalkUtil_MovableObject_SetPositionX.o",
       "metadata": {
@@ -5371,6 +5398,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/UnitViewerCamera_Leave.o"
+    },
+    {
+      "name": "Unit_GetDoubleMovePower",
+      "target_path": "build/tu-targets/Unit_GetDoubleMovePower.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Unit_GetDoubleMovePower.o"
     },
     {
       "name": "VariableSizeFlagManager_Serialize",
@@ -6037,6 +6073,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/castle_Cursor_GetTerrain.o"
+    },
+    {
+      "name": "castle_EditingGrid_IsMovingBuilding",
+      "target_path": "build/tu-targets/castle_EditingGrid_IsMovingBuilding.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/castle_EditingGrid_IsMovingBuilding.o"
     },
     {
       "name": "castle_FocusCamera_GetPlayAreaH",
@@ -17062,6 +17107,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/title_BaseMenu_CursorOffsetY_Small.o"
+    },
+    {
+      "name": "title_BaseMenu_IsCursorMoving",
+      "target_path": "build/tu-targets/title_BaseMenu_IsCursorMoving.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/title_BaseMenu_IsCursorMoving.o"
     },
     {
       "name": "title_BaseParamItem_CenterWidth",
