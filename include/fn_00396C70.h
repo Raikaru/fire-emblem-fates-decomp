@@ -6,12 +6,27 @@ struct BindManager {
     int Unbind(void);
 };
 
+struct AABB {
+    float minX;
+    float minY;
+    float minZ;
+    float maxX;
+    float maxY;
+    float maxZ;
+
+    void Reset(void) __attribute__((noinline,used));
+};
+
 struct SceneNode {
     unsigned char pad[0x14];
     unsigned char flags; // +0x14
+    unsigned char gap_15[0x0b];
+    AABB localBox; // +0x20
 
     void SetVisible(int visible, bool enable);
     bool IsVisible(int bit) const __attribute__((noinline,used));
+    void SetLocalBox(const AABB &box) __attribute__((noinline,used));
+    void ResetLocalBox(void) __attribute__((noinline,used));
 };
 
 namespace map {

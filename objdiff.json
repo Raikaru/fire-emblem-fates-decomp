@@ -18549,6 +18549,87 @@
       "base_path": "build/tu-base/versus_Config_getters.o"
     },
     {
+      "name": "vps_wave18_AABB_Reset",
+      "target_path": "build/tu-targets/vps_wave18_AABB_Reset.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave18_AABB_Reset.o"
+    },
+    {
+      "name": "vps_wave18_BattleUnit_GetTimeRate",
+      "target_path": "build/tu-targets/vps_wave18_BattleUnit_GetTimeRate.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave18_BattleUnit_GetTimeRate.o"
+    },
+    {
+      "name": "vps_wave18_ObjectBase_GetObjectColor",
+      "target_path": "build/tu-targets/vps_wave18_ObjectBase_GetObjectColor.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave18_ObjectBase_GetObjectColor.o"
+    },
+    {
+      "name": "vps_wave18_ObjectBase_GetObjectPos",
+      "target_path": "build/tu-targets/vps_wave18_ObjectBase_GetObjectPos.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave18_ObjectBase_GetObjectPos.o"
+    },
+    {
+      "name": "vps_wave18_SceneNode_ResetLocalBox",
+      "target_path": "build/tu-targets/vps_wave18_SceneNode_ResetLocalBox.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave18_SceneNode_ResetLocalBox.o"
+    },
+    {
+      "name": "vps_wave18_SceneNode_SetLocalBox",
+      "target_path": "build/tu-targets/vps_wave18_SceneNode_SetLocalBox.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave18_SceneNode_SetLocalBox.o"
+    },
+    {
+      "name": "vps_wave18_SequenceProperty_IsJobIntroTrigger",
+      "target_path": "build/tu-targets/vps_wave18_SequenceProperty_IsJobIntroTrigger.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave18_SequenceProperty_IsJobIntroTrigger.o"
+    },
+    {
+      "name": "vps_wave18_SequenceProperty_ResetJobIntroTrigger",
+      "target_path": "build/tu-targets/vps_wave18_SequenceProperty_ResetJobIntroTrigger.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave18_SequenceProperty_ResetJobIntroTrigger.o"
+    },
+    {
+      "name": "vps_wave18_SequenceProperty_SetJobIntroTrigger",
+      "target_path": "build/tu-targets/vps_wave18_SequenceProperty_SetJobIntroTrigger.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave18_SequenceProperty_SetJobIntroTrigger.o"
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "target_path": "build/tu-targets/vps_wave7_CameraBase_IsBlending.o",
       "metadata": {

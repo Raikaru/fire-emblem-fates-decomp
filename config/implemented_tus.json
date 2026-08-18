@@ -43891,6 +43891,195 @@
           "reference_assembly": "asm/retail/fn_0054985C.s"
         }
       ]
+    },
+    {
+      "name": "vps_wave18_AABB_Reset",
+      "slug": "vps_wave18_AABB_Reset",
+      "state": "implemented",
+      "source": "src/vps_wave18_AABB_Reset.cpp",
+      "headers": [
+        "include/fn_00396C70.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0011B264",
+          "source_name": "AABB::Reset(void)",
+          "reference_label": "AABB_Reset",
+          "cxx_symbol": "_ZN4AABB5ResetEv",
+          "retail_name": "AABB::Reset(void)",
+          "address": "0x0011B264",
+          "size": 44,
+          "reference_assembly": "asm/retail/fn_0011B264.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave18_SequenceProperty_IsJobIntroTrigger",
+      "slug": "vps_wave18_SequenceProperty_IsJobIntroTrigger",
+      "state": "implemented",
+      "source": "src/vps_wave18_SequenceProperty_IsJobIntroTrigger.cpp",
+      "headers": [
+        "include/vps_wave18_sortie_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004B1718",
+          "source_name": "sortie::SequenceProperty::IsJobIntroTrigger(void)",
+          "reference_label": "sortie_SequenceProperty_IsJobIntroTrigger",
+          "cxx_symbol": "_ZN6sortie16SequenceProperty17IsJobIntroTriggerEv",
+          "retail_name": "sortie::SequenceProperty::IsJobIntroTrigger(void)",
+          "address": "0x004B1718",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_004B1718.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave18_SequenceProperty_SetJobIntroTrigger",
+      "slug": "vps_wave18_SequenceProperty_SetJobIntroTrigger",
+      "state": "implemented",
+      "source": "src/vps_wave18_SequenceProperty_SetJobIntroTrigger.cpp",
+      "headers": [
+        "include/vps_wave18_sortie_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004B1730",
+          "source_name": "sortie::SequenceProperty::SetJobIntroTrigger(void)",
+          "reference_label": "sortie_SequenceProperty_SetJobIntroTrigger",
+          "cxx_symbol": "_ZN6sortie16SequenceProperty18SetJobIntroTriggerEv",
+          "retail_name": "sortie::SequenceProperty::SetJobIntroTrigger(void)",
+          "address": "0x004B1730",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_004B1730.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave18_SequenceProperty_ResetJobIntroTrigger",
+      "slug": "vps_wave18_SequenceProperty_ResetJobIntroTrigger",
+      "state": "implemented",
+      "source": "src/vps_wave18_SequenceProperty_ResetJobIntroTrigger.cpp",
+      "headers": [
+        "include/vps_wave18_sortie_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004B174C",
+          "source_name": "sortie::SequenceProperty::ResetJobIntroTrigger(void)",
+          "reference_label": "sortie_SequenceProperty_ResetJobIntroTrigger",
+          "cxx_symbol": "_ZN6sortie16SequenceProperty20ResetJobIntroTriggerEv",
+          "retail_name": "sortie::SequenceProperty::ResetJobIntroTrigger(void)",
+          "address": "0x004B174C",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_004B174C.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave18_SceneNode_SetLocalBox",
+      "slug": "vps_wave18_SceneNode_SetLocalBox",
+      "state": "implemented",
+      "source": "src/vps_wave18_SceneNode_SetLocalBox.cpp",
+      "headers": [
+        "include/fn_00396C70.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00503890",
+          "source_name": "SceneNode::SetLocalBox(const AABB&)",
+          "reference_label": "SceneNode_SetLocalBox",
+          "cxx_symbol": "_ZN9SceneNode11SetLocalBoxERK4AABB",
+          "retail_name": "SceneNode::SetLocalBox(const AABB&)",
+          "address": "0x00503890",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_00503890.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave18_SceneNode_ResetLocalBox",
+      "slug": "vps_wave18_SceneNode_ResetLocalBox",
+      "state": "implemented",
+      "source": "src/vps_wave18_SceneNode_ResetLocalBox.cpp",
+      "headers": [
+        "include/fn_00396C70.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_005039DC",
+          "source_name": "SceneNode::ResetLocalBox(void)",
+          "reference_label": "SceneNode_ResetLocalBox",
+          "cxx_symbol": "_ZN9SceneNode14ResetLocalBoxEv",
+          "retail_name": "SceneNode::ResetLocalBox(void)",
+          "address": "0x005039DC",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_005039DC.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave18_BattleUnit_GetTimeRate",
+      "slug": "vps_wave18_BattleUnit_GetTimeRate",
+      "state": "implemented",
+      "source": "src/vps_wave18_BattleUnit_GetTimeRate.cpp",
+      "headers": [
+        "include/vps_wave18_battle_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0050527C",
+          "source_name": "BattleUnit::GetTimeRate(void) const",
+          "reference_label": "BattleUnit_GetTimeRate",
+          "cxx_symbol": "_ZNK10BattleUnit11GetTimeRateEv",
+          "retail_name": "BattleUnit::GetTimeRate(void) const",
+          "address": "0x0050527C",
+          "size": 60,
+          "reference_assembly": "asm/retail/fn_0050527C.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave18_ObjectBase_GetObjectPos",
+      "slug": "vps_wave18_ObjectBase_GetObjectPos",
+      "state": "implemented",
+      "source": "src/vps_wave18_ObjectBase_GetObjectPos.cpp",
+      "headers": [
+        "include/vps_wave18_object_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0050770C",
+          "source_name": "ObjectBase::GetObjectPos(void) const",
+          "reference_label": "ObjectBase_GetObjectPos",
+          "cxx_symbol": "_ZNK10ObjectBase12GetObjectPosEv",
+          "retail_name": "ObjectBase::GetObjectPos(void) const",
+          "address": "0x0050770C",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_0050770C.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave18_ObjectBase_GetObjectColor",
+      "slug": "vps_wave18_ObjectBase_GetObjectColor",
+      "state": "implemented",
+      "source": "src/vps_wave18_ObjectBase_GetObjectColor.cpp",
+      "headers": [
+        "include/vps_wave18_object_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0050771C",
+          "source_name": "ObjectBase::GetObjectColor(void) const",
+          "reference_label": "ObjectBase_GetObjectColor",
+          "cxx_symbol": "_ZNK10ObjectBase14GetObjectColorEv",
+          "retail_name": "ObjectBase::GetObjectColor(void) const",
+          "address": "0x0050771C",
+          "size": 44,
+          "reference_assembly": "asm/retail/fn_0050771C.s"
+        }
+      ]
     }
   ]
 }

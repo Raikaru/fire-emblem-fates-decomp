@@ -19,9 +19,9 @@ reconstructed.
   reconstruction, and a Nintendo-signed repacked CCI are not yet complete.
 
 The numbers below are the values observed from the current registries and
-`config/implemented_tus.json`: 2,069 implemented TUs and 2,105 implemented
-functions; the regenerated manifest holds 3,021 logical TUs (952 inventory +
-2,069 implemented). Keep both registries synchronized by running the
+`config/implemented_tus.json`: 2,078 implemented TUs and 2,114 implemented
+functions; the regenerated manifest holds 3,030 logical TUs (952 inventory +
+2,078 implemented). Keep both registries synchronized by running the
 documented inventory pipeline; do not hand-edit generated files.
 
 ## Toolchain
@@ -111,16 +111,17 @@ generating the inventory rewrites the shared manifest and `objdiff.json`; run
 it only as part of the pipeline. `verify_tus.py` checks the manifest against
 retail symbols, and the objdiff CLI produces `build/verify/Fates_report.json`.
 The current report's `measures` block reports 26,117 code-bearing functions,
-1,762 matched (6.7466%), 19,696 matched code bytes (0.3710%), and a 0.4294%
+1,763 matched (6.7504%), 19,724 matched code bytes (0.3715%), and a 0.4338%
 fuzzy-match score. These values are regenerated artifacts, not estimates.
-Sixteen VPS batches now cover 109 compact accessors across `FileBase`,
+Eighteen reviewed VPS waves now cover 119 compact/accessor functions across `FileBase`,
 `VertexBuffer`, `TalkLog`, `Model`, `Unit`, Live2D, title, debug, castle,
 network, sound, save, reliance, family, versus, light, sortie menus, AI, animation,
-camera, `PartsData`, `SceneNode`, and related data/range classes. One hundred
-standalone objects are 100% matched in objdiff; six additional functions
-retain relocation or constant-pool differences in standalone objdiff but are
-byte-identical after canonical ARMCC link validation; three wave-16 literal-pool
-functions are also raw-byte exact but remain fuzzy in the object report. The wave objects are
+camera, `PartsData`, `SceneNode`, `AABB`, `ObjectBase`, `BattleUnit`, and related
+data/range classes. One hundred standalone objects are 100% matched in objdiff;
+the wave18 `SceneNode::SetLocalBox` object is also standalone-exact, while its
+literal-pool and relocation companions remain fuzzy in standalone objdiff but
+are byte-identical after canonical ARMCC/WiBo linking (the BattleUnit call uses
+the recovered `SceneSystem::GetDeltaTime` address). The wave objects are
 independently reproducible with ARMCC/WiBo.
 
 The self-contained progress dashboard can be generated from the same evidence:
@@ -173,7 +174,7 @@ The current canonical-linker probe is the more precise check because it places
 each implemented function at its retail address and resolves its relocations.
 
 The retained full `tools/link_source_probe.py --continue-on-mismatch` baseline
-predates the six-function VPS wave: it links 1,959 of the then-1,996
+predates the later VPS waves: it links 1,959 of the then-1,996
 implemented functions byte-identically and reports 37 mismatches. The exact
 labels retained as raw-retail fallback by that transitional probe are:
 
