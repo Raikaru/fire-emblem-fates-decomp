@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 2168,
-  "translation_unit_count": 3082,
+  "implemented_function_count": 2199,
+  "translation_unit_count": 3109,
   "translation_units": [
     {
       "name": "AICannon_GetExclusive",
@@ -47143,6 +47143,688 @@
       "function_count": 1
     },
     {
+      "name": "vps_wave34_CommandAlter_GetCommandOffset",
+      "slug": "vps_wave34_CommandAlter_GetCommandOffset",
+      "state": "implemented",
+      "source": "src/vps_wave34_CommandAlter_GetCommandOffset.cpp",
+      "headers": [
+        "include/vps_wave34_contents_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001AC4D0",
+          "source_name": "CommandAlter::GetCommandOffset(void)",
+          "reference_label": "CommandAlter_GetCommandOffset",
+          "cxx_symbol": "_ZN12CommandAlter16GetCommandOffsetEv",
+          "retail_name": "CommandAlter::GetCommandOffset(void)",
+          "address": "0x001AC4D0",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_001AC4D0.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave34_ContentsUtil_GetContentID",
+      "slug": "vps_wave34_ContentsUtil_GetContentID",
+      "state": "implemented",
+      "source": "src/vps_wave34_ContentsUtil_GetContentID.cpp",
+      "headers": [
+        "include/vps_wave34_contents_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001AC940",
+          "source_name": "ContentsUtil::GetContentID(Route::Type)",
+          "reference_label": "ContentsUtil_GetContentID",
+          "cxx_symbol": "_ZN12ContentsUtil12GetContentIDEN5Route4TypeE",
+          "retail_name": "ContentsUtil::GetContentID(Route::Type)",
+          "address": "0x001AC940",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_001AC940.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave34_ContentsUtil_IsMounted",
+      "slug": "vps_wave34_ContentsUtil_IsMounted",
+      "state": "implemented",
+      "source": "src/vps_wave34_ContentsUtil_IsMounted.cpp",
+      "headers": [
+        "include/vps_wave34_contents_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001ACFC8",
+          "source_name": "ContentsUtil::IsMounted(void)",
+          "reference_label": "ContentsUtil_IsMounted",
+          "cxx_symbol": "_ZN12ContentsUtil9IsMountedEv",
+          "retail_name": "ContentsUtil::IsMounted(void)",
+          "address": "0x001ACFC8",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_001ACFC8.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave34_ContentsUtil_IsNeedMount",
+      "slug": "vps_wave34_ContentsUtil_IsNeedMount",
+      "state": "implemented",
+      "source": "src/vps_wave34_ContentsUtil_IsNeedMount.cpp",
+      "headers": [
+        "include/vps_wave34_contents_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001AC8A0",
+          "source_name": "ContentsUtil::IsNeedMount(Route::Type)",
+          "reference_label": "ContentsUtil_IsNeedMount",
+          "cxx_symbol": "_ZN12ContentsUtil11IsNeedMountEN5Route4TypeE",
+          "retail_name": "ContentsUtil::IsNeedMount(Route::Type)",
+          "address": "0x001AC8A0",
+          "size": 44,
+          "reference_assembly": "asm/retail/fn_001AC8A0.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave34_ContentsUtil_IsOnDeviceRoute",
+      "slug": "vps_wave34_ContentsUtil_IsOnDeviceRoute",
+      "state": "implemented",
+      "source": "src/vps_wave34_ContentsUtil_IsOnDeviceRoute.cpp",
+      "headers": [
+        "include/vps_wave34_contents_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001ACC1C",
+          "source_name": "ContentsUtil::IsOnDeviceRoute(Route::Type)",
+          "reference_label": "ContentsUtil_IsOnDeviceRoute",
+          "cxx_symbol": "_ZN12ContentsUtil15IsOnDeviceRouteEN5Route4TypeE",
+          "retail_name": "ContentsUtil::IsOnDeviceRoute(Route::Type)",
+          "address": "0x001ACC1C",
+          "size": 88,
+          "reference_assembly": "asm/retail/fn_001ACC1C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave34_ContentsUtil_IsOwnedRoute",
+      "slug": "vps_wave34_ContentsUtil_IsOwnedRoute",
+      "state": "implemented",
+      "source": "src/vps_wave34_ContentsUtil_IsOwnedRoute.cpp",
+      "headers": [
+        "include/vps_wave34_contents_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001AC9B8",
+          "source_name": "ContentsUtil::IsOwnedRoute(Route::Type)",
+          "reference_label": "ContentsUtil_IsOwnedRoute",
+          "cxx_symbol": "_ZN12ContentsUtil12IsOwnedRouteEN5Route4TypeE",
+          "retail_name": "ContentsUtil::IsOwnedRoute(Route::Type)",
+          "address": "0x001AC9B8",
+          "size": 88,
+          "reference_assembly": "asm/retail/fn_001AC9B8.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave34_ContentsUtil_SetBoughtRouteByContentID",
+      "slug": "vps_wave34_ContentsUtil_SetBoughtRouteByContentID",
+      "state": "implemented",
+      "source": "src/vps_wave34_ContentsUtil_SetBoughtRouteByContentID.cpp",
+      "headers": [
+        "include/vps_wave34_contents_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001ACE28",
+          "source_name": "ContentsUtil::SetBoughtRouteByContentID(unsigned short,ContentsConst::Bought)",
+          "reference_label": "ContentsUtil_SetBoughtRouteByContentID",
+          "cxx_symbol": "_ZN12ContentsUtil25SetBoughtRouteByContentIDEtN13ContentsConst6BoughtE",
+          "retail_name": "ContentsUtil::SetBoughtRouteByContentID(unsigned short,ContentsConst::Bought)",
+          "address": "0x001ACE28",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_001ACE28.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave34_DelayManager_IsActive",
+      "slug": "vps_wave34_DelayManager_IsActive",
+      "state": "implemented",
+      "source": "src/vps_wave34_DelayManager_IsActive.cpp",
+      "headers": [
+        "include/vps_wave34_contents_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001ADAE4",
+          "source_name": "DelayManager::IsActive(void)",
+          "reference_label": "DelayManager_IsActive",
+          "cxx_symbol": "_ZN12DelayManager8IsActiveEv",
+          "retail_name": "DelayManager::IsActive(void)",
+          "address": "0x001ADAE4",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_001ADAE4.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave34_EffectSystem_GetSystem",
+      "slug": "vps_wave34_EffectSystem_GetSystem",
+      "state": "implemented",
+      "source": "src/vps_wave34_EffectSystem_GetSystem.cpp",
+      "headers": [
+        "include/vps_wave34_contents_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001ADBEC",
+          "source_name": "EffectSystem::GetSystem(void)",
+          "reference_label": "EffectSystem_GetSystem",
+          "cxx_symbol": "_ZN12EffectSystem9GetSystemEv",
+          "retail_name": "EffectSystem::GetSystem(void)",
+          "address": "0x001ADBEC",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_001ADBEC.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave34_FaceInstance_FadeOut",
+      "slug": "vps_wave34_FaceInstance_FadeOut",
+      "state": "implemented",
+      "source": "src/vps_wave34_FaceInstance_FadeOut.cpp",
+      "headers": [
+        "include/vps_wave34_faceinstance.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001B12E8",
+          "source_name": "FaceInstance::FadeOut(int)",
+          "reference_label": "FaceInstance_FadeOut",
+          "cxx_symbol": "_ZN12FaceInstance7FadeOutEi",
+          "retail_name": "FaceInstance::FadeOut(int)",
+          "address": "0x001B12E8",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_001B12E8.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave34_FaceInstance_GetTextureAccessory1",
+      "slug": "vps_wave34_FaceInstance_GetTextureAccessory1",
+      "state": "implemented",
+      "source": "src/vps_wave34_FaceInstance_GetTextureAccessory1.cpp",
+      "headers": [
+        "include/vps_wave34_faceinstance.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001B060C",
+          "source_name": "FaceInstance::GetTextureAccessory1(void)",
+          "reference_label": "FaceInstance_GetTextureAccessory1",
+          "cxx_symbol": "_ZN12FaceInstance20GetTextureAccessory1Ev",
+          "retail_name": "FaceInstance::GetTextureAccessory1(void)",
+          "address": "0x001B060C",
+          "size": 48,
+          "reference_assembly": "asm/retail/fn_001B060C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave34_FaceInstance_SetExpressionName",
+      "slug": "vps_wave34_FaceInstance_SetExpressionName",
+      "state": "implemented",
+      "source": "src/vps_wave34_FaceInstance_SetExpressionName.cpp",
+      "headers": [
+        "include/vps_wave34_faceinstance.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001B0140",
+          "source_name": "FaceInstance::SetExpressionName(const char*)",
+          "reference_label": "FaceInstance_SetExpressionName",
+          "cxx_symbol": "_ZN12FaceInstance17SetExpressionNameEPKc",
+          "retail_name": "FaceInstance::SetExpressionName(const char*)",
+          "address": "0x001B0140",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_001B0140.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave34_FaceInstance_SetSweat",
+      "slug": "vps_wave34_FaceInstance_SetSweat",
+      "state": "implemented",
+      "source": "src/vps_wave34_FaceInstance_SetSweat.cpp",
+      "headers": [
+        "include/vps_wave34_faceinstance.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001B16CC",
+          "source_name": "FaceInstance::SetSweat(bool)",
+          "reference_label": "FaceInstance_SetSweat",
+          "cxx_symbol": "_ZN12FaceInstance8SetSweatEb",
+          "retail_name": "FaceInstance::SetSweat(bool)",
+          "address": "0x001B16CC",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_001B16CC.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave34_FieldWeather_Draw",
+      "slug": "vps_wave34_FieldWeather_Draw",
+      "state": "implemented",
+      "source": "src/vps_wave34_FieldWeather_Draw.cpp",
+      "headers": [
+        "include/vps_wave34_fieldweather.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001B1CB4",
+          "source_name": "FieldWeather::Draw(void)",
+          "reference_label": "FieldWeather_Draw",
+          "cxx_symbol": "_ZN12FieldWeather4DrawEv",
+          "retail_name": "FieldWeather::Draw(void)",
+          "address": "0x001B1CB4",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_001B1CB4.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave34_FieldWeather_Free",
+      "slug": "vps_wave34_FieldWeather_Free",
+      "state": "implemented",
+      "source": "src/vps_wave34_FieldWeather_Free.cpp",
+      "headers": [
+        "include/vps_wave34_fieldweather.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001B1CD0",
+          "source_name": "FieldWeather::Free(void)",
+          "reference_label": "FieldWeather_Free",
+          "cxx_symbol": "_ZN12FieldWeather4FreeEv",
+          "retail_name": "FieldWeather::Free(void)",
+          "address": "0x001B1CD0",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_001B1CD0.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave34_FieldWeather_GetWind",
+      "slug": "vps_wave34_FieldWeather_GetWind",
+      "state": "implemented",
+      "source": "src/vps_wave34_FieldWeather_GetWind.cpp",
+      "headers": [
+        "include/vps_wave34_fieldweather.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001B1E7C",
+          "source_name": "FieldWeather::GetWind(void)",
+          "reference_label": "FieldWeather_GetWind",
+          "cxx_symbol": "_ZN12FieldWeather7GetWindEv",
+          "retail_name": "FieldWeather::GetWind(void)",
+          "address": "0x001B1E7C",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_001B1E7C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave34_FieldWeather_SetType",
+      "slug": "vps_wave34_FieldWeather_SetType",
+      "state": "implemented",
+      "source": "src/vps_wave34_FieldWeather_SetType.cpp",
+      "headers": [
+        "include/vps_wave34_fieldweather.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001B1E9C",
+          "source_name": "FieldWeather::SetType(WeatherConst::Type)",
+          "reference_label": "FieldWeather_SetType",
+          "cxx_symbol": "_ZN12FieldWeather7SetTypeEN12WeatherConst4TypeE",
+          "retail_name": "FieldWeather::SetType(WeatherConst::Type)",
+          "address": "0x001B1E9C",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_001B1E9C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave34_FieldWeather_SetWind",
+      "slug": "vps_wave34_FieldWeather_SetWind",
+      "state": "implemented",
+      "source": "src/vps_wave34_FieldWeather_SetWind.cpp",
+      "headers": [
+        "include/vps_wave34_fieldweather.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001B1EC4",
+          "source_name": "FieldWeather::SetWind(nn::math::VEC3)",
+          "reference_label": "FieldWeather_SetWind",
+          "cxx_symbol": "_ZN12FieldWeather7SetWindEN2nn4math4VEC3E",
+          "retail_name": "FieldWeather::SetWind(nn::math::VEC3)",
+          "address": "0x001B1EC4",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_001B1EC4.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave34_FieldWeather_Update",
+      "slug": "vps_wave34_FieldWeather_Update",
+      "state": "implemented",
+      "source": "src/vps_wave34_FieldWeather_Update.cpp",
+      "headers": [
+        "include/vps_wave34_fieldweather.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001B1E60",
+          "source_name": "FieldWeather::Update(float)",
+          "reference_label": "FieldWeather_Update",
+          "cxx_symbol": "_ZN12FieldWeather6UpdateEf",
+          "retail_name": "FieldWeather::Update(float)",
+          "address": "0x001B1E60",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_001B1E60.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave34_GameUserData_Get",
+      "slug": "vps_wave34_GameUserData_Get",
+      "state": "implemented",
+      "source": "src/vps_wave34_GameUserData_Get.cpp",
+      "headers": [
+        "include/vps_wave34_gameuserdata.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001B3AFC",
+          "source_name": "GameUserData::Get(void)",
+          "reference_label": "GameUserData_Get",
+          "cxx_symbol": "_ZN12GameUserData3GetEv",
+          "retail_name": "GameUserData::Get(void)",
+          "address": "0x001B3AFC",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_001B3AFC.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave34_GameUserData_SetSequenceForDesc",
+      "slug": "vps_wave34_GameUserData_SetSequenceForDesc",
+      "state": "implemented",
+      "source": "src/vps_wave34_GameUserData_SetSequenceForDesc.cpp",
+      "headers": [
+        "include/vps_wave34_gameuserdata.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001B3ADC",
+          "source_name": "GameUserData::SetSequenceForDesc(int)",
+          "reference_label": "GameUserData_SetSequenceForDesc",
+          "cxx_symbol": "_ZN12GameUserData18SetSequenceForDescEi",
+          "retail_name": "GameUserData::SetSequenceForDesc(int)",
+          "address": "0x001B3ADC",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_001B3ADC.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave34_Live2DDefine_GetLive2DData",
+      "slug": "vps_wave34_Live2DDefine_GetLive2DData",
+      "state": "implemented",
+      "source": "src/vps_wave34_Live2DDefine_GetLive2DData.cpp",
+      "headers": [
+        "include/vps_wave34_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001B5880",
+          "source_name": "Live2DDefine::GetLive2DData(void)",
+          "reference_label": "Live2DDefine_GetLive2DData",
+          "cxx_symbol": "_ZN12Live2DDefine13GetLive2DDataEv",
+          "retail_name": "Live2DDefine::GetLive2DData(void)",
+          "address": "0x001B5880",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_001B5880.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave34_Live2DDefine_GetSupportPoint",
+      "slug": "vps_wave34_Live2DDefine_GetSupportPoint",
+      "state": "implemented",
+      "source": "src/vps_wave34_Live2DDefine_GetSupportPoint.cpp",
+      "headers": [
+        "include/vps_wave34_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001B59A8",
+          "source_name": "Live2DDefine::GetSupportPoint(void)",
+          "reference_label": "Live2DDefine_GetSupportPoint",
+          "cxx_symbol": "_ZN12Live2DDefine15GetSupportPointEv",
+          "retail_name": "Live2DDefine::GetSupportPoint(void)",
+          "address": "0x001B59A8",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_001B59A8.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave34_MI_LilithTop_BuildW",
+      "slug": "vps_wave34_MI_LilithTop_BuildW",
+      "state": "implemented",
+      "source": "src/vps_wave34_MI_LilithTop_BuildW.cpp",
+      "headers": [
+        "include/vps_wave34_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001B5C00",
+          "source_name": "MI_LilithTop::BuildW(void)",
+          "reference_label": "MI_LilithTop_BuildW",
+          "cxx_symbol": "_ZN12MI_LilithTop6BuildWEv",
+          "retail_name": "MI_LilithTop::BuildW(void)",
+          "address": "0x001B5C00",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_001B5C00.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave34_MI_PrevailNo_GetName",
+      "slug": "vps_wave34_MI_PrevailNo_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave34_MI_PrevailNo_GetName.cpp",
+      "headers": [
+        "include/vps_wave34_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001B5C14",
+          "source_name": "MI_PrevailNo::GetName(void)",
+          "reference_label": "MI_PrevailNo_GetName",
+          "cxx_symbol": "_ZN12MI_PrevailNo7GetNameEv",
+          "retail_name": "MI_PrevailNo::GetName(void)",
+          "address": "0x001B5C14",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_001B5C14.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave34_MI_ReleaseNo_GetName",
+      "slug": "vps_wave34_MI_ReleaseNo_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave34_MI_ReleaseNo_GetName.cpp",
+      "headers": [
+        "include/vps_wave34_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001B5C3C",
+          "source_name": "MI_ReleaseNo::GetName(void)",
+          "reference_label": "MI_ReleaseNo_GetName",
+          "cxx_symbol": "_ZN12MI_ReleaseNo7GetNameEv",
+          "retail_name": "MI_ReleaseNo::GetName(void)",
+          "address": "0x001B5C3C",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_001B5C3C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave34_MainSequence_GameReset",
+      "slug": "vps_wave34_MainSequence_GameReset",
+      "state": "implemented",
+      "source": "src/vps_wave34_MainSequence_GameReset.cpp",
+      "headers": [
+        "include/vps_wave34_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001B743C",
+          "source_name": "MainSequence::GameReset(void)",
+          "reference_label": "MainSequence_GameReset",
+          "cxx_symbol": "_ZN12MainSequence9GameResetEv",
+          "retail_name": "MainSequence::GameReset(void)",
+          "address": "0x001B743C",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_001B743C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave34_MainSequence_GetInstance",
+      "slug": "vps_wave34_MainSequence_GetInstance",
+      "state": "implemented",
+      "source": "src/vps_wave34_MainSequence_GetInstance.cpp",
+      "headers": [
+        "include/vps_wave34_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001B5FC0",
+          "source_name": "MainSequence::GetInstance(void)",
+          "reference_label": "MainSequence_GetInstance",
+          "cxx_symbol": "_ZN12MainSequence11GetInstanceEv",
+          "retail_name": "MainSequence::GetInstance(void)",
+          "address": "0x001B5FC0",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_001B5FC0.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave34_MainSequence_Jump",
+      "slug": "vps_wave34_MainSequence_Jump",
+      "state": "implemented",
+      "source": "src/vps_wave34_MainSequence_Jump.cpp",
+      "headers": [
+        "include/vps_wave34_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001B741C",
+          "source_name": "MainSequence::Jump(MainSequence::Label)",
+          "reference_label": "MainSequence_Jump",
+          "cxx_symbol": "_ZN12MainSequence4JumpENS_5LabelE",
+          "retail_name": "MainSequence::Jump(MainSequence::Label)",
+          "address": "0x001B741C",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_001B741C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave34_MovieBGMData_IsNeedPreloadVoice",
+      "slug": "vps_wave34_MovieBGMData_IsNeedPreloadVoice",
+      "state": "implemented",
+      "source": "src/vps_wave34_MovieBGMData_IsNeedPreloadVoice.cpp",
+      "headers": [
+        "include/vps_wave34_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001B7458",
+          "source_name": "MovieBGMData::IsNeedPreloadVoice(void)",
+          "reference_label": "MovieBGMData_IsNeedPreloadVoice",
+          "cxx_symbol": "_ZN12MovieBGMData18IsNeedPreloadVoiceEv",
+          "retail_name": "MovieBGMData::IsNeedPreloadVoice(void)",
+          "address": "0x001B7458",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_001B7458.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave34_PrivateSkill_Get",
+      "slug": "vps_wave34_PrivateSkill_Get",
+      "state": "implemented",
+      "source": "src/vps_wave34_PrivateSkill_Get.cpp",
+      "headers": [
+        "include/vps_wave34_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001B7758",
+          "source_name": "PrivateSkill::Get(const char*)",
+          "reference_label": "PrivateSkill_Get",
+          "cxx_symbol": "_ZN12PrivateSkill3GetEPKc",
+          "retail_name": "PrivateSkill::Get(const char*)",
+          "address": "0x001B7758",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_001B7758.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "slug": "vps_wave7_CameraBase_IsBlending",
       "state": "implemented",
@@ -50081,7 +50763,7 @@
       "name": "CommandAlter",
       "slug": "CommandAlter",
       "state": "inventory",
-      "function_count": 9,
+      "function_count": 8,
       "function_labels": [
         "fn_001065D0",
         "fn_00106640",
@@ -50090,7 +50772,6 @@
         "fn_00133930",
         "fn_001AC44C",
         "fn_001AC484",
-        "fn_001AC4D0",
         "fn_001AC4E4"
       ]
     },
@@ -50233,27 +50914,21 @@
       "name": "ContentsUtil",
       "slug": "ContentsUtil",
       "state": "inventory",
-      "function_count": 20,
+      "function_count": 14,
       "function_labels": [
         "fn_00106670",
         "fn_00106738",
         "fn_001AC750",
-        "fn_001AC8A0",
         "fn_001AC8CC",
-        "fn_001AC940",
         "fn_001AC964",
-        "fn_001AC9B8",
         "fn_001ACA20",
         "fn_001ACBF0",
-        "fn_001ACC1C",
         "fn_001ACC84",
         "fn_001ACC9C",
         "fn_001ACD90",
-        "fn_001ACE28",
         "fn_001ACE3C",
         "fn_001ACF34",
         "fn_001ACF74",
-        "fn_001ACFC8",
         "fn_001ACFE4"
       ]
     },
@@ -50507,14 +51182,13 @@
       "name": "DelayManager",
       "slug": "DelayManager",
       "state": "inventory",
-      "function_count": 6,
+      "function_count": 5,
       "function_labels": [
         "fn_00104B20",
         "fn_00104C20",
         "fn_0011F944",
         "fn_0011F960",
-        "fn_001ADAB8",
-        "fn_001ADAE4"
+        "fn_001ADAB8"
       ]
     },
     {
@@ -50788,11 +51462,10 @@
       "name": "EffectSystem",
       "slug": "EffectSystem",
       "state": "inventory",
-      "function_count": 3,
+      "function_count": 2,
       "function_labels": [
         "fn_00106790",
-        "fn_00106960",
-        "fn_001ADBEC"
+        "fn_00106960"
       ]
     },
     {
@@ -51158,7 +51831,7 @@
       "name": "FaceInstance",
       "slug": "FaceInstance",
       "state": "inventory",
-      "function_count": 54,
+      "function_count": 50,
       "function_labels": [
         "fn_001AE05C",
         "fn_001AE290",
@@ -51182,13 +51855,11 @@
         "fn_001AFB6C",
         "fn_001AFC00",
         "fn_001B003C",
-        "fn_001B0140",
         "fn_001B014C",
         "fn_001B0338",
         "fn_001B03C0",
         "fn_001B0454",
         "fn_001B0584",
-        "fn_001B060C",
         "fn_001B063C",
         "fn_001B0704",
         "fn_001B07D4",
@@ -51199,11 +51870,9 @@
         "fn_001B0F80",
         "fn_001B0FE0",
         "fn_001B1154",
-        "fn_001B12E8",
         "fn_001B12FC",
         "fn_001B1594",
         "fn_001B1660",
-        "fn_001B16CC",
         "fn_001B16E8",
         "fn_001B187C",
         "fn_001B18E8",
@@ -51536,15 +52205,9 @@
       "name": "FieldWeather",
       "slug": "FieldWeather",
       "state": "inventory",
-      "function_count": 7,
+      "function_count": 1,
       "function_labels": [
-        "fn_001B1CB4",
-        "fn_001B1CD0",
-        "fn_001B1CF4",
-        "fn_001B1E60",
-        "fn_001B1E7C",
-        "fn_001B1E9C",
-        "fn_001B1EC4"
+        "fn_001B1CF4"
       ]
     },
     {
@@ -52711,13 +53374,11 @@
       "name": "GameUserData",
       "slug": "GameUserData",
       "state": "inventory",
-      "function_count": 16,
+      "function_count": 14,
       "function_labels": [
         "fn_001B3764",
         "fn_001B3788",
         "fn_001B3AB0",
-        "fn_001B3ADC",
-        "fn_001B3AFC",
         "fn_001B3B0C",
         "fn_001B3BB8",
         "fn_001B3BE8",
@@ -54024,14 +54685,12 @@
       "name": "Live2DDefine",
       "slug": "Live2DDefine",
       "state": "inventory",
-      "function_count": 9,
+      "function_count": 7,
       "function_labels": [
         "fn_001B547C",
         "fn_001B54A0",
         "fn_001B5768",
-        "fn_001B5880",
         "fn_001B5894",
-        "fn_001B59A8",
         "fn_001B59BC",
         "fn_001B5B00",
         "fn_001B5B68"
@@ -54539,10 +55198,9 @@
       "name": "MI_LilithTop",
       "slug": "MI_LilithTop",
       "state": "inventory",
-      "function_count": 2,
+      "function_count": 1,
       "function_labels": [
-        "fn_001B5BD8",
-        "fn_001B5C00"
+        "fn_001B5BD8"
       ]
     },
     {
@@ -54634,15 +55292,6 @@
       ]
     },
     {
-      "name": "MI_PrevailNo",
-      "slug": "MI_PrevailNo",
-      "state": "inventory",
-      "function_count": 1,
-      "function_labels": [
-        "fn_001B5C14"
-      ]
-    },
-    {
       "name": "MI_PrevailYes",
       "slug": "MI_PrevailYes",
       "state": "inventory",
@@ -54670,15 +55319,6 @@
       "function_labels": [
         "fn_001D2AC8",
         "fn_001D2AEC"
-      ]
-    },
-    {
-      "name": "MI_ReleaseNo",
-      "slug": "MI_ReleaseNo",
-      "state": "inventory",
-      "function_count": 1,
-      "function_labels": [
-        "fn_001B5C3C"
       ]
     },
     {
@@ -54915,12 +55555,11 @@
       "name": "MainSequence",
       "slug": "MainSequence",
       "state": "inventory",
-      "function_count": 38,
+      "function_count": 35,
       "function_labels": [
         "fn_00104C3C",
         "fn_001B3AA0",
         "fn_001B5F70",
-        "fn_001B5FC0",
         "fn_001B5FD0",
         "fn_001B5FF8",
         "fn_001B5FFC",
@@ -54945,8 +55584,6 @@
         "fn_001B6CBC",
         "fn_001B6E10",
         "fn_001B6E20",
-        "fn_001B741C",
-        "fn_001B743C",
         "fn_0021510C",
         "fn_00215354",
         "fn_003E7680",
@@ -55335,15 +55972,6 @@
         "fn_004EDA94",
         "fn_004EDAAC",
         "fn_004EDAB4"
-      ]
-    },
-    {
-      "name": "MovieBGMData",
-      "slug": "MovieBGMData",
-      "state": "inventory",
-      "function_count": 1,
-      "function_labels": [
-        "fn_001B7458"
       ]
     },
     {
@@ -56232,15 +56860,6 @@
         "fn_001B76D0",
         "fn_001B7730",
         "fn_001B7748"
-      ]
-    },
-    {
-      "name": "PrivateSkill",
-      "slug": "PrivateSkill",
-      "state": "inventory",
-      "function_count": 1,
-      "function_labels": [
-        "fn_001B7758"
       ]
     },
     {

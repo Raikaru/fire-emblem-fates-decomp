@@ -19,9 +19,9 @@ reconstructed.
   reconstruction, and a Nintendo-signed repacked CCI are not yet complete.
 
 The numbers below are the values observed from the current registries and
-`config/implemented_tus.json`: 2,132 implemented TUs and 2,168 implemented
-functions; the regenerated manifest holds 3,082 logical TUs (950 inventory +
-2,132 implemented). Keep both registries synchronized by running the
+`config/implemented_tus.json`: 2,163 implemented TUs and 2,199 implemented
+functions; the regenerated manifest holds 3,109 logical TUs (946 inventory +
+2,163 implemented). Keep both registries synchronized by running the
 documented inventory pipeline; do not hand-edit generated files.
 
 ## Toolchain
@@ -111,9 +111,9 @@ generating the inventory rewrites the shared manifest and `objdiff.json`; run
 it only as part of the pipeline. `verify_tus.py` checks the manifest against
 retail symbols, and the objdiff CLI produces `build/verify/Fates_report.json`.
 The current report's `measures` block reports 26,117 code-bearing functions,
-1,784 matched (6.8308%), 20,304 matched code bytes (0.3825%), and a 0.4576%
+1,789 matched (6.8499%), 20,468 matched code bytes (0.3856%), and a 0.4730%
 fuzzy-match score. These values are regenerated artifacts, not estimates.
-Thirty-three reviewed VPS waves now cover 173 compact/accessor functions across `FileBase`,
+Thirty-four reviewed VPS waves now cover 204 compact/accessor functions across `FileBase`,
 `VertexBuffer`, `TalkLog`, `Model`, `Unit`, Live2D, title, debug, castle,
 network, sound, save, reliance, family, versus, light, sortie menus, AI, animation,
 camera, `PartsData`, `SceneNode`, `AABB`, `ObjectBase`, `BattleUnit`,
@@ -154,6 +154,10 @@ Wave32 adds the standalone-exact `Live2DVoice::VoiceIdxMgr` constructor.
 Wave33 adds `Personality::Get` and the `SceneSystem` time-rate/delta-time
 accessors; their literal-pool companions are fuzzy in standalone objdiff but
 byte-identical after canonical ARMCC/WiBo linking.
+Wave34 adds 31 `ContentsUtil`, `DelayManager`, `EffectSystem`, `FaceInstance`,
+`FieldWeather`, `GameUserData`, `Live2DDefine`, menu, sequence, voice, and
+`PrivateSkill` methods; all are byte-identical after canonical ARMCC/WiBo
+linking (five are standalone-exact in objdiff).
 The wave objects are independently reproducible with ARMCC/WiBo.
 
 The self-contained progress dashboard can be generated from the same evidence:
