@@ -45130,6 +45130,27 @@
           "reference_assembly": "asm/retail/fn_0018F378.s"
         }
       ]
+    },
+    {
+      "name": "vps_wave32_Live2DVoice_VoiceIdxMgr",
+      "slug": "vps_wave32_Live2DVoice_VoiceIdxMgr",
+      "state": "implemented",
+      "source": "src/vps_wave32_Live2DVoice_VoiceIdxMgr.cpp",
+      "headers": [
+        "include/vps_wave32_voiceidxmgr.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0019DFC8",
+          "source_name": "Live2DVoice::VoiceIdxMgr::VoiceIdxMgr(void)",
+          "reference_label": "Live2DVoice_VoiceIdxMgr_ctor",
+          "cxx_symbol": "_ZN11Live2DVoice11VoiceIdxMgrC1Ev",
+          "retail_name": "Live2DVoice::VoiceIdxMgr::VoiceIdxMgr(void)",
+          "address": "0x0019DFC8",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_0019DFC8.s"
+        }
+      ]
     }
   ]
 }

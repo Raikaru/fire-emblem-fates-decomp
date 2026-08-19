@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 2164,
-  "translation_unit_count": 3078,
+  "implemented_function_count": 2165,
+  "translation_unit_count": 3079,
   "translation_units": [
     {
       "name": "AICannon_GetExclusive",
@@ -47055,6 +47055,28 @@
       "function_count": 1
     },
     {
+      "name": "vps_wave32_Live2DVoice_VoiceIdxMgr",
+      "slug": "vps_wave32_Live2DVoice_VoiceIdxMgr",
+      "state": "implemented",
+      "source": "src/vps_wave32_Live2DVoice_VoiceIdxMgr.cpp",
+      "headers": [
+        "include/vps_wave32_voiceidxmgr.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0019DFC8",
+          "source_name": "Live2DVoice::VoiceIdxMgr::VoiceIdxMgr(void)",
+          "reference_label": "Live2DVoice_VoiceIdxMgr_ctor",
+          "cxx_symbol": "_ZN11Live2DVoice11VoiceIdxMgrC1Ev",
+          "retail_name": "Live2DVoice::VoiceIdxMgr::VoiceIdxMgr(void)",
+          "address": "0x0019DFC8",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_0019DFC8.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "slug": "vps_wave7_CameraBase_IsBlending",
       "state": "implemented",
@@ -54031,13 +54053,12 @@
       "name": "Live2DVoice",
       "slug": "Live2DVoice",
       "state": "inventory",
-      "function_count": 14,
+      "function_count": 13,
       "function_labels": [
         "fn_0019DBAC",
         "fn_0019DDE8",
         "fn_0019DF48",
         "fn_0019DF90",
-        "fn_0019DFC8",
         "fn_0019DFE0",
         "fn_0019E110",
         "fn_0019E16C",

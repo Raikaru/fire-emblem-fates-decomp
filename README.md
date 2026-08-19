@@ -19,9 +19,9 @@ reconstructed.
   reconstruction, and a Nintendo-signed repacked CCI are not yet complete.
 
 The numbers below are the values observed from the current registries and
-`config/implemented_tus.json`: 2,128 implemented TUs and 2,164 implemented
-functions; the regenerated manifest holds 3,078 logical TUs (950 inventory +
-2,128 implemented). Keep both registries synchronized by running the
+`config/implemented_tus.json`: 2,129 implemented TUs and 2,165 implemented
+functions; the regenerated manifest holds 3,079 logical TUs (950 inventory +
+2,129 implemented). Keep both registries synchronized by running the
 documented inventory pipeline; do not hand-edit generated files.
 
 ## Toolchain
@@ -111,13 +111,13 @@ generating the inventory rewrites the shared manifest and `objdiff.json`; run
 it only as part of the pipeline. `verify_tus.py` checks the manifest against
 retail symbols, and the objdiff CLI produces `build/verify/Fates_report.json`.
 The current report's `measures` block reports 26,117 code-bearing functions,
-1,783 matched (6.8270%), 20,280 matched code bytes (0.3820%), and a 0.4559%
+1,784 matched (6.8308%), 20,304 matched code bytes (0.3825%), and a 0.4564%
 fuzzy-match score. These values are regenerated artifacts, not estimates.
-Thirty-one reviewed VPS waves now cover 169 compact/accessor functions across `FileBase`,
+Thirty-two reviewed VPS waves now cover 170 compact/accessor functions across `FileBase`,
 `VertexBuffer`, `TalkLog`, `Model`, `Unit`, Live2D, title, debug, castle,
 network, sound, save, reliance, family, versus, light, sortie menus, AI, animation,
 camera, `PartsData`, `SceneNode`, `AABB`, `ObjectBase`, `BattleUnit`,
-`VariableSizeDataManager`, `MoveTime`, `EffectCallback`, `prim::State`, `Path`, `ICamera`, `ITexture`, `Graphics`, `GetStereoCamera`, `AutoCamera`, `BattleUnit`, `EffectNode`, `FieldWorld`, `PlantModel`, `OldDocItem`, `ProcFormat`, `ProcLive2D`, `ProcMuseum`, `ProcMyRoom`, and related data/range classes. One hundred fourteen
+`VariableSizeDataManager`, `MoveTime`, `EffectCallback`, `prim::State`, `Path`, `ICamera`, `ITexture`, `Graphics`, `GetStereoCamera`, `AutoCamera`, `BattleUnit`, `EffectNode`, `FieldWorld`, `PlantModel`, `OldDocItem`, `ProcFormat`, `ProcLive2D`, `ProcMuseum`, `ProcMyRoom`, and related data/range classes. One hundred fifteen
 standalone wave objects are 100% matched in objdiff;
 the wave18 `SceneNode::SetLocalBox` object is also standalone-exact, while its
 literal-pool and relocation companions remain fuzzy in standalone objdiff but
@@ -150,6 +150,7 @@ Wave31's sixteen `RandomSeed`, `TextEditor`, `BattleWorld`, `FaceManager`,
 `StructList`, `StructFile`, `StructNode`, `TalkString`, and `TalkWindow` methods
 are byte-identical after canonical ARMCC/WiBo linking (three are
 standalone-exact in objdiff).
+Wave32 adds the standalone-exact `Live2DVoice::VoiceIdxMgr` constructor.
 The wave objects are independently reproducible with ARMCC/WiBo.
 
 The self-contained progress dashboard can be generated from the same evidence:

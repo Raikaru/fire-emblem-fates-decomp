@@ -19080,6 +19080,15 @@
       "base_path": "build/tu-base/vps_wave31_TextEditor_IsDecide.o"
     },
     {
+      "name": "vps_wave32_Live2DVoice_VoiceIdxMgr",
+      "target_path": "build/tu-targets/vps_wave32_Live2DVoice_VoiceIdxMgr.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave32_Live2DVoice_VoiceIdxMgr.o"
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "target_path": "build/tu-targets/vps_wave7_CameraBase_IsBlending.o",
       "metadata": {
