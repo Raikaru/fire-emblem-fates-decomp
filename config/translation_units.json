@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 2120,
-  "translation_unit_count": 3036,
+  "implemented_function_count": 2121,
+  "translation_unit_count": 3037,
   "translation_units": [
     {
       "name": "AICannon_GetExclusive",
@@ -46087,6 +46087,28 @@
       "function_count": 1
     },
     {
+      "name": "vps_wave24_ITexture_HasColorFormat",
+      "slug": "vps_wave24_ITexture_HasColorFormat",
+      "state": "implemented",
+      "source": "src/vps_wave24_ITexture_HasColorFormat.cpp",
+      "headers": [
+        "include/vps_wave24_texture_color_format.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001387F4",
+          "source_name": "ITexture::HasColorFormat(void) const",
+          "reference_label": "ITexture_HasColorFormat",
+          "cxx_symbol": "_ZNK8ITexture14HasColorFormatEv",
+          "retail_name": "ITexture::HasColorFormat(void) const",
+          "address": "0x001387F4",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_001387F4.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "slug": "vps_wave7_CameraBase_IsBlending",
       "state": "implemented",
@@ -52307,7 +52329,7 @@
       "name": "ITexture",
       "slug": "ITexture",
       "state": "inventory",
-      "function_count": 17,
+      "function_count": 16,
       "function_labels": [
         "fn_00109980",
         "fn_001130C0",
@@ -52315,7 +52337,6 @@
         "fn_0011D0C8",
         "fn_0011D1A8",
         "fn_0011D1B4",
-        "fn_001387F4",
         "fn_0013880C",
         "fn_00138820",
         "fn_00138834",

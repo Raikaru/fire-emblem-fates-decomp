@@ -44206,6 +44206,27 @@
           "reference_assembly": "asm/retail/fn_001315FC.s"
         }
       ]
+    },
+    {
+      "name": "vps_wave24_ITexture_HasColorFormat",
+      "slug": "vps_wave24_ITexture_HasColorFormat",
+      "state": "implemented",
+      "source": "src/vps_wave24_ITexture_HasColorFormat.cpp",
+      "headers": [
+        "include/vps_wave24_texture_color_format.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001387F4",
+          "source_name": "ITexture::HasColorFormat(void) const",
+          "reference_label": "ITexture_HasColorFormat",
+          "cxx_symbol": "_ZNK8ITexture14HasColorFormatEv",
+          "retail_name": "ITexture::HasColorFormat(void) const",
+          "address": "0x001387F4",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_001387F4.s"
+        }
+      ]
     }
   ]
 }
