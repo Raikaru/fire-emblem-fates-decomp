@@ -8,9 +8,6 @@ void FieldPlantCell::RemoveFromFactory(PlantModel *model) {
     if (next) {
         RemoveFromFactory(next);
     }
-    PlantFactory *factory = model->factory;
-    PlantModel **end = factory->end;
-    --end;
-    factory->end = end;
-    *end = model;
+    model->factory->end -= 1;
+    *model->factory->end = model;
 }
