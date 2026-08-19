@@ -44101,6 +44101,48 @@
           "reference_assembly": "asm/retail/fn_00603D74.s"
         }
       ]
+    },
+    {
+      "name": "vps_wave20_MoveTime_Evaluate",
+      "slug": "vps_wave20_MoveTime_Evaluate",
+      "state": "implemented",
+      "source": "src/vps_wave20_MoveTime_Evaluate.cpp",
+      "headers": [
+        "include/vps_wave20_move_time.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00111B78",
+          "source_name": "util::MoveTime::Evaluate(float)",
+          "reference_label": "util_MoveTime_Evaluate",
+          "cxx_symbol": "_ZN4util8MoveTime8EvaluateEf",
+          "retail_name": "util::MoveTime::Evaluate(float)",
+          "address": "0x00111B78",
+          "size": 80,
+          "reference_assembly": "asm/retail/fn_00111B78.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave20_EffectCallback",
+      "slug": "vps_wave20_EffectCallback",
+      "state": "implemented",
+      "source": "src/vps_wave20_EffectCallback.cpp",
+      "headers": [
+        "include/vps_wave20_effect_callback.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00115AE4",
+          "source_name": "EffectCallback(nw::eft::EmitterMaterialCacheUpdateArg&)",
+          "reference_label": "EffectCallback",
+          "cxx_symbol": "_Z14EffectCallbackRN2nw3eft29EmitterMaterialCacheUpdateArgE",
+          "retail_name": "EffectCallback(nw::eft::EmitterMaterialCacheUpdateArg&)",
+          "address": "0x00115AE4",
+          "size": 60,
+          "reference_assembly": "asm/retail/fn_00115AE4.s"
+        }
+      ]
     }
   ]
 }

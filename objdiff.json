@@ -18639,6 +18639,24 @@
       "base_path": "build/tu-base/vps_wave19_VariableSizeDataManager_Color8_Serialize.o"
     },
     {
+      "name": "vps_wave20_EffectCallback",
+      "target_path": "build/tu-targets/vps_wave20_EffectCallback.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave20_EffectCallback.o"
+    },
+    {
+      "name": "vps_wave20_MoveTime_Evaluate",
+      "target_path": "build/tu-targets/vps_wave20_MoveTime_Evaluate.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave20_MoveTime_Evaluate.o"
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "target_path": "build/tu-targets/vps_wave7_CameraBase_IsBlending.o",
       "metadata": {
