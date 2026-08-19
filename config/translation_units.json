@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 2279,
-  "translation_unit_count": 3187,
+  "implemented_function_count": 2286,
+  "translation_unit_count": 3193,
   "translation_units": [
     {
       "name": "AICannon_GetExclusive",
@@ -49586,6 +49586,160 @@
       "function_count": 1
     },
     {
+      "name": "vps_wave40_BattleController_IsBlurring",
+      "slug": "vps_wave40_BattleController_IsBlurring",
+      "state": "implemented",
+      "source": "src/vps_wave40_BattleController_IsBlurring.cpp",
+      "headers": [
+        "include/vps_wave40_battle_dialog.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E9894",
+          "source_name": "BattleController::IsBlurring(void)",
+          "reference_label": "BattleController_IsBlurring",
+          "cxx_symbol": "_ZN16BattleController10IsBlurringEv",
+          "retail_name": "BattleController::IsBlurring(void)",
+          "address": "0x001E9894",
+          "size": 52,
+          "reference_assembly": "asm/retail/fn_001E9894.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave40_BattleController_IsRunning",
+      "slug": "vps_wave40_BattleController_IsRunning",
+      "state": "implemented",
+      "source": "src/vps_wave40_BattleController_IsRunning.cpp",
+      "headers": [
+        "include/vps_wave40_battle_dialog.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E9ABC",
+          "source_name": "BattleController::IsRunning(void)",
+          "reference_label": "BattleController_IsRunning",
+          "cxx_symbol": "_ZN16BattleController9IsRunningEv",
+          "retail_name": "BattleController::IsRunning(void)",
+          "address": "0x001E9ABC",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_001E9ABC.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave40_BattleSoundActor_IsVoiceCanceled",
+      "slug": "vps_wave40_BattleSoundActor_IsVoiceCanceled",
+      "state": "implemented",
+      "source": "src/vps_wave40_BattleSoundActor_IsVoiceCanceled.cpp",
+      "headers": [
+        "include/vps_wave40_battle_dialog.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E9AD8",
+          "source_name": "BattleSoundActor::IsVoiceCanceled(void)",
+          "reference_label": "BattleSoundActor_IsVoiceCanceled",
+          "cxx_symbol": "_ZN16BattleSoundActor15IsVoiceCanceledEv",
+          "retail_name": "BattleSoundActor::IsVoiceCanceled(void)",
+          "address": "0x001E9AD8",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_001E9AD8.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave40_CameraButtonProc_Persistent",
+      "slug": "vps_wave40_CameraButtonProc_Persistent",
+      "state": "implemented",
+      "source": "src/vps_wave40_CameraButtonProc_Persistent.cpp",
+      "headers": [
+        "include/vps_wave40_battle_dialog.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E9DE4",
+          "source_name": "CameraButtonProc::Persistent(void)",
+          "reference_label": "CameraButtonProc_Persistent",
+          "cxx_symbol": "_ZN16CameraButtonProc10PersistentEv",
+          "retail_name": "CameraButtonProc::Persistent(void)",
+          "address": "0x001E9DE4",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_001E9DE4.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave40_FoodMenuMultiple_IsFood1Select",
+      "slug": "vps_wave40_FoodMenuMultiple_IsFood1Select",
+      "state": "implemented",
+      "source": "src/vps_wave40_FoodMenuMultiple_IsFood1Select.cpp",
+      "headers": [
+        "include/vps_wave40_battle_dialog.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001EB748",
+          "source_name": "FoodMenuMultiple::IsFood1Select(void)",
+          "reference_label": "FoodMenuMultiple_IsFood1Select",
+          "cxx_symbol": "_ZN16FoodMenuMultiple13IsFood1SelectEv",
+          "retail_name": "FoodMenuMultiple::IsFood1Select(void)",
+          "address": "0x001EB748",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_001EB748.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave40_GameDialogItemNo_ACall",
+      "slug": "vps_wave40_GameDialogItemNo_ACall",
+      "state": "implemented",
+      "source": "src/vps_wave40_GameDialogItemNo_ACall.cpp",
+      "headers": [
+        "include/vps_wave40_battle_dialog.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001EBA84",
+          "source_name": "GameDialogItemNo::ACall(void)",
+          "reference_label": "GameDialogItemNo_ACall",
+          "cxx_symbol": "_ZN16GameDialogItemNo5ACallEv",
+          "retail_name": "GameDialogItemNo::ACall(void)",
+          "address": "0x001EBA84",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_001EBA84.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave40_GameDialogItemNo_GetName",
+      "slug": "vps_wave40_GameDialogItemNo_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave40_GameDialogItemNo_GetName.cpp",
+      "headers": [
+        "include/vps_wave40_battle_dialog.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001EBA98",
+          "source_name": "GameDialogItemNo::GetName(void)",
+          "reference_label": "GameDialogItemNo_GetName",
+          "cxx_symbol": "_ZN16GameDialogItemNo7GetNameEv",
+          "retail_name": "GameDialogItemNo::GetName(void)",
+          "address": "0x001EBA98",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_001EBA98.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "slug": "vps_wave7_CameraBase_IsBlending",
       "state": "implemented",
@@ -51283,14 +51437,12 @@
       "name": "BattleController",
       "slug": "BattleController",
       "state": "inventory",
-      "function_count": 6,
+      "function_count": 4,
       "function_labels": [
-        "fn_001E9894",
         "fn_001E98C8",
         "fn_001E99AC",
         "fn_001E9A3C",
-        "fn_001E9A68",
-        "fn_001E9ABC"
+        "fn_001E9A68"
       ]
     },
     {
@@ -51382,9 +51534,8 @@
       "name": "BattleSoundActor",
       "slug": "BattleSoundActor",
       "state": "inventory",
-      "function_count": 5,
+      "function_count": 4,
       "function_labels": [
-        "fn_001E9AD8",
         "fn_001E9B00",
         "fn_001E9B14",
         "fn_001E9B64",
@@ -51920,9 +52071,8 @@
       "name": "CameraButtonProc",
       "slug": "CameraButtonProc",
       "state": "inventory",
-      "function_count": 3,
+      "function_count": 2,
       "function_labels": [
-        "fn_001E9DE4",
         "fn_001E9E04",
         "fn_001E9EB4"
       ]
@@ -54319,9 +54469,8 @@
       "name": "FoodMenuMultiple",
       "slug": "FoodMenuMultiple",
       "state": "inventory",
-      "function_count": 3,
+      "function_count": 2,
       "function_labels": [
-        "fn_001EB748",
         "fn_001EB76C",
         "fn_001EB808"
       ]
@@ -54605,16 +54754,6 @@
       "function_count": 1,
       "function_labels": [
         "fn_001C68C8"
-      ]
-    },
-    {
-      "name": "GameDialogItemNo",
-      "slug": "GameDialogItemNo",
-      "state": "inventory",
-      "function_count": 2,
-      "function_labels": [
-        "fn_001EBA84",
-        "fn_001EBA98"
       ]
     },
     {
