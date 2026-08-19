@@ -62,6 +62,7 @@ struct MovableObject {
 struct MIMassageName {
     unsigned char pad[0x14];
     wchar_t name[1];
+    int YCall(void) __attribute__((noinline,used));
     const wchar_t *GetName(void) const __attribute__((noinline,used));
 };
 

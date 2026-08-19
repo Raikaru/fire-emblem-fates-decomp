@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 2215,
-  "translation_unit_count": 3125,
+  "implemented_function_count": 2239,
+  "translation_unit_count": 3148,
   "translation_units": [
     {
       "name": "AICannon_GetExclusive",
@@ -48177,6 +48177,535 @@
       "function_count": 1
     },
     {
+      "name": "vps_wave36_AccessoryData_Finalize",
+      "slug": "vps_wave36_AccessoryData_Finalize",
+      "state": "implemented",
+      "source": "src/vps_wave36_AccessoryData_Finalize.cpp",
+      "headers": [
+        "include/vps_wave36_accessory_data.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001C5EE4",
+          "source_name": "AccessoryData::Finalize(void)",
+          "reference_label": "AccessoryData_Finalize",
+          "cxx_symbol": "_ZN13AccessoryData8FinalizeEv",
+          "retail_name": "AccessoryData::Finalize(void)",
+          "address": "0x001C5EE4",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_001C5EE4.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave36_BasicMenuItem_BCall",
+      "slug": "vps_wave36_BasicMenuItem_BCall",
+      "state": "implemented",
+      "source": "src/vps_wave36_BasicMenuItem_BCall.cpp",
+      "headers": [
+        "include/vps_wave36_basic_menu_item.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001C69D8",
+          "source_name": "BasicMenuItem::BCall(void)",
+          "reference_label": "BasicMenuItem_BCall",
+          "cxx_symbol": "_ZN13BasicMenuItem5BCallEv",
+          "retail_name": "BasicMenuItem::BCall(void)",
+          "address": "0x001C69D8",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_001C69D8.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave36_ComebackCamera_Enter",
+      "slug": "vps_wave36_ComebackCamera_Enter",
+      "state": "implemented",
+      "source": "src/vps_wave36_ComebackCamera_Enter.cpp",
+      "headers": [
+        "include/vps_wave36_camera.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001CCF78",
+          "source_name": "ComebackCamera::Enter(void)",
+          "reference_label": "ComebackCamera_Enter",
+          "cxx_symbol": "_ZN14ComebackCamera5EnterEv",
+          "retail_name": "ComebackCamera::Enter(void)",
+          "address": "0x001CCF78",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_001CCF78.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave36_ContentsGlobal_Reset",
+      "slug": "vps_wave36_ContentsGlobal_Reset",
+      "state": "implemented",
+      "source": "src/vps_wave36_ContentsGlobal_Reset.cpp",
+      "headers": [
+        "include/vps_wave36_content.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001CD008",
+          "source_name": "ContentsGlobal::Reset(void)",
+          "reference_label": "ContentsGlobal_Reset",
+          "cxx_symbol": "_ZN14ContentsGlobal5ResetEv",
+          "retail_name": "ContentsGlobal::Reset(void)",
+          "address": "0x001CD008",
+          "size": 8,
+          "reference_assembly": "asm/retail/fn_001CD008.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave36_EffectTracking_Destructor",
+      "slug": "vps_wave36_EffectTracking_Destructor",
+      "state": "implemented",
+      "source": "src/vps_wave36_EffectTracking_Destructor.cpp",
+      "headers": [
+        "include/vps_wave36_effect_tracking.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001CEB94",
+          "source_name": "EffectTracking::~EffectTracking(void)",
+          "reference_label": "EffectTracking_Destructor",
+          "cxx_symbol": "_ZN14EffectTrackingD0Ev",
+          "retail_name": "EffectTracking::~EffectTracking(void)",
+          "address": "0x001CEB94",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_001CEB94.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave36_FieldPlantCell_Constructor",
+      "slug": "vps_wave36_FieldPlantCell_Constructor",
+      "state": "implemented",
+      "source": "src/vps_wave36_FieldPlantCell_Constructor.cpp",
+      "headers": [
+        "include/vps_wave36_field.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001CEBC4",
+          "source_name": "FieldPlantCell::FieldPlantCell(void)",
+          "reference_label": "FieldPlantCell_Constructor",
+          "cxx_symbol": "_ZN14FieldPlantCellC1Ev",
+          "retail_name": "FieldPlantCell::FieldPlantCell(void)",
+          "address": "0x001CEBC4",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_001CEBC4.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave36_FieldPlantCell_RemoveFromFactory",
+      "slug": "vps_wave36_FieldPlantCell_RemoveFromFactory",
+      "state": "implemented",
+      "source": "src/vps_wave36_FieldPlantCell_RemoveFromFactory.cpp",
+      "headers": [
+        "include/vps_wave36_field.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001CEB98",
+          "source_name": "FieldPlantCell::RemoveFromFactory(PlantModel*)",
+          "reference_label": "FieldPlantCell_RemoveFromFactory",
+          "cxx_symbol": "_ZN14FieldPlantCell17RemoveFromFactoryEP10PlantModel",
+          "retail_name": "FieldPlantCell::RemoveFromFactory(PlantModel*)",
+          "address": "0x001CEB98",
+          "size": 44,
+          "reference_assembly": "asm/retail/fn_001CEB98.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave36_LoveCheckItem_BuildAttribute",
+      "slug": "vps_wave36_LoveCheckItem_BuildAttribute",
+      "state": "implemented",
+      "source": "src/vps_wave36_LoveCheckItem_BuildAttribute.cpp",
+      "headers": [
+        "include/vps_wave36_menu_methods.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001C8FFC",
+          "source_name": "LoveCheckItem::BuildAttribute(void)",
+          "reference_label": "LoveCheckItem_BuildAttribute",
+          "cxx_symbol": "_ZN13LoveCheckItem14BuildAttributeEv",
+          "retail_name": "LoveCheckItem::BuildAttribute(void)",
+          "address": "0x001C8FFC",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_001C8FFC.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave36_MIMassageName_YCall",
+      "slug": "vps_wave36_MIMassageName_YCall",
+      "state": "implemented",
+      "source": "src/vps_wave36_MIMassageName_YCall.cpp",
+      "headers": [
+        "include/Wave73TinyMethods.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001C935C",
+          "source_name": "MIMassageName::YCall(void)",
+          "reference_label": "MIMassageName_YCall",
+          "cxx_symbol": "_ZN13MIMassageName5YCallEv",
+          "retail_name": "MIMassageName::YCall(void)",
+          "address": "0x001C935C",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_001C935C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave36_MI_PrevailYes_GetName",
+      "slug": "vps_wave36_MI_PrevailYes_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave36_MI_PrevailYes_GetName.cpp",
+      "headers": [
+        "include/MI_PrevailYes.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001C939C",
+          "source_name": "MI_PrevailYes::GetName(void)",
+          "reference_label": "MI_PrevailYes_GetName",
+          "cxx_symbol": "_ZN13MI_PrevailYes7GetNameEv",
+          "retail_name": "MI_PrevailYes::GetName(void)",
+          "address": "0x001C939C",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_001C939C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave36_MI_ReleaseYes_GetName",
+      "slug": "vps_wave36_MI_ReleaseYes_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave36_MI_ReleaseYes_GetName.cpp",
+      "headers": [
+        "include/MI_ReleaseYes.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001C9408",
+          "source_name": "MI_ReleaseYes::GetName(void)",
+          "reference_label": "MI_ReleaseYes_GetName",
+          "cxx_symbol": "_ZN13MI_ReleaseYes7GetNameEv",
+          "retail_name": "MI_ReleaseYes::GetName(void)",
+          "address": "0x001C9408",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_001C9408.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave36_MI_SpaTopMenu_BuildW",
+      "slug": "vps_wave36_MI_SpaTopMenu_BuildW",
+      "state": "implemented",
+      "source": "src/vps_wave36_MI_SpaTopMenu_BuildW.cpp",
+      "headers": [
+        "include/vps_wave36_menu_methods.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001C9460",
+          "source_name": "MI_SpaTopMenu::BuildW(void)",
+          "reference_label": "MI_SpaTopMenu_BuildW",
+          "cxx_symbol": "_ZN13MI_SpaTopMenu6BuildWEv",
+          "retail_name": "MI_SpaTopMenu::BuildW(void)",
+          "address": "0x001C9460",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_001C9460.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave36_MovieListItem_BCall",
+      "slug": "vps_wave36_MovieListItem_BCall",
+      "state": "implemented",
+      "source": "src/vps_wave36_MovieListItem_BCall.cpp",
+      "headers": [
+        "include/vps_wave36_menu_methods.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001C94A4",
+          "source_name": "MovieListItem::BCall(void)",
+          "reference_label": "MovieListItem_BCall",
+          "cxx_symbol": "_ZN13MovieListItem5BCallEv",
+          "retail_name": "MovieListItem::BCall(void)",
+          "address": "0x001C94A4",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_001C94A4.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave36_MovieListItem_GetName",
+      "slug": "vps_wave36_MovieListItem_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave36_MovieListItem_GetName.cpp",
+      "headers": [
+        "include/vps_wave36_menu_methods.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001C94B0",
+          "source_name": "MovieListItem::GetName(void)",
+          "reference_label": "MovieListItem_GetName",
+          "cxx_symbol": "_ZN13MovieListItem7GetNameEv",
+          "retail_name": "MovieListItem::GetName(void)",
+          "address": "0x001C94B0",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_001C94B0.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave36_MovieSubtitle_FadeIn",
+      "slug": "vps_wave36_MovieSubtitle_FadeIn",
+      "state": "implemented",
+      "source": "src/vps_wave36_MovieSubtitle_FadeIn.cpp",
+      "headers": [
+        "include/vps_wave36_movie.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001C9884",
+          "source_name": "MovieSubtitle::FadeIn(int)",
+          "reference_label": "MovieSubtitle_FadeIn",
+          "cxx_symbol": "_ZN13MovieSubtitle6FadeInEi",
+          "retail_name": "MovieSubtitle::FadeIn(int)",
+          "address": "0x001C9884",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_001C9884.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave36_MovieSubtitle_FadeOut",
+      "slug": "vps_wave36_MovieSubtitle_FadeOut",
+      "state": "implemented",
+      "source": "src/vps_wave36_MovieSubtitle_FadeOut.cpp",
+      "headers": [
+        "include/vps_wave36_movie.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001C9898",
+          "source_name": "MovieSubtitle::FadeOut(int)",
+          "reference_label": "MovieSubtitle_FadeOut",
+          "cxx_symbol": "_ZN13MovieSubtitle7FadeOutEi",
+          "retail_name": "MovieSubtitle::FadeOut(int)",
+          "address": "0x001C9898",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_001C9898.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave36_MusicListItem_BCall",
+      "slug": "vps_wave36_MusicListItem_BCall",
+      "state": "implemented",
+      "source": "src/vps_wave36_MusicListItem_BCall.cpp",
+      "headers": [
+        "include/vps_wave36_menu_methods.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001C99CC",
+          "source_name": "MusicListItem::BCall(void)",
+          "reference_label": "MusicListItem_BCall",
+          "cxx_symbol": "_ZN13MusicListItem5BCallEv",
+          "retail_name": "MusicListItem::BCall(void)",
+          "address": "0x001C99CC",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_001C99CC.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave36_MusicListItem_GetName",
+      "slug": "vps_wave36_MusicListItem_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave36_MusicListItem_GetName.cpp",
+      "headers": [
+        "include/vps_wave36_menu_methods.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001C99D8",
+          "source_name": "MusicListItem::GetName(void)",
+          "reference_label": "MusicListItem_GetName",
+          "cxx_symbol": "_ZN13MusicListItem7GetNameEv",
+          "retail_name": "MusicListItem::GetName(void)",
+          "address": "0x001C99D8",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_001C99D8.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave36_RepeatYesItem_GetName",
+      "slug": "vps_wave36_RepeatYesItem_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave36_RepeatYesItem_GetName.cpp",
+      "headers": [
+        "include/vps_wave36_menu_methods.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001CAAD8",
+          "source_name": "RepeatYesItem::GetName(void)",
+          "reference_label": "RepeatYesItem_GetName",
+          "cxx_symbol": "_ZN13RepeatYesItem7GetNameEv",
+          "retail_name": "RepeatYesItem::GetName(void)",
+          "address": "0x001CAAD8",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_001CAAD8.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave36_UnitListMenu_GetResult",
+      "slug": "vps_wave36_UnitListMenu_GetResult",
+      "state": "implemented",
+      "source": "src/vps_wave36_UnitListMenu_GetResult.cpp",
+      "headers": [
+        "include/vps_wave36_unit_list_menu.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001C4EDC",
+          "source_name": "UnitListMenu::GetResult(void)",
+          "reference_label": "UnitListMenu_GetResult",
+          "cxx_symbol": "_ZN12UnitListMenu9GetResultEv",
+          "retail_name": "UnitListMenu::GetResult(void)",
+          "address": "0x001C4EDC",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_001C4EDC.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave36_UnitListMenu_UnitListSortieMenuItem_IsDisableColor",
+      "slug": "vps_wave36_UnitListMenu_UnitListSortieMenuItem_IsDisableColor",
+      "state": "implemented",
+      "source": "src/vps_wave36_UnitListMenu_UnitListSortieMenuItem_IsDisableColor.cpp",
+      "headers": [
+        "include/vps_wave36_unit_list_menu.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001C44B4",
+          "source_name": "UnitListMenu::UnitListSortieMenuItem::IsDisableColor(void)",
+          "reference_label": "UnitListMenu_UnitListSortieMenuItem_IsDisableColor",
+          "cxx_symbol": "_ZN12UnitListMenu22UnitListSortieMenuItem14IsDisableColorEv",
+          "retail_name": "UnitListMenu::UnitListSortieMenuItem::IsDisableColor(void)",
+          "address": "0x001C44B4",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_001C44B4.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave36_UnitMenuItem_GetNameOffset",
+      "slug": "vps_wave36_UnitMenuItem_GetNameOffset",
+      "state": "implemented",
+      "source": "src/vps_wave36_UnitMenuItem_GetNameOffset.cpp",
+      "headers": [
+        "include/vps_wave36_unit_menu_item.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001C4F94",
+          "source_name": "UnitMenuItem::GetNameOffset(void)",
+          "reference_label": "UnitMenuItem_GetNameOffset",
+          "cxx_symbol": "_ZN12UnitMenuItem13GetNameOffsetEv",
+          "retail_name": "UnitMenuItem::GetNameOffset(void)",
+          "address": "0x001C4F94",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_001C4F94.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave36_UnitMenuItem_IsDisableColor",
+      "slug": "vps_wave36_UnitMenuItem_IsDisableColor",
+      "state": "implemented",
+      "source": "src/vps_wave36_UnitMenuItem_IsDisableColor.cpp",
+      "headers": [
+        "include/vps_wave36_unit_menu_item.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001C4FBC",
+          "source_name": "UnitMenuItem::IsDisableColor(void)",
+          "reference_label": "UnitMenuItem_IsDisableColor",
+          "cxx_symbol": "_ZN12UnitMenuItem14IsDisableColorEv",
+          "retail_name": "UnitMenuItem::IsDisableColor(void)",
+          "address": "0x001C4FBC",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_001C4FBC.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave36_WaitingCamera_Enter",
+      "slug": "vps_wave36_WaitingCamera_Enter",
+      "state": "implemented",
+      "source": "src/vps_wave36_WaitingCamera_Enter.cpp",
+      "headers": [
+        "include/WaitingCamera.h",
+        "include/FieldViewing.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001CBD70",
+          "source_name": "WaitingCamera::Enter(void)",
+          "reference_label": "WaitingCamera_Enter",
+          "cxx_symbol": "_ZN13WaitingCamera5EnterEv",
+          "retail_name": "WaitingCamera::Enter(void)",
+          "address": "0x001CBD70",
+          "size": 8,
+          "reference_assembly": "asm/retail/fn_001CBD70.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "slug": "vps_wave7_CameraBase_IsBlending",
       "state": "implemented",
@@ -48966,10 +49495,9 @@
       "name": "AccessoryData",
       "slug": "AccessoryData",
       "state": "inventory",
-      "function_count": 2,
+      "function_count": 1,
       "function_labels": [
-        "fn_001C5E94",
-        "fn_001C5EE4"
+        "fn_001C5E94"
       ]
     },
     {
@@ -49814,11 +50342,10 @@
       "name": "BasicMenuItem",
       "slug": "BasicMenuItem",
       "state": "inventory",
-      "function_count": 5,
+      "function_count": 4,
       "function_labels": [
         "fn_001C686C",
         "fn_001C6938",
-        "fn_001C69D8",
         "fn_001C6A10",
         "fn_001C6A70"
       ]
@@ -51102,11 +51629,10 @@
       "name": "ComebackCamera",
       "slug": "ComebackCamera",
       "state": "inventory",
-      "function_count": 5,
+      "function_count": 4,
       "function_labels": [
         "fn_00172A70",
         "fn_001CCF24",
-        "fn_001CCF78",
         "fn_001CCF94",
         "fn_001CCFC8"
       ]
@@ -51200,10 +51726,9 @@
       "name": "ContentsGlobal",
       "slug": "ContentsGlobal",
       "state": "inventory",
-      "function_count": 4,
+      "function_count": 3,
       "function_labels": [
         "fn_001CCFD8",
-        "fn_001CD008",
         "fn_001CD010",
         "fn_0050A664"
       ]
@@ -51824,10 +52349,9 @@
       "name": "EffectTracking",
       "slug": "EffectTracking",
       "state": "inventory",
-      "function_count": 2,
+      "function_count": 1,
       "function_labels": [
-        "fn_001CEAA8",
-        "fn_001CEB94"
+        "fn_001CEAA8"
       ]
     },
     {
@@ -52448,16 +52972,6 @@
         "fn_00176ADC",
         "fn_00176B2C",
         "fn_00176CB0"
-      ]
-    },
-    {
-      "name": "FieldPlantCell",
-      "slug": "FieldPlantCell",
-      "state": "inventory",
-      "function_count": 2,
-      "function_labels": [
-        "fn_001CEB98",
-        "fn_001CEBC4"
       ]
     },
     {
@@ -55202,9 +55716,8 @@
       "name": "LoveCheckItem",
       "slug": "LoveCheckItem",
       "state": "inventory",
-      "function_count": 5,
+      "function_count": 4,
       "function_labels": [
-        "fn_001C8FFC",
         "fn_001C9010",
         "fn_001C9050",
         "fn_001C9070",
@@ -55247,12 +55760,11 @@
       "name": "MIMassageName",
       "slug": "MIMassageName",
       "state": "inventory",
-      "function_count": 5,
+      "function_count": 4,
       "function_labels": [
         "fn_001C90D4",
         "fn_001C91A8",
         "fn_001C9330",
-        "fn_001C935C",
         "fn_001C9370"
       ]
     },
@@ -55647,10 +56159,9 @@
       "name": "MI_PrevailYes",
       "slug": "MI_PrevailYes",
       "state": "inventory",
-      "function_count": 2,
+      "function_count": 1,
       "function_labels": [
-        "fn_001C9374",
-        "fn_001C939C"
+        "fn_001C9374"
       ]
     },
     {
@@ -55677,10 +56188,9 @@
       "name": "MI_ReleaseYes",
       "slug": "MI_ReleaseYes",
       "state": "inventory",
-      "function_count": 2,
+      "function_count": 1,
       "function_labels": [
-        "fn_001C93C0",
-        "fn_001C9408"
+        "fn_001C93C0"
       ]
     },
     {
@@ -55697,10 +56207,9 @@
       "name": "MI_SpaTopMenu",
       "slug": "MI_SpaTopMenu",
       "state": "inventory",
-      "function_count": 2,
+      "function_count": 1,
       "function_labels": [
-        "fn_001C942C",
-        "fn_001C9460"
+        "fn_001C942C"
       ]
     },
     {
@@ -56351,11 +56860,9 @@
       "name": "MovieListItem",
       "slug": "MovieListItem",
       "state": "inventory",
-      "function_count": 5,
+      "function_count": 3,
       "function_labels": [
         "fn_001C9474",
-        "fn_001C94A4",
-        "fn_001C94B0",
         "fn_001C94D0",
         "fn_001C9530"
       ]
@@ -56394,11 +56901,9 @@
       "name": "MovieSubtitle",
       "slug": "MovieSubtitle",
       "state": "inventory",
-      "function_count": 7,
+      "function_count": 5,
       "function_labels": [
         "fn_001C9594",
-        "fn_001C9884",
-        "fn_001C9898",
         "fn_001C98AC",
         "fn_001C991C",
         "fn_001C9970",
@@ -56479,11 +56984,9 @@
       "name": "MusicListItem",
       "slug": "MusicListItem",
       "state": "inventory",
-      "function_count": 5,
+      "function_count": 3,
       "function_labels": [
         "fn_001C99A0",
-        "fn_001C99CC",
-        "fn_001C99D8",
         "fn_001C99F4",
         "fn_001C9A50"
       ]
@@ -58599,10 +59102,9 @@
       "name": "RepeatYesItem",
       "slug": "RepeatYesItem",
       "state": "inventory",
-      "function_count": 3,
+      "function_count": 2,
       "function_labels": [
         "fn_001CAAA0",
-        "fn_001CAAD8",
         "fn_001CAAF4"
       ]
     },
@@ -60965,7 +61467,7 @@
       "name": "UnitListMenu",
       "slug": "UnitListMenu",
       "state": "inventory",
-      "function_count": 58,
+      "function_count": 56,
       "function_labels": [
         "fn_001BBAD4",
         "fn_001C15BC",
@@ -61005,7 +61507,6 @@
         "fn_001C41AC",
         "fn_001C43A0",
         "fn_001C43B0",
-        "fn_001C44B4",
         "fn_001C44CC",
         "fn_001C45E4",
         "fn_001C4618",
@@ -61013,7 +61514,6 @@
         "fn_001C477C",
         "fn_001C4964",
         "fn_001C4984",
-        "fn_001C4EDC",
         "fn_001C6AD4",
         "fn_004B1714",
         "fn_004BD534",
@@ -61050,11 +61550,9 @@
       "name": "UnitMenuItem",
       "slug": "UnitMenuItem",
       "state": "inventory",
-      "function_count": 13,
+      "function_count": 11,
       "function_labels": [
         "fn_001C4EE8",
-        "fn_001C4F94",
-        "fn_001C4FBC",
         "fn_001C4FCC",
         "fn_001C508C",
         "fn_001C5230",
@@ -61404,11 +61902,10 @@
       "name": "WaitingCamera",
       "slug": "WaitingCamera",
       "state": "inventory",
-      "function_count": 5,
+      "function_count": 4,
       "function_labels": [
         "fn_001CBCC8",
         "fn_001CBD14",
-        "fn_001CBD70",
         "fn_001CBD7C",
         "fn_001CBDAC"
       ]

@@ -3,6 +3,7 @@
 
 struct MI_PrevailYes {
     ~MI_PrevailYes(void);
+    const wchar_t *GetName(void);
 };
 
 #endif

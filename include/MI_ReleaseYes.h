@@ -3,6 +3,7 @@
 
 struct MI_ReleaseYes {
     ~MI_ReleaseYes(void);
+    const wchar_t *GetName(void);
 };
 
 #endif
