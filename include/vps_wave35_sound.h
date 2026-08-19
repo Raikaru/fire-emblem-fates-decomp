@@ -20,12 +20,10 @@ struct SoundPrivate {
     static void *GetFreeHandleME(void) __attribute__((noinline,used));
 };
 
-struct RelianceItem {
-    virtual ~RelianceItem(void);
-};
+struct RelianceItem;
+extern "C" void _ZN12RelianceItemD0Ev(void *);
 
-struct RepeatNoItem {
-    virtual ~RepeatNoItem(void);
-};
+struct RepeatNoItem;
+extern "C" void _ZN12RepeatNoItemD0Ev(void *);
 
 #endif
