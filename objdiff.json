@@ -21006,6 +21006,60 @@
       "base_path": "build/tu-base/vps_wave54_MRTM_OtherCommunity_Disable_GetName.o"
     },
     {
+      "name": "vps_wave55_MRTM_MarriageCommunity_Disable_GetName",
+      "target_path": "build/tu-targets/vps_wave55_MRTM_MarriageCommunity_Disable_GetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave55_MRTM_MarriageCommunity_Disable_GetName.o"
+    },
+    {
+      "name": "vps_wave55_castle_MainSeq_GetInstance",
+      "target_path": "build/tu-targets/vps_wave55_castle_MainSeq_GetInstance.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave55_castle_MainSeq_GetInstance.o"
+    },
+    {
+      "name": "vps_wave55_event_GetInstance",
+      "target_path": "build/tu-targets/vps_wave55_event_GetInstance.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave55_event_GetInstance.o"
+    },
+    {
+      "name": "vps_wave55_map_SequenceHuman_GetInstance",
+      "target_path": "build/tu-targets/vps_wave55_map_SequenceHuman_GetInstance.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave55_map_SequenceHuman_GetInstance.o"
+    },
+    {
+      "name": "vps_wave55_sortie_SequenceProperty_GetInstance",
+      "target_path": "build/tu-targets/vps_wave55_sortie_SequenceProperty_GetInstance.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave55_sortie_SequenceProperty_GetInstance.o"
+    },
+    {
+      "name": "vps_wave55_sortie_Sequence_GetInstance",
+      "target_path": "build/tu-targets/vps_wave55_sortie_Sequence_GetInstance.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave55_sortie_Sequence_GetInstance.o"
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "target_path": "build/tu-targets/vps_wave7_CameraBase_IsBlending.o",
       "metadata": {

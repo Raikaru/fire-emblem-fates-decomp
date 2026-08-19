@@ -49628,6 +49628,130 @@
           "reference_assembly": "asm/retail/fn_002232BC.s"
         }
       ]
+    },
+    {
+      "name": "vps_wave55_MRTM_MarriageCommunity_Disable_GetName",
+      "slug": "vps_wave55_MRTM_MarriageCommunity_Disable_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave55_MRTM_MarriageCommunity_Disable_GetName.cpp",
+      "headers": [
+        "include/MRTM_MarriageCommunity_Disable.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003393B8",
+          "source_name": "MRTM_MarriageCommunity_Disable::GetName(void)",
+          "reference_label": "MRTM_MarriageCommunity_Disable_GetName",
+          "cxx_symbol": "_ZN30MRTM_MarriageCommunity_Disable7GetNameEv",
+          "retail_name": "MRTM_MarriageCommunity_Disable::GetName(void)",
+          "address": "0x003393B8",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_003393B8.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave55_map_SequenceHuman_GetInstance",
+      "slug": "vps_wave55_map_SequenceHuman_GetInstance",
+      "state": "implemented",
+      "source": "src/vps_wave55_map_SequenceHuman_GetInstance.cpp",
+      "headers": [
+        "include/vps_wave55_sequence_human.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00350D74",
+          "source_name": "map::SequenceHuman::GetInstance(void)",
+          "reference_label": "map_SequenceHuman_GetInstance",
+          "cxx_symbol": "_ZN3map13SequenceHuman11GetInstanceEv",
+          "retail_name": "map::SequenceHuman::GetInstance(void)",
+          "address": "0x00350D74",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_00350D74.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave55_event_GetInstance",
+      "slug": "vps_wave55_event_GetInstance",
+      "state": "implemented",
+      "source": "src/vps_wave55_event_GetInstance.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_004223E4",
+          "source_name": "event::GetInstance(void)",
+          "reference_label": "event_GetInstance",
+          "cxx_symbol": "_ZN5event11GetInstanceEv",
+          "retail_name": "event::GetInstance(void)",
+          "address": "0x004223E4",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_004223E4.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave55_castle_MainSeq_GetInstance",
+      "slug": "vps_wave55_castle_MainSeq_GetInstance",
+      "state": "implemented",
+      "source": "src/vps_wave55_castle_MainSeq_GetInstance.cpp",
+      "headers": [
+        "include/vps_wave55_castle_main_seq.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00494900",
+          "source_name": "castle::MainSeq::GetInstance(void)",
+          "reference_label": "castle_MainSeq_GetInstance",
+          "cxx_symbol": "_ZN6castle7MainSeq11GetInstanceEv",
+          "retail_name": "castle::MainSeq::GetInstance(void)",
+          "address": "0x00494900",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_00494900.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave55_sortie_SequenceProperty_GetInstance",
+      "slug": "vps_wave55_sortie_SequenceProperty_GetInstance",
+      "state": "implemented",
+      "source": "src/vps_wave55_sortie_SequenceProperty_GetInstance.cpp",
+      "headers": [
+        "include/vps_wave55_sortie_sequences.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004B1580",
+          "source_name": "sortie::SequenceProperty::GetInstance(void)",
+          "reference_label": "sortie_SequenceProperty_GetInstance",
+          "cxx_symbol": "_ZN6sortie16SequenceProperty11GetInstanceEv",
+          "retail_name": "sortie::SequenceProperty::GetInstance(void)",
+          "address": "0x004B1580",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_004B1580.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave55_sortie_Sequence_GetInstance",
+      "slug": "vps_wave55_sortie_Sequence_GetInstance",
+      "state": "implemented",
+      "source": "src/vps_wave55_sortie_Sequence_GetInstance.cpp",
+      "headers": [
+        "include/vps_wave55_sortie_sequences.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004BCFD8",
+          "source_name": "sortie::Sequence::GetInstance(void)",
+          "reference_label": "sortie_Sequence_GetInstance",
+          "cxx_symbol": "_ZN6sortie8Sequence11GetInstanceEv",
+          "retail_name": "sortie::Sequence::GetInstance(void)",
+          "address": "0x004BCFD8",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_004BCFD8.s"
+        }
+      ]
     }
   ]
 }

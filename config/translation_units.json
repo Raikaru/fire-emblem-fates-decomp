@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 2378,
-  "translation_unit_count": 3279,
+  "implemented_function_count": 2384,
+  "translation_unit_count": 3285,
   "translation_units": [
     {
       "name": "AICannon_GetExclusive",
@@ -51767,6 +51767,136 @@
       "function_count": 1
     },
     {
+      "name": "vps_wave55_MRTM_MarriageCommunity_Disable_GetName",
+      "slug": "vps_wave55_MRTM_MarriageCommunity_Disable_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave55_MRTM_MarriageCommunity_Disable_GetName.cpp",
+      "headers": [
+        "include/MRTM_MarriageCommunity_Disable.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003393B8",
+          "source_name": "MRTM_MarriageCommunity_Disable::GetName(void)",
+          "reference_label": "MRTM_MarriageCommunity_Disable_GetName",
+          "cxx_symbol": "_ZN30MRTM_MarriageCommunity_Disable7GetNameEv",
+          "retail_name": "MRTM_MarriageCommunity_Disable::GetName(void)",
+          "address": "0x003393B8",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_003393B8.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave55_castle_MainSeq_GetInstance",
+      "slug": "vps_wave55_castle_MainSeq_GetInstance",
+      "state": "implemented",
+      "source": "src/vps_wave55_castle_MainSeq_GetInstance.cpp",
+      "headers": [
+        "include/vps_wave55_castle_main_seq.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00494900",
+          "source_name": "castle::MainSeq::GetInstance(void)",
+          "reference_label": "castle_MainSeq_GetInstance",
+          "cxx_symbol": "_ZN6castle7MainSeq11GetInstanceEv",
+          "retail_name": "castle::MainSeq::GetInstance(void)",
+          "address": "0x00494900",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_00494900.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave55_event_GetInstance",
+      "slug": "vps_wave55_event_GetInstance",
+      "state": "implemented",
+      "source": "src/vps_wave55_event_GetInstance.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_004223E4",
+          "source_name": "event::GetInstance(void)",
+          "reference_label": "event_GetInstance",
+          "cxx_symbol": "_ZN5event11GetInstanceEv",
+          "retail_name": "event::GetInstance(void)",
+          "address": "0x004223E4",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_004223E4.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave55_map_SequenceHuman_GetInstance",
+      "slug": "vps_wave55_map_SequenceHuman_GetInstance",
+      "state": "implemented",
+      "source": "src/vps_wave55_map_SequenceHuman_GetInstance.cpp",
+      "headers": [
+        "include/vps_wave55_sequence_human.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00350D74",
+          "source_name": "map::SequenceHuman::GetInstance(void)",
+          "reference_label": "map_SequenceHuman_GetInstance",
+          "cxx_symbol": "_ZN3map13SequenceHuman11GetInstanceEv",
+          "retail_name": "map::SequenceHuman::GetInstance(void)",
+          "address": "0x00350D74",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_00350D74.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave55_sortie_SequenceProperty_GetInstance",
+      "slug": "vps_wave55_sortie_SequenceProperty_GetInstance",
+      "state": "implemented",
+      "source": "src/vps_wave55_sortie_SequenceProperty_GetInstance.cpp",
+      "headers": [
+        "include/vps_wave55_sortie_sequences.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004B1580",
+          "source_name": "sortie::SequenceProperty::GetInstance(void)",
+          "reference_label": "sortie_SequenceProperty_GetInstance",
+          "cxx_symbol": "_ZN6sortie16SequenceProperty11GetInstanceEv",
+          "retail_name": "sortie::SequenceProperty::GetInstance(void)",
+          "address": "0x004B1580",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_004B1580.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave55_sortie_Sequence_GetInstance",
+      "slug": "vps_wave55_sortie_Sequence_GetInstance",
+      "state": "implemented",
+      "source": "src/vps_wave55_sortie_Sequence_GetInstance.cpp",
+      "headers": [
+        "include/vps_wave55_sortie_sequences.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004BCFD8",
+          "source_name": "sortie::Sequence::GetInstance(void)",
+          "reference_label": "sortie_Sequence_GetInstance",
+          "cxx_symbol": "_ZN6sortie8Sequence11GetInstanceEv",
+          "retail_name": "sortie::Sequence::GetInstance(void)",
+          "address": "0x004BCFD8",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_004BCFD8.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "slug": "vps_wave7_CameraBase_IsBlending",
       "state": "implemented",
@@ -59158,9 +59288,8 @@
       "name": "MRTM_MarriageCommunity_Disable",
       "slug": "MRTM_MarriageCommunity_Disable",
       "state": "inventory",
-      "function_count": 2,
+      "function_count": 1,
       "function_labels": [
-        "fn_003393B8",
         "fn_003393DC"
       ]
     },
@@ -66226,7 +66355,7 @@
       "name": "castle",
       "slug": "castle_36e473c8",
       "state": "inventory",
-      "function_count": 2390,
+      "function_count": 2389,
       "function_labels": [
         "fn_00105020",
         "fn_00108960",
@@ -68300,7 +68429,6 @@
         "fn_00494880",
         "fn_004948D8",
         "fn_004948EC",
-        "fn_00494900",
         "fn_00494910",
         "fn_00494914",
         "fn_00494934",
@@ -68712,7 +68840,7 @@
       "name": "event",
       "slug": "event",
       "state": "inventory",
-      "function_count": 135,
+      "function_count": 134,
       "function_labels": [
         "fn_00421BDC",
         "fn_00421C00",
@@ -68724,7 +68852,6 @@
         "fn_0042230C",
         "fn_0042231C",
         "fn_00422398",
-        "fn_004223E4",
         "fn_004223F4",
         "fn_00422460",
         "fn_004224A4",
@@ -71719,7 +71846,7 @@
       "name": "map",
       "slug": "map_37745ed7",
       "state": "inventory",
-      "function_count": 1539,
+      "function_count": 1538,
       "function_labels": [
         "fn_00176E20",
         "fn_0017AB50",
@@ -71860,7 +71987,6 @@
         "fn_003509A0",
         "fn_00350CA4",
         "fn_00350D08",
-        "fn_00350D74",
         "fn_00350D84",
         "fn_00350DA0",
         "fn_00350E8C",
@@ -82004,7 +82130,7 @@
       "name": "sortie",
       "slug": "sortie",
       "state": "inventory",
-      "function_count": 418,
+      "function_count": 416,
       "function_labels": [
         "fn_001758D8",
         "fn_004AF654",
@@ -82050,7 +82176,6 @@
         "fn_004B0FE4",
         "fn_004B1004",
         "fn_004B10EC",
-        "fn_004B1580",
         "fn_004B1590",
         "fn_004B1650",
         "fn_004B1768",
@@ -82345,7 +82470,6 @@
         "fn_004BCCC8",
         "fn_004BCF68",
         "fn_004BCF98",
-        "fn_004BCFD8",
         "fn_004BCFE8",
         "fn_004BD0B8",
         "fn_004BD108",

@@ -19,9 +19,9 @@ reconstructed.
   reconstruction, and a Nintendo-signed repacked CCI are not yet complete.
 
 The numbers below are the values observed from the current registries and
-`config/implemented_tus.json`: 2,342 implemented TUs and 2,378 implemented
-functions; the regenerated manifest holds 3,279 logical TUs (937 inventory +
-2,342 implemented). Keep both registries synchronized by running the
+`config/implemented_tus.json`: 2,348 implemented TUs and 2,384 implemented
+functions; the regenerated manifest holds 3,285 logical TUs (937 inventory +
+2,348 implemented). Keep both registries synchronized by running the
 documented inventory pipeline; do not hand-edit generated files.
 
 ## Toolchain
@@ -111,10 +111,10 @@ generating the inventory rewrites the shared manifest and `objdiff.json`; run
 it only as part of the pipeline. `verify_tus.py` checks the manifest against
 retail symbols, and the objdiff CLI produces `build/verify/Fates_report.json`.
 The current report's `measures` block reports 26,117 code-bearing functions,
-1,833 matched (7.0184%), 21,744 matched code bytes (0.4096%), and a 0.5483%
-fuzzy-match score across 3,279 logical translation units. These values are
-regenerated artifacts, not estimates. Fifty-four reviewed VPS waves now cover
-383 compact/accessor functions across `FileBase`,
+1,833 matched (7.0184%), 21,744 matched code bytes (0.4096%), and a 0.5498%
+fuzzy-match score across 3,285 logical translation units. These values are
+regenerated artifacts, not estimates. Fifty-five reviewed VPS waves now cover
+389 compact/accessor functions across `FileBase`,
 `VertexBuffer`, `TalkLog`, `Model`, `Unit`, Live2D, title, debug, castle,
 network, sound, save, reliance, family, versus, light, sortie menus, AI, animation,
 camera, `PartsData`, `SceneNode`, `AABB`, `ObjectBase`, `BattleUnit`,
@@ -249,6 +249,10 @@ Wave54 adds six individual-menu, castle-sequence, and menu-name accessors from
 the `0x00220000`–`0x00224000` sweep. All six source sections are byte-identical
 after canonical ARMCC/WiBo linking on the VPS; their literal-pool and
 relocation companions remain fuzzy in standalone objdiff.
+Wave55 adds six singleton/state accessors and a marriage-community menu-name
+getter from the later game-code sweep. All six source sections are
+byte-identical after canonical ARMCC/WiBo linking on the VPS; their
+literal-pool and relocation companions remain fuzzy in standalone objdiff.
 
 The self-contained progress dashboard can be generated from the same evidence:
 
