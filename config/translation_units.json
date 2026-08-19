@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 2299,
-  "translation_unit_count": 3206,
+  "implemented_function_count": 2304,
+  "translation_unit_count": 3211,
   "translation_units": [
     {
       "name": "AICannon_GetExclusive",
@@ -50026,6 +50026,116 @@
       "function_count": 1
     },
     {
+      "name": "vps_wave42_TalkCodeDisposer_Dispose",
+      "slug": "vps_wave42_TalkCodeDisposer_Dispose",
+      "state": "implemented",
+      "source": "src/vps_wave42_TalkCodeDisposer_Dispose.cpp",
+      "headers": [
+        "include/vps_wave42_talk_viewer.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001EFEC4",
+          "source_name": "TalkCodeDisposer::Dispose(const wchar_t*,ProcTalkManager*)",
+          "reference_label": "TalkCodeDisposer_Dispose",
+          "cxx_symbol": "_ZN16TalkCodeDisposer7DisposeEPKwPv",
+          "retail_name": "TalkCodeDisposer::Dispose(const wchar_t*,ProcTalkManager*)",
+          "address": "0x001EFEC4",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_001EFEC4.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave42_TalkCodeDisposer_DisposeFlash",
+      "slug": "vps_wave42_TalkCodeDisposer_DisposeFlash",
+      "state": "implemented",
+      "source": "src/vps_wave42_TalkCodeDisposer_DisposeFlash.cpp",
+      "headers": [
+        "include/vps_wave42_talk_viewer.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001EFDA0",
+          "source_name": "TalkCodeDisposer::DisposeFlash(const wchar_t*,ProcTalkManager*)",
+          "reference_label": "TalkCodeDisposer_DisposeFlash",
+          "cxx_symbol": "_ZN16TalkCodeDisposer12DisposeFlashEPKwPv",
+          "retail_name": "TalkCodeDisposer::DisposeFlash(const wchar_t*,ProcTalkManager*)",
+          "address": "0x001EFDA0",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_001EFDA0.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave42_TalkCodeDisposer_Skip",
+      "slug": "vps_wave42_TalkCodeDisposer_Skip",
+      "state": "implemented",
+      "source": "src/vps_wave42_TalkCodeDisposer_Skip.cpp",
+      "headers": [
+        "include/vps_wave42_talk_viewer.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001EFEA8",
+          "source_name": "TalkCodeDisposer::Skip(const wchar_t*)",
+          "reference_label": "TalkCodeDisposer_Skip",
+          "cxx_symbol": "_ZN16TalkCodeDisposer4SkipEPKw",
+          "retail_name": "TalkCodeDisposer::Skip(const wchar_t*)",
+          "address": "0x001EFEA8",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_001EFEA8.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave42_TalkWindowDrawer_DrawWindowShopBuyD",
+      "slug": "vps_wave42_TalkWindowDrawer_DrawWindowShopBuyD",
+      "state": "implemented",
+      "source": "src/vps_wave42_TalkWindowDrawer_DrawWindowShopBuyD.cpp",
+      "headers": [
+        "include/vps_wave42_talk_viewer.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001F09BC",
+          "source_name": "TalkWindowDrawer::DrawWindowShopBuyD(void)",
+          "reference_label": "TalkWindowDrawer_DrawWindowShopBuyD",
+          "cxx_symbol": "_ZN16TalkWindowDrawer18DrawWindowShopBuyDEv",
+          "retail_name": "TalkWindowDrawer::DrawWindowShopBuyD(void)",
+          "address": "0x001F09BC",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_001F09BC.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave42_ViewerUnitStatus_AbilityWindow_Free",
+      "slug": "vps_wave42_ViewerUnitStatus_AbilityWindow_Free",
+      "state": "implemented",
+      "source": "src/vps_wave42_ViewerUnitStatus_AbilityWindow_Free.cpp",
+      "headers": [
+        "include/vps_wave42_talk_viewer.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001F3C50",
+          "source_name": "ViewerUnitStatus::AbilityWindow::Free(void)",
+          "reference_label": "ViewerUnitStatus_AbilityWindow_Free",
+          "cxx_symbol": "_ZN16ViewerUnitStatus13AbilityWindow4FreeEv",
+          "retail_name": "ViewerUnitStatus::AbilityWindow::Free(void)",
+          "address": "0x001F3C50",
+          "size": 44,
+          "reference_assembly": "asm/retail/fn_001F3C50.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "slug": "vps_wave7_CameraBase_IsBlending",
       "state": "implemented",
@@ -61347,12 +61457,9 @@
       "name": "TalkCodeDisposer",
       "slug": "TalkCodeDisposer",
       "state": "inventory",
-      "function_count": 6,
+      "function_count": 3,
       "function_labels": [
-        "fn_001EFDA0",
         "fn_001EFDBC",
-        "fn_001EFEA8",
-        "fn_001EFEC4",
         "fn_001EFEE0",
         "fn_001F0268"
       ]
@@ -61602,7 +61709,7 @@
       "name": "TalkWindowDrawer",
       "slug": "TalkWindowDrawer",
       "state": "inventory",
-      "function_count": 17,
+      "function_count": 16,
       "function_labels": [
         "fn_001F02C0",
         "fn_001F03F8",
@@ -61612,7 +61719,6 @@
         "fn_001F0664",
         "fn_001F07B0",
         "fn_001F0934",
-        "fn_001F09BC",
         "fn_001F09CC",
         "fn_001F0C90",
         "fn_001F0D00",
@@ -63094,7 +63200,7 @@
       "name": "ViewerUnitStatus",
       "slug": "ViewerUnitStatus",
       "state": "inventory",
-      "function_count": 35,
+      "function_count": 34,
       "function_labels": [
         "fn_001C09BC",
         "fn_001F3228",
@@ -63102,7 +63208,6 @@
         "fn_001F3844",
         "fn_001F387C",
         "fn_001F3AE0",
-        "fn_001F3C50",
         "fn_001F3C7C",
         "fn_001F3ED4",
         "fn_001F3F28",
