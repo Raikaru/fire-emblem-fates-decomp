@@ -47441,6 +47441,111 @@
           "reference_assembly": "asm/retail/fn_001DBE1C.s"
         }
       ]
+    },
+    {
+      "name": "vps_wave39_ProcTalkManager_IsGameSkip",
+      "slug": "vps_wave39_ProcTalkManager_IsGameSkip",
+      "state": "implemented",
+      "source": "src/vps_wave39_ProcTalkManager_IsGameSkip.cpp",
+      "headers": [
+        "include/vps_wave39_proc_talk_manager.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E491C",
+          "source_name": "ProcTalkManager::IsGameSkip(void)",
+          "reference_label": "ProcTalkManager_IsGameSkip",
+          "cxx_symbol": "_ZN15ProcTalkManager10IsGameSkipEv",
+          "retail_name": "ProcTalkManager::IsGameSkip(void)",
+          "address": "0x001E491C",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_001E491C.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave39_ProcTalkManager_GetMaxPriority",
+      "slug": "vps_wave39_ProcTalkManager_GetMaxPriority",
+      "state": "implemented",
+      "source": "src/vps_wave39_ProcTalkManager_GetMaxPriority.cpp",
+      "headers": [
+        "include/vps_wave39_proc_talk_manager.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E4E70",
+          "source_name": "ProcTalkManager::GetMaxPriority(void)",
+          "reference_label": "ProcTalkManager_GetMaxPriority",
+          "cxx_symbol": "_ZN15ProcTalkManager14GetMaxPriorityEv",
+          "retail_name": "ProcTalkManager::GetMaxPriority(void)",
+          "address": "0x001E4E70",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_001E4E70.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave39_ProcTalkManager_IsExist",
+      "slug": "vps_wave39_ProcTalkManager_IsExist",
+      "state": "implemented",
+      "source": "src/vps_wave39_ProcTalkManager_IsExist.cpp",
+      "headers": [
+        "include/vps_wave39_proc_talk_manager.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E5FD8",
+          "source_name": "ProcTalkManager::IsExist(void)",
+          "reference_label": "ProcTalkManager_IsExist",
+          "cxx_symbol": "_ZN15ProcTalkManager7IsExistEv",
+          "retail_name": "ProcTalkManager::IsExist(void)",
+          "address": "0x001E5FD8",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_001E5FD8.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave39_ProcTalkManager_IsFading",
+      "slug": "vps_wave39_ProcTalkManager_IsFading",
+      "state": "implemented",
+      "source": "src/vps_wave39_ProcTalkManager_IsFading.cpp",
+      "headers": [
+        "include/vps_wave39_proc_talk_manager.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E61DC",
+          "source_name": "ProcTalkManager::IsFading(void)",
+          "reference_label": "ProcTalkManager_IsFading",
+          "cxx_symbol": "_ZN15ProcTalkManager8IsFadingEv",
+          "retail_name": "ProcTalkManager::IsFading(void)",
+          "address": "0x001E61DC",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_001E61DC.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave39_ProcTalkManager_StartSkip",
+      "slug": "vps_wave39_ProcTalkManager_StartSkip",
+      "state": "implemented",
+      "source": "src/vps_wave39_ProcTalkManager_StartSkip.cpp",
+      "headers": [
+        "include/vps_wave39_proc_talk_manager.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E62D8",
+          "source_name": "ProcTalkManager::StartSkip(void)",
+          "reference_label": "ProcTalkManager_StartSkip",
+          "cxx_symbol": "_ZN15ProcTalkManager9StartSkipEv",
+          "retail_name": "ProcTalkManager::StartSkip(void)",
+          "address": "0x001E62D8",
+          "size": 8,
+          "reference_assembly": "asm/retail/fn_001E62D8.s"
+        }
+      ]
     }
   ]
 }

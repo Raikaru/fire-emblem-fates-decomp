@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 2274,
-  "translation_unit_count": 3182,
+  "implemented_function_count": 2279,
+  "translation_unit_count": 3187,
   "translation_units": [
     {
       "name": "AICannon_GetExclusive",
@@ -49476,6 +49476,116 @@
       "function_count": 1
     },
     {
+      "name": "vps_wave39_ProcTalkManager_GetMaxPriority",
+      "slug": "vps_wave39_ProcTalkManager_GetMaxPriority",
+      "state": "implemented",
+      "source": "src/vps_wave39_ProcTalkManager_GetMaxPriority.cpp",
+      "headers": [
+        "include/vps_wave39_proc_talk_manager.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E4E70",
+          "source_name": "ProcTalkManager::GetMaxPriority(void)",
+          "reference_label": "ProcTalkManager_GetMaxPriority",
+          "cxx_symbol": "_ZN15ProcTalkManager14GetMaxPriorityEv",
+          "retail_name": "ProcTalkManager::GetMaxPriority(void)",
+          "address": "0x001E4E70",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_001E4E70.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave39_ProcTalkManager_IsExist",
+      "slug": "vps_wave39_ProcTalkManager_IsExist",
+      "state": "implemented",
+      "source": "src/vps_wave39_ProcTalkManager_IsExist.cpp",
+      "headers": [
+        "include/vps_wave39_proc_talk_manager.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E5FD8",
+          "source_name": "ProcTalkManager::IsExist(void)",
+          "reference_label": "ProcTalkManager_IsExist",
+          "cxx_symbol": "_ZN15ProcTalkManager7IsExistEv",
+          "retail_name": "ProcTalkManager::IsExist(void)",
+          "address": "0x001E5FD8",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_001E5FD8.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave39_ProcTalkManager_IsFading",
+      "slug": "vps_wave39_ProcTalkManager_IsFading",
+      "state": "implemented",
+      "source": "src/vps_wave39_ProcTalkManager_IsFading.cpp",
+      "headers": [
+        "include/vps_wave39_proc_talk_manager.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E61DC",
+          "source_name": "ProcTalkManager::IsFading(void)",
+          "reference_label": "ProcTalkManager_IsFading",
+          "cxx_symbol": "_ZN15ProcTalkManager8IsFadingEv",
+          "retail_name": "ProcTalkManager::IsFading(void)",
+          "address": "0x001E61DC",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_001E61DC.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave39_ProcTalkManager_IsGameSkip",
+      "slug": "vps_wave39_ProcTalkManager_IsGameSkip",
+      "state": "implemented",
+      "source": "src/vps_wave39_ProcTalkManager_IsGameSkip.cpp",
+      "headers": [
+        "include/vps_wave39_proc_talk_manager.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E491C",
+          "source_name": "ProcTalkManager::IsGameSkip(void)",
+          "reference_label": "ProcTalkManager_IsGameSkip",
+          "cxx_symbol": "_ZN15ProcTalkManager10IsGameSkipEv",
+          "retail_name": "ProcTalkManager::IsGameSkip(void)",
+          "address": "0x001E491C",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_001E491C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave39_ProcTalkManager_StartSkip",
+      "slug": "vps_wave39_ProcTalkManager_StartSkip",
+      "state": "implemented",
+      "source": "src/vps_wave39_ProcTalkManager_StartSkip.cpp",
+      "headers": [
+        "include/vps_wave39_proc_talk_manager.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E62D8",
+          "source_name": "ProcTalkManager::StartSkip(void)",
+          "reference_label": "ProcTalkManager_StartSkip",
+          "cxx_symbol": "_ZN15ProcTalkManager9StartSkipEv",
+          "retail_name": "ProcTalkManager::StartSkip(void)",
+          "address": "0x001E62D8",
+          "size": 8,
+          "reference_assembly": "asm/retail/fn_001E62D8.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "slug": "vps_wave7_CameraBase_IsBlending",
       "state": "implemented",
@@ -59400,11 +59510,10 @@
       "name": "ProcTalkManager",
       "slug": "ProcTalkManager",
       "state": "inventory",
-      "function_count": 41,
+      "function_count": 36,
       "function_labels": [
         "fn_0018F3AC",
         "fn_001E4830",
-        "fn_001E491C",
         "fn_001E4938",
         "fn_001E4B3C",
         "fn_001E4B60",
@@ -59413,7 +59522,6 @@
         "fn_001E4D48",
         "fn_001E4DC0",
         "fn_001E4E20",
-        "fn_001E4E70",
         "fn_001E4E88",
         "fn_001E5030",
         "fn_001E50A4",
@@ -59433,13 +59541,10 @@
         "fn_001E5D04",
         "fn_001E5D9C",
         "fn_001E5DA4",
-        "fn_001E5FD8",
         "fn_001E5FF0",
         "fn_001E6120",
-        "fn_001E61DC",
         "fn_001E61F4",
         "fn_001E62B0",
-        "fn_001E62D8",
         "fn_001E62E0",
         "fn_001E64E0",
         "fn_001E64F0"

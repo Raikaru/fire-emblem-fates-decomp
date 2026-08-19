@@ -20070,6 +20070,51 @@
       "base_path": "build/tu-base/vps_wave38_WeaponInteract_Initialize.o"
     },
     {
+      "name": "vps_wave39_ProcTalkManager_GetMaxPriority",
+      "target_path": "build/tu-targets/vps_wave39_ProcTalkManager_GetMaxPriority.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave39_ProcTalkManager_GetMaxPriority.o"
+    },
+    {
+      "name": "vps_wave39_ProcTalkManager_IsExist",
+      "target_path": "build/tu-targets/vps_wave39_ProcTalkManager_IsExist.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave39_ProcTalkManager_IsExist.o"
+    },
+    {
+      "name": "vps_wave39_ProcTalkManager_IsFading",
+      "target_path": "build/tu-targets/vps_wave39_ProcTalkManager_IsFading.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave39_ProcTalkManager_IsFading.o"
+    },
+    {
+      "name": "vps_wave39_ProcTalkManager_IsGameSkip",
+      "target_path": "build/tu-targets/vps_wave39_ProcTalkManager_IsGameSkip.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave39_ProcTalkManager_IsGameSkip.o"
+    },
+    {
+      "name": "vps_wave39_ProcTalkManager_StartSkip",
+      "target_path": "build/tu-targets/vps_wave39_ProcTalkManager_StartSkip.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave39_ProcTalkManager_StartSkip.o"
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "target_path": "build/tu-targets/vps_wave7_CameraBase_IsBlending.o",
       "metadata": {
