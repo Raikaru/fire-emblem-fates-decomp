@@ -19,9 +19,9 @@ reconstructed.
   reconstruction, and a Nintendo-signed repacked CCI are not yet complete.
 
 The numbers below are the values observed from the current registries and
-`config/implemented_tus.json`: 2,088 implemented TUs and 2,124 implemented
-functions; the regenerated manifest holds 3,040 logical TUs (952 inventory +
-2,088 implemented). Keep both registries synchronized by running the
+`config/implemented_tus.json`: 2,090 implemented TUs and 2,126 implemented
+functions; the regenerated manifest holds 3,042 logical TUs (952 inventory +
+2,090 implemented). Keep both registries synchronized by running the
 documented inventory pipeline; do not hand-edit generated files.
 
 ## Toolchain
@@ -111,13 +111,13 @@ generating the inventory rewrites the shared manifest and `objdiff.json`; run
 it only as part of the pipeline. `verify_tus.py` checks the manifest against
 retail symbols, and the objdiff CLI produces `build/verify/Fates_report.json`.
 The current report's `measures` block reports 26,117 code-bearing functions,
-1,767 matched (6.7657%), 19,828 matched code bytes (0.3735%), and a 0.4388%
+1,769 matched (6.7734%), 19,884 matched code bytes (0.3746%), and a 0.4399%
 fuzzy-match score. These values are regenerated artifacts, not estimates.
-Twenty-seven reviewed VPS waves now cover 129 compact/accessor functions across `FileBase`,
+Twenty-eight reviewed VPS waves now cover 131 compact/accessor functions across `FileBase`,
 `VertexBuffer`, `TalkLog`, `Model`, `Unit`, Live2D, title, debug, castle,
 network, sound, save, reliance, family, versus, light, sortie menus, AI, animation,
 camera, `PartsData`, `SceneNode`, `AABB`, `ObjectBase`, `BattleUnit`,
-`VariableSizeDataManager`, `MoveTime`, `EffectCallback`, `prim::State`, `Path`, `ICamera`, `ITexture`, `Graphics`, `GetStereoCamera`, `AutoCamera`, and related data/range classes. One hundred
+`VariableSizeDataManager`, `MoveTime`, `EffectCallback`, `prim::State`, `Path`, `ICamera`, `ITexture`, `Graphics`, `GetStereoCamera`, `AutoCamera`, `BattleUnit`, and related data/range classes. One hundred
 standalone objects are 100% matched in objdiff;
 the wave18 `SceneNode::SetLocalBox` object is also standalone-exact, while its
 literal-pool and relocation companions remain fuzzy in standalone objdiff but
@@ -137,6 +137,8 @@ Wave26's `GetStereoCamera` is canonical-link exact through its recovered global
 pointer at `0x006DB564`.
 Wave27's `AutoCamera::ChangeToWinCut` is a standalone 24-byte exact virtual
 dispatch method.
+Wave28's `BattleUnit::SetMagicMissed` and `ChangeMagicTargetSide` are exact
+28-byte null-guarded virtual dispatch methods.
 The wave objects are independently reproducible with ARMCC/WiBo.
 
 The self-contained progress dashboard can be generated from the same evidence:

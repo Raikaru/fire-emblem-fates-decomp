@@ -44290,6 +44290,48 @@
           "reference_assembly": "asm/retail/fn_00169B90.s"
         }
       ]
+    },
+    {
+      "name": "vps_wave28_BattleUnit_SetMagicMissed",
+      "slug": "vps_wave28_BattleUnit_SetMagicMissed",
+      "state": "implemented",
+      "source": "src/vps_wave28_BattleUnit_SetMagicMissed.cpp",
+      "headers": [
+        "include/vps_wave28_battleunit_set_magic_missed.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0016D31C",
+          "source_name": "BattleUnit::SetMagicMissed(void)",
+          "reference_label": "BattleUnit_SetMagicMissed",
+          "cxx_symbol": "_ZN10BattleUnit14SetMagicMissedEv",
+          "retail_name": "BattleUnit::SetMagicMissed(void)",
+          "address": "0x0016D31C",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_0016D31C.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave28_BattleUnit_ChangeMagicTargetSide",
+      "slug": "vps_wave28_BattleUnit_ChangeMagicTargetSide",
+      "state": "implemented",
+      "source": "src/vps_wave28_BattleUnit_ChangeMagicTargetSide.cpp",
+      "headers": [
+        "include/vps_wave28_battleunit_change_magic_side.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0016F810",
+          "source_name": "BattleUnit::ChangeMagicTargetSide(int)",
+          "reference_label": "BattleUnit_ChangeMagicTargetSide",
+          "cxx_symbol": "_ZN10BattleUnit21ChangeMagicTargetSideEi",
+          "retail_name": "BattleUnit::ChangeMagicTargetSide(int)",
+          "address": "0x0016F810",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_0016F810.s"
+        }
+      ]
     }
   ]
 }

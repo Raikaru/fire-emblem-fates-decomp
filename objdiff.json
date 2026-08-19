@@ -18720,6 +18720,24 @@
       "base_path": "build/tu-base/vps_wave27_AutoCamera_ChangeToWinCut.o"
     },
     {
+      "name": "vps_wave28_BattleUnit_ChangeMagicTargetSide",
+      "target_path": "build/tu-targets/vps_wave28_BattleUnit_ChangeMagicTargetSide.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave28_BattleUnit_ChangeMagicTargetSide.o"
+    },
+    {
+      "name": "vps_wave28_BattleUnit_SetMagicMissed",
+      "target_path": "build/tu-targets/vps_wave28_BattleUnit_SetMagicMissed.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave28_BattleUnit_SetMagicMissed.o"
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "target_path": "build/tu-targets/vps_wave7_CameraBase_IsBlending.o",
       "metadata": {
