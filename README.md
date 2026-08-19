@@ -214,8 +214,8 @@ VPS; five are standalone-exact in objdiff.
 Wave47 adds `UnitConfirmNoItem::ACall`, `UnitConfirmNoItem::GetName`, and
 `CEmotionController::SetEmotion(Emotion::Type)` from the
 `0x00204000`–`0x00208000` sweep. All three source sections are byte-identical
-after canonical ARMCC/WiBo linking on the VPS; their two literal/relocation
-companions remain fuzzy in standalone objdiff.
+after canonical ARMCC/WiBo linking on the VPS; the standalone objects remain
+fuzzy in objdiff where literal pools and relocations are involved.
 
 The self-contained progress dashboard can be generated from the same evidence:
 
