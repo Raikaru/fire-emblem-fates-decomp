@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 2138,
-  "translation_unit_count": 3054,
+  "implemented_function_count": 2148,
+  "translation_unit_count": 3064,
   "translation_units": [
     {
       "name": "AICannon_GetExclusive",
@@ -46483,6 +46483,226 @@
       "function_count": 1
     },
     {
+      "name": "vps_wave30_OldDocItem_BCall",
+      "slug": "vps_wave30_OldDocItem_BCall",
+      "state": "implemented",
+      "source": "src/vps_wave30_OldDocItem_BCall.cpp",
+      "headers": [
+        "include/vps_wave30_olddocitem.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0017DA04",
+          "source_name": "OldDocItem::BCall(void)",
+          "reference_label": "OldDocItem_BCall",
+          "cxx_symbol": "_ZN10OldDocItem5BCallEv",
+          "retail_name": "OldDocItem::BCall(void)",
+          "address": "0x0017DA04",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_0017DA04.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave30_OldDocItem_GetName",
+      "slug": "vps_wave30_OldDocItem_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave30_OldDocItem_GetName.cpp",
+      "headers": [
+        "include/vps_wave30_olddocitem.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0017DA10",
+          "source_name": "OldDocItem::GetName(void)",
+          "reference_label": "OldDocItem_GetName",
+          "cxx_symbol": "_ZN10OldDocItem7GetNameEv",
+          "retail_name": "OldDocItem::GetName(void)",
+          "address": "0x0017DA10",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_0017DA10.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave30_PlantModel_SetCurrent",
+      "slug": "vps_wave30_PlantModel_SetCurrent",
+      "state": "implemented",
+      "source": "src/vps_wave30_PlantModel_SetCurrent.cpp",
+      "headers": [
+        "include/vps_wave30_plantmodel.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0017DBDC",
+          "source_name": "PlantModel::SetCurrent(PlantModel::LOD)",
+          "reference_label": "PlantModel_SetCurrent",
+          "cxx_symbol": "_ZN10PlantModel10SetCurrentENS_3LODE",
+          "retail_name": "PlantModel::SetCurrent(PlantModel::LOD)",
+          "address": "0x0017DBDC",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_0017DBDC.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave30_PlantModel_SetTranslate",
+      "slug": "vps_wave30_PlantModel_SetTranslate",
+      "state": "implemented",
+      "source": "src/vps_wave30_PlantModel_SetTranslate.cpp",
+      "headers": [
+        "include/vps_wave30_plantmodel.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0017DC60",
+          "source_name": "PlantModel::SetTranslate(const nn::math::VEC3&)",
+          "reference_label": "PlantModel_SetTranslate",
+          "cxx_symbol": "_ZN10PlantModel12SetTranslateERKN2nn4math4VEC3E",
+          "retail_name": "PlantModel::SetTranslate(const nn::math::VEC3&)",
+          "address": "0x0017DC60",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_0017DC60.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave30_ProcFormat_Begin",
+      "slug": "vps_wave30_ProcFormat_Begin",
+      "state": "implemented",
+      "source": "src/vps_wave30_ProcFormat_Begin.cpp",
+      "headers": [
+        "include/ProcFormat.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00181064",
+          "source_name": "ProcFormat::Begin(void)",
+          "reference_label": "ProcFormat_Begin",
+          "cxx_symbol": "_ZN10ProcFormat5BeginEv",
+          "retail_name": "ProcFormat::Begin(void)",
+          "address": "0x00181064",
+          "size": 36,
+          "reference_assembly": "asm/retail/vps_wave30_fn_00181064.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave30_ProcLive2D_AfterFinishVoiceWait",
+      "slug": "vps_wave30_ProcLive2D_AfterFinishVoiceWait",
+      "state": "implemented",
+      "source": "src/vps_wave30_ProcLive2D_AfterFinishVoiceWait.cpp",
+      "headers": [
+        "include/vps_wave30_proclive2d_wait.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00184524",
+          "source_name": "ProcLive2D::AfterFinishVoiceWait(void)",
+          "reference_label": "ProcLive2D_AfterFinishVoiceWait",
+          "cxx_symbol": "_ZN10ProcLive2D20AfterFinishVoiceWaitEv",
+          "retail_name": "ProcLive2D::AfterFinishVoiceWait(void)",
+          "address": "0x00184524",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_00184524.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave30_ProcMuseum_ExitCounterScene",
+      "slug": "vps_wave30_ProcMuseum_ExitCounterScene",
+      "state": "implemented",
+      "source": "src/vps_wave30_ProcMuseum_ExitCounterScene.cpp",
+      "headers": [
+        "include/vps_wave30_procmuseum_exitcounter.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0018A538",
+          "source_name": "ProcMuseum::ExitCounterScene(void)",
+          "reference_label": "ProcMuseum_ExitCounterScene",
+          "cxx_symbol": "_ZN10ProcMuseum16ExitCounterSceneEv",
+          "retail_name": "ProcMuseum::ExitCounterScene(void)",
+          "address": "0x0018A538",
+          "size": 44,
+          "reference_assembly": "asm/retail/fn_0018A538.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave30_ProcMyRoom_DamageScene",
+      "slug": "vps_wave30_ProcMyRoom_DamageScene",
+      "state": "implemented",
+      "source": "src/vps_wave30_ProcMyRoom_DamageScene.cpp",
+      "headers": [
+        "include/vps_wave30_procmyroom.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0018BB70",
+          "source_name": "ProcMyRoom::DamageScene(void)",
+          "reference_label": "ProcMyRoom_DamageScene",
+          "cxx_symbol": "_ZN10ProcMyRoom11DamageSceneEv",
+          "retail_name": "ProcMyRoom::DamageScene(void)",
+          "address": "0x0018BB70",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_0018BB70.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave30_ProcMyRoom_SleepScene",
+      "slug": "vps_wave30_ProcMyRoom_SleepScene",
+      "state": "implemented",
+      "source": "src/vps_wave30_ProcMyRoom_SleepScene.cpp",
+      "headers": [
+        "include/vps_wave30_procmyroom.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0018BB5C",
+          "source_name": "ProcMyRoom::SleepScene(void)",
+          "reference_label": "ProcMyRoom_SleepScene",
+          "cxx_symbol": "_ZN10ProcMyRoom10SleepSceneEv",
+          "retail_name": "ProcMyRoom::SleepScene(void)",
+          "address": "0x0018BB5C",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_0018BB5C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave30_ProcMyRoom_SortCompare",
+      "slug": "vps_wave30_ProcMyRoom_SortCompare",
+      "state": "implemented",
+      "source": "src/vps_wave30_ProcMyRoom_SortCompare.cpp",
+      "headers": [
+        "include/vps_wave30_procmyroom_sort.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0018BB84",
+          "source_name": "ProcMyRoom::SortCompare(InviteUnit,InviteUnit,void*)",
+          "reference_label": "ProcMyRoom_SortCompare",
+          "cxx_symbol": "_ZN10ProcMyRoom11SortCompareENS_10InviteUnitES0_Pv",
+          "retail_name": "ProcMyRoom::SortCompare(ProcMyRoom::InviteUnit,ProcMyRoom::InviteUnit,void*)",
+          "address": "0x0018BB84",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_0018BB84.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "slug": "vps_wave7_CameraBase_IsBlending",
       "state": "implemented",
@@ -55022,11 +55242,9 @@
       "name": "OldDocItem",
       "slug": "OldDocItem",
       "state": "inventory",
-      "function_count": 5,
+      "function_count": 3,
       "function_labels": [
         "fn_0017D9D8",
-        "fn_0017DA04",
-        "fn_0017DA10",
         "fn_0017DA30",
         "fn_0017DA94"
       ]
@@ -55404,11 +55622,9 @@
       "name": "PlantModel",
       "slug": "PlantModel",
       "state": "inventory",
-      "function_count": 7,
+      "function_count": 5,
       "function_labels": [
-        "fn_0017DBDC",
         "fn_0017DBF0",
-        "fn_0017DC60",
         "fn_0017DC7C",
         "fn_0017DCB4",
         "fn_0017DCF4",
@@ -55855,10 +56071,9 @@
       "name": "ProcFormat",
       "slug": "ProcFormat",
       "state": "inventory",
-      "function_count": 3,
+      "function_count": 2,
       "function_labels": [
         "fn_00180FB0",
-        "fn_00181064",
         "fn_00181088"
       ]
     },
@@ -56146,7 +56361,7 @@
       "name": "ProcLive2D",
       "slug": "ProcLive2D",
       "state": "inventory",
-      "function_count": 52,
+      "function_count": 51,
       "function_labels": [
         "fn_00182B6C",
         "fn_00182BF4",
@@ -56172,7 +56387,6 @@
         "fn_00184220",
         "fn_001843E8",
         "fn_001844D8",
-        "fn_00184524",
         "fn_00184548",
         "fn_00184584",
         "fn_00184B7C",
@@ -56267,7 +56481,7 @@
       "name": "ProcMuseum",
       "slug": "ProcMuseum",
       "state": "inventory",
-      "function_count": 31,
+      "function_count": 30,
       "function_labels": [
         "fn_00188CF8",
         "fn_00188E80",
@@ -56284,7 +56498,6 @@
         "fn_0018A238",
         "fn_0018A270",
         "fn_0018A2A8",
-        "fn_0018A538",
         "fn_0018A564",
         "fn_0018A5A4",
         "fn_0018A6A8",
@@ -56306,12 +56519,9 @@
       "name": "ProcMyRoom",
       "slug": "ProcMyRoom",
       "state": "inventory",
-      "function_count": 40,
+      "function_count": 37,
       "function_labels": [
         "fn_0018BADC",
-        "fn_0018BB5C",
-        "fn_0018BB70",
-        "fn_0018BB84",
         "fn_0018BB94",
         "fn_0018BD98",
         "fn_0018BEA4",

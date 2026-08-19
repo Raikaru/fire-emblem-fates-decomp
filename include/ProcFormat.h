@@ -2,6 +2,7 @@
 #define FATES_PROC_FORMAT_H
 
 struct ProcFormat {
+    void Begin(void);
     int End(void);
 };
 

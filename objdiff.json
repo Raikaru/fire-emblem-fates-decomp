@@ -18846,6 +18846,96 @@
       "base_path": "build/tu-base/vps_wave29_FieldWorld_IsLoaded.o"
     },
     {
+      "name": "vps_wave30_OldDocItem_BCall",
+      "target_path": "build/tu-targets/vps_wave30_OldDocItem_BCall.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave30_OldDocItem_BCall.o"
+    },
+    {
+      "name": "vps_wave30_OldDocItem_GetName",
+      "target_path": "build/tu-targets/vps_wave30_OldDocItem_GetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave30_OldDocItem_GetName.o"
+    },
+    {
+      "name": "vps_wave30_PlantModel_SetCurrent",
+      "target_path": "build/tu-targets/vps_wave30_PlantModel_SetCurrent.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave30_PlantModel_SetCurrent.o"
+    },
+    {
+      "name": "vps_wave30_PlantModel_SetTranslate",
+      "target_path": "build/tu-targets/vps_wave30_PlantModel_SetTranslate.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave30_PlantModel_SetTranslate.o"
+    },
+    {
+      "name": "vps_wave30_ProcFormat_Begin",
+      "target_path": "build/tu-targets/vps_wave30_ProcFormat_Begin.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave30_ProcFormat_Begin.o"
+    },
+    {
+      "name": "vps_wave30_ProcLive2D_AfterFinishVoiceWait",
+      "target_path": "build/tu-targets/vps_wave30_ProcLive2D_AfterFinishVoiceWait.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave30_ProcLive2D_AfterFinishVoiceWait.o"
+    },
+    {
+      "name": "vps_wave30_ProcMuseum_ExitCounterScene",
+      "target_path": "build/tu-targets/vps_wave30_ProcMuseum_ExitCounterScene.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave30_ProcMuseum_ExitCounterScene.o"
+    },
+    {
+      "name": "vps_wave30_ProcMyRoom_DamageScene",
+      "target_path": "build/tu-targets/vps_wave30_ProcMyRoom_DamageScene.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave30_ProcMyRoom_DamageScene.o"
+    },
+    {
+      "name": "vps_wave30_ProcMyRoom_SleepScene",
+      "target_path": "build/tu-targets/vps_wave30_ProcMyRoom_SleepScene.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave30_ProcMyRoom_SleepScene.o"
+    },
+    {
+      "name": "vps_wave30_ProcMyRoom_SortCompare",
+      "target_path": "build/tu-targets/vps_wave30_ProcMyRoom_SortCompare.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave30_ProcMyRoom_SortCompare.o"
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "target_path": "build/tu-targets/vps_wave7_CameraBase_IsBlending.o",
       "metadata": {
