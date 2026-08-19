@@ -10,7 +10,7 @@ struct GameUserGlobalData {
     void Finalize(void);
     void Serialize(class Stream* stream);
     void Deserialize(class Stream* stream);
-    void ShowMovieSubtitle(bool visible);
+    static void ShowMovieSubtitle(bool visible);
     int IsUsedJapaneseVoice(void);
     int IsCheatRTC(void) const;
     void UpdateLastRoute(void);
