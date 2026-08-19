@@ -43,6 +43,7 @@ struct GameProfile {
         __attribute__((noinline,used));
     bool IsValidCastleAddress(void) const __attribute__((noinline,used));
     bool IsWrong(void) const __attribute__((noinline,used));
+    void Copy(const GameProfile *);
     void Serialize(Stream*) const __attribute__((noinline,used));
 };
 

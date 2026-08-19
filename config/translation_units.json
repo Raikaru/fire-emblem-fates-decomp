@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 2148,
-  "translation_unit_count": 3064,
+  "implemented_function_count": 2164,
+  "translation_unit_count": 3078,
   "translation_units": [
     {
       "name": "AICannon_GetExclusive",
@@ -46703,6 +46703,358 @@
       "function_count": 1
     },
     {
+      "name": "vps_wave31_BattleWorld_Finalize",
+      "slug": "vps_wave31_BattleWorld_Finalize",
+      "state": "implemented",
+      "source": "src/vps_wave31_BattleWorld_Finalize.cpp",
+      "headers": [
+        "include/vps_wave31_battleworld_finalize.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00193B48",
+          "source_name": "BattleWorld::Finalize(void)",
+          "reference_label": "BattleWorld_Finalize",
+          "cxx_symbol": "_ZN11BattleWorld8FinalizeEv",
+          "retail_name": "BattleWorld::Finalize(void)",
+          "address": "0x00193B48",
+          "size": 48,
+          "reference_assembly": "asm/retail/fn_00193B48.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave31_BattleWorld_Get",
+      "slug": "vps_wave31_BattleWorld_Get",
+      "state": "implemented",
+      "source": "src/vps_wave31_BattleWorld_Get.cpp",
+      "headers": [
+        "include/vps_wave31_battleworld.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00193B38",
+          "source_name": "BattleWorld::Get(void)",
+          "reference_label": "BattleWorld_Get",
+          "cxx_symbol": "_ZN11BattleWorld3GetEv",
+          "retail_name": "BattleWorld::Get(void)",
+          "address": "0x00193B38",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_00193B38.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave31_FaceManager_IsAllFaceLoadDone",
+      "slug": "vps_wave31_FaceManager_IsAllFaceLoadDone",
+      "state": "implemented",
+      "source": "src/vps_wave31_FaceManager_IsAllFaceLoadDone.cpp",
+      "headers": [
+        "include/vps_wave31_facemanager.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00196588",
+          "source_name": "FaceManager::IsAllFaceLoadDone(void)",
+          "reference_label": "FaceManager_IsAllFaceLoadDone",
+          "cxx_symbol": "_ZN10FaceManager17IsAllFaceLoadDoneEv",
+          "retail_name": "FaceManager::IsAllFaceLoadDone(void)",
+          "address": "0x00196588",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_00196588.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave31_FieldShadow_GetShadowMapColor",
+      "slug": "vps_wave31_FieldShadow_GetShadowMapColor",
+      "state": "implemented",
+      "source": "src/vps_wave31_FieldShadow_GetShadowMapColor.cpp",
+      "headers": [
+        "include/vps_wave31_fieldshadow.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001992E0",
+          "source_name": "FieldShadow::GetShadowMapColor(void)",
+          "reference_label": "FieldShadow_GetShadowMapColor",
+          "cxx_symbol": "_ZN11FieldShadow17GetShadowMapColorEv",
+          "retail_name": "FieldShadow::GetShadowMapColor(void)",
+          "address": "0x001992E0",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_001992E0.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave31_FrameBuffer_GetDepthBufferAddress",
+      "slug": "vps_wave31_FrameBuffer_GetDepthBufferAddress",
+      "state": "implemented",
+      "source": "src/vps_wave31_FrameBuffer_GetDepthBufferAddress.cpp",
+      "headers": [
+        "include/vps_wave31_framebuffer.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0019A238",
+          "source_name": "FrameBuffer::GetDepthBufferAddress(void)",
+          "reference_label": "FrameBuffer_GetDepthBufferAddress",
+          "cxx_symbol": "_ZN11FrameBuffer21GetDepthBufferAddressEv",
+          "retail_name": "FrameBuffer::GetDepthBufferAddress(void)",
+          "address": "0x0019A238",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_0019A238.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave31_GameProfile_Copy",
+      "slug": "vps_wave31_GameProfile_Copy",
+      "state": "implemented",
+      "source": "src/vps_wave31_GameProfile_Copy.cpp",
+      "headers": [
+        "include/GameProfile.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0019B4A8",
+          "source_name": "GameProfile::Copy(const GameProfile*)",
+          "reference_label": "GameProfile_Copy",
+          "cxx_symbol": "_ZN11GameProfile4CopyEPKS_",
+          "retail_name": "GameProfile::Copy(const GameProfile*)",
+          "address": "0x0019B4A8",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_0019B4A8.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave31_ItemSubKind_Initialize",
+      "slug": "vps_wave31_ItemSubKind_Initialize",
+      "state": "implemented",
+      "source": "src/vps_wave31_ItemSubKind_Initialize.cpp",
+      "headers": [
+        "include/vps_wave31_itemsubkind.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0019B96C",
+          "source_name": "ItemSubKind::Initialize(const void*)",
+          "reference_label": "ItemSubKind_Initialize",
+          "cxx_symbol": "_ZN11ItemSubKind10InitializeEPKv",
+          "retail_name": "ItemSubKind::Initialize(const void*)",
+          "address": "0x0019B96C",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_0019B96C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave31_RandomSeed_Deserialize",
+      "slug": "vps_wave31_RandomSeed_Deserialize",
+      "state": "implemented",
+      "source": "src/vps_wave31_RandomSeed_Deserialize.cpp",
+      "headers": [
+        "include/RandomSeed.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0018DD98",
+          "source_name": "RandomSeed::Deserialize(Stream*)",
+          "reference_label": "RandomSeed_Deserialize",
+          "cxx_symbol": "_ZN10RandomSeed11DeserializeEP6Stream",
+          "retail_name": "RandomSeed::Deserialize(Stream*)",
+          "address": "0x0018DD98",
+          "size": 44,
+          "reference_assembly": "asm/retail/fn_0018DD98.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave31_SideCamera_ctor",
+      "slug": "vps_wave31_SideCamera_ctor",
+      "state": "implemented",
+      "source": "src/vps_wave31_SideCamera_ctor.cpp",
+      "headers": [
+        "include/vps_wave31_sidecamera.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0018DE28",
+          "source_name": "SideCamera::SideCamera(void)",
+          "reference_label": "SideCamera_ctor",
+          "cxx_symbol": "_ZN10SideCameraC1Ev",
+          "retail_name": "SideCamera::SideCamera(void)",
+          "address": "0x0018DE28",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_0018DE28.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave31_StructFile_D0",
+      "slug": "vps_wave31_StructFile_D0",
+      "state": "implemented",
+      "source": "src/vps_wave31_StructFile_D0.cpp",
+      "headers": [
+        "include/vps_wave31_structfile_dtor.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0018DE74",
+          "source_name": "StructFile::~StructFile(void)",
+          "reference_label": "StructFile_D0",
+          "cxx_symbol": "_ZN10StructFileD0Ev",
+          "retail_name": "StructFile::~StructFile(void)",
+          "address": "0x0018DE74",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_0018DE74.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave31_StructList_D1",
+      "slug": "vps_wave31_StructList_D1",
+      "state": "implemented",
+      "source": "src/vps_wave31_StructList_D1.cpp",
+      "headers": [
+        "include/vps_wave31_structlist_dtor.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0018E2D0",
+          "source_name": "StructList::~StructList(void)",
+          "reference_label": "StructList_D1",
+          "cxx_symbol": "_ZN10StructListD1Ev",
+          "retail_name": "StructList::~StructList(void)",
+          "address": "0x0018E2D0",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_0018E2D0.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave31_StructNode_D0",
+      "slug": "vps_wave31_StructNode_D0",
+      "state": "implemented",
+      "source": "src/vps_wave31_StructNode_D0.cpp",
+      "headers": [
+        "include/vps_wave31_structnode_dtor.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0018E2E0",
+          "source_name": "StructNode::~StructNode(void)",
+          "reference_label": "StructNode_D0",
+          "cxx_symbol": "_ZN10StructNodeD0Ev",
+          "retail_name": "StructNode::~StructNode(void)",
+          "address": "0x0018E2E0",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_0018E2E0.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave31_TalkString_D0",
+      "slug": "vps_wave31_TalkString_D0",
+      "state": "implemented",
+      "source": "src/vps_wave31_TalkString_D0.cpp",
+      "headers": [
+        "include/vps_wave31_talkstring_dtor.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0018E428",
+          "source_name": "TalkString::~TalkString(void)",
+          "reference_label": "TalkString_D0",
+          "cxx_symbol": "_ZN10TalkStringD0Ev",
+          "retail_name": "TalkString::~TalkString(void)",
+          "address": "0x0018E428",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_0018E428.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave31_TalkWindow_SetNamePlateText",
+      "slug": "vps_wave31_TalkWindow_SetNamePlateText",
+      "state": "implemented",
+      "source": "src/vps_wave31_TalkWindow_SetNamePlateText.cpp",
+      "headers": [
+        "include/vps_wave31_talkwindow.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0018F378",
+          "source_name": "TalkWindow::SetNamePlateText(const wchar_t*)",
+          "reference_label": "TalkWindow_SetNamePlateText",
+          "cxx_symbol": "_ZN10TalkWindow16SetNamePlateTextEPKw",
+          "retail_name": "TalkWindow::SetNamePlateText(const wchar_t*)",
+          "address": "0x0018F378",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_0018F378.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave31_TextEditor_GetText",
+      "slug": "vps_wave31_TextEditor_GetText",
+      "state": "implemented",
+      "source": "src/vps_wave31_TextEditor_GetText.cpp",
+      "headers": [
+        "include/vps_wave31_texteditor.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00190F98",
+          "source_name": "TextEditor::GetText(void)",
+          "reference_label": "TextEditor_GetText",
+          "cxx_symbol": "_ZN10TextEditor7GetTextEv",
+          "retail_name": "TextEditor::GetText(void)",
+          "address": "0x00190F98",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_00190F98.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave31_TextEditor_IsDecide",
+      "slug": "vps_wave31_TextEditor_IsDecide",
+      "state": "implemented",
+      "source": "src/vps_wave31_TextEditor_IsDecide.cpp",
+      "headers": [
+        "include/vps_wave31_texteditor.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00190FA4",
+          "source_name": "TextEditor::IsDecide(void)",
+          "reference_label": "TextEditor_IsDecide",
+          "cxx_symbol": "_ZN10TextEditor8IsDecideEv",
+          "retail_name": "TextEditor::IsDecide(void)",
+          "address": "0x00190FA4",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_00190FA4.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "slug": "vps_wave7_CameraBase_IsBlending",
       "state": "implemented",
@@ -48740,7 +49092,7 @@
       "name": "BattleWorld",
       "slug": "BattleWorld",
       "state": "inventory",
-      "function_count": 15,
+      "function_count": 13,
       "function_labels": [
         "fn_00177FAC",
         "fn_001780D8",
@@ -48750,8 +49102,6 @@
         "fn_00193A50",
         "fn_00193A8C",
         "fn_00193AB8",
-        "fn_00193B38",
-        "fn_00193B48",
         "fn_00193B7C",
         "fn_00193D24",
         "fn_00193D34",
@@ -50782,13 +51132,12 @@
       "name": "FaceManager",
       "slug": "FaceManager",
       "state": "inventory",
-      "function_count": 7,
+      "function_count": 6,
       "function_labels": [
         "fn_00196408",
         "fn_00196478",
         "fn_001964DC",
         "fn_00196538",
-        "fn_00196588",
         "fn_001965A4",
         "fn_00196630"
       ]
@@ -51026,10 +51375,9 @@
       "name": "FieldShadow",
       "slug": "FieldShadow",
       "state": "inventory",
-      "function_count": 7,
+      "function_count": 6,
       "function_labels": [
         "fn_00198F34",
-        "fn_001992E0",
         "fn_001992FC",
         "fn_00199358",
         "fn_001993C0",
@@ -51551,13 +51899,12 @@
       "name": "FrameBuffer",
       "slug": "FrameBuffer",
       "state": "inventory",
-      "function_count": 5,
+      "function_count": 4,
       "function_labels": [
         "fn_00106488",
         "fn_0010653C",
         "fn_00106554",
-        "fn_0010B684",
-        "fn_0019A238"
+        "fn_0010B684"
       ]
     },
     {
@@ -52172,7 +52519,7 @@
       "name": "GameProfile",
       "slug": "GameProfile",
       "state": "inventory",
-      "function_count": 13,
+      "function_count": 12,
       "function_labels": [
         "fn_0019AFA0",
         "fn_0019B018",
@@ -52183,7 +52530,6 @@
         "fn_0019B390",
         "fn_0019B460",
         "fn_0019B484",
-        "fn_0019B4A8",
         "fn_0019B4BC",
         "fn_0019B578",
         "fn_0041706C"
@@ -53162,9 +53508,8 @@
       "name": "ItemSubKind",
       "slug": "ItemSubKind",
       "state": "inventory",
-      "function_count": 3,
+      "function_count": 2,
       "function_labels": [
-        "fn_0019B96C",
         "fn_0019B97C",
         "fn_0019B990"
       ]
@@ -56935,15 +57280,6 @@
       ]
     },
     {
-      "name": "RandomSeed",
-      "slug": "RandomSeed",
-      "state": "inventory",
-      "function_count": 1,
-      "function_labels": [
-        "fn_0018DD98"
-      ]
-    },
-    {
       "name": "RandomSound",
       "slug": "RandomSound",
       "state": "inventory",
@@ -57539,10 +57875,9 @@
       "name": "SideCamera",
       "slug": "SideCamera",
       "state": "inventory",
-      "function_count": 3,
+      "function_count": 2,
       "function_labels": [
         "fn_0018DDE8",
-        "fn_0018DE28",
         "fn_0018DE40"
       ]
     },
@@ -57965,9 +58300,8 @@
       "name": "StructFile",
       "slug": "StructFile",
       "state": "inventory",
-      "function_count": 4,
+      "function_count": 3,
       "function_labels": [
-        "fn_0018DE74",
         "fn_0050778C",
         "fn_005077A0",
         "fn_005077B4"
@@ -57977,28 +58311,18 @@
       "name": "StructList",
       "slug": "StructList",
       "state": "inventory",
-      "function_count": 11,
+      "function_count": 10,
       "function_labels": [
         "fn_0018DE9C",
         "fn_0018DF70",
         "fn_0018E140",
         "fn_0018E2A8",
-        "fn_0018E2D0",
         "fn_005077C8",
         "fn_005077E4",
         "fn_00507834",
         "fn_00507850",
         "fn_005078E8",
         "fn_00507938"
-      ]
-    },
-    {
-      "name": "StructNode",
-      "slug": "StructNode",
-      "state": "inventory",
-      "function_count": 1,
-      "function_labels": [
-        "fn_0018E2E0"
       ]
     },
     {
@@ -58366,13 +58690,12 @@
       "name": "TalkString",
       "slug": "TalkString",
       "state": "inventory",
-      "function_count": 6,
+      "function_count": 5,
       "function_labels": [
         "fn_0018E308",
         "fn_0018E380",
         "fn_0018E3AC",
         "fn_0018E3D8",
-        "fn_0018E428",
         "fn_004F23E4"
       ]
     },
@@ -58436,7 +58759,7 @@
       "name": "TalkWindow",
       "slug": "TalkWindow",
       "state": "inventory",
-      "function_count": 33,
+      "function_count": 32,
       "function_labels": [
         "fn_0018E458",
         "fn_0018E564",
@@ -58452,7 +58775,6 @@
         "fn_0018F0DC",
         "fn_0018F2F4",
         "fn_0018F338",
-        "fn_0018F378",
         "fn_0018F394",
         "fn_0018F3BC",
         "fn_0018F6C8",
@@ -58799,11 +59121,9 @@
       "name": "TextEditor",
       "slug": "TextEditor",
       "state": "inventory",
-      "function_count": 3,
+      "function_count": 1,
       "function_labels": [
-        "fn_00190A48",
-        "fn_00190F98",
-        "fn_00190FA4"
+        "fn_00190A48"
       ]
     },
     {
