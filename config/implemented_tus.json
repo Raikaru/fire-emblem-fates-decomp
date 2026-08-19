@@ -44269,6 +44269,27 @@
           "reference_assembly": "asm/retail/fn_00165ECC.s"
         }
       ]
+    },
+    {
+      "name": "vps_wave27_AutoCamera_ChangeToWinCut",
+      "slug": "vps_wave27_AutoCamera_ChangeToWinCut",
+      "state": "implemented",
+      "source": "src/vps_wave27_AutoCamera_ChangeToWinCut.cpp",
+      "headers": [
+        "include/vps_wave27_auto_camera.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00169B90",
+          "source_name": "AutoCamera::ChangeToWinCut(int)",
+          "reference_label": "AutoCamera_ChangeToWinCut",
+          "cxx_symbol": "_ZN10AutoCamera14ChangeToWinCutEi",
+          "retail_name": "AutoCamera::ChangeToWinCut(int)",
+          "address": "0x00169B90",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_00169B90.s"
+        }
+      ]
     }
   ]
 }

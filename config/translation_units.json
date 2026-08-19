@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 2123,
-  "translation_unit_count": 3039,
+  "implemented_function_count": 2124,
+  "translation_unit_count": 3040,
   "translation_units": [
     {
       "name": "AICannon_GetExclusive",
@@ -46153,6 +46153,28 @@
       "function_count": 1
     },
     {
+      "name": "vps_wave27_AutoCamera_ChangeToWinCut",
+      "slug": "vps_wave27_AutoCamera_ChangeToWinCut",
+      "state": "implemented",
+      "source": "src/vps_wave27_AutoCamera_ChangeToWinCut.cpp",
+      "headers": [
+        "include/vps_wave27_auto_camera.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00169B90",
+          "source_name": "AutoCamera::ChangeToWinCut(int)",
+          "reference_label": "AutoCamera_ChangeToWinCut",
+          "cxx_symbol": "_ZN10AutoCamera14ChangeToWinCutEi",
+          "retail_name": "AutoCamera::ChangeToWinCut(int)",
+          "address": "0x00169B90",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_00169B90.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "slug": "vps_wave7_CameraBase_IsBlending",
       "state": "implemented",
@@ -47617,11 +47639,10 @@
       "name": "AutoCamera",
       "slug": "AutoCamera",
       "state": "inventory",
-      "function_count": 9,
+      "function_count": 8,
       "function_labels": [
         "fn_00169B4C",
         "fn_00169B64",
-        "fn_00169B90",
         "fn_00169BA8",
         "fn_00169BC0",
         "fn_00169DC8",
