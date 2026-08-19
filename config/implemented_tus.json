@@ -44143,6 +44143,27 @@
           "reference_assembly": "asm/retail/fn_00115AE4.s"
         }
       ]
+    },
+    {
+      "name": "vps_wave21_prim_State_SortComp",
+      "slug": "vps_wave21_prim_State_SortComp",
+      "state": "implemented",
+      "source": "src/vps_wave21_prim_State_SortComp.cpp",
+      "headers": [
+        "include/vps_wave21_prim_state.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0011BCC0",
+          "source_name": "prim::State::SortComp(const prim::State*,const prim::State*)",
+          "reference_label": "prim_State_SortComp",
+          "cxx_symbol": "_ZN4prim5State8SortCompEPKS0_S2_",
+          "retail_name": "prim::State::SortComp(const prim::State*,const prim::State*)",
+          "address": "0x0011BCC0",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_0011BCC0.s"
+        }
+      ]
     }
   ]
 }

@@ -18657,6 +18657,15 @@
       "base_path": "build/tu-base/vps_wave20_MoveTime_Evaluate.o"
     },
     {
+      "name": "vps_wave21_prim_State_SortComp",
+      "target_path": "build/tu-targets/vps_wave21_prim_State_SortComp.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave21_prim_State_SortComp.o"
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "target_path": "build/tu-targets/vps_wave7_CameraBase_IsBlending.o",
       "metadata": {
