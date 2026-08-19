@@ -19827,6 +19827,249 @@
       "base_path": "build/tu-base/vps_wave37_MuseumListItem_BCall.o"
     },
     {
+      "name": "vps_wave38_ChapterEndForComplete",
+      "target_path": "build/tu-targets/vps_wave38_ChapterEndForComplete.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave38_ChapterEndForComplete.o"
+    },
+    {
+      "name": "vps_wave38_ChapterEndForGameOver",
+      "target_path": "build/tu-targets/vps_wave38_ChapterEndForGameOver.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave38_ChapterEndForGameOver.o"
+    },
+    {
+      "name": "vps_wave38_ChapterSequence_GetStatus",
+      "target_path": "build/tu-targets/vps_wave38_ChapterSequence_GetStatus.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave38_ChapterSequence_GetStatus.o"
+    },
+    {
+      "name": "vps_wave38_DeliveryMessage_Commit",
+      "target_path": "build/tu-targets/vps_wave38_DeliveryMessage_Commit.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave38_DeliveryMessage_Commit.o"
+    },
+    {
+      "name": "vps_wave38_DeliveryMessage_Reset",
+      "target_path": "build/tu-targets/vps_wave38_DeliveryMessage_Reset.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave38_DeliveryMessage_Reset.o"
+    },
+    {
+      "name": "vps_wave38_DeliveryMessage_SetMessage",
+      "target_path": "build/tu-targets/vps_wave38_DeliveryMessage_SetMessage.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave38_DeliveryMessage_SetMessage.o"
+    },
+    {
+      "name": "vps_wave38_EncounterCamera_Destructor",
+      "target_path": "build/tu-targets/vps_wave38_EncounterCamera_Destructor.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave38_EncounterCamera_Destructor.o"
+    },
+    {
+      "name": "vps_wave38_FaceDataManager_GetAuraTexture",
+      "target_path": "build/tu-targets/vps_wave38_FaceDataManager_GetAuraTexture.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave38_FaceDataManager_GetAuraTexture.o"
+    },
+    {
+      "name": "vps_wave38_FaceDataManager_GetMyUnitFaceTypeNum",
+      "target_path": "build/tu-targets/vps_wave38_FaceDataManager_GetMyUnitFaceTypeNum.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave38_FaceDataManager_GetMyUnitFaceTypeNum.o"
+    },
+    {
+      "name": "vps_wave38_FaceDataManager_GetMyUnitHairStyleNum",
+      "target_path": "build/tu-targets/vps_wave38_FaceDataManager_GetMyUnitHairStyleNum.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave38_FaceDataManager_GetMyUnitHairStyleNum.o"
+    },
+    {
+      "name": "vps_wave38_GameSkipControl_Enable",
+      "target_path": "build/tu-targets/vps_wave38_GameSkipControl_Enable.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave38_GameSkipControl_Enable.o"
+    },
+    {
+      "name": "vps_wave38_GameSkipControl_Record",
+      "target_path": "build/tu-targets/vps_wave38_GameSkipControl_Record.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave38_GameSkipControl_Record.o"
+    },
+    {
+      "name": "vps_wave38_GameSkipControl_Rollback",
+      "target_path": "build/tu-targets/vps_wave38_GameSkipControl_Rollback.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave38_GameSkipControl_Rollback.o"
+    },
+    {
+      "name": "vps_wave38_LinkBitArray256_Deserialize",
+      "target_path": "build/tu-targets/vps_wave38_LinkBitArray256_Deserialize.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave38_LinkBitArray256_Deserialize.o"
+    },
+    {
+      "name": "vps_wave38_LinkBitArray512_Deserialize",
+      "target_path": "build/tu-targets/vps_wave38_LinkBitArray512_Deserialize.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave38_LinkBitArray512_Deserialize.o"
+    },
+    {
+      "name": "vps_wave38_MI_LilithMealNo_GetName",
+      "target_path": "build/tu-targets/vps_wave38_MI_LilithMealNo_GetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave38_MI_LilithMealNo_GetName.o"
+    },
+    {
+      "name": "vps_wave38_MRTM_MyUnitEdit_GetName",
+      "target_path": "build/tu-targets/vps_wave38_MRTM_MyUnitEdit_GetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave38_MRTM_MyUnitEdit_GetName.o"
+    },
+    {
+      "name": "vps_wave38_ProcDelaySound_DeleteAll",
+      "target_path": "build/tu-targets/vps_wave38_ProcDelaySound_DeleteAll.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave38_ProcDelaySound_DeleteAll.o"
+    },
+    {
+      "name": "vps_wave38_ProcSequence_Persistent",
+      "target_path": "build/tu-targets/vps_wave38_ProcSequence_Persistent.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave38_ProcSequence_Persistent.o"
+    },
+    {
+      "name": "vps_wave38_TeamMemberItem_BCall",
+      "target_path": "build/tu-targets/vps_wave38_TeamMemberItem_BCall.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave38_TeamMemberItem_BCall.o"
+    },
+    {
+      "name": "vps_wave38_TeamMemberItem_GetName",
+      "target_path": "build/tu-targets/vps_wave38_TeamMemberItem_GetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave38_TeamMemberItem_GetName.o"
+    },
+    {
+      "name": "vps_wave38_TimeController_sGetWorldTimeRate",
+      "target_path": "build/tu-targets/vps_wave38_TimeController_sGetWorldTimeRate.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave38_TimeController_sGetWorldTimeRate.o"
+    },
+    {
+      "name": "vps_wave38_UnitPoolSortRestoreForOpening",
+      "target_path": "build/tu-targets/vps_wave38_UnitPoolSortRestoreForOpening.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave38_UnitPoolSortRestoreForOpening.o"
+    },
+    {
+      "name": "vps_wave38_UnitPoolSortStoreForOpening",
+      "target_path": "build/tu-targets/vps_wave38_UnitPoolSortStoreForOpening.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave38_UnitPoolSortStoreForOpening.o"
+    },
+    {
+      "name": "vps_wave38_WeaponInteract_Finalize",
+      "target_path": "build/tu-targets/vps_wave38_WeaponInteract_Finalize.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave38_WeaponInteract_Finalize.o"
+    },
+    {
+      "name": "vps_wave38_WeaponInteract_Get",
+      "target_path": "build/tu-targets/vps_wave38_WeaponInteract_Get.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave38_WeaponInteract_Get.o"
+    },
+    {
+      "name": "vps_wave38_WeaponInteract_Initialize",
+      "target_path": "build/tu-targets/vps_wave38_WeaponInteract_Initialize.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave38_WeaponInteract_Initialize.o"
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "target_path": "build/tu-targets/vps_wave7_CameraBase_IsBlending.o",
       "metadata": {
@@ -27111,14 +27354,6 @@
     {
       "name": "WeaponCallback",
       "target_path": "build/tu-targets/WeaponCallback.o",
-      "metadata": {
-        "auto_generated": true,
-        "complete": false
-      }
-    },
-    {
-      "name": "WeaponInteract",
-      "target_path": "build/tu-targets/WeaponInteract.o",
       "metadata": {
         "auto_generated": true,
         "complete": false

@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 2247,
-  "translation_unit_count": 3156,
+  "implemented_function_count": 2274,
+  "translation_unit_count": 3182,
   "translation_units": [
     {
       "name": "AICannon_GetExclusive",
@@ -48882,6 +48882,600 @@
       "function_count": 1
     },
     {
+      "name": "vps_wave38_ChapterEndForComplete",
+      "slug": "vps_wave38_ChapterEndForComplete",
+      "state": "implemented",
+      "source": "src/vps_wave38_ChapterEndForComplete.cpp",
+      "headers": [
+        "include/vps_wave38_chapter_sequence.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001DB40C",
+          "source_name": "ChapterSequence::anonymous_namespace::ProcSequence::ChapterEndForComplete(void)",
+          "reference_label": "ChapterSequence_ProcSequence_ChapterEndForComplete",
+          "cxx_symbol": "wave38_ChapterEndForComplete",
+          "retail_name": "ChapterSequence::anonymous_namespace::ProcSequence::ChapterEndForComplete(void)",
+          "address": "0x001DB40C",
+          "size": 8,
+          "reference_assembly": "asm/retail/fn_001DB40C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave38_ChapterEndForGameOver",
+      "slug": "vps_wave38_ChapterEndForGameOver",
+      "state": "implemented",
+      "source": "src/vps_wave38_ChapterEndForGameOver.cpp",
+      "headers": [
+        "include/vps_wave38_chapter_sequence.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001DB414",
+          "source_name": "ChapterSequence::anonymous_namespace::ProcSequence::ChapterEndForGameOver(void)",
+          "reference_label": "ChapterSequence_ProcSequence_ChapterEndForGameOver",
+          "cxx_symbol": "wave38_ChapterEndForGameOver",
+          "retail_name": "ChapterSequence::anonymous_namespace::ProcSequence::ChapterEndForGameOver(void)",
+          "address": "0x001DB414",
+          "size": 8,
+          "reference_assembly": "asm/retail/fn_001DB414.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave38_ChapterSequence_GetStatus",
+      "slug": "vps_wave38_ChapterSequence_GetStatus",
+      "state": "implemented",
+      "source": "src/vps_wave38_ChapterSequence_GetStatus.cpp",
+      "headers": [
+        "include/vps_wave38_chapter_sequence.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001DBE1C",
+          "source_name": "ChapterSequence::GetStatus(void)",
+          "reference_label": "ChapterSequence_GetStatus",
+          "cxx_symbol": "wave38_ChapterSequenceGetStatus",
+          "retail_name": "ChapterSequence::GetStatus(void)",
+          "address": "0x001DBE1C",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_001DBE1C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave38_DeliveryMessage_Commit",
+      "slug": "vps_wave38_DeliveryMessage_Commit",
+      "state": "implemented",
+      "source": "src/vps_wave38_DeliveryMessage_Commit.cpp",
+      "headers": [
+        "include/vps_wave38_delivery.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001DE1EC",
+          "source_name": "DeliveryMessage::Commit(void)",
+          "reference_label": "DeliveryMessage_Commit",
+          "cxx_symbol": "_ZN15DeliveryMessage6CommitEv",
+          "retail_name": "DeliveryMessage::Commit(void)",
+          "address": "0x001DE1EC",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_001DE1EC.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave38_DeliveryMessage_Reset",
+      "slug": "vps_wave38_DeliveryMessage_Reset",
+      "state": "implemented",
+      "source": "src/vps_wave38_DeliveryMessage_Reset.cpp",
+      "headers": [
+        "include/vps_wave38_delivery.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001DE1E4",
+          "source_name": "DeliveryMessage::Reset(void)",
+          "reference_label": "DeliveryMessage_Reset",
+          "cxx_symbol": "_ZN15DeliveryMessage5ResetEv",
+          "retail_name": "DeliveryMessage::Reset(void)",
+          "address": "0x001DE1E4",
+          "size": 8,
+          "reference_assembly": "asm/retail/fn_001DE1E4.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave38_DeliveryMessage_SetMessage",
+      "slug": "vps_wave38_DeliveryMessage_SetMessage",
+      "state": "implemented",
+      "source": "src/vps_wave38_DeliveryMessage_SetMessage.cpp",
+      "headers": [
+        "include/vps_wave38_delivery.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001DE188",
+          "source_name": "DeliveryMessage::SetMessage(const wchar_t*)",
+          "reference_label": "DeliveryMessage_SetMessage",
+          "cxx_symbol": "_ZN15DeliveryMessage10SetMessageEPKw",
+          "retail_name": "DeliveryMessage::SetMessage(const wchar_t*)",
+          "address": "0x001DE188",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_001DE188.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave38_EncounterCamera_Destructor",
+      "slug": "vps_wave38_EncounterCamera_Destructor",
+      "state": "implemented",
+      "source": "src/vps_wave38_EncounterCamera_Destructor.cpp",
+      "headers": [
+        "include/vps_wave38_encounter_camera.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001DE2EC",
+          "source_name": "EncounterCamera::~EncounterCamera(void)",
+          "reference_label": "EncounterCamera_Destructor",
+          "cxx_symbol": "_ZN15EncounterCameraD0Ev",
+          "retail_name": "EncounterCamera::~EncounterCamera(void)",
+          "address": "0x001DE2EC",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_001DE2EC.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave38_FaceDataManager_GetAuraTexture",
+      "slug": "vps_wave38_FaceDataManager_GetAuraTexture",
+      "state": "implemented",
+      "source": "src/vps_wave38_FaceDataManager_GetAuraTexture.cpp",
+      "headers": [
+        "include/vps_wave38_face_data_manager.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001DFFEC",
+          "source_name": "FaceDataManager::GetAuraTexture(void)",
+          "reference_label": "FaceDataManager_GetAuraTexture",
+          "cxx_symbol": "_ZN15FaceDataManager14GetAuraTextureEv",
+          "retail_name": "FaceDataManager::GetAuraTexture(void)",
+          "address": "0x001DFFEC",
+          "size": 72,
+          "reference_assembly": "asm/retail/fn_001DFFEC.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave38_FaceDataManager_GetMyUnitFaceTypeNum",
+      "slug": "vps_wave38_FaceDataManager_GetMyUnitFaceTypeNum",
+      "state": "implemented",
+      "source": "src/vps_wave38_FaceDataManager_GetMyUnitFaceTypeNum.cpp",
+      "headers": [
+        "include/vps_wave38_face_data.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E00C0",
+          "source_name": "FaceDataManager::GetMyUnitFaceTypeNum(unit::Edit::Gender::Type,unsigned char)",
+          "reference_label": "FaceDataManager_GetMyUnitFaceTypeNum",
+          "cxx_symbol": "_ZN15FaceDataManager20GetMyUnitFaceTypeNumEN4unit4Edit6Gender4TypeEh",
+          "retail_name": "FaceDataManager::GetMyUnitFaceTypeNum(unit::Edit::Gender::Type,unsigned char)",
+          "address": "0x001E00C0",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_001E00C0.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave38_FaceDataManager_GetMyUnitHairStyleNum",
+      "slug": "vps_wave38_FaceDataManager_GetMyUnitHairStyleNum",
+      "state": "implemented",
+      "source": "src/vps_wave38_FaceDataManager_GetMyUnitHairStyleNum.cpp",
+      "headers": [
+        "include/vps_wave38_face_data.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E0110",
+          "source_name": "FaceDataManager::GetMyUnitHairStyleNum(unit::Edit::Gender::Type,unsigned char)",
+          "reference_label": "FaceDataManager_GetMyUnitHairStyleNum",
+          "cxx_symbol": "_ZN15FaceDataManager21GetMyUnitHairStyleNumEN4unit4Edit6Gender4TypeEh",
+          "retail_name": "FaceDataManager::GetMyUnitHairStyleNum(unit::Edit::Gender::Type,unsigned char)",
+          "address": "0x001E0110",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_001E0110.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave38_GameSkipControl_Enable",
+      "slug": "vps_wave38_GameSkipControl_Enable",
+      "state": "implemented",
+      "source": "src/vps_wave38_GameSkipControl_Enable.cpp",
+      "headers": [
+        "include/vps_wave38_game_skip.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E0B00",
+          "source_name": "GameSkipControl::Enable(void)",
+          "reference_label": "GameSkipControl_Enable",
+          "cxx_symbol": "_ZN15GameSkipControl6EnableEv",
+          "retail_name": "GameSkipControl::Enable(void)",
+          "address": "0x001E0B00",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_001E0B00.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave38_GameSkipControl_Record",
+      "slug": "vps_wave38_GameSkipControl_Record",
+      "state": "implemented",
+      "source": "src/vps_wave38_GameSkipControl_Record.cpp",
+      "headers": [
+        "include/vps_wave38_game_skip.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E0B60",
+          "source_name": "GameSkipControl::Record(void)",
+          "reference_label": "GameSkipControl_Record",
+          "cxx_symbol": "_ZN15GameSkipControl6RecordEv",
+          "retail_name": "GameSkipControl::Record(void)",
+          "address": "0x001E0B60",
+          "size": 52,
+          "reference_assembly": "asm/retail/fn_001E0B60.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave38_GameSkipControl_Rollback",
+      "slug": "vps_wave38_GameSkipControl_Rollback",
+      "state": "implemented",
+      "source": "src/vps_wave38_GameSkipControl_Rollback.cpp",
+      "headers": [
+        "include/vps_wave38_game_skip.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E0BF0",
+          "source_name": "GameSkipControl::Rollback(void)",
+          "reference_label": "GameSkipControl_Rollback",
+          "cxx_symbol": "_ZN15GameSkipControl8RollbackEv",
+          "retail_name": "GameSkipControl::Rollback(void)",
+          "address": "0x001E0BF0",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_001E0BF0.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave38_LinkBitArray256_Deserialize",
+      "slug": "vps_wave38_LinkBitArray256_Deserialize",
+      "state": "implemented",
+      "source": "src/vps_wave38_LinkBitArray256_Deserialize.cpp",
+      "headers": [
+        "include/vps_wave38_link_bit_array.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E2684",
+          "source_name": "LinkBitArray256::Deserialize(Stream*)",
+          "reference_label": "LinkBitArray256_Deserialize",
+          "cxx_symbol": "_ZN15LinkBitArray25611DeserializeEP6Stream",
+          "retail_name": "LinkBitArray256::Deserialize(Stream*)",
+          "address": "0x001E2684",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_001E2684.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave38_LinkBitArray512_Deserialize",
+      "slug": "vps_wave38_LinkBitArray512_Deserialize",
+      "state": "implemented",
+      "source": "src/vps_wave38_LinkBitArray512_Deserialize.cpp",
+      "headers": [
+        "include/vps_wave38_link_bit_array.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E2698",
+          "source_name": "LinkBitArray512::Deserialize(Stream*)",
+          "reference_label": "LinkBitArray512_Deserialize",
+          "cxx_symbol": "_ZN15LinkBitArray51211DeserializeEP6Stream",
+          "retail_name": "LinkBitArray512::Deserialize(Stream*)",
+          "address": "0x001E2698",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_001E2698.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave38_MI_LilithMealNo_GetName",
+      "slug": "vps_wave38_MI_LilithMealNo_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave38_MI_LilithMealNo_GetName.cpp",
+      "headers": [
+        "include/vps_wave38_name_getters.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E2F0C",
+          "source_name": "MI_LilithMealNo::GetName(void)",
+          "reference_label": "MI_LilithMealNo_GetName",
+          "cxx_symbol": "_ZN15MI_LilithMealNo7GetNameEv",
+          "retail_name": "MI_LilithMealNo::GetName(void)",
+          "address": "0x001E2F0C",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_001E2F0C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave38_MRTM_MyUnitEdit_GetName",
+      "slug": "vps_wave38_MRTM_MyUnitEdit_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave38_MRTM_MyUnitEdit_GetName.cpp",
+      "headers": [
+        "include/vps_wave38_name_getters.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E2F68",
+          "source_name": "MRTM_MyUnitEdit::GetName(void)",
+          "reference_label": "MRTM_MyUnitEdit_GetName",
+          "cxx_symbol": "_ZN15MRTM_MyUnitEdit7GetNameEv",
+          "retail_name": "MRTM_MyUnitEdit::GetName(void)",
+          "address": "0x001E2F68",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_001E2F68.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave38_ProcDelaySound_DeleteAll",
+      "slug": "vps_wave38_ProcDelaySound_DeleteAll",
+      "state": "implemented",
+      "source": "src/vps_wave38_ProcDelaySound_DeleteAll.cpp",
+      "headers": [
+        "include/vps_wave38_delay_sound.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001D4840",
+          "source_name": "ProcDelaySound::DeleteAll(void)",
+          "reference_label": "ProcDelaySound_DeleteAll",
+          "cxx_symbol": "_ZN14ProcDelaySound9DeleteAllEv",
+          "retail_name": "ProcDelaySound::DeleteAll(void)",
+          "address": "0x001D4840",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_001D4840.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave38_ProcSequence_Persistent",
+      "slug": "vps_wave38_ProcSequence_Persistent",
+      "state": "implemented",
+      "source": "src/vps_wave38_ProcSequence_Persistent.cpp",
+      "headers": [
+        "include/vps_wave38_chapter_sequence.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001DA1D8",
+          "source_name": "ChapterSequence::anonymous_namespace::ProcSequence::Persistent(void)",
+          "reference_label": "ChapterSequence_ProcSequence_Persistent",
+          "cxx_symbol": "wave38_ProcSequencePersistent",
+          "retail_name": "ChapterSequence::anonymous_namespace::ProcSequence::Persistent(void)",
+          "address": "0x001DA1D8",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_001DA1D8.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave38_TeamMemberItem_BCall",
+      "slug": "vps_wave38_TeamMemberItem_BCall",
+      "state": "implemented",
+      "source": "src/vps_wave38_TeamMemberItem_BCall.cpp",
+      "headers": [
+        "include/vps_wave38_team_member.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001D5978",
+          "source_name": "TeamMemberItem::BCall(void)",
+          "reference_label": "TeamMemberItem_BCall",
+          "cxx_symbol": "_ZN14TeamMemberItem5BCallEv",
+          "retail_name": "TeamMemberItem::BCall(void)",
+          "address": "0x001D5978",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_001D5978.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave38_TeamMemberItem_GetName",
+      "slug": "vps_wave38_TeamMemberItem_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave38_TeamMemberItem_GetName.cpp",
+      "headers": [
+        "include/vps_wave38_team_member.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001D5984",
+          "source_name": "TeamMemberItem::GetName(void)",
+          "reference_label": "TeamMemberItem_GetName",
+          "cxx_symbol": "_ZN14TeamMemberItem7GetNameEv",
+          "retail_name": "TeamMemberItem::GetName(void)",
+          "address": "0x001D5984",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_001D5984.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave38_TimeController_sGetWorldTimeRate",
+      "slug": "vps_wave38_TimeController_sGetWorldTimeRate",
+      "state": "implemented",
+      "source": "src/vps_wave38_TimeController_sGetWorldTimeRate.cpp",
+      "headers": [
+        "include/vps_wave38_time_controller.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001D5BB0",
+          "source_name": "TimeController::sGetWorldTimeRate(void)",
+          "reference_label": "TimeController_sGetWorldTimeRate",
+          "cxx_symbol": "_ZN14TimeController17sGetWorldTimeRateEv",
+          "retail_name": "TimeController::sGetWorldTimeRate(void)",
+          "address": "0x001D5BB0",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_001D5BB0.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave38_UnitPoolSortRestoreForOpening",
+      "slug": "vps_wave38_UnitPoolSortRestoreForOpening",
+      "state": "implemented",
+      "source": "src/vps_wave38_UnitPoolSortRestoreForOpening.cpp",
+      "headers": [
+        "include/vps_wave38_chapter_sequence.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001DB7A8",
+          "source_name": "ChapterSequence::anonymous_namespace::ProcSequence::UnitPoolSortRestoreForOpening(void)",
+          "reference_label": "ChapterSequence_ProcSequence_UnitPoolSortRestoreForOpening",
+          "cxx_symbol": "wave38_UnitPoolSortRestoreForOpening",
+          "retail_name": "ChapterSequence::anonymous_namespace::ProcSequence::UnitPoolSortRestoreForOpening(void)",
+          "address": "0x001DB7A8",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_001DB7A8.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave38_UnitPoolSortStoreForOpening",
+      "slug": "vps_wave38_UnitPoolSortStoreForOpening",
+      "state": "implemented",
+      "source": "src/vps_wave38_UnitPoolSortStoreForOpening.cpp",
+      "headers": [
+        "include/vps_wave38_chapter_sequence.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001DB714",
+          "source_name": "ChapterSequence::anonymous_namespace::ProcSequence::UnitPoolSortStoreForOpening(void)",
+          "reference_label": "ChapterSequence_ProcSequence_UnitPoolSortStoreForOpening",
+          "cxx_symbol": "wave38_UnitPoolSortStoreForOpening",
+          "retail_name": "ChapterSequence::anonymous_namespace::ProcSequence::UnitPoolSortStoreForOpening(void)",
+          "address": "0x001DB714",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_001DB714.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave38_WeaponInteract_Finalize",
+      "slug": "vps_wave38_WeaponInteract_Finalize",
+      "state": "implemented",
+      "source": "src/vps_wave38_WeaponInteract_Finalize.cpp",
+      "headers": [
+        "include/vps_wave38_weapon_interact.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001D77C8",
+          "source_name": "WeaponInteract::Finalize(void)",
+          "reference_label": "WeaponInteract_Finalize",
+          "cxx_symbol": "_ZN14WeaponInteract8FinalizeEv",
+          "retail_name": "WeaponInteract::Finalize(void)",
+          "address": "0x001D77C8",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_001D77C8.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave38_WeaponInteract_Get",
+      "slug": "vps_wave38_WeaponInteract_Get",
+      "state": "implemented",
+      "source": "src/vps_wave38_WeaponInteract_Get.cpp",
+      "headers": [
+        "include/vps_wave38_weapon_interact.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001D77B8",
+          "source_name": "WeaponInteract::Get(void)",
+          "reference_label": "WeaponInteract_Get",
+          "cxx_symbol": "_ZN14WeaponInteract3GetEv",
+          "retail_name": "WeaponInteract::Get(void)",
+          "address": "0x001D77B8",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_001D77B8.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave38_WeaponInteract_Initialize",
+      "slug": "vps_wave38_WeaponInteract_Initialize",
+      "state": "implemented",
+      "source": "src/vps_wave38_WeaponInteract_Initialize.cpp",
+      "headers": [
+        "include/vps_wave38_weapon_interact.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001D77A8",
+          "source_name": "WeaponInteract::Initialize(const void*)",
+          "reference_label": "WeaponInteract_Initialize",
+          "cxx_symbol": "_ZN14WeaponInteract10InitializeEPKv",
+          "retail_name": "WeaponInteract::Initialize(const void*)",
+          "address": "0x001D77A8",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_001D77A8.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "slug": "vps_wave7_CameraBase_IsBlending",
       "state": "implemented",
@@ -51557,12 +52151,11 @@
       "name": "ChapterSequence",
       "slug": "ChapterSequence",
       "state": "inventory",
-      "function_count": 40,
+      "function_count": 34,
       "function_labels": [
         "fn_001B6FBC",
         "fn_001DA0E8",
         "fn_001DA110",
-        "fn_001DA1D8",
         "fn_001DA1F4",
         "fn_001DA2DC",
         "fn_001DA394",
@@ -51574,16 +52167,12 @@
         "fn_001DB1A0",
         "fn_001DB1DC",
         "fn_001DB1FC",
-        "fn_001DB40C",
-        "fn_001DB414",
         "fn_001DB41C",
         "fn_001DB4D8",
         "fn_001DB5B4",
         "fn_001DB6A0",
-        "fn_001DB714",
         "fn_001DB730",
         "fn_001DB76C",
-        "fn_001DB7A8",
         "fn_001DB7D0",
         "fn_001DB860",
         "fn_001DB8F0",
@@ -51592,7 +52181,6 @@
         "fn_001DBA64",
         "fn_001DBA74",
         "fn_001DBCE8",
-        "fn_001DBE1C",
         "fn_001E7D94",
         "fn_00419BBC",
         "fn_004222E4",
@@ -52279,11 +52867,8 @@
       "name": "DeliveryMessage",
       "slug": "DeliveryMessage",
       "state": "inventory",
-      "function_count": 7,
+      "function_count": 4,
       "function_labels": [
-        "fn_001DE188",
-        "fn_001DE1E4",
-        "fn_001DE1EC",
         "fn_0044C0DC",
         "fn_0050B9AC",
         "fn_0050B9DC",
@@ -52543,11 +53128,10 @@
       "name": "EncounterCamera",
       "slug": "EncounterCamera",
       "state": "inventory",
-      "function_count": 3,
+      "function_count": 2,
       "function_labels": [
         "fn_001DE204",
-        "fn_001DE2BC",
-        "fn_001DE2EC"
+        "fn_001DE2BC"
       ]
     },
     {
@@ -52861,16 +53445,13 @@
       "name": "FaceDataManager",
       "slug": "FaceDataManager",
       "state": "inventory",
-      "function_count": 14,
+      "function_count": 11,
       "function_labels": [
         "fn_001DFCD8",
         "fn_001DFE88",
-        "fn_001DFFEC",
         "fn_001E0034",
         "fn_001E007C",
-        "fn_001E00C0",
         "fn_001E00D4",
-        "fn_001E0110",
         "fn_001E0124",
         "fn_001E0180",
         "fn_001E036C",
@@ -54357,13 +54938,10 @@
       "name": "GameSkipControl",
       "slug": "GameSkipControl",
       "state": "inventory",
-      "function_count": 8,
+      "function_count": 5,
       "function_labels": [
-        "fn_001E0B00",
         "fn_001E0B24",
-        "fn_001E0B60",
         "fn_001E0B9C",
-        "fn_001E0BF0",
         "fn_0050BA9C",
         "fn_0050BAC0",
         "fn_0050BAFC"
@@ -55652,9 +56230,8 @@
       "name": "LinkBitArray256",
       "slug": "LinkBitArray256",
       "state": "inventory",
-      "function_count": 3,
+      "function_count": 2,
       "function_labels": [
-        "fn_001E2684",
         "fn_0050BB5C",
         "fn_0050BB70"
       ]
@@ -55663,9 +56240,8 @@
       "name": "LinkBitArray512",
       "slug": "LinkBitArray512",
       "state": "inventory",
-      "function_count": 3,
+      "function_count": 2,
       "function_labels": [
-        "fn_001E2698",
         "fn_0050BBA0",
         "fn_0050BBB4"
       ]
@@ -56209,11 +56785,10 @@
       "name": "MI_LilithMealNo",
       "slug": "MI_LilithMealNo",
       "state": "inventory",
-      "function_count": 3,
+      "function_count": 2,
       "function_labels": [
         "fn_001E2EF4",
-        "fn_001E2F00",
-        "fn_001E2F0C"
+        "fn_001E2F00"
       ]
     },
     {
@@ -56416,10 +56991,9 @@
       "name": "MRTM_MyUnitEdit",
       "slug": "MRTM_MyUnitEdit",
       "state": "inventory",
-      "function_count": 3,
+      "function_count": 2,
       "function_labels": [
         "fn_001E2F34",
-        "fn_001E2F68",
         "fn_001E2F8C"
       ]
     },
@@ -58022,10 +58596,9 @@
       "name": "ProcDelaySound",
       "slug": "ProcDelaySound",
       "state": "inventory",
-      "function_count": 3,
+      "function_count": 2,
       "function_labels": [
         "fn_001D4788",
-        "fn_001D4840",
         "fn_001D4858"
       ]
     },
@@ -60734,11 +61307,9 @@
       "name": "TeamMemberItem",
       "slug": "TeamMemberItem",
       "state": "inventory",
-      "function_count": 5,
+      "function_count": 3,
       "function_labels": [
         "fn_001D594C",
-        "fn_001D5978",
-        "fn_001D5984",
         "fn_001D59A4",
         "fn_001D5A04"
       ]
@@ -60907,12 +61478,11 @@
       "name": "TimeController",
       "slug": "TimeController",
       "state": "inventory",
-      "function_count": 5,
+      "function_count": 4,
       "function_labels": [
         "fn_001D5A08",
         "fn_001D5AC4",
         "fn_001D5B6C",
-        "fn_001D5BB0",
         "fn_001D5CAC"
       ]
     },
@@ -62125,17 +62695,6 @@
       "function_labels": [
         "fn_001A7FD0",
         "fn_001D7668"
-      ]
-    },
-    {
-      "name": "WeaponInteract",
-      "slug": "WeaponInteract",
-      "state": "inventory",
-      "function_count": 3,
-      "function_labels": [
-        "fn_001D77A8",
-        "fn_001D77B8",
-        "fn_001D77C8"
       ]
     },
     {
