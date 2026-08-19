@@ -7,5 +7,5 @@ void TalkCodeDisposer::Skip(const wchar_t *code) {
     void *entry = *reinterpret_cast<void **>(reinterpret_cast<char *>(this) + (index << 2) + 4);
     unsigned int *vtable = *reinterpret_cast<unsigned int **>(entry);
     typedef void (*Method)(void *, const wchar_t *);
-    reinterpret_cast<Method>(vtable[1])(entry, code + 2);
+    reinterpret_cast<Method>(vtable[2])(entry, code + 2);
 }
