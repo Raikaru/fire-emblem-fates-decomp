@@ -47315,6 +47315,132 @@
           "reference_assembly": "asm/retail/fn_001E2F68.s"
         }
       ]
+    },
+    {
+      "name": "vps_wave38_ProcSequence_Persistent",
+      "slug": "vps_wave38_ProcSequence_Persistent",
+      "state": "implemented",
+      "source": "src/vps_wave38_ProcSequence_Persistent.cpp",
+      "headers": [
+        "include/vps_wave38_chapter_sequence.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001DA1D8",
+          "source_name": "ChapterSequence::anonymous_namespace::ProcSequence::Persistent(void)",
+          "reference_label": "ChapterSequence_ProcSequence_Persistent",
+          "cxx_symbol": "wave38_ProcSequencePersistent",
+          "retail_name": "ChapterSequence::anonymous_namespace::ProcSequence::Persistent(void)",
+          "address": "0x001DA1D8",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_001DA1D8.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave38_ChapterEndForComplete",
+      "slug": "vps_wave38_ChapterEndForComplete",
+      "state": "implemented",
+      "source": "src/vps_wave38_ChapterEndForComplete.cpp",
+      "headers": [
+        "include/vps_wave38_chapter_sequence.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001DB40C",
+          "source_name": "ChapterSequence::anonymous_namespace::ProcSequence::ChapterEndForComplete(void)",
+          "reference_label": "ChapterSequence_ProcSequence_ChapterEndForComplete",
+          "cxx_symbol": "wave38_ChapterEndForComplete",
+          "retail_name": "ChapterSequence::anonymous_namespace::ProcSequence::ChapterEndForComplete(void)",
+          "address": "0x001DB40C",
+          "size": 8,
+          "reference_assembly": "asm/retail/fn_001DB40C.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave38_ChapterEndForGameOver",
+      "slug": "vps_wave38_ChapterEndForGameOver",
+      "state": "implemented",
+      "source": "src/vps_wave38_ChapterEndForGameOver.cpp",
+      "headers": [
+        "include/vps_wave38_chapter_sequence.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001DB414",
+          "source_name": "ChapterSequence::anonymous_namespace::ProcSequence::ChapterEndForGameOver(void)",
+          "reference_label": "ChapterSequence_ProcSequence_ChapterEndForGameOver",
+          "cxx_symbol": "wave38_ChapterEndForGameOver",
+          "retail_name": "ChapterSequence::anonymous_namespace::ProcSequence::ChapterEndForGameOver(void)",
+          "address": "0x001DB414",
+          "size": 8,
+          "reference_assembly": "asm/retail/fn_001DB414.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave38_UnitPoolSortStoreForOpening",
+      "slug": "vps_wave38_UnitPoolSortStoreForOpening",
+      "state": "implemented",
+      "source": "src/vps_wave38_UnitPoolSortStoreForOpening.cpp",
+      "headers": [
+        "include/vps_wave38_chapter_sequence.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001DB714",
+          "source_name": "ChapterSequence::anonymous_namespace::ProcSequence::UnitPoolSortStoreForOpening(void)",
+          "reference_label": "ChapterSequence_ProcSequence_UnitPoolSortStoreForOpening",
+          "cxx_symbol": "wave38_UnitPoolSortStoreForOpening",
+          "retail_name": "ChapterSequence::anonymous_namespace::ProcSequence::UnitPoolSortStoreForOpening(void)",
+          "address": "0x001DB714",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_001DB714.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave38_UnitPoolSortRestoreForOpening",
+      "slug": "vps_wave38_UnitPoolSortRestoreForOpening",
+      "state": "implemented",
+      "source": "src/vps_wave38_UnitPoolSortRestoreForOpening.cpp",
+      "headers": [
+        "include/vps_wave38_chapter_sequence.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001DB7A8",
+          "source_name": "ChapterSequence::anonymous_namespace::ProcSequence::UnitPoolSortRestoreForOpening(void)",
+          "reference_label": "ChapterSequence_ProcSequence_UnitPoolSortRestoreForOpening",
+          "cxx_symbol": "wave38_UnitPoolSortRestoreForOpening",
+          "retail_name": "ChapterSequence::anonymous_namespace::ProcSequence::UnitPoolSortRestoreForOpening(void)",
+          "address": "0x001DB7A8",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_001DB7A8.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave38_ChapterSequence_GetStatus",
+      "slug": "vps_wave38_ChapterSequence_GetStatus",
+      "state": "implemented",
+      "source": "src/vps_wave38_ChapterSequence_GetStatus.cpp",
+      "headers": [
+        "include/vps_wave38_chapter_sequence.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001DBE1C",
+          "source_name": "ChapterSequence::GetStatus(void)",
+          "reference_label": "ChapterSequence_GetStatus",
+          "cxx_symbol": "wave38_ChapterSequenceGetStatus",
+          "retail_name": "ChapterSequence::GetStatus(void)",
+          "address": "0x001DBE1C",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_001DBE1C.s"
+        }
+      ]
     }
   ]
 }
