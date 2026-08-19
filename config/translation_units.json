@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 2304,
-  "translation_unit_count": 3211,
+  "implemented_function_count": 2307,
+  "translation_unit_count": 3214,
   "translation_units": [
     {
       "name": "AICannon_GetExclusive",
@@ -50136,6 +50136,72 @@
       "function_count": 1
     },
     {
+      "name": "vps_wave43_ViewerUnitStatus_AbilityWindow_ToDetail",
+      "slug": "vps_wave43_ViewerUnitStatus_AbilityWindow_ToDetail",
+      "state": "implemented",
+      "source": "src/vps_wave43_ViewerUnitStatus_AbilityWindow_ToDetail.cpp",
+      "headers": [
+        "include/vps_wave43_viewer_unit_status.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001F4074",
+          "source_name": "ViewerUnitStatus::AbilityWindow::ToDetail(bool)",
+          "reference_label": "ViewerUnitStatus_AbilityWindow_ToDetail",
+          "cxx_symbol": "_ZN16ViewerUnitStatus13AbilityWindow8ToDetailEb",
+          "retail_name": "ViewerUnitStatus::AbilityWindow::ToDetail(bool)",
+          "address": "0x001F4074",
+          "size": 84,
+          "reference_assembly": "asm/retail/fn_001F4074.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave43_ViewerUnitStatus_AbilityWindow_ToSimple",
+      "slug": "vps_wave43_ViewerUnitStatus_AbilityWindow_ToSimple",
+      "state": "implemented",
+      "source": "src/vps_wave43_ViewerUnitStatus_AbilityWindow_ToSimple.cpp",
+      "headers": [
+        "include/vps_wave43_viewer_unit_status.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001F40C8",
+          "source_name": "ViewerUnitStatus::AbilityWindow::ToSimple(bool)",
+          "reference_label": "ViewerUnitStatus_AbilityWindow_ToSimple",
+          "cxx_symbol": "_ZN16ViewerUnitStatus13AbilityWindow8ToSimpleEb",
+          "retail_name": "ViewerUnitStatus::AbilityWindow::ToSimple(bool)",
+          "address": "0x001F40C8",
+          "size": 80,
+          "reference_assembly": "asm/retail/fn_001F40C8.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave43_ViewerUnitStatus_HideHelp",
+      "slug": "vps_wave43_ViewerUnitStatus_HideHelp",
+      "state": "implemented",
+      "source": "src/vps_wave43_ViewerUnitStatus_HideHelp.cpp",
+      "headers": [
+        "include/vps_wave43_viewer_unit_status.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001F6514",
+          "source_name": "ViewerUnitStatus::HideHelp(void)",
+          "reference_label": "ViewerUnitStatus_HideHelp",
+          "cxx_symbol": "_ZN15ViewerUnitStatus8HideHelpEv",
+          "retail_name": "ViewerUnitStatus::HideHelp(void)",
+          "address": "0x001F6514",
+          "size": 8,
+          "reference_assembly": "asm/retail/fn_001F6514.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "slug": "vps_wave7_CameraBase_IsBlending",
       "state": "implemented",
@@ -63200,7 +63266,7 @@
       "name": "ViewerUnitStatus",
       "slug": "ViewerUnitStatus",
       "state": "inventory",
-      "function_count": 34,
+      "function_count": 31,
       "function_labels": [
         "fn_001C09BC",
         "fn_001F3228",
@@ -63211,8 +63277,6 @@
         "fn_001F3C7C",
         "fn_001F3ED4",
         "fn_001F3F28",
-        "fn_001F4074",
-        "fn_001F40C8",
         "fn_001F4118",
         "fn_001F42FC",
         "fn_001F4364",
@@ -63230,7 +63294,6 @@
         "fn_001F5950",
         "fn_001F5BC0",
         "fn_001F6344",
-        "fn_001F6514",
         "fn_001F651C",
         "fn_001F6570",
         "fn_001F66B0",

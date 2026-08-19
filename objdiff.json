@@ -20340,6 +20340,33 @@
       "base_path": "build/tu-base/vps_wave42_ViewerUnitStatus_AbilityWindow_Free.o"
     },
     {
+      "name": "vps_wave43_ViewerUnitStatus_AbilityWindow_ToDetail",
+      "target_path": "build/tu-targets/vps_wave43_ViewerUnitStatus_AbilityWindow_ToDetail.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave43_ViewerUnitStatus_AbilityWindow_ToDetail.o"
+    },
+    {
+      "name": "vps_wave43_ViewerUnitStatus_AbilityWindow_ToSimple",
+      "target_path": "build/tu-targets/vps_wave43_ViewerUnitStatus_AbilityWindow_ToSimple.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave43_ViewerUnitStatus_AbilityWindow_ToSimple.o"
+    },
+    {
+      "name": "vps_wave43_ViewerUnitStatus_HideHelp",
+      "target_path": "build/tu-targets/vps_wave43_ViewerUnitStatus_HideHelp.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave43_ViewerUnitStatus_HideHelp.o"
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "target_path": "build/tu-targets/vps_wave7_CameraBase_IsBlending.o",
       "metadata": {

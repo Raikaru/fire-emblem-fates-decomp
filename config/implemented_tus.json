@@ -48071,6 +48071,69 @@
           "reference_assembly": "asm/retail/fn_001F3C50.s"
         }
       ]
+    },
+    {
+      "name": "vps_wave43_ViewerUnitStatus_AbilityWindow_ToDetail",
+      "slug": "vps_wave43_ViewerUnitStatus_AbilityWindow_ToDetail",
+      "state": "implemented",
+      "source": "src/vps_wave43_ViewerUnitStatus_AbilityWindow_ToDetail.cpp",
+      "headers": [
+        "include/vps_wave43_viewer_unit_status.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001F4074",
+          "source_name": "ViewerUnitStatus::AbilityWindow::ToDetail(bool)",
+          "reference_label": "ViewerUnitStatus_AbilityWindow_ToDetail",
+          "cxx_symbol": "_ZN16ViewerUnitStatus13AbilityWindow8ToDetailEb",
+          "retail_name": "ViewerUnitStatus::AbilityWindow::ToDetail(bool)",
+          "address": "0x001F4074",
+          "size": 84,
+          "reference_assembly": "asm/retail/fn_001F4074.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave43_ViewerUnitStatus_AbilityWindow_ToSimple",
+      "slug": "vps_wave43_ViewerUnitStatus_AbilityWindow_ToSimple",
+      "state": "implemented",
+      "source": "src/vps_wave43_ViewerUnitStatus_AbilityWindow_ToSimple.cpp",
+      "headers": [
+        "include/vps_wave43_viewer_unit_status.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001F40C8",
+          "source_name": "ViewerUnitStatus::AbilityWindow::ToSimple(bool)",
+          "reference_label": "ViewerUnitStatus_AbilityWindow_ToSimple",
+          "cxx_symbol": "_ZN16ViewerUnitStatus13AbilityWindow8ToSimpleEb",
+          "retail_name": "ViewerUnitStatus::AbilityWindow::ToSimple(bool)",
+          "address": "0x001F40C8",
+          "size": 80,
+          "reference_assembly": "asm/retail/fn_001F40C8.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave43_ViewerUnitStatus_HideHelp",
+      "slug": "vps_wave43_ViewerUnitStatus_HideHelp",
+      "state": "implemented",
+      "source": "src/vps_wave43_ViewerUnitStatus_HideHelp.cpp",
+      "headers": [
+        "include/vps_wave43_viewer_unit_status.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001F6514",
+          "source_name": "ViewerUnitStatus::HideHelp(void)",
+          "reference_label": "ViewerUnitStatus_HideHelp",
+          "cxx_symbol": "_ZN15ViewerUnitStatus8HideHelpEv",
+          "retail_name": "ViewerUnitStatus::HideHelp(void)",
+          "address": "0x001F6514",
+          "size": 8,
+          "reference_assembly": "asm/retail/fn_001F6514.s"
+        }
+      ]
     }
   ]
 }
