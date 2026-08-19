@@ -18630,6 +18630,15 @@
       "base_path": "build/tu-base/vps_wave18_SequenceProperty_SetJobIntroTrigger.o"
     },
     {
+      "name": "vps_wave19_VariableSizeDataManager_Color8_Serialize",
+      "target_path": "build/tu-targets/vps_wave19_VariableSizeDataManager_Color8_Serialize.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave19_VariableSizeDataManager_Color8_Serialize.o"
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "target_path": "build/tu-targets/vps_wave7_CameraBase_IsBlending.o",
       "metadata": {

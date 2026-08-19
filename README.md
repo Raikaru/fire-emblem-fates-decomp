@@ -19,9 +19,9 @@ reconstructed.
   reconstruction, and a Nintendo-signed repacked CCI are not yet complete.
 
 The numbers below are the values observed from the current registries and
-`config/implemented_tus.json`: 2,078 implemented TUs and 2,114 implemented
-functions; the regenerated manifest holds 3,030 logical TUs (952 inventory +
-2,078 implemented). Keep both registries synchronized by running the
+`config/implemented_tus.json`: 2,079 implemented TUs and 2,115 implemented
+functions; the regenerated manifest holds 3,031 logical TUs (952 inventory +
+2,079 implemented). Keep both registries synchronized by running the
 documented inventory pipeline; do not hand-edit generated files.
 
 ## Toolchain
@@ -113,16 +113,18 @@ retail symbols, and the objdiff CLI produces `build/verify/Fates_report.json`.
 The current report's `measures` block reports 26,117 code-bearing functions,
 1,763 matched (6.7504%), 19,724 matched code bytes (0.3715%), and a 0.4338%
 fuzzy-match score. These values are regenerated artifacts, not estimates.
-Eighteen reviewed VPS waves now cover 119 compact/accessor functions across `FileBase`,
+Nineteen reviewed VPS waves now cover 120 compact/accessor functions across `FileBase`,
 `VertexBuffer`, `TalkLog`, `Model`, `Unit`, Live2D, title, debug, castle,
 network, sound, save, reliance, family, versus, light, sortie menus, AI, animation,
-camera, `PartsData`, `SceneNode`, `AABB`, `ObjectBase`, `BattleUnit`, and related
-data/range classes. One hundred standalone objects are 100% matched in objdiff;
+camera, `PartsData`, `SceneNode`, `AABB`, `ObjectBase`, `BattleUnit`,
+`VariableSizeDataManager`, and related data/range classes. One hundred standalone
+objects are 100% matched in objdiff;
 the wave18 `SceneNode::SetLocalBox` object is also standalone-exact, while its
 literal-pool and relocation companions remain fuzzy in standalone objdiff but
 are byte-identical after canonical ARMCC/WiBo linking (the BattleUnit call uses
-the recovered `SceneSystem::GetDeltaTime` address). The wave objects are
-independently reproducible with ARMCC/WiBo.
+the recovered `SceneSystem::GetDeltaTime` address). Wave19's stream serializer
+is instruction-identical before its three expected `Stream` call relocations.
+The wave objects are independently reproducible with ARMCC/WiBo.
 
 The self-contained progress dashboard can be generated from the same evidence:
 

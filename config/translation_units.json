@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 2114,
-  "translation_unit_count": 3030,
+  "implemented_function_count": 2115,
+  "translation_unit_count": 3031,
   "translation_units": [
     {
       "name": "AICannon_GetExclusive",
@@ -45955,6 +45955,28 @@
       "function_count": 1
     },
     {
+      "name": "vps_wave19_VariableSizeDataManager_Color8_Serialize",
+      "slug": "vps_wave19_VariableSizeDataManager_Color8_Serialize",
+      "state": "implemented",
+      "source": "src/vps_wave19_VariableSizeDataManager_Color8_Serialize.cpp",
+      "headers": [
+        "include/vps_wave19_stream_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00603D74",
+          "source_name": "VariableSizeDataManager<Color8>::Serialize(Stream*) const",
+          "reference_label": "VariableSizeDataManager_Color8_Serialize",
+          "cxx_symbol": "_ZNK23VariableSizeDataManagerI6Color8E9SerializeEP6Stream",
+          "retail_name": "VariableSizeDataManager<Color8>::Serialize(Stream*) const",
+          "address": "0x00603D74",
+          "size": 84,
+          "reference_assembly": "asm/retail/fn_00603D74.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "slug": "vps_wave7_CameraBase_IsBlending",
       "state": "implemented",
@@ -59135,7 +59157,7 @@
       "name": "VariableSizeDataManager<Color8>",
       "slug": "VariableSizeDataManager_Color8_5fc03aed",
       "state": "inventory",
-      "function_count": 9,
+      "function_count": 8,
       "function_labels": [
         "fn_005CEF2C",
         "fn_005CEFB4",
@@ -59144,8 +59166,7 @@
         "fn_005CF068",
         "fn_005CF090",
         "fn_005CF124",
-        "fn_005CF144",
-        "fn_00603D74"
+        "fn_005CF144"
       ]
     },
     {

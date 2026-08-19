@@ -44080,6 +44080,27 @@
           "reference_assembly": "asm/retail/fn_0050771C.s"
         }
       ]
+    },
+    {
+      "name": "vps_wave19_VariableSizeDataManager_Color8_Serialize",
+      "slug": "vps_wave19_VariableSizeDataManager_Color8_Serialize",
+      "state": "implemented",
+      "source": "src/vps_wave19_VariableSizeDataManager_Color8_Serialize.cpp",
+      "headers": [
+        "include/vps_wave19_stream_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00603D74",
+          "source_name": "VariableSizeDataManager<Color8>::Serialize(Stream*) const",
+          "reference_label": "VariableSizeDataManager_Color8_Serialize",
+          "cxx_symbol": "_ZNK23VariableSizeDataManagerI6Color8E9SerializeEP6Stream",
+          "retail_name": "VariableSizeDataManager<Color8>::Serialize(Stream*) const",
+          "address": "0x00603D74",
+          "size": 84,
+          "reference_assembly": "asm/retail/fn_00603D74.s"
+        }
+      ]
     }
   ]
 }
