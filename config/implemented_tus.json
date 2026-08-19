@@ -46706,6 +46706,174 @@
           "reference_assembly": "asm/retail/fn_001CEBC4.s"
         }
       ]
+    },
+    {
+      "name": "vps_wave37_GameDialogItem_BuildW",
+      "slug": "vps_wave37_GameDialogItem_BuildW",
+      "state": "implemented",
+      "source": "src/vps_wave37_GameDialogItem_BuildW.cpp",
+      "headers": [
+        "include/vps_wave37_menu.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001D084C",
+          "source_name": "GameDialogItem::BuildW(void)",
+          "reference_label": "GameDialogItem_BuildW",
+          "cxx_symbol": "_ZN14GameDialogItem6BuildWEv",
+          "retail_name": "GameDialogItem::BuildW(void)",
+          "address": "0x001D084C",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_001D084C.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave37_GameFontHelper_EquipSkill_GetMaxWidth",
+      "slug": "vps_wave37_GameFontHelper_EquipSkill_GetMaxWidth",
+      "state": "implemented",
+      "source": "src/vps_wave37_GameFontHelper_EquipSkill_GetMaxWidth.cpp",
+      "headers": [
+        "include/vps_wave37_gamefont.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001D0864",
+          "source_name": "GameFontHelper::EquipSkill::GetMaxWidth(void)",
+          "reference_label": "GameFontHelper_EquipSkill_GetMaxWidth",
+          "cxx_symbol": "_ZN14GameFontHelper10EquipSkill11GetMaxWidthEv",
+          "retail_name": "GameFontHelper::EquipSkill::GetMaxWidth(void)",
+          "address": "0x001D0864",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_001D0864.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave37_GameFontHelper_EquipSkill_GetCloseWidth",
+      "slug": "vps_wave37_GameFontHelper_EquipSkill_GetCloseWidth",
+      "state": "implemented",
+      "source": "src/vps_wave37_GameFontHelper_EquipSkill_GetCloseWidth.cpp",
+      "headers": [
+        "include/vps_wave37_gamefont.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001D0878",
+          "source_name": "GameFontHelper::EquipSkill::GetCloseWidth(const EquipSkill*)",
+          "reference_label": "GameFontHelper_EquipSkill_GetCloseWidth",
+          "cxx_symbol": "_ZN14GameFontHelper10EquipSkill13GetCloseWidthEPK10EquipSkill",
+          "retail_name": "GameFontHelper::EquipSkill::GetCloseWidth(const EquipSkill*)",
+          "address": "0x001D0878",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_001D0878.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave37_GameFontHelper_Food_GetCloseWidth",
+      "slug": "vps_wave37_GameFontHelper_Food_GetCloseWidth",
+      "state": "implemented",
+      "source": "src/vps_wave37_GameFontHelper_Food_GetCloseWidth.cpp",
+      "headers": [
+        "include/vps_wave37_gamefont.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001D0A80",
+          "source_name": "GameFontHelper::Food::GetCloseWidth(int)",
+          "reference_label": "GameFontHelper_Food_GetCloseWidth",
+          "cxx_symbol": "_ZN14GameFontHelper4Food13GetCloseWidthEi",
+          "retail_name": "GameFontHelper::Food::GetCloseWidth(int)",
+          "address": "0x001D0A80",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_001D0A80.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave37_GameFontHelper_Gemstone_GetCloseWidth",
+      "slug": "vps_wave37_GameFontHelper_Gemstone_GetCloseWidth",
+      "state": "implemented",
+      "source": "src/vps_wave37_GameFontHelper_Gemstone_GetCloseWidth.cpp",
+      "headers": [
+        "include/vps_wave37_gamefont.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001D127C",
+          "source_name": "GameFontHelper::Gemstone::GetCloseWidth(int)",
+          "reference_label": "GameFontHelper_Gemstone_GetCloseWidth",
+          "cxx_symbol": "_ZN14GameFontHelper8Gemstone13GetCloseWidthEi",
+          "retail_name": "GameFontHelper::Gemstone::GetCloseWidth(int)",
+          "address": "0x001D127C",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_001D127C.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave37_ItemEnumerator_Constructor",
+      "slug": "vps_wave37_ItemEnumerator_Constructor",
+      "state": "implemented",
+      "source": "src/vps_wave37_ItemEnumerator_Constructor.cpp",
+      "headers": [
+        "include/vps_wave37_item.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001D1BA8",
+          "source_name": "ItemEnumerator::ItemEnumerator(void)",
+          "reference_label": "ItemEnumerator_Constructor",
+          "cxx_symbol": "_ZN14ItemEnumeratorC1Ev",
+          "retail_name": "ItemEnumerator::ItemEnumerator(void)",
+          "address": "0x001D1BA8",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_001D1BA8.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave37_MI_JailTopMenu_BuildW",
+      "slug": "vps_wave37_MI_JailTopMenu_BuildW",
+      "state": "implemented",
+      "source": "src/vps_wave37_MI_JailTopMenu_BuildW.cpp",
+      "headers": [
+        "include/vps_wave37_menu.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001D2AB4",
+          "source_name": "MI_JailTopMenu::BuildW(void)",
+          "reference_label": "MI_JailTopMenu_BuildW",
+          "cxx_symbol": "_ZN14MI_JailTopMenu6BuildWEv",
+          "retail_name": "MI_JailTopMenu::BuildW(void)",
+          "address": "0x001D2AB4",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_001D2AB4.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave37_MuseumListItem_BCall",
+      "slug": "vps_wave37_MuseumListItem_BCall",
+      "state": "implemented",
+      "source": "src/vps_wave37_MuseumListItem_BCall.cpp",
+      "headers": [
+        "include/vps_wave37_museum.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001D2ED8",
+          "source_name": "MuseumListItem::BCall(void)",
+          "reference_label": "MuseumListItem_BCall",
+          "cxx_symbol": "_ZN14MuseumListItem5BCallEv",
+          "retail_name": "MuseumListItem::BCall(void)",
+          "address": "0x001D2ED8",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_001D2ED8.s"
+        }
+      ]
     }
   ]
 }

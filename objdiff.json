@@ -19755,6 +19755,78 @@
       "base_path": "build/tu-base/vps_wave36_WaitingCamera_Enter.o"
     },
     {
+      "name": "vps_wave37_GameDialogItem_BuildW",
+      "target_path": "build/tu-targets/vps_wave37_GameDialogItem_BuildW.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave37_GameDialogItem_BuildW.o"
+    },
+    {
+      "name": "vps_wave37_GameFontHelper_EquipSkill_GetCloseWidth",
+      "target_path": "build/tu-targets/vps_wave37_GameFontHelper_EquipSkill_GetCloseWidth.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave37_GameFontHelper_EquipSkill_GetCloseWidth.o"
+    },
+    {
+      "name": "vps_wave37_GameFontHelper_EquipSkill_GetMaxWidth",
+      "target_path": "build/tu-targets/vps_wave37_GameFontHelper_EquipSkill_GetMaxWidth.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave37_GameFontHelper_EquipSkill_GetMaxWidth.o"
+    },
+    {
+      "name": "vps_wave37_GameFontHelper_Food_GetCloseWidth",
+      "target_path": "build/tu-targets/vps_wave37_GameFontHelper_Food_GetCloseWidth.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave37_GameFontHelper_Food_GetCloseWidth.o"
+    },
+    {
+      "name": "vps_wave37_GameFontHelper_Gemstone_GetCloseWidth",
+      "target_path": "build/tu-targets/vps_wave37_GameFontHelper_Gemstone_GetCloseWidth.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave37_GameFontHelper_Gemstone_GetCloseWidth.o"
+    },
+    {
+      "name": "vps_wave37_ItemEnumerator_Constructor",
+      "target_path": "build/tu-targets/vps_wave37_ItemEnumerator_Constructor.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave37_ItemEnumerator_Constructor.o"
+    },
+    {
+      "name": "vps_wave37_MI_JailTopMenu_BuildW",
+      "target_path": "build/tu-targets/vps_wave37_MI_JailTopMenu_BuildW.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave37_MI_JailTopMenu_BuildW.o"
+    },
+    {
+      "name": "vps_wave37_MuseumListItem_BCall",
+      "target_path": "build/tu-targets/vps_wave37_MuseumListItem_BCall.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave37_MuseumListItem_BCall.o"
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "target_path": "build/tu-targets/vps_wave7_CameraBase_IsBlending.o",
       "metadata": {

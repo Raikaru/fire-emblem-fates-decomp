@@ -19,9 +19,9 @@ reconstructed.
   reconstruction, and a Nintendo-signed repacked CCI are not yet complete.
 
 The numbers below are the values observed from the current registries and
-`config/implemented_tus.json`: 2,203 implemented TUs and 2,239 implemented
-functions; the regenerated manifest holds 3,148 logical TUs (945 inventory +
-2,203 implemented). Keep both registries synchronized by running the
+`config/implemented_tus.json`: 2,211 implemented TUs and 2,247 implemented
+functions; the regenerated manifest holds 3,156 logical TUs (945 inventory +
+2,211 implemented). Keep both registries synchronized by running the
 documented inventory pipeline; do not hand-edit generated files.
 
 ## Toolchain
@@ -113,7 +113,7 @@ retail symbols, and the objdiff CLI produces `build/verify/Fates_report.json`.
 The current report's `measures` block reports 26,117 code-bearing functions,
 1,794 matched (6.8691%), 20,656 matched code bytes (0.3891%), and a 0.4808%
 fuzzy-match score. These values are regenerated artifacts, not estimates.
-Thirty-six reviewed VPS waves now cover 244 compact/accessor functions across `FileBase`,
+Thirty-seven reviewed VPS waves now cover 252 compact/accessor functions across `FileBase`,
 `VertexBuffer`, `TalkLog`, `Model`, `Unit`, Live2D, title, debug, castle,
 network, sound, save, reliance, family, versus, light, sortie menus, AI, animation,
 camera, `PartsData`, `SceneNode`, `AABB`, `ObjectBase`, `BattleUnit`,
@@ -167,6 +167,9 @@ Wave36 adds 24 menu, movie, camera, content, effect, accessory, and field
 methods from the `0x001C4000`–`0x001D0000` VPS sweep. Their source sections
 are covered by exact ARMCC/WiBo probes; canonical-link validation is run on the
 VPS before publication.
+Wave37 adds eight `GameFontHelper`, menu, `ItemEnumerator`, and museum-list
+methods from the `0x001D0000`–`0x001D4000` sweep. Their source sections are
+covered by exact ARMCC/WiBo probes and will be canonical-linked on the VPS.
 The wave objects are independently reproducible with ARMCC/WiBo.
 
 The self-contained progress dashboard can be generated from the same evidence:

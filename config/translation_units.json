@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 2239,
-  "translation_unit_count": 3148,
+  "implemented_function_count": 2247,
+  "translation_unit_count": 3156,
   "translation_units": [
     {
       "name": "AICannon_GetExclusive",
@@ -48706,6 +48706,182 @@
       "function_count": 1
     },
     {
+      "name": "vps_wave37_GameDialogItem_BuildW",
+      "slug": "vps_wave37_GameDialogItem_BuildW",
+      "state": "implemented",
+      "source": "src/vps_wave37_GameDialogItem_BuildW.cpp",
+      "headers": [
+        "include/vps_wave37_menu.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001D084C",
+          "source_name": "GameDialogItem::BuildW(void)",
+          "reference_label": "GameDialogItem_BuildW",
+          "cxx_symbol": "_ZN14GameDialogItem6BuildWEv",
+          "retail_name": "GameDialogItem::BuildW(void)",
+          "address": "0x001D084C",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_001D084C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave37_GameFontHelper_EquipSkill_GetCloseWidth",
+      "slug": "vps_wave37_GameFontHelper_EquipSkill_GetCloseWidth",
+      "state": "implemented",
+      "source": "src/vps_wave37_GameFontHelper_EquipSkill_GetCloseWidth.cpp",
+      "headers": [
+        "include/vps_wave37_gamefont.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001D0878",
+          "source_name": "GameFontHelper::EquipSkill::GetCloseWidth(const EquipSkill*)",
+          "reference_label": "GameFontHelper_EquipSkill_GetCloseWidth",
+          "cxx_symbol": "_ZN14GameFontHelper10EquipSkill13GetCloseWidthEPK10EquipSkill",
+          "retail_name": "GameFontHelper::EquipSkill::GetCloseWidth(const EquipSkill*)",
+          "address": "0x001D0878",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_001D0878.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave37_GameFontHelper_EquipSkill_GetMaxWidth",
+      "slug": "vps_wave37_GameFontHelper_EquipSkill_GetMaxWidth",
+      "state": "implemented",
+      "source": "src/vps_wave37_GameFontHelper_EquipSkill_GetMaxWidth.cpp",
+      "headers": [
+        "include/vps_wave37_gamefont.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001D0864",
+          "source_name": "GameFontHelper::EquipSkill::GetMaxWidth(void)",
+          "reference_label": "GameFontHelper_EquipSkill_GetMaxWidth",
+          "cxx_symbol": "_ZN14GameFontHelper10EquipSkill11GetMaxWidthEv",
+          "retail_name": "GameFontHelper::EquipSkill::GetMaxWidth(void)",
+          "address": "0x001D0864",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_001D0864.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave37_GameFontHelper_Food_GetCloseWidth",
+      "slug": "vps_wave37_GameFontHelper_Food_GetCloseWidth",
+      "state": "implemented",
+      "source": "src/vps_wave37_GameFontHelper_Food_GetCloseWidth.cpp",
+      "headers": [
+        "include/vps_wave37_gamefont.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001D0A80",
+          "source_name": "GameFontHelper::Food::GetCloseWidth(int)",
+          "reference_label": "GameFontHelper_Food_GetCloseWidth",
+          "cxx_symbol": "_ZN14GameFontHelper4Food13GetCloseWidthEi",
+          "retail_name": "GameFontHelper::Food::GetCloseWidth(int)",
+          "address": "0x001D0A80",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_001D0A80.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave37_GameFontHelper_Gemstone_GetCloseWidth",
+      "slug": "vps_wave37_GameFontHelper_Gemstone_GetCloseWidth",
+      "state": "implemented",
+      "source": "src/vps_wave37_GameFontHelper_Gemstone_GetCloseWidth.cpp",
+      "headers": [
+        "include/vps_wave37_gamefont.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001D127C",
+          "source_name": "GameFontHelper::Gemstone::GetCloseWidth(int)",
+          "reference_label": "GameFontHelper_Gemstone_GetCloseWidth",
+          "cxx_symbol": "_ZN14GameFontHelper8Gemstone13GetCloseWidthEi",
+          "retail_name": "GameFontHelper::Gemstone::GetCloseWidth(int)",
+          "address": "0x001D127C",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_001D127C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave37_ItemEnumerator_Constructor",
+      "slug": "vps_wave37_ItemEnumerator_Constructor",
+      "state": "implemented",
+      "source": "src/vps_wave37_ItemEnumerator_Constructor.cpp",
+      "headers": [
+        "include/vps_wave37_item.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001D1BA8",
+          "source_name": "ItemEnumerator::ItemEnumerator(void)",
+          "reference_label": "ItemEnumerator_Constructor",
+          "cxx_symbol": "_ZN14ItemEnumeratorC1Ev",
+          "retail_name": "ItemEnumerator::ItemEnumerator(void)",
+          "address": "0x001D1BA8",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_001D1BA8.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave37_MI_JailTopMenu_BuildW",
+      "slug": "vps_wave37_MI_JailTopMenu_BuildW",
+      "state": "implemented",
+      "source": "src/vps_wave37_MI_JailTopMenu_BuildW.cpp",
+      "headers": [
+        "include/vps_wave37_menu.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001D2AB4",
+          "source_name": "MI_JailTopMenu::BuildW(void)",
+          "reference_label": "MI_JailTopMenu_BuildW",
+          "cxx_symbol": "_ZN14MI_JailTopMenu6BuildWEv",
+          "retail_name": "MI_JailTopMenu::BuildW(void)",
+          "address": "0x001D2AB4",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_001D2AB4.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave37_MuseumListItem_BCall",
+      "slug": "vps_wave37_MuseumListItem_BCall",
+      "state": "implemented",
+      "source": "src/vps_wave37_MuseumListItem_BCall.cpp",
+      "headers": [
+        "include/vps_wave37_museum.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001D2ED8",
+          "source_name": "MuseumListItem::BCall(void)",
+          "reference_label": "MuseumListItem_BCall",
+          "cxx_symbol": "_ZN14MuseumListItem5BCallEv",
+          "retail_name": "MuseumListItem::BCall(void)",
+          "address": "0x001D2ED8",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_001D2ED8.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "slug": "vps_wave7_CameraBase_IsBlending",
       "state": "implemented",
@@ -53735,10 +53911,9 @@
       "name": "GameDialogItem",
       "slug": "GameDialogItem",
       "state": "inventory",
-      "function_count": 2,
+      "function_count": 1,
       "function_labels": [
-        "fn_001C68C8",
-        "fn_001D084C"
+        "fn_001C68C8"
       ]
     },
     {
@@ -53955,20 +54130,16 @@
       "name": "GameFontHelper",
       "slug": "GameFontHelper",
       "state": "inventory",
-      "function_count": 13,
+      "function_count": 9,
       "function_labels": [
-        "fn_001D0864",
-        "fn_001D0878",
         "fn_001D088C",
         "fn_001D0944",
-        "fn_001D0A80",
         "fn_001D0A98",
         "fn_001D0BA8",
         "fn_001D0C14",
         "fn_001D0C74",
         "fn_001D0D60",
         "fn_001D11B8",
-        "fn_001D127C",
         "fn_001D1294"
       ]
     },
@@ -55080,10 +55251,9 @@
       "name": "ItemEnumerator",
       "slug": "ItemEnumerator",
       "state": "inventory",
-      "function_count": 3,
+      "function_count": 2,
       "function_labels": [
         "fn_001D1AAC",
-        "fn_001D1BA8",
         "fn_001D1BC4"
       ]
     },
@@ -55966,10 +56136,9 @@
       "name": "MI_JailTopMenu",
       "slug": "MI_JailTopMenu",
       "state": "inventory",
-      "function_count": 2,
+      "function_count": 1,
       "function_labels": [
-        "fn_001D2A8C",
-        "fn_001D2AB4"
+        "fn_001D2A8C"
       ]
     },
     {
@@ -56954,10 +57123,9 @@
       "name": "MuseumListItem",
       "slug": "MuseumListItem",
       "state": "inventory",
-      "function_count": 4,
+      "function_count": 3,
       "function_labels": [
         "fn_001D2B94",
-        "fn_001D2ED8",
         "fn_001D2EE4",
         "fn_001D2FD4"
       ]
