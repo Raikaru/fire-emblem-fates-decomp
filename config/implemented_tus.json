@@ -45865,6 +45865,342 @@
           "reference_assembly": "asm/retail/fn_001B7758.s"
         }
       ]
+    },
+    {
+      "name": "vps_wave35_ProcAcceShop_PresentBranch",
+      "slug": "vps_wave35_ProcAcceShop_PresentBranch",
+      "state": "implemented",
+      "source": "src/vps_wave35_ProcAcceShop_PresentBranch.cpp",
+      "headers": [
+        "include/vps_wave35_procgameinfo.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001B823C",
+          "source_name": "ProcAcceShop::PresentBranch(void)",
+          "reference_label": "ProcAcceShop_PresentBranch",
+          "cxx_symbol": "_ZN12ProcAcceShop13PresentBranchEv",
+          "retail_name": "ProcAcceShop::PresentBranch(void)",
+          "address": "0x001B823C",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_001B823C.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave35_ProcGameInfo_SetMapActive",
+      "slug": "vps_wave35_ProcGameInfo_SetMapActive",
+      "state": "implemented",
+      "source": "src/vps_wave35_ProcGameInfo_SetMapActive.cpp",
+      "headers": [
+        "include/vps_wave35_procgameinfo.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001BB9C4",
+          "source_name": "ProcGameInfo::SetMapActive(bool)",
+          "reference_label": "ProcGameInfo_SetMapActive",
+          "cxx_symbol": "_ZN12ProcGameInfo12SetMapActiveEb",
+          "retail_name": "ProcGameInfo::SetMapActive(bool)",
+          "address": "0x001BB9C4",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_001BB9C4.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave35_ProcGameInfo_GetCurrentUnit",
+      "slug": "vps_wave35_ProcGameInfo_GetCurrentUnit",
+      "state": "implemented",
+      "source": "src/vps_wave35_ProcGameInfo_GetCurrentUnit.cpp",
+      "headers": [
+        "include/vps_wave35_procgameinfo.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001BBA4C",
+          "source_name": "ProcGameInfo::GetCurrentUnit(void)",
+          "reference_label": "ProcGameInfo_GetCurrentUnit",
+          "cxx_symbol": "_ZN12ProcGameInfo14GetCurrentUnitEv",
+          "retail_name": "ProcGameInfo::GetCurrentUnit(void)",
+          "address": "0x001BBA4C",
+          "size": 64,
+          "reference_assembly": "asm/retail/fn_001BBA4C.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave35_ProcGameInfo_SetJobIntroEnable",
+      "slug": "vps_wave35_ProcGameInfo_SetJobIntroEnable",
+      "state": "implemented",
+      "source": "src/vps_wave35_ProcGameInfo_SetJobIntroEnable.cpp",
+      "headers": [
+        "include/vps_wave35_procgameinfo.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001BBAE8",
+          "source_name": "ProcGameInfo::SetJobIntroEnable(bool)",
+          "reference_label": "ProcGameInfo_SetJobIntroEnable",
+          "cxx_symbol": "_ZN12ProcGameInfo17SetJobIntroEnableEb",
+          "retail_name": "ProcGameInfo::SetJobIntroEnable(bool)",
+          "address": "0x001BBAE8",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_001BBAE8.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave35_ProcGameInfo_ChangeViewerSituation",
+      "slug": "vps_wave35_ProcGameInfo_ChangeViewerSituation",
+      "state": "implemented",
+      "source": "src/vps_wave35_ProcGameInfo_ChangeViewerSituation.cpp",
+      "headers": [
+        "include/vps_wave35_procgameinfo.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001BBC40",
+          "source_name": "ProcGameInfo::ChangeViewerSituation(void)",
+          "reference_label": "ProcGameInfo_ChangeViewerSituation",
+          "cxx_symbol": "_ZN12ProcGameInfo21ChangeViewerSituationEv",
+          "retail_name": "ProcGameInfo::ChangeViewerSituation(void)",
+          "address": "0x001BBC40",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_001BBC40.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave35_ProcGameInfo_ChangeViewerUnitStatus",
+      "slug": "vps_wave35_ProcGameInfo_ChangeViewerUnitStatus",
+      "state": "implemented",
+      "source": "src/vps_wave35_ProcGameInfo_ChangeViewerUnitStatus.cpp",
+      "headers": [
+        "include/vps_wave35_procgameinfo.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001BBC54",
+          "source_name": "ProcGameInfo::ChangeViewerUnitStatus(void)",
+          "reference_label": "ProcGameInfo_ChangeViewerUnitStatus",
+          "cxx_symbol": "_ZN12ProcGameInfo22ChangeViewerUnitStatusEv",
+          "retail_name": "ProcGameInfo::ChangeViewerUnitStatus(void)",
+          "address": "0x001BBC54",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_001BBC54.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave35_ProcGameInfo_GetUnit",
+      "slug": "vps_wave35_ProcGameInfo_GetUnit",
+      "state": "implemented",
+      "source": "src/vps_wave35_ProcGameInfo_GetUnit.cpp",
+      "headers": [
+        "include/vps_wave35_procgameinfo.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001BBE20",
+          "source_name": "ProcGameInfo::GetUnit(void)",
+          "reference_label": "ProcGameInfo_GetUnit",
+          "cxx_symbol": "_ZN12ProcGameInfo7GetUnitEv",
+          "retail_name": "ProcGameInfo::GetUnit(void)",
+          "address": "0x001BBE20",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_001BBE20.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave35_RelianceItem_Destructor",
+      "slug": "vps_wave35_RelianceItem_Destructor",
+      "state": "implemented",
+      "source": "src/vps_wave35_RelianceItem_Destructor.cpp",
+      "headers": [
+        "include/vps_wave35_sound.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001BE988",
+          "source_name": "RelianceItem::~RelianceItem(void)",
+          "reference_label": "RelianceItem_Destructor",
+          "cxx_symbol": "_ZN12RelianceItemD0Ev",
+          "retail_name": "RelianceItem::~RelianceItem(void)",
+          "address": "0x001BE988",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_001BE988.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave35_RepeatNoItem_Destructor",
+      "slug": "vps_wave35_RepeatNoItem_Destructor",
+      "state": "implemented",
+      "source": "src/vps_wave35_RepeatNoItem_Destructor.cpp",
+      "headers": [
+        "include/vps_wave35_sound.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001BE9D0",
+          "source_name": "RepeatNoItem::~RepeatNoItem(void)",
+          "reference_label": "RepeatNoItem_Destructor",
+          "cxx_symbol": "_ZN12RepeatNoItemD0Ev",
+          "retail_name": "RepeatNoItem::~RepeatNoItem(void)",
+          "address": "0x001BE9D0",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_001BE9D0.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave35_SoundActor3D_SetPosition",
+      "slug": "vps_wave35_SoundActor3D_SetPosition",
+      "state": "implemented",
+      "source": "src/vps_wave35_SoundActor3D_SetPosition.cpp",
+      "headers": [
+        "include/vps_wave35_sound.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001BEF1C",
+          "source_name": "SoundActor3D::SetPosition(const nn::math::VEC3&)",
+          "reference_label": "SoundActor3D_SetPosition",
+          "cxx_symbol": "_ZN12SoundActor3D11SetPositionERKN2nn4math4VEC3E",
+          "retail_name": "SoundActor3D::SetPosition(const nn::math::VEC3&)",
+          "address": "0x001BEF1C",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_001BEF1C.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave35_SoundActor3D_StopAll",
+      "slug": "vps_wave35_SoundActor3D_StopAll",
+      "state": "implemented",
+      "source": "src/vps_wave35_SoundActor3D_StopAll.cpp",
+      "headers": [
+        "include/vps_wave35_sound.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001BEF30",
+          "source_name": "SoundActor3D::StopAll(int)",
+          "reference_label": "SoundActor3D_StopAll",
+          "cxx_symbol": "_ZN12SoundActor3D7StopAllEi",
+          "retail_name": "SoundActor3D::StopAll(int)",
+          "address": "0x001BEF30",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_001BEF30.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave35_SoundPrivate_GetFreeHandleME",
+      "slug": "vps_wave35_SoundPrivate_GetFreeHandleME",
+      "state": "implemented",
+      "source": "src/vps_wave35_SoundPrivate_GetFreeHandleME.cpp",
+      "headers": [
+        "include/vps_wave35_sound.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001BF1F4",
+          "source_name": "SoundPrivate::GetFreeHandleME(void)",
+          "reference_label": "SoundPrivate_GetFreeHandleME",
+          "cxx_symbol": "_ZN12SoundPrivate15GetFreeHandleMEEv",
+          "retail_name": "SoundPrivate::GetFreeHandleME(void)",
+          "address": "0x001BF1F4",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_001BF1F4.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave35_ToggleButton_BeforeState",
+      "slug": "vps_wave35_ToggleButton_BeforeState",
+      "state": "implemented",
+      "source": "src/vps_wave35_ToggleButton_BeforeState.cpp",
+      "headers": [
+        "include/vps_wave35_toggle.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001C06C0",
+          "source_name": "ToggleButton::BeforeState(ToggleButton::STATE)",
+          "reference_label": "ToggleButton_BeforeState",
+          "cxx_symbol": "_ZN12ToggleButton11BeforeStateENS_5STATEE",
+          "retail_name": "ToggleButton::BeforeState(ToggleButton::STATE)",
+          "address": "0x001C06C0",
+          "size": 52,
+          "reference_assembly": "asm/retail/fn_001C06C0.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave35_ToggleButton_SetU",
+      "slug": "vps_wave35_ToggleButton_SetU",
+      "state": "implemented",
+      "source": "src/vps_wave35_ToggleButton_SetU.cpp",
+      "headers": [
+        "include/vps_wave35_toggle.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001C0958",
+          "source_name": "ToggleButton::SetU(unsigned short,ToggleButton::STATE)",
+          "reference_label": "ToggleButton_SetU",
+          "cxx_symbol": "_ZN12ToggleButton4SetUEtNS_5STATEE",
+          "retail_name": "ToggleButton::SetU(unsigned short,ToggleButton::STATE)",
+          "address": "0x001C0958",
+          "size": 44,
+          "reference_assembly": "asm/retail/fn_001C0958.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave35_ToggleButton_NextState",
+      "slug": "vps_wave35_ToggleButton_NextState",
+      "state": "implemented",
+      "source": "src/vps_wave35_ToggleButton_NextState.cpp",
+      "headers": [
+        "include/vps_wave35_toggle.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001C0C30",
+          "source_name": "ToggleButton::NextState(ToggleButton::STATE)",
+          "reference_label": "ToggleButton_NextState",
+          "cxx_symbol": "_ZN12ToggleButton9NextStateENS_5STATEE",
+          "retail_name": "ToggleButton::NextState(ToggleButton::STATE)",
+          "address": "0x001C0C30",
+          "size": 52,
+          "reference_assembly": "asm/retail/fn_001C0C30.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave35_UnitListMenu_BCall",
+      "slug": "vps_wave35_UnitListMenu_BCall",
+      "state": "implemented",
+      "source": "src/vps_wave35_UnitListMenu_BCall.cpp",
+      "headers": [
+        "include/vps_wave35_toggle.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001C3628",
+          "source_name": "UnitListMenu::UnitListBaseMenuItem::BCall(void)",
+          "reference_label": "UnitListMenu_UnitListBaseMenuItem_BCall",
+          "cxx_symbol": "_ZN12UnitListMenu20UnitListBaseMenuItem5BCallEv",
+          "retail_name": "UnitListMenu::UnitListBaseMenuItem::BCall(void)",
+          "address": "0x001C3628",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_001C3628.s"
+        }
+      ]
     }
   ]
 }
