@@ -19,9 +19,9 @@ reconstructed.
   reconstruction, and a Nintendo-signed repacked CCI are not yet complete.
 
 The numbers below are the values observed from the current registries and
-`config/implemented_tus.json`: 2,086 implemented TUs and 2,122 implemented
-functions; the regenerated manifest holds 3,038 logical TUs (952 inventory +
-2,086 implemented). Keep both registries synchronized by running the
+`config/implemented_tus.json`: 2,087 implemented TUs and 2,123 implemented
+functions; the regenerated manifest holds 3,039 logical TUs (952 inventory +
+2,087 implemented). Keep both registries synchronized by running the
 documented inventory pipeline; do not hand-edit generated files.
 
 ## Toolchain
@@ -111,13 +111,13 @@ generating the inventory rewrites the shared manifest and `objdiff.json`; run
 it only as part of the pipeline. `verify_tus.py` checks the manifest against
 retail symbols, and the objdiff CLI produces `build/verify/Fates_report.json`.
 The current report's `measures` block reports 26,117 code-bearing functions,
-1,766 matched (6.7619%), 19,804 matched code bytes (0.3731%), and a 0.4381%
+1,766 matched (6.7619%), 19,804 matched code bytes (0.3731%), and a 0.4384%
 fuzzy-match score. These values are regenerated artifacts, not estimates.
-Twenty-five reviewed VPS waves now cover 127 compact/accessor functions across `FileBase`,
+Twenty-six reviewed VPS waves now cover 128 compact/accessor functions across `FileBase`,
 `VertexBuffer`, `TalkLog`, `Model`, `Unit`, Live2D, title, debug, castle,
 network, sound, save, reliance, family, versus, light, sortie menus, AI, animation,
 camera, `PartsData`, `SceneNode`, `AABB`, `ObjectBase`, `BattleUnit`,
-`VariableSizeDataManager`, `MoveTime`, `EffectCallback`, `prim::State`, `Path`, `ICamera`, `ITexture`, `Graphics`, and related data/range classes. One hundred
+`VariableSizeDataManager`, `MoveTime`, `EffectCallback`, `prim::State`, `Path`, `ICamera`, `ITexture`, `Graphics`, `GetStereoCamera`, and related data/range classes. One hundred
 standalone objects are 100% matched in objdiff;
 the wave18 `SceneNode::SetLocalBox` object is also standalone-exact, while its
 literal-pool and relocation companions remain fuzzy in standalone objdiff but
@@ -133,6 +133,8 @@ Wave23's `ICamera::GetViewProj` is a standalone 32-byte exact accessor.
 Wave24's `ITexture::HasColorFormat` is a standalone 24-byte exact accessor.
 Wave25's `Graphics::IsStereoMode` is canonical-link exact through the recovered
 `Graphics::g_data` address at `0x006DB448`.
+Wave26's `GetStereoCamera` is canonical-link exact through its recovered global
+pointer at `0x006DB564`.
 The wave objects are independently reproducible with ARMCC/WiBo.
 
 The self-contained progress dashboard can be generated from the same evidence:

@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 2122,
-  "translation_unit_count": 3038,
+  "implemented_function_count": 2123,
+  "translation_unit_count": 3039,
   "translation_units": [
     {
       "name": "AICannon_GetExclusive",
@@ -46131,6 +46131,28 @@
       "function_count": 1
     },
     {
+      "name": "vps_wave26_GetStereoCamera",
+      "slug": "vps_wave26_GetStereoCamera",
+      "state": "implemented",
+      "source": "src/vps_wave26_GetStereoCamera.cpp",
+      "headers": [
+        "include/vps_wave26_stereo_camera.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00165ECC",
+          "source_name": "GetStereoCamera(void)",
+          "reference_label": "GetStereoCamera",
+          "cxx_symbol": "_Z15GetStereoCamerav",
+          "retail_name": "GetStereoCamera(void)",
+          "address": "0x00165ECC",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_00165ECC.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "slug": "vps_wave7_CameraBase_IsBlending",
       "state": "implemented",
@@ -63916,7 +63938,7 @@
       "name": "global",
       "slug": "global",
       "state": "inventory",
-      "function_count": 435,
+      "function_count": 434,
       "function_labels": [
         "fn_00101DFC",
         "fn_001035E4",
@@ -64151,7 +64173,6 @@
         "fn_00165BFC",
         "fn_00165C14",
         "fn_00165E3C",
-        "fn_00165ECC",
         "fn_00165EEC",
         "fn_00166034",
         "fn_00166044",

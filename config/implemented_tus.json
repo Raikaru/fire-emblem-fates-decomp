@@ -44248,6 +44248,27 @@
           "reference_assembly": "asm/retail/fn_00137B44.s"
         }
       ]
+    },
+    {
+      "name": "vps_wave26_GetStereoCamera",
+      "slug": "vps_wave26_GetStereoCamera",
+      "state": "implemented",
+      "source": "src/vps_wave26_GetStereoCamera.cpp",
+      "headers": [
+        "include/vps_wave26_stereo_camera.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00165ECC",
+          "source_name": "GetStereoCamera(void)",
+          "reference_label": "GetStereoCamera",
+          "cxx_symbol": "_Z15GetStereoCamerav",
+          "retail_name": "GetStereoCamera(void)",
+          "address": "0x00165ECC",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_00165ECC.s"
+        }
+      ]
     }
   ]
 }
