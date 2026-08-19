@@ -2,6 +2,7 @@
 #define FATES_VPS_WAVE18_BATTLE_ACCESSORS_H
 
 struct SceneSystem {
+    static void SetTimeRate(int index, float rate);
     static float GetDeltaTime(int kind);
 };
 

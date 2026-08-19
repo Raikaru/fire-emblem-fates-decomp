@@ -19089,6 +19089,33 @@
       "base_path": "build/tu-base/vps_wave32_Live2DVoice_VoiceIdxMgr.o"
     },
     {
+      "name": "vps_wave33_Personality_Get",
+      "target_path": "build/tu-targets/vps_wave33_Personality_Get.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave33_Personality_Get.o"
+    },
+    {
+      "name": "vps_wave33_SceneSystem_GetDeltaTime",
+      "target_path": "build/tu-targets/vps_wave33_SceneSystem_GetDeltaTime.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave33_SceneSystem_GetDeltaTime.o"
+    },
+    {
+      "name": "vps_wave33_SceneSystem_SetTimeRate",
+      "target_path": "build/tu-targets/vps_wave33_SceneSystem_SetTimeRate.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave33_SceneSystem_SetTimeRate.o"
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "target_path": "build/tu-targets/vps_wave7_CameraBase_IsBlending.o",
       "metadata": {

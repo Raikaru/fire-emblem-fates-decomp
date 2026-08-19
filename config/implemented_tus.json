@@ -45151,6 +45151,69 @@
           "reference_assembly": "asm/retail/fn_0019DFC8.s"
         }
       ]
+    },
+    {
+      "name": "vps_wave33_Personality_Get",
+      "slug": "vps_wave33_Personality_Get",
+      "state": "implemented",
+      "source": "src/vps_wave33_Personality_Get.cpp",
+      "headers": [
+        "include/Personality.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001A0B1C",
+          "source_name": "Personality::Get(int)",
+          "reference_label": "Personality_Get",
+          "cxx_symbol": "_ZN11Personality3GetEi",
+          "retail_name": "Personality::Get(int)",
+          "address": "0x001A0B1C",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_001A0B1C.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave33_SceneSystem_SetTimeRate",
+      "slug": "vps_wave33_SceneSystem_SetTimeRate",
+      "state": "implemented",
+      "source": "src/vps_wave33_SceneSystem_SetTimeRate.cpp",
+      "headers": [
+        "include/vps_wave18_battle_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001A35C4",
+          "source_name": "SceneSystem::SetTimeRate(int,float)",
+          "reference_label": "SceneSystem_SetTimeRate",
+          "cxx_symbol": "_ZN11SceneSystem11SetTimeRateEif",
+          "retail_name": "SceneSystem::SetTimeRate(int,float)",
+          "address": "0x001A35C4",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_001A35C4.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave33_SceneSystem_GetDeltaTime",
+      "slug": "vps_wave33_SceneSystem_GetDeltaTime",
+      "state": "implemented",
+      "source": "src/vps_wave33_SceneSystem_GetDeltaTime.cpp",
+      "headers": [
+        "include/vps_wave18_battle_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001A3858",
+          "source_name": "SceneSystem::GetDeltaTime(int)",
+          "reference_label": "SceneSystem_GetDeltaTime",
+          "cxx_symbol": "_ZN11SceneSystem12GetDeltaTimeEi",
+          "retail_name": "SceneSystem::GetDeltaTime(int)",
+          "address": "0x001A3858",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_001A3858.s"
+        }
+      ]
     }
   ]
 }
