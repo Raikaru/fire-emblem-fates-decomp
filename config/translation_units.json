@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 2328,
-  "translation_unit_count": 3232,
+  "implemented_function_count": 2332,
+  "translation_unit_count": 3236,
   "translation_units": [
     {
       "name": "AICannon_GetExclusive",
@@ -50665,6 +50665,94 @@
       "function_count": 1
     },
     {
+      "name": "vps_wave48_CutSceneController_DisableFadeOnDisposeTest",
+      "slug": "vps_wave48_CutSceneController_DisableFadeOnDisposeTest",
+      "state": "implemented",
+      "source": "src/vps_wave48_CutSceneController_DisableFadeOnDisposeTest.cpp",
+      "headers": [
+        "include/vps_wave48_cut_scene_controller.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0020AE64",
+          "source_name": "CutSceneController::DisableFadeOnDisposeTest(void)",
+          "reference_label": "CutSceneController_DisableFadeOnDisposeTest",
+          "cxx_symbol": "_ZN18CutSceneController24DisableFadeOnDisposeTestEv",
+          "retail_name": "CutSceneController::DisableFadeOnDisposeTest(void)",
+          "address": "0x0020AE64",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_0020AE64.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave48_CutSceneController_Hide",
+      "slug": "vps_wave48_CutSceneController_Hide",
+      "state": "implemented",
+      "source": "src/vps_wave48_CutSceneController_Hide.cpp",
+      "headers": [
+        "include/vps_wave48_cut_scene_controller.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0020AE84",
+          "source_name": "CutSceneController::Hide(void)",
+          "reference_label": "CutSceneController_Hide",
+          "cxx_symbol": "_ZN18CutSceneController4HideEv",
+          "retail_name": "CutSceneController::Hide(void)",
+          "address": "0x0020AE84",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_0020AE84.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave48_CutSceneController_Show",
+      "slug": "vps_wave48_CutSceneController_Show",
+      "state": "implemented",
+      "source": "src/vps_wave48_CutSceneController_Show.cpp",
+      "headers": [
+        "include/vps_wave48_cut_scene_controller.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0020AEB8",
+          "source_name": "CutSceneController::Show(void)",
+          "reference_label": "CutSceneController_Show",
+          "cxx_symbol": "_ZN18CutSceneController4ShowEv",
+          "retail_name": "CutSceneController::Show(void)",
+          "address": "0x0020AEB8",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_0020AEB8.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave48_GameLinkGlobalData_Finalize",
+      "slug": "vps_wave48_GameLinkGlobalData_Finalize",
+      "state": "implemented",
+      "source": "src/vps_wave48_GameLinkGlobalData_Finalize.cpp",
+      "headers": [
+        "include/vps_wave48_game_link_global_data.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0020BE7C",
+          "source_name": "GameLinkGlobalData::Finalize(void)",
+          "reference_label": "GameLinkGlobalData_Finalize",
+          "cxx_symbol": "_ZN18GameLinkGlobalData8FinalizeEv",
+          "retail_name": "GameLinkGlobalData::Finalize(void)",
+          "address": "0x0020BE7C",
+          "size": 48,
+          "reference_assembly": "asm/retail/fn_0020BE7C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "slug": "vps_wave7_CameraBase_IsBlending",
       "state": "implemented",
@@ -53843,7 +53931,7 @@
       "name": "CutSceneController",
       "slug": "CutSceneController",
       "state": "inventory",
-      "function_count": 38,
+      "function_count": 35,
       "function_labels": [
         "fn_002075C4",
         "fn_002075E0",
@@ -53870,9 +53958,6 @@
         "fn_0020AD64",
         "fn_0020ADBC",
         "fn_0020AE14",
-        "fn_0020AE64",
-        "fn_0020AE84",
-        "fn_0020AEB8",
         "fn_0020AED8",
         "fn_0020AFA4",
         "fn_0020B03C",
@@ -55939,12 +56024,11 @@
       "name": "GameLinkGlobalData",
       "slug": "GameLinkGlobalData",
       "state": "inventory",
-      "function_count": 10,
+      "function_count": 9,
       "function_labels": [
         "fn_0020BB48",
         "fn_0020BB70",
         "fn_0020BBB4",
-        "fn_0020BE7C",
         "fn_0020BEAC",
         "fn_0020C2B0",
         "fn_004956D0",
