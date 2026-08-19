@@ -19,9 +19,9 @@ reconstructed.
   reconstruction, and a Nintendo-signed repacked CCI are not yet complete.
 
 The numbers below are the values observed from the current registries and
-`config/implemented_tus.json`: 2,243 implemented TUs and 2,279 implemented
-functions; the regenerated manifest holds 3,187 logical TUs (944 inventory +
-2,243 implemented). Keep both registries synchronized by running the
+`config/implemented_tus.json`: 2,250 implemented TUs and 2,286 implemented
+functions; the regenerated manifest holds 3,193 logical TUs (943 inventory +
+2,250 implemented). Keep both registries synchronized by running the
 documented inventory pipeline; do not hand-edit generated files.
 
 ## Toolchain
@@ -111,9 +111,9 @@ generating the inventory rewrites the shared manifest and `objdiff.json`; run
 it only as part of the pipeline. `verify_tus.py` checks the manifest against
 retail symbols, and the objdiff CLI produces `build/verify/Fates_report.json`.
 The current report's `measures` block reports 26,117 code-bearing functions,
-1,810 matched (6.9304%), 21,036 matched code bytes (0.3963%), and a 0.5028%
+1,813 matched (6.9418%), 21,132 matched code bytes (0.3981%), and a 0.5063%
 fuzzy-match score. These values are regenerated artifacts, not estimates.
-Thirty-nine reviewed VPS waves now cover 284 compact/accessor functions across `FileBase`,
+Forty reviewed VPS waves now cover 291 compact/accessor functions across `FileBase`,
 `VertexBuffer`, `TalkLog`, `Model`, `Unit`, Live2D, title, debug, castle,
 network, sound, save, reliance, family, versus, light, sortie menus, AI, animation,
 camera, `PartsData`, `SceneNode`, `AABB`, `ObjectBase`, `BattleUnit`,
@@ -179,6 +179,10 @@ byte-identical after canonical ARMCC/WiBo linking on the VPS.
 Wave39 adds five `ProcTalkManager` skip, priority, existence, fade, and start
 methods from the `0x001E4000`–`0x001E8000` sweep. Their source sections are
 covered by exact ARMCC probes and are canonical-linked on the VPS.
+Wave40 adds seven `BattleController`, `BattleSoundActor`, `CameraButtonProc`,
+`FoodMenuMultiple`, and `GameDialogItemNo` methods from the
+`0x001E8000`–`0x001EC000` sweep. All seven source sections are byte-identical
+after canonical ARMCC/WiBo linking on the VPS.
 
 The self-contained progress dashboard can be generated from the same evidence:
 
