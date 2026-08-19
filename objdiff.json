@@ -18693,6 +18693,15 @@
       "base_path": "build/tu-base/vps_wave24_ITexture_HasColorFormat.o"
     },
     {
+      "name": "vps_wave25_Graphics_IsStereoMode",
+      "target_path": "build/tu-targets/vps_wave25_Graphics_IsStereoMode.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave25_Graphics_IsStereoMode.o"
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "target_path": "build/tu-targets/vps_wave7_CameraBase_IsBlending.o",
       "metadata": {

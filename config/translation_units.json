@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 2121,
-  "translation_unit_count": 3037,
+  "implemented_function_count": 2122,
+  "translation_unit_count": 3038,
   "translation_units": [
     {
       "name": "AICannon_GetExclusive",
@@ -46109,6 +46109,28 @@
       "function_count": 1
     },
     {
+      "name": "vps_wave25_Graphics_IsStereoMode",
+      "slug": "vps_wave25_Graphics_IsStereoMode",
+      "state": "implemented",
+      "source": "src/vps_wave25_Graphics_IsStereoMode.cpp",
+      "headers": [
+        "include/vps_wave25_graphics_stereo.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00137B44",
+          "source_name": "Graphics::IsStereoMode(void)",
+          "reference_label": "Graphics_IsStereoMode",
+          "cxx_symbol": "_ZN8Graphics12IsStereoModeEv",
+          "retail_name": "Graphics::IsStereoMode(void)",
+          "address": "0x00137B44",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_00137B44.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "slug": "vps_wave7_CameraBase_IsBlending",
       "state": "implemented",
@@ -51841,7 +51863,7 @@
       "name": "Graphics",
       "slug": "Graphics",
       "state": "inventory",
-      "function_count": 13,
+      "function_count": 12,
       "function_labels": [
         "fn_00105CA0",
         "fn_00105E18",
@@ -51851,7 +51873,6 @@
         "fn_00106150",
         "fn_00109908",
         "fn_00130704",
-        "fn_00137B44",
         "fn_004EBB54",
         "fn_004EBB64",
         "fn_004EBB74",

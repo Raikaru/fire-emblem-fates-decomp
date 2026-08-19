@@ -44227,6 +44227,27 @@
           "reference_assembly": "asm/retail/fn_001387F4.s"
         }
       ]
+    },
+    {
+      "name": "vps_wave25_Graphics_IsStereoMode",
+      "slug": "vps_wave25_Graphics_IsStereoMode",
+      "state": "implemented",
+      "source": "src/vps_wave25_Graphics_IsStereoMode.cpp",
+      "headers": [
+        "include/vps_wave25_graphics_stereo.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00137B44",
+          "source_name": "Graphics::IsStereoMode(void)",
+          "reference_label": "Graphics_IsStereoMode",
+          "cxx_symbol": "_ZN8Graphics12IsStereoModeEv",
+          "retail_name": "Graphics::IsStereoMode(void)",
+          "address": "0x00137B44",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_00137B44.s"
+        }
+      ]
     }
   ]
 }
