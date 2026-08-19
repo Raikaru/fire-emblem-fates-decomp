@@ -47126,6 +47126,195 @@
           "reference_assembly": "asm/retail/fn_001DFFEC.s"
         }
       ]
+    },
+    {
+      "name": "vps_wave38_FaceDataManager_GetMyUnitFaceTypeNum",
+      "slug": "vps_wave38_FaceDataManager_GetMyUnitFaceTypeNum",
+      "state": "implemented",
+      "source": "src/vps_wave38_FaceDataManager_GetMyUnitFaceTypeNum.cpp",
+      "headers": [
+        "include/vps_wave38_face_data.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E00C0",
+          "source_name": "FaceDataManager::GetMyUnitFaceTypeNum(unit::Edit::Gender::Type,unsigned char)",
+          "reference_label": "FaceDataManager_GetMyUnitFaceTypeNum",
+          "cxx_symbol": "_ZN15FaceDataManager20GetMyUnitFaceTypeNumEN4unit4Edit6Gender4TypeEh",
+          "retail_name": "FaceDataManager::GetMyUnitFaceTypeNum(unit::Edit::Gender::Type,unsigned char)",
+          "address": "0x001E00C0",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_001E00C0.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave38_FaceDataManager_GetMyUnitHairStyleNum",
+      "slug": "vps_wave38_FaceDataManager_GetMyUnitHairStyleNum",
+      "state": "implemented",
+      "source": "src/vps_wave38_FaceDataManager_GetMyUnitHairStyleNum.cpp",
+      "headers": [
+        "include/vps_wave38_face_data.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E0110",
+          "source_name": "FaceDataManager::GetMyUnitHairStyleNum(unit::Edit::Gender::Type,unsigned char)",
+          "reference_label": "FaceDataManager_GetMyUnitHairStyleNum",
+          "cxx_symbol": "_ZN15FaceDataManager21GetMyUnitHairStyleNumEN4unit4Edit6Gender4TypeEh",
+          "retail_name": "FaceDataManager::GetMyUnitHairStyleNum(unit::Edit::Gender::Type,unsigned char)",
+          "address": "0x001E0110",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_001E0110.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave38_GameSkipControl_Enable",
+      "slug": "vps_wave38_GameSkipControl_Enable",
+      "state": "implemented",
+      "source": "src/vps_wave38_GameSkipControl_Enable.cpp",
+      "headers": [
+        "include/vps_wave38_game_skip.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E0B00",
+          "source_name": "GameSkipControl::Enable(void)",
+          "reference_label": "GameSkipControl_Enable",
+          "cxx_symbol": "_ZN15GameSkipControl6EnableEv",
+          "retail_name": "GameSkipControl::Enable(void)",
+          "address": "0x001E0B00",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_001E0B00.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave38_GameSkipControl_Record",
+      "slug": "vps_wave38_GameSkipControl_Record",
+      "state": "implemented",
+      "source": "src/vps_wave38_GameSkipControl_Record.cpp",
+      "headers": [
+        "include/vps_wave38_game_skip.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E0B60",
+          "source_name": "GameSkipControl::Record(void)",
+          "reference_label": "GameSkipControl_Record",
+          "cxx_symbol": "_ZN15GameSkipControl6RecordEv",
+          "retail_name": "GameSkipControl::Record(void)",
+          "address": "0x001E0B60",
+          "size": 52,
+          "reference_assembly": "asm/retail/fn_001E0B60.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave38_GameSkipControl_Rollback",
+      "slug": "vps_wave38_GameSkipControl_Rollback",
+      "state": "implemented",
+      "source": "src/vps_wave38_GameSkipControl_Rollback.cpp",
+      "headers": [
+        "include/vps_wave38_game_skip.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E0BF0",
+          "source_name": "GameSkipControl::Rollback(void)",
+          "reference_label": "GameSkipControl_Rollback",
+          "cxx_symbol": "_ZN15GameSkipControl8RollbackEv",
+          "retail_name": "GameSkipControl::Rollback(void)",
+          "address": "0x001E0BF0",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_001E0BF0.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave38_LinkBitArray256_Deserialize",
+      "slug": "vps_wave38_LinkBitArray256_Deserialize",
+      "state": "implemented",
+      "source": "src/vps_wave38_LinkBitArray256_Deserialize.cpp",
+      "headers": [
+        "include/vps_wave38_link_bit_array.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E2684",
+          "source_name": "LinkBitArray256::Deserialize(Stream*)",
+          "reference_label": "LinkBitArray256_Deserialize",
+          "cxx_symbol": "_ZN15LinkBitArray25611DeserializeEP6Stream",
+          "retail_name": "LinkBitArray256::Deserialize(Stream*)",
+          "address": "0x001E2684",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_001E2684.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave38_LinkBitArray512_Deserialize",
+      "slug": "vps_wave38_LinkBitArray512_Deserialize",
+      "state": "implemented",
+      "source": "src/vps_wave38_LinkBitArray512_Deserialize.cpp",
+      "headers": [
+        "include/vps_wave38_link_bit_array.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E2698",
+          "source_name": "LinkBitArray512::Deserialize(Stream*)",
+          "reference_label": "LinkBitArray512_Deserialize",
+          "cxx_symbol": "_ZN15LinkBitArray51211DeserializeEP6Stream",
+          "retail_name": "LinkBitArray512::Deserialize(Stream*)",
+          "address": "0x001E2698",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_001E2698.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave38_MI_LilithMealNo_GetName",
+      "slug": "vps_wave38_MI_LilithMealNo_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave38_MI_LilithMealNo_GetName.cpp",
+      "headers": [
+        "include/vps_wave38_name_getters.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E2F0C",
+          "source_name": "MI_LilithMealNo::GetName(void)",
+          "reference_label": "MI_LilithMealNo_GetName",
+          "cxx_symbol": "_ZN15MI_LilithMealNo7GetNameEv",
+          "retail_name": "MI_LilithMealNo::GetName(void)",
+          "address": "0x001E2F0C",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_001E2F0C.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave38_MRTM_MyUnitEdit_GetName",
+      "slug": "vps_wave38_MRTM_MyUnitEdit_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave38_MRTM_MyUnitEdit_GetName.cpp",
+      "headers": [
+        "include/vps_wave38_name_getters.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E2F68",
+          "source_name": "MRTM_MyUnitEdit::GetName(void)",
+          "reference_label": "MRTM_MyUnitEdit_GetName",
+          "cxx_symbol": "_ZN15MRTM_MyUnitEdit7GetNameEv",
+          "retail_name": "MRTM_MyUnitEdit::GetName(void)",
+          "address": "0x001E2F68",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_001E2F68.s"
+        }
+      ]
     }
   ]
 }
