@@ -20403,6 +20403,51 @@
       "base_path": "build/tu-base/vps_wave44_BattleUnitResName_ClearEventAnims.o"
     },
     {
+      "name": "vps_wave45_BossWaitingCamera_Leave",
+      "target_path": "build/tu-targets/vps_wave45_BossWaitingCamera_Leave.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave45_BossWaitingCamera_Leave.o"
+    },
+    {
+      "name": "vps_wave45_CardEntrySequence_CommonMenuItem_StartCall",
+      "target_path": "build/tu-targets/vps_wave45_CardEntrySequence_CommonMenuItem_StartCall.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave45_CardEntrySequence_CommonMenuItem_StartCall.o"
+    },
+    {
+      "name": "vps_wave45_CardEntrySequence_DecideMenuItem_ACall",
+      "target_path": "build/tu-targets/vps_wave45_CardEntrySequence_DecideMenuItem_ACall.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave45_CardEntrySequence_DecideMenuItem_ACall.o"
+    },
+    {
+      "name": "vps_wave45_CardEntrySequence_ProcSequence_BeginMenu",
+      "target_path": "build/tu-targets/vps_wave45_CardEntrySequence_ProcSequence_BeginMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave45_CardEntrySequence_ProcSequence_BeginMenu.o"
+    },
+    {
+      "name": "vps_wave45_CastleLowerDrawer_SetupTimeInfo",
+      "target_path": "build/tu-targets/vps_wave45_CastleLowerDrawer_SetupTimeInfo.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave45_CastleLowerDrawer_SetupTimeInfo.o"
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "target_path": "build/tu-targets/vps_wave7_CameraBase_IsBlending.o",
       "metadata": {

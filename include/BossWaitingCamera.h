@@ -4,6 +4,7 @@
 struct BossWaitingCamera {
     int GetModeType(void) const;
     void ChangeToNormal(void);
+    void Leave(void);
     int CanChangeMode(void) const;
     int CanLookAround(void) const;
     int IsHitPos(void) const;

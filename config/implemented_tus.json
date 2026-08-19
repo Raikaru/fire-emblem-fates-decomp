@@ -48219,6 +48219,111 @@
           "reference_assembly": "asm/retail/fn_001F8E20.s"
         }
       ]
+    },
+    {
+      "name": "vps_wave45_BossWaitingCamera_Leave",
+      "slug": "vps_wave45_BossWaitingCamera_Leave",
+      "state": "implemented",
+      "source": "src/vps_wave45_BossWaitingCamera_Leave.cpp",
+      "headers": [
+        "include/BossWaitingCamera.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001FC0B8",
+          "source_name": "BossWaitingCamera::Leave(void)",
+          "reference_label": "BossWaitingCamera_Leave",
+          "cxx_symbol": "_ZN17BossWaitingCamera5LeaveEv",
+          "retail_name": "BossWaitingCamera::Leave(void)",
+          "address": "0x001FC0B8",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_001FC0B8.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave45_CardEntrySequence_ProcSequence_BeginMenu",
+      "slug": "vps_wave45_CardEntrySequence_ProcSequence_BeginMenu",
+      "state": "implemented",
+      "source": "src/vps_wave45_CardEntrySequence_ProcSequence_BeginMenu.cpp",
+      "headers": [
+        "include/vps_wave45_card_entry_sequence.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001FC654",
+          "source_name": "CardEntrySequence::anonymous_namespace::ProcSequence::BeginMenu(void)",
+          "reference_label": "CardEntrySequence_ProcSequence_BeginMenu",
+          "cxx_symbol": "_ZN17CardEntrySequence19anonymous_namespace12ProcSequence9BeginMenuEv",
+          "retail_name": "CardEntrySequence::anonymous_namespace::ProcSequence::BeginMenu(void)",
+          "address": "0x001FC654",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_001FC654.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave45_CardEntrySequence_CommonMenuItem_StartCall",
+      "slug": "vps_wave45_CardEntrySequence_CommonMenuItem_StartCall",
+      "state": "implemented",
+      "source": "src/vps_wave45_CardEntrySequence_CommonMenuItem_StartCall.cpp",
+      "headers": [
+        "include/vps_wave45_card_entry_sequence.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001FC9C0",
+          "source_name": "CardEntrySequence::anonymous_namespace::CommonMenuItem::StartCall(void)",
+          "reference_label": "CardEntrySequence_CommonMenuItem_StartCall",
+          "cxx_symbol": "_ZN17CardEntrySequence19anonymous_namespace14CommonMenuItem9StartCallEv",
+          "retail_name": "CardEntrySequence::anonymous_namespace::CommonMenuItem::StartCall(void)",
+          "address": "0x001FC9C0",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_001FC9C0.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave45_CardEntrySequence_DecideMenuItem_ACall",
+      "slug": "vps_wave45_CardEntrySequence_DecideMenuItem_ACall",
+      "state": "implemented",
+      "source": "src/vps_wave45_CardEntrySequence_DecideMenuItem_ACall.cpp",
+      "headers": [
+        "include/vps_wave45_card_entry_sequence.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001FC9D4",
+          "source_name": "CardEntrySequence::anonymous_namespace::DecideMenuItem::ACall(void)",
+          "reference_label": "CardEntrySequence_DecideMenuItem_ACall",
+          "cxx_symbol": "_ZN17CardEntrySequence19anonymous_namespace14DecideMenuItem5ACallEv",
+          "retail_name": "CardEntrySequence::anonymous_namespace::DecideMenuItem::ACall(void)",
+          "address": "0x001FC9D4",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_001FC9D4.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave45_CastleLowerDrawer_SetupTimeInfo",
+      "slug": "vps_wave45_CastleLowerDrawer_SetupTimeInfo",
+      "state": "implemented",
+      "source": "src/vps_wave45_CastleLowerDrawer_SetupTimeInfo.cpp",
+      "headers": [
+        "include/vps_wave45_castle_lower_drawer.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001FFF58",
+          "source_name": "CastleLowerDrawer::SetupTimeInfo(castle::TimeType)",
+          "reference_label": "CastleLowerDrawer_SetupTimeInfo",
+          "cxx_symbol": "_ZN17CastleLowerDrawer13SetupTimeInfoEN6castle8TimeTypeE",
+          "retail_name": "CastleLowerDrawer::SetupTimeInfo(castle::TimeType)",
+          "address": "0x001FFF58",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_001FFF58.s"
+        }
+      ]
     }
   ]
 }

@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 2311,
-  "translation_unit_count": 3217,
+  "implemented_function_count": 2316,
+  "translation_unit_count": 3222,
   "translation_units": [
     {
       "name": "AICannon_GetExclusive",
@@ -50291,6 +50291,116 @@
       "function_count": 1
     },
     {
+      "name": "vps_wave45_BossWaitingCamera_Leave",
+      "slug": "vps_wave45_BossWaitingCamera_Leave",
+      "state": "implemented",
+      "source": "src/vps_wave45_BossWaitingCamera_Leave.cpp",
+      "headers": [
+        "include/BossWaitingCamera.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001FC0B8",
+          "source_name": "BossWaitingCamera::Leave(void)",
+          "reference_label": "BossWaitingCamera_Leave",
+          "cxx_symbol": "_ZN17BossWaitingCamera5LeaveEv",
+          "retail_name": "BossWaitingCamera::Leave(void)",
+          "address": "0x001FC0B8",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_001FC0B8.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave45_CardEntrySequence_CommonMenuItem_StartCall",
+      "slug": "vps_wave45_CardEntrySequence_CommonMenuItem_StartCall",
+      "state": "implemented",
+      "source": "src/vps_wave45_CardEntrySequence_CommonMenuItem_StartCall.cpp",
+      "headers": [
+        "include/vps_wave45_card_entry_sequence.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001FC9C0",
+          "source_name": "CardEntrySequence::anonymous_namespace::CommonMenuItem::StartCall(void)",
+          "reference_label": "CardEntrySequence_CommonMenuItem_StartCall",
+          "cxx_symbol": "_ZN17CardEntrySequence19anonymous_namespace14CommonMenuItem9StartCallEv",
+          "retail_name": "CardEntrySequence::anonymous_namespace::CommonMenuItem::StartCall(void)",
+          "address": "0x001FC9C0",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_001FC9C0.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave45_CardEntrySequence_DecideMenuItem_ACall",
+      "slug": "vps_wave45_CardEntrySequence_DecideMenuItem_ACall",
+      "state": "implemented",
+      "source": "src/vps_wave45_CardEntrySequence_DecideMenuItem_ACall.cpp",
+      "headers": [
+        "include/vps_wave45_card_entry_sequence.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001FC9D4",
+          "source_name": "CardEntrySequence::anonymous_namespace::DecideMenuItem::ACall(void)",
+          "reference_label": "CardEntrySequence_DecideMenuItem_ACall",
+          "cxx_symbol": "_ZN17CardEntrySequence19anonymous_namespace14DecideMenuItem5ACallEv",
+          "retail_name": "CardEntrySequence::anonymous_namespace::DecideMenuItem::ACall(void)",
+          "address": "0x001FC9D4",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_001FC9D4.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave45_CardEntrySequence_ProcSequence_BeginMenu",
+      "slug": "vps_wave45_CardEntrySequence_ProcSequence_BeginMenu",
+      "state": "implemented",
+      "source": "src/vps_wave45_CardEntrySequence_ProcSequence_BeginMenu.cpp",
+      "headers": [
+        "include/vps_wave45_card_entry_sequence.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001FC654",
+          "source_name": "CardEntrySequence::anonymous_namespace::ProcSequence::BeginMenu(void)",
+          "reference_label": "CardEntrySequence_ProcSequence_BeginMenu",
+          "cxx_symbol": "_ZN17CardEntrySequence19anonymous_namespace12ProcSequence9BeginMenuEv",
+          "retail_name": "CardEntrySequence::anonymous_namespace::ProcSequence::BeginMenu(void)",
+          "address": "0x001FC654",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_001FC654.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave45_CastleLowerDrawer_SetupTimeInfo",
+      "slug": "vps_wave45_CastleLowerDrawer_SetupTimeInfo",
+      "state": "implemented",
+      "source": "src/vps_wave45_CastleLowerDrawer_SetupTimeInfo.cpp",
+      "headers": [
+        "include/vps_wave45_castle_lower_drawer.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001FFF58",
+          "source_name": "CastleLowerDrawer::SetupTimeInfo(castle::TimeType)",
+          "reference_label": "CastleLowerDrawer_SetupTimeInfo",
+          "cxx_symbol": "_ZN17CastleLowerDrawer13SetupTimeInfoEN6castle8TimeTypeE",
+          "retail_name": "CastleLowerDrawer::SetupTimeInfo(castle::TimeType)",
+          "address": "0x001FFF58",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_001FFF58.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "slug": "vps_wave7_CameraBase_IsBlending",
       "state": "implemented",
@@ -52459,13 +52569,12 @@
       "name": "BossWaitingCamera",
       "slug": "BossWaitingCamera",
       "state": "inventory",
-      "function_count": 7,
+      "function_count": 6,
       "function_labels": [
         "fn_001FBFE4",
         "fn_001FC024",
         "fn_001FC050",
         "fn_001FC0B0",
-        "fn_001FC0B8",
         "fn_001FC0D4",
         "fn_001FC10C"
       ]
@@ -52749,18 +52858,15 @@
       "name": "CardEntrySequence",
       "slug": "CardEntrySequence",
       "state": "inventory",
-      "function_count": 23,
+      "function_count": 20,
       "function_labels": [
         "fn_001B0F20",
         "fn_001FC404",
         "fn_001FC628",
-        "fn_001FC654",
         "fn_001FC668",
         "fn_001FC78C",
         "fn_001FC7FC",
-        "fn_001FC9C0",
         "fn_001FC9D0",
-        "fn_001FC9D4",
         "fn_001FC9E4",
         "fn_001FC9FC",
         "fn_001FCA0C",
@@ -52835,7 +52941,7 @@
       "name": "CastleLowerDrawer",
       "slug": "CastleLowerDrawer",
       "state": "inventory",
-      "function_count": 26,
+      "function_count": 25,
       "function_labels": [
         "fn_001FD0E0",
         "fn_001FD240",
@@ -52847,7 +52953,6 @@
         "fn_001FE9AC",
         "fn_001FFB80",
         "fn_001FFBF0",
-        "fn_001FFF58",
         "fn_001FFF68",
         "fn_002001DC",
         "fn_002009F0",
