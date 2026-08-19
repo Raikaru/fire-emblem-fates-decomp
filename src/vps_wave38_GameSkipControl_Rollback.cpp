@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave38_game_skip.h"
+#include "vps_wave38_game_skip_rollback.h"
 
 void GameSkipControl::Rollback(void) {
     if (data != 0) {

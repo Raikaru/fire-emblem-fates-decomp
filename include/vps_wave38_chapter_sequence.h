@@ -6,7 +6,7 @@ extern unsigned int *g_UnitPoolSortState;
 extern unsigned char *g_ChapterSequence;
 
 extern void wave38_GameSkipTick(void) __attribute__((noinline));
-extern void wave38_ChapterEndImpl(bool) __attribute__((noinline));
+extern "C" void wave38_ChapterEndImpl(void *, bool) __attribute__((noinline));
 extern void wave38_SortieSortStore(void) __attribute__((noinline));
 extern void wave38_SortieSortRestore(bool) __attribute__((noinline));
 
