@@ -18675,6 +18675,15 @@
       "base_path": "build/tu-base/vps_wave22_Path_IsCompressPath.o"
     },
     {
+      "name": "vps_wave23_ICamera_GetViewProj",
+      "target_path": "build/tu-targets/vps_wave23_ICamera_GetViewProj.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave23_ICamera_GetViewProj.o"
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "target_path": "build/tu-targets/vps_wave7_CameraBase_IsBlending.o",
       "metadata": {

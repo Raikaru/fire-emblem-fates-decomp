@@ -44185,6 +44185,27 @@
           "reference_assembly": "asm/retail/fn_00125F54.s"
         }
       ]
+    },
+    {
+      "name": "vps_wave23_ICamera_GetViewProj",
+      "slug": "vps_wave23_ICamera_GetViewProj",
+      "state": "implemented",
+      "source": "src/vps_wave23_ICamera_GetViewProj.cpp",
+      "headers": [
+        "include/vps_wave23_camera_viewproj.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001315FC",
+          "source_name": "ICamera::GetViewProj(int) const",
+          "reference_label": "ICamera_GetViewProj",
+          "cxx_symbol": "_ZNK7ICamera11GetViewProjEi",
+          "retail_name": "ICamera::GetViewProj(int) const",
+          "address": "0x001315FC",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_001315FC.s"
+        }
+      ]
     }
   ]
 }

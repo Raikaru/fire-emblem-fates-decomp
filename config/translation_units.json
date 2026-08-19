@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 2119,
-  "translation_unit_count": 3035,
+  "implemented_function_count": 2120,
+  "translation_unit_count": 3036,
   "translation_units": [
     {
       "name": "AICannon_GetExclusive",
@@ -46065,6 +46065,28 @@
       "function_count": 1
     },
     {
+      "name": "vps_wave23_ICamera_GetViewProj",
+      "slug": "vps_wave23_ICamera_GetViewProj",
+      "state": "implemented",
+      "source": "src/vps_wave23_ICamera_GetViewProj.cpp",
+      "headers": [
+        "include/vps_wave23_camera_viewproj.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001315FC",
+          "source_name": "ICamera::GetViewProj(int) const",
+          "reference_label": "ICamera_GetViewProj",
+          "cxx_symbol": "_ZNK7ICamera11GetViewProjEi",
+          "retail_name": "ICamera::GetViewProj(int) const",
+          "address": "0x001315FC",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_001315FC.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "slug": "vps_wave7_CameraBase_IsBlending",
       "state": "implemented",
@@ -52228,7 +52250,7 @@
       "name": "ICamera",
       "slug": "ICamera",
       "state": "inventory",
-      "function_count": 24,
+      "function_count": 23,
       "function_labels": [
         "fn_00109458",
         "fn_00112B50",
@@ -52236,7 +52258,6 @@
         "fn_0011CCC8",
         "fn_00126960",
         "fn_00130684",
-        "fn_001315FC",
         "fn_0013161C",
         "fn_00138748",
         "fn_004DACD8",
