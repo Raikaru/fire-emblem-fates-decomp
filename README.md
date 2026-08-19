@@ -111,10 +111,10 @@ generating the inventory rewrites the shared manifest and `objdiff.json`; run
 it only as part of the pipeline. `verify_tus.py` checks the manifest against
 retail symbols, and the objdiff CLI produces `build/verify/Fates_report.json`.
 The current report's `measures` block reports 26,117 code-bearing functions,
-1,831 matched (7.0108%), 21,688 matched code bytes (0.4085%), and a 0.5243%
-fuzzy-match score across 3,229 logical translation units. These values are
-regenerated artifacts, not estimates. Forty-six reviewed VPS waves now cover
-330 compact/accessor functions across `FileBase`,
+1,831 matched (7.0108%), 21,688 matched code bytes (0.4085%), and a 0.5257%
+fuzzy-match score across 3,232 logical translation units. These values are
+regenerated artifacts, not estimates. Forty-seven reviewed VPS waves now cover
+333 compact/accessor functions across `FileBase`,
 `VertexBuffer`, `TalkLog`, `Model`, `Unit`, Live2D, title, debug, castle,
 network, sound, save, reliance, family, versus, light, sortie menus, AI, animation,
 camera, `PartsData`, `SceneNode`, `AABB`, `ObjectBase`, `BattleUnit`,
@@ -211,6 +211,11 @@ Wave46 adds nine `CastleLowerDrawer`, `CommonWaitMessage`, flag-manager,
 `MealConfirmDialog` methods from the `0x00200000`–`0x00204000` sweep. All nine
 source sections are byte-identical after canonical ARMCC/WiBo linking on the
 VPS; five are standalone-exact in objdiff.
+Wave47 adds `UnitConfirmNoItem::ACall`, `UnitConfirmNoItem::GetName`, and
+`CEmotionController::SetEmotion(Emotion::Type)` from the
+`0x00204000`–`0x00208000` sweep. All three source sections are byte-identical
+after canonical ARMCC/WiBo linking on the VPS; their two literal/relocation
+companions remain fuzzy in standalone objdiff.
 
 The self-contained progress dashboard can be generated from the same evidence:
 

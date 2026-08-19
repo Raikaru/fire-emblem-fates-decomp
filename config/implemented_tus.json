@@ -48513,6 +48513,69 @@
           "reference_assembly": "asm/retail/fn_002039C0.s"
         }
       ]
+    },
+    {
+      "name": "vps_wave47_UnitConfirmNoItem_ACall",
+      "slug": "vps_wave47_UnitConfirmNoItem_ACall",
+      "state": "implemented",
+      "source": "src/vps_wave47_UnitConfirmNoItem_ACall.cpp",
+      "headers": [
+        "include/vps_wave47_unit_confirm_no_item.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0020615C",
+          "source_name": "UnitConfirmNoItem::ACall(void)",
+          "reference_label": "UnitConfirmNoItem_ACall",
+          "cxx_symbol": "_ZN17UnitConfirmNoItem5ACallEv",
+          "retail_name": "UnitConfirmNoItem::ACall(void)",
+          "address": "0x0020615C",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_0020615C.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave47_UnitConfirmNoItem_GetName",
+      "slug": "vps_wave47_UnitConfirmNoItem_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave47_UnitConfirmNoItem_GetName.cpp",
+      "headers": [
+        "include/vps_wave47_unit_confirm_no_item.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00206180",
+          "source_name": "UnitConfirmNoItem::GetName(void)",
+          "reference_label": "UnitConfirmNoItem_GetName",
+          "cxx_symbol": "_ZN17UnitConfirmNoItem7GetNameEv",
+          "retail_name": "UnitConfirmNoItem::GetName(void)",
+          "address": "0x00206180",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_00206180.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave47_CEmotionController_SetEmotion",
+      "slug": "vps_wave47_CEmotionController_SetEmotion",
+      "state": "implemented",
+      "source": "src/vps_wave47_CEmotionController_SetEmotion.cpp",
+      "headers": [
+        "include/vps_wave47_c_emotion_controller.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00206E88",
+          "source_name": "CEmotionController::SetEmotion(Emotion::Type)",
+          "reference_label": "CEmotionController_SetEmotion",
+          "cxx_symbol": "_ZN18CEmotionController10SetEmotionEN7Emotion4TypeE",
+          "retail_name": "CEmotionController::SetEmotion(Emotion::Type)",
+          "address": "0x00206E88",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_00206E88.s"
+        }
+      ]
     }
   ]
 }

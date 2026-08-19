@@ -20529,6 +20529,33 @@
       "base_path": "build/tu-base/vps_wave46_MyRoomTopMenuItem_BuildW.o"
     },
     {
+      "name": "vps_wave47_CEmotionController_SetEmotion",
+      "target_path": "build/tu-targets/vps_wave47_CEmotionController_SetEmotion.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave47_CEmotionController_SetEmotion.o"
+    },
+    {
+      "name": "vps_wave47_UnitConfirmNoItem_ACall",
+      "target_path": "build/tu-targets/vps_wave47_UnitConfirmNoItem_ACall.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave47_UnitConfirmNoItem_ACall.o"
+    },
+    {
+      "name": "vps_wave47_UnitConfirmNoItem_GetName",
+      "target_path": "build/tu-targets/vps_wave47_UnitConfirmNoItem_GetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave47_UnitConfirmNoItem_GetName.o"
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "target_path": "build/tu-targets/vps_wave7_CameraBase_IsBlending.o",
       "metadata": {
