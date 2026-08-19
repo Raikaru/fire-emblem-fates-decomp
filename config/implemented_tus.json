@@ -47693,6 +47693,279 @@
           "reference_assembly": "asm/retail/fn_001EBA98.s"
         }
       ]
+    },
+    {
+      "name": "vps_wave41_Live2DHeartGauge_GetNeedPointPerHeart",
+      "slug": "vps_wave41_Live2DHeartGauge_GetNeedPointPerHeart",
+      "state": "implemented",
+      "source": "src/vps_wave41_Live2DHeartGauge_GetNeedPointPerHeart.cpp",
+      "headers": [
+        "include/vps_wave41_menu_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001EDA78",
+          "source_name": "Live2DHeartGauge::GetNeedPointPerHeart(void)",
+          "reference_label": "Live2DHeartGauge_GetNeedPointPerHeart",
+          "cxx_symbol": "_ZN16Live2DHeartGauge20GetNeedPointPerHeartEv",
+          "retail_name": "Live2DHeartGauge::GetNeedPointPerHeart(void)",
+          "address": "0x001EDA78",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_001EDA78.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave41_MI_DiningTopMenu_BuildW",
+      "slug": "vps_wave41_MI_DiningTopMenu_BuildW",
+      "state": "implemented",
+      "source": "src/vps_wave41_MI_DiningTopMenu_BuildW.cpp",
+      "headers": [
+        "include/vps_wave41_menu_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001EDAB4",
+          "source_name": "MI_DiningTopMenu::BuildW(void)",
+          "reference_label": "MI_DiningTopMenu_BuildW",
+          "cxx_symbol": "_ZN16MI_DiningTopMenu6BuildWEv",
+          "retail_name": "MI_DiningTopMenu::BuildW(void)",
+          "address": "0x001EDAB4",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_001EDAB4.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave41_MI_LeaveMenuBase_BuildW",
+      "slug": "vps_wave41_MI_LeaveMenuBase_BuildW",
+      "state": "implemented",
+      "source": "src/vps_wave41_MI_LeaveMenuBase_BuildW.cpp",
+      "headers": [
+        "include/vps_wave41_menu_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001EDDB4",
+          "source_name": "MI_LeaveMenuBase::BuildW(void)",
+          "reference_label": "MI_LeaveMenuBase_BuildW",
+          "cxx_symbol": "_ZN16MI_LeaveMenuBase6BuildWEv",
+          "retail_name": "MI_LeaveMenuBase::BuildW(void)",
+          "address": "0x001EDDB4",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_001EDDB4.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave41_MI_LilithMealYes_BCall",
+      "slug": "vps_wave41_MI_LilithMealYes_BCall",
+      "state": "implemented",
+      "source": "src/vps_wave41_MI_LilithMealYes_BCall.cpp",
+      "headers": [
+        "include/vps_wave41_menu_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001EDE28",
+          "source_name": "MI_LilithMealYes::BCall(void)",
+          "reference_label": "MI_LilithMealYes_BCall",
+          "cxx_symbol": "_ZN16MI_LilithMealYes5BCallEv",
+          "retail_name": "MI_LilithMealYes::BCall(void)",
+          "address": "0x001EDE28",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_001EDE28.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave41_MI_LilithMealYes_GetName",
+      "slug": "vps_wave41_MI_LilithMealYes_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave41_MI_LilithMealYes_GetName.cpp",
+      "headers": [
+        "include/vps_wave41_menu_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001EDE34",
+          "source_name": "MI_LilithMealYes::GetName(void)",
+          "reference_label": "MI_LilithMealYes_GetName",
+          "cxx_symbol": "_ZN16MI_LilithMealYes7GetNameEv",
+          "retail_name": "MI_LilithMealYes::GetName(void)",
+          "address": "0x001EDE34",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_001EDE34.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave41_NewLoveCheckItem_BCall",
+      "slug": "vps_wave41_NewLoveCheckItem_BCall",
+      "state": "implemented",
+      "source": "src/vps_wave41_NewLoveCheckItem_BCall.cpp",
+      "headers": [
+        "include/vps_wave41_menu_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001EE034",
+          "source_name": "NewLoveCheckItem::BCall(void)",
+          "reference_label": "NewLoveCheckItem_BCall",
+          "cxx_symbol": "_ZN16NewLoveCheckItem5BCallEv",
+          "retail_name": "NewLoveCheckItem::BCall(void)",
+          "address": "0x001EE034",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_001EE034.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave41_NewLoveCheckItem_GetName",
+      "slug": "vps_wave41_NewLoveCheckItem_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave41_NewLoveCheckItem_GetName.cpp",
+      "headers": [
+        "include/vps_wave41_menu_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001EE040",
+          "source_name": "NewLoveCheckItem::GetName(void)",
+          "reference_label": "NewLoveCheckItem_GetName",
+          "cxx_symbol": "_ZN16NewLoveCheckItem7GetNameEv",
+          "retail_name": "NewLoveCheckItem::GetName(void)",
+          "address": "0x001EE040",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_001EE040.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave41_OldLoveCheckItem_BCall",
+      "slug": "vps_wave41_OldLoveCheckItem_BCall",
+      "state": "implemented",
+      "source": "src/vps_wave41_OldLoveCheckItem_BCall.cpp",
+      "headers": [
+        "include/vps_wave41_menu_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001EE0F4",
+          "source_name": "OldLoveCheckItem::BCall(void)",
+          "reference_label": "OldLoveCheckItem_BCall",
+          "cxx_symbol": "_ZN16OldLoveCheckItem5BCallEv",
+          "retail_name": "OldLoveCheckItem::BCall(void)",
+          "address": "0x001EE0F4",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_001EE0F4.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave41_OldLoveCheckItem_GetName",
+      "slug": "vps_wave41_OldLoveCheckItem_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave41_OldLoveCheckItem_GetName.cpp",
+      "headers": [
+        "include/vps_wave41_menu_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001EE100",
+          "source_name": "OldLoveCheckItem::GetName(void)",
+          "reference_label": "OldLoveCheckItem_GetName",
+          "cxx_symbol": "_ZN16OldLoveCheckItem7GetNameEv",
+          "retail_name": "OldLoveCheckItem::GetName(void)",
+          "address": "0x001EE100",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_001EE100.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave41_ProcSoundMonitor_GetInstance",
+      "slug": "vps_wave41_ProcSoundMonitor_GetInstance",
+      "state": "implemented",
+      "source": "src/vps_wave41_ProcSoundMonitor_GetInstance.cpp",
+      "headers": [
+        "include/vps_wave41_menu_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001EF078",
+          "source_name": "ProcSoundMonitor::GetInstance(void)",
+          "reference_label": "ProcSoundMonitor_GetInstance",
+          "cxx_symbol": "_ZN16ProcSoundMonitor11GetInstanceEv",
+          "retail_name": "ProcSoundMonitor::GetInstance(void)",
+          "address": "0x001EF078",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_001EF078.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave41_ReleaseSceneData_Finalize",
+      "slug": "vps_wave41_ReleaseSceneData_Finalize",
+      "state": "implemented",
+      "source": "src/vps_wave41_ReleaseSceneData_Finalize.cpp",
+      "headers": [
+        "include/vps_wave41_menu_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001EF1E8",
+          "source_name": "ReleaseSceneData::Finalize(void)",
+          "reference_label": "ReleaseSceneData_Finalize",
+          "cxx_symbol": "_ZN16ReleaseSceneData8FinalizeEv",
+          "retail_name": "ReleaseSceneData::Finalize(void)",
+          "address": "0x001EF1E8",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_001EF1E8.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave41_ShortTalkFactory_GetAccessoryMID",
+      "slug": "vps_wave41_ShortTalkFactory_GetAccessoryMID",
+      "state": "implemented",
+      "source": "src/vps_wave41_ShortTalkFactory_GetAccessoryMID.cpp",
+      "headers": [
+        "include/vps_wave41_menu_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001EF224",
+          "source_name": "ShortTalkFactory::GetAccessoryMID(void)",
+          "reference_label": "ShortTalkFactory_GetAccessoryMID",
+          "cxx_symbol": "_ZN16ShortTalkFactory15GetAccessoryMIDEv",
+          "retail_name": "ShortTalkFactory::GetAccessoryMID(void)",
+          "address": "0x001EF224",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_001EF224.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave41_ShortTalkFactory_GetAccessoryFileName",
+      "slug": "vps_wave41_ShortTalkFactory_GetAccessoryFileName",
+      "state": "implemented",
+      "source": "src/vps_wave41_ShortTalkFactory_GetAccessoryFileName.cpp",
+      "headers": [
+        "include/vps_wave41_menu_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001EF230",
+          "source_name": "ShortTalkFactory::GetAccessoryFileName(void)",
+          "reference_label": "ShortTalkFactory_GetAccessoryFileName",
+          "cxx_symbol": "_ZN16ShortTalkFactory20GetAccessoryFileNameEv",
+          "retail_name": "ShortTalkFactory::GetAccessoryFileName(void)",
+          "address": "0x001EF230",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_001EF230.s"
+        }
+      ]
     }
   ]
 }
