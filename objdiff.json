@@ -20826,6 +20826,42 @@
       "base_path": "build/tu-base/vps_wave51_SystemMessageCaller_MessageClose.o"
     },
     {
+      "name": "vps_wave52_MI_DiningTopMenu_Cook_GetName",
+      "target_path": "build/tu-targets/vps_wave52_MI_DiningTopMenu_Cook_GetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave52_MI_DiningTopMenu_Cook_GetName.o"
+    },
+    {
+      "name": "vps_wave52_MI_JailTopMenu_Scout_GetName",
+      "target_path": "build/tu-targets/vps_wave52_MI_JailTopMenu_Scout_GetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave52_MI_JailTopMenu_Scout_GetName.o"
+    },
+    {
+      "name": "vps_wave52_MI_JailTopMenu_Status_GetName",
+      "target_path": "build/tu-targets/vps_wave52_MI_JailTopMenu_Status_GetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave52_MI_JailTopMenu_Status_GetName.o"
+    },
+    {
+      "name": "vps_wave52_RadialBlurController_Dispose",
+      "target_path": "build/tu-targets/vps_wave52_RadialBlurController_Dispose.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave52_RadialBlurController_Dispose.o"
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "target_path": "build/tu-targets/vps_wave7_CameraBase_IsBlending.o",
       "metadata": {

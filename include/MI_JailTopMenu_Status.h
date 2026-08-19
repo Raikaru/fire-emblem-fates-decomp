@@ -3,6 +3,7 @@
 
 struct MI_JailTopMenu_Status {
     int BuildAttribute(void);
+    const char *GetName(void);
 };
 
 #endif

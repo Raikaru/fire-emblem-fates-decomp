@@ -49208,6 +49208,90 @@
           "reference_assembly": "asm/retail/fn_00217E34.s"
         }
       ]
+    },
+    {
+      "name": "vps_wave52_MI_JailTopMenu_Scout_GetName",
+      "slug": "vps_wave52_MI_JailTopMenu_Scout_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave52_MI_JailTopMenu_Scout_GetName.cpp",
+      "headers": [
+        "include/MI_JailTopMenu_Scout.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00218E8C",
+          "source_name": "MI_JailTopMenu_Scout::GetName(void)",
+          "reference_label": "fn_00218E8C",
+          "cxx_symbol": "_ZN20MI_JailTopMenu_Scout7GetNameEv",
+          "retail_name": "MI_JailTopMenu_Scout::GetName(void)",
+          "address": "0x00218E8C",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_00218E8C.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave52_RadialBlurController_Dispose",
+      "slug": "vps_wave52_RadialBlurController_Dispose",
+      "state": "implemented",
+      "source": "src/vps_wave52_RadialBlurController_Dispose.cpp",
+      "headers": [
+        "include/vps_wave52_radial_blur_controller.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00219018",
+          "source_name": "RadialBlurController::Dispose(void)",
+          "reference_label": "fn_00219018",
+          "cxx_symbol": "_ZN20RadialBlurController7DisposeEv",
+          "retail_name": "RadialBlurController::Dispose(void)",
+          "address": "0x00219018",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_00219018.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave52_MI_DiningTopMenu_Cook_GetName",
+      "slug": "vps_wave52_MI_DiningTopMenu_Cook_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave52_MI_DiningTopMenu_Cook_GetName.cpp",
+      "headers": [
+        "include/MI_DiningTopMenu_Cook.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0021BE9C",
+          "source_name": "MI_DiningTopMenu_Cook::GetName(void)",
+          "reference_label": "fn_0021BE9C",
+          "cxx_symbol": "_ZN21MI_DiningTopMenu_Cook7GetNameEv",
+          "retail_name": "MI_DiningTopMenu_Cook::GetName(void)",
+          "address": "0x0021BE9C",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_0021BE9C.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave52_MI_JailTopMenu_Status_GetName",
+      "slug": "vps_wave52_MI_JailTopMenu_Status_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave52_MI_JailTopMenu_Status_GetName.cpp",
+      "headers": [
+        "include/MI_JailTopMenu_Status.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0021BF14",
+          "source_name": "MI_JailTopMenu_Status::GetName(void)",
+          "reference_label": "fn_0021BF14",
+          "cxx_symbol": "_ZN21MI_JailTopMenu_Status7GetNameEv",
+          "retail_name": "MI_JailTopMenu_Status::GetName(void)",
+          "address": "0x0021BF14",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_0021BF14.s"
+        }
+      ]
     }
   ]
 }

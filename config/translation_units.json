@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 2358,
-  "translation_unit_count": 3260,
+  "implemented_function_count": 2362,
+  "translation_unit_count": 3264,
   "translation_units": [
     {
       "name": "AICannon_GetExclusive",
@@ -51327,6 +51327,94 @@
       "function_count": 1
     },
     {
+      "name": "vps_wave52_MI_DiningTopMenu_Cook_GetName",
+      "slug": "vps_wave52_MI_DiningTopMenu_Cook_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave52_MI_DiningTopMenu_Cook_GetName.cpp",
+      "headers": [
+        "include/MI_DiningTopMenu_Cook.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0021BE9C",
+          "source_name": "MI_DiningTopMenu_Cook::GetName(void)",
+          "reference_label": "fn_0021BE9C",
+          "cxx_symbol": "_ZN21MI_DiningTopMenu_Cook7GetNameEv",
+          "retail_name": "MI_DiningTopMenu_Cook::GetName(void)",
+          "address": "0x0021BE9C",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_0021BE9C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave52_MI_JailTopMenu_Scout_GetName",
+      "slug": "vps_wave52_MI_JailTopMenu_Scout_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave52_MI_JailTopMenu_Scout_GetName.cpp",
+      "headers": [
+        "include/MI_JailTopMenu_Scout.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00218E8C",
+          "source_name": "MI_JailTopMenu_Scout::GetName(void)",
+          "reference_label": "fn_00218E8C",
+          "cxx_symbol": "_ZN20MI_JailTopMenu_Scout7GetNameEv",
+          "retail_name": "MI_JailTopMenu_Scout::GetName(void)",
+          "address": "0x00218E8C",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_00218E8C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave52_MI_JailTopMenu_Status_GetName",
+      "slug": "vps_wave52_MI_JailTopMenu_Status_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave52_MI_JailTopMenu_Status_GetName.cpp",
+      "headers": [
+        "include/MI_JailTopMenu_Status.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0021BF14",
+          "source_name": "MI_JailTopMenu_Status::GetName(void)",
+          "reference_label": "fn_0021BF14",
+          "cxx_symbol": "_ZN21MI_JailTopMenu_Status7GetNameEv",
+          "retail_name": "MI_JailTopMenu_Status::GetName(void)",
+          "address": "0x0021BF14",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_0021BF14.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave52_RadialBlurController_Dispose",
+      "slug": "vps_wave52_RadialBlurController_Dispose",
+      "state": "implemented",
+      "source": "src/vps_wave52_RadialBlurController_Dispose.cpp",
+      "headers": [
+        "include/vps_wave52_radial_blur_controller.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00219018",
+          "source_name": "RadialBlurController::Dispose(void)",
+          "reference_label": "fn_00219018",
+          "cxx_symbol": "_ZN20RadialBlurController7DisposeEv",
+          "retail_name": "RadialBlurController::Dispose(void)",
+          "address": "0x00219018",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_00219018.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "slug": "vps_wave7_CameraBase_IsBlending",
       "state": "implemented",
@@ -58316,11 +58404,10 @@
       "name": "MI_DiningTopMenu_Cook",
       "slug": "MI_DiningTopMenu_Cook",
       "state": "inventory",
-      "function_count": 3,
+      "function_count": 2,
       "function_labels": [
         "fn_0021BD64",
-        "fn_0021BDCC",
-        "fn_0021BE9C"
+        "fn_0021BDCC"
       ]
     },
     {
@@ -58510,21 +58597,19 @@
       "name": "MI_JailTopMenu_Scout",
       "slug": "MI_JailTopMenu_Scout",
       "state": "inventory",
-      "function_count": 3,
+      "function_count": 2,
       "function_labels": [
         "fn_00218DEC",
-        "fn_00218E40",
-        "fn_00218E8C"
+        "fn_00218E40"
       ]
     },
     {
       "name": "MI_JailTopMenu_Status",
       "slug": "MI_JailTopMenu_Status",
       "state": "inventory",
-      "function_count": 2,
+      "function_count": 1,
       "function_labels": [
-        "fn_0021BEC8",
-        "fn_0021BF14"
+        "fn_0021BEC8"
       ]
     },
     {
@@ -61287,12 +61372,11 @@
       "name": "RadialBlurController",
       "slug": "RadialBlurController",
       "state": "inventory",
-      "function_count": 5,
+      "function_count": 4,
       "function_labels": [
         "fn_00218F3C",
         "fn_00218FAC",
         "fn_00218FE8",
-        "fn_00219018",
         "fn_0021903C"
       ]
     },
