@@ -111,7 +111,7 @@ generating the inventory rewrites the shared manifest and `objdiff.json`; run
 it only as part of the pipeline. `verify_tus.py` checks the manifest against
 retail symbols, and the objdiff CLI produces `build/verify/Fates_report.json`.
 The current report's `measures` block reports 26,117 code-bearing functions,
-1,809 matched (6.9265%), 21,012 matched code bytes (0.3958%), and a 0.5011%
+1,810 matched (6.9304%), 21,036 matched code bytes (0.3963%), and a 0.5028%
 fuzzy-match score. These values are regenerated artifacts, not estimates.
 Thirty-nine reviewed VPS waves now cover 284 compact/accessor functions across `FileBase`,
 `VertexBuffer`, `TalkLog`, `Model`, `Unit`, Live2D, title, debug, castle,
