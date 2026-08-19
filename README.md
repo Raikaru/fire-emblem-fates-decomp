@@ -160,9 +160,9 @@ Wave34 adds 31 `ContentsUtil`, `DelayManager`, `EffectSystem`, `FaceInstance`,
 linking (five are standalone-exact in objdiff).
 Wave35 adds 16 `ProcAcceShop`, `ProcGameInfo`, `RelianceItem`, `RepeatNoItem`,
 `SoundActor3D`, `SoundPrivate`, `ToggleButton`, and `UnitListMenu` methods.
-Fourteen non-RTTI units are byte-identical in the canonical linker probe; the
-two deleting-destructor bodies are source-byte exact, while their separate
-RTTI/vtable sections still need linker placement.
+All 16 source sections are byte-identical after canonical ARMCC/WiBo linking,
+including the two deleting-destructor bodies via the repository's no-RTTI ABI
+stubs.
 The wave objects are independently reproducible with ARMCC/WiBo.
 
 The self-contained progress dashboard can be generated from the same evidence:
