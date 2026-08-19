@@ -20736,6 +20736,96 @@
       "base_path": "build/tu-base/vps_wave50_UnitConfirmYesItem_GetName.o"
     },
     {
+      "name": "vps_wave51_GameUserLinkExchange_Finalize",
+      "target_path": "build/tu-targets/vps_wave51_GameUserLinkExchange_Finalize.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave51_GameUserLinkExchange_Finalize.o"
+    },
+    {
+      "name": "vps_wave51_GameUserLinkExchange_GetCastle",
+      "target_path": "build/tu-targets/vps_wave51_GameUserLinkExchange_GetCastle.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave51_GameUserLinkExchange_GetCastle.o"
+    },
+    {
+      "name": "vps_wave51_GameUserLinkExchange_SetVisited",
+      "target_path": "build/tu-targets/vps_wave51_GameUserLinkExchange_SetVisited.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave51_GameUserLinkExchange_SetVisited.o"
+    },
+    {
+      "name": "vps_wave51_JobIntroStartCamera_Enter",
+      "target_path": "build/tu-targets/vps_wave51_JobIntroStartCamera_Enter.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave51_JobIntroStartCamera_Enter.o"
+    },
+    {
+      "name": "vps_wave51_MI_DiningCookingYes_GetName",
+      "target_path": "build/tu-targets/vps_wave51_MI_DiningCookingYes_GetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave51_MI_DiningCookingYes_GetName.o"
+    },
+    {
+      "name": "vps_wave51_MI_SpaTopMenu_Enter_GetName",
+      "target_path": "build/tu-targets/vps_wave51_MI_SpaTopMenu_Enter_GetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave51_MI_SpaTopMenu_Enter_GetName.o"
+    },
+    {
+      "name": "vps_wave51_MRTM_OtherCommunity_GetName",
+      "target_path": "build/tu-targets/vps_wave51_MRTM_OtherCommunity_GetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave51_MRTM_OtherCommunity_GetName.o"
+    },
+    {
+      "name": "vps_wave51_SystemMessageCaller_FadeIn",
+      "target_path": "build/tu-targets/vps_wave51_SystemMessageCaller_FadeIn.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave51_SystemMessageCaller_FadeIn.o"
+    },
+    {
+      "name": "vps_wave51_SystemMessageCaller_FadeOut",
+      "target_path": "build/tu-targets/vps_wave51_SystemMessageCaller_FadeOut.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave51_SystemMessageCaller_FadeOut.o"
+    },
+    {
+      "name": "vps_wave51_SystemMessageCaller_MessageClose",
+      "target_path": "build/tu-targets/vps_wave51_SystemMessageCaller_MessageClose.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave51_SystemMessageCaller_MessageClose.o"
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "target_path": "build/tu-targets/vps_wave7_CameraBase_IsBlending.o",
       "metadata": {

@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 2348,
-  "translation_unit_count": 3250,
+  "implemented_function_count": 2358,
+  "translation_unit_count": 3260,
   "translation_units": [
     {
       "name": "AICannon_GetExclusive",
@@ -51107,6 +51107,226 @@
       "function_count": 1
     },
     {
+      "name": "vps_wave51_GameUserLinkExchange_Finalize",
+      "slug": "vps_wave51_GameUserLinkExchange_Finalize",
+      "state": "implemented",
+      "source": "src/vps_wave51_GameUserLinkExchange_Finalize.cpp",
+      "headers": [
+        "include/vps_wave51_game_user_link_exchange.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00217E0C",
+          "source_name": "GameUserLinkExchange::Finalize(void)",
+          "reference_label": "fn_00217E0C",
+          "cxx_symbol": "_ZN20GameUserLinkExchange8FinalizeEv",
+          "retail_name": "GameUserLinkExchange::Finalize(void)",
+          "address": "0x00217E0C",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_00217E0C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave51_GameUserLinkExchange_GetCastle",
+      "slug": "vps_wave51_GameUserLinkExchange_GetCastle",
+      "state": "implemented",
+      "source": "src/vps_wave51_GameUserLinkExchange_GetCastle.cpp",
+      "headers": [
+        "include/vps_wave51_game_user_link_exchange.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00217E34",
+          "source_name": "GameUserLinkExchange::GetCastle(void)",
+          "reference_label": "fn_00217E34",
+          "cxx_symbol": "_ZN20GameUserLinkExchange9GetCastleEv",
+          "retail_name": "GameUserLinkExchange::GetCastle(void)",
+          "address": "0x00217E34",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_00217E34.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave51_GameUserLinkExchange_SetVisited",
+      "slug": "vps_wave51_GameUserLinkExchange_SetVisited",
+      "state": "implemented",
+      "source": "src/vps_wave51_GameUserLinkExchange_SetVisited.cpp",
+      "headers": [
+        "include/vps_wave51_game_user_link_exchange.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00217A48",
+          "source_name": "GameUserLinkExchange::SetVisited(void)",
+          "reference_label": "fn_00217A48",
+          "cxx_symbol": "_ZN20GameUserLinkExchange10SetVisitedEv",
+          "retail_name": "GameUserLinkExchange::SetVisited(void)",
+          "address": "0x00217A48",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_00217A48.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave51_JobIntroStartCamera_Enter",
+      "slug": "vps_wave51_JobIntroStartCamera_Enter",
+      "state": "implemented",
+      "source": "src/vps_wave51_JobIntroStartCamera_Enter.cpp",
+      "headers": [
+        "include/JobIntroStartCamera.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00215B74",
+          "source_name": "JobIntroStartCamera::Enter(void)",
+          "reference_label": "fn_00215B74",
+          "cxx_symbol": "_ZN19JobIntroStartCamera5EnterEv",
+          "retail_name": "JobIntroStartCamera::Enter(void)",
+          "address": "0x00215B74",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_00215B74.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave51_MI_DiningCookingYes_GetName",
+      "slug": "vps_wave51_MI_DiningCookingYes_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave51_MI_DiningCookingYes_GetName.cpp",
+      "headers": [
+        "include/MI_DiningCookingYes.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00215CB0",
+          "source_name": "MI_DiningCookingYes::GetName(void)",
+          "reference_label": "fn_00215CB0",
+          "cxx_symbol": "_ZN19MI_DiningCookingYes7GetNameEv",
+          "retail_name": "MI_DiningCookingYes::GetName(void)",
+          "address": "0x00215CB0",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_00215CB0.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave51_MI_SpaTopMenu_Enter_GetName",
+      "slug": "vps_wave51_MI_SpaTopMenu_Enter_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave51_MI_SpaTopMenu_Enter_GetName.cpp",
+      "headers": [
+        "include/MI_SpaTopMenu_Enter.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00216268",
+          "source_name": "MI_SpaTopMenu_Enter::GetName(void)",
+          "reference_label": "fn_00216268",
+          "cxx_symbol": "_ZN19MI_SpaTopMenu_Enter7GetNameEv",
+          "retail_name": "MI_SpaTopMenu_Enter::GetName(void)",
+          "address": "0x00216268",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_00216268.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave51_MRTM_OtherCommunity_GetName",
+      "slug": "vps_wave51_MRTM_OtherCommunity_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave51_MRTM_OtherCommunity_GetName.cpp",
+      "headers": [
+        "include/vps_wave51_mrtm_other_community.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_002162B8",
+          "source_name": "MRTM_OtherCommunity::GetName(void)",
+          "reference_label": "fn_002162B8",
+          "cxx_symbol": "_ZN19MRTM_OtherCommunity7GetNameEv",
+          "retail_name": "MRTM_OtherCommunity::GetName(void)",
+          "address": "0x002162B8",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_002162B8.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave51_SystemMessageCaller_FadeIn",
+      "slug": "vps_wave51_SystemMessageCaller_FadeIn",
+      "state": "implemented",
+      "source": "src/vps_wave51_SystemMessageCaller_FadeIn.cpp",
+      "headers": [
+        "include/vps_wave51_system_message_caller.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00216C08",
+          "source_name": "SystemMessageCaller::FadeIn(void)",
+          "reference_label": "fn_00216C08",
+          "cxx_symbol": "_ZN19SystemMessageCaller6FadeInEv",
+          "retail_name": "SystemMessageCaller::FadeIn(void)",
+          "address": "0x00216C08",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_00216C08.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave51_SystemMessageCaller_FadeOut",
+      "slug": "vps_wave51_SystemMessageCaller_FadeOut",
+      "state": "implemented",
+      "source": "src/vps_wave51_SystemMessageCaller_FadeOut.cpp",
+      "headers": [
+        "include/vps_wave51_system_message_caller.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00216C28",
+          "source_name": "SystemMessageCaller::FadeOut(void)",
+          "reference_label": "fn_00216C28",
+          "cxx_symbol": "_ZN19SystemMessageCaller7FadeOutEv",
+          "retail_name": "SystemMessageCaller::FadeOut(void)",
+          "address": "0x00216C28",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_00216C28.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave51_SystemMessageCaller_MessageClose",
+      "slug": "vps_wave51_SystemMessageCaller_MessageClose",
+      "state": "implemented",
+      "source": "src/vps_wave51_SystemMessageCaller_MessageClose.cpp",
+      "headers": [
+        "include/vps_wave51_system_message_caller.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00216B14",
+          "source_name": "SystemMessageCaller::MessageClose(void)",
+          "reference_label": "fn_00216B14",
+          "cxx_symbol": "_ZN19SystemMessageCaller12MessageCloseEv",
+          "retail_name": "SystemMessageCaller::MessageClose(void)",
+          "address": "0x00216B14",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_00216B14.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "slug": "vps_wave7_CameraBase_IsBlending",
       "state": "implemented",
@@ -56598,10 +56818,9 @@
       "name": "GameUserLinkExchange",
       "slug": "GameUserLinkExchange",
       "state": "inventory",
-      "function_count": 14,
+      "function_count": 11,
       "function_labels": [
         "fn_00217920",
-        "fn_00217A48",
         "fn_00217A64",
         "fn_00217AB4",
         "fn_00217B5C",
@@ -56610,8 +56829,6 @@
         "fn_00217CFC",
         "fn_00217D2C",
         "fn_00217D6C",
-        "fn_00217E0C",
-        "fn_00217E34",
         "fn_00217E54",
         "fn_00217EC8"
       ]
@@ -57565,10 +57782,9 @@
       "name": "JobIntroStartCamera",
       "slug": "JobIntroStartCamera",
       "state": "inventory",
-      "function_count": 4,
+      "function_count": 3,
       "function_labels": [
         "fn_00215ADC",
-        "fn_00215B74",
         "fn_00215B94",
         "fn_00215BC8"
       ]
@@ -58082,10 +58298,9 @@
       "name": "MI_DiningCookingYes",
       "slug": "MI_DiningCookingYes",
       "state": "inventory",
-      "function_count": 2,
+      "function_count": 1,
       "function_labels": [
-        "fn_00215C48",
-        "fn_00215CB0"
+        "fn_00215C48"
       ]
     },
     {
@@ -58509,10 +58724,9 @@
       "name": "MI_SpaTopMenu_Enter",
       "slug": "MI_SpaTopMenu_Enter",
       "state": "inventory",
-      "function_count": 2,
+      "function_count": 1,
       "function_labels": [
-        "fn_00216230",
-        "fn_00216268"
+        "fn_00216230"
       ]
     },
     {
@@ -58550,10 +58764,9 @@
       "name": "MRTM_OtherCommunity",
       "slug": "MRTM_OtherCommunity",
       "state": "inventory",
-      "function_count": 3,
+      "function_count": 2,
       "function_labels": [
         "fn_00216284",
-        "fn_002162B8",
         "fn_002162D8"
       ]
     },
@@ -62186,14 +62399,11 @@
       "name": "SystemMessageCaller",
       "slug": "SystemMessageCaller",
       "state": "inventory",
-      "function_count": 10,
+      "function_count": 7,
       "function_labels": [
         "fn_0019ACD8",
-        "fn_00216B14",
         "fn_00216B38",
         "fn_00216B90",
-        "fn_00216C08",
-        "fn_00216C28",
         "fn_00216C48",
         "fn_00216C80",
         "fn_003CF6A4",

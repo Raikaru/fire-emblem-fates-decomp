@@ -48998,6 +48998,216 @@
           "reference_assembly": "asm/retail/fn_00212C38.s"
         }
       ]
+    },
+    {
+      "name": "vps_wave51_JobIntroStartCamera_Enter",
+      "slug": "vps_wave51_JobIntroStartCamera_Enter",
+      "state": "implemented",
+      "source": "src/vps_wave51_JobIntroStartCamera_Enter.cpp",
+      "headers": [
+        "include/JobIntroStartCamera.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00215B74",
+          "source_name": "JobIntroStartCamera::Enter(void)",
+          "reference_label": "fn_00215B74",
+          "cxx_symbol": "_ZN19JobIntroStartCamera5EnterEv",
+          "retail_name": "JobIntroStartCamera::Enter(void)",
+          "address": "0x00215B74",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_00215B74.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave51_MI_DiningCookingYes_GetName",
+      "slug": "vps_wave51_MI_DiningCookingYes_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave51_MI_DiningCookingYes_GetName.cpp",
+      "headers": [
+        "include/MI_DiningCookingYes.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00215CB0",
+          "source_name": "MI_DiningCookingYes::GetName(void)",
+          "reference_label": "fn_00215CB0",
+          "cxx_symbol": "_ZN19MI_DiningCookingYes7GetNameEv",
+          "retail_name": "MI_DiningCookingYes::GetName(void)",
+          "address": "0x00215CB0",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_00215CB0.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave51_MI_SpaTopMenu_Enter_GetName",
+      "slug": "vps_wave51_MI_SpaTopMenu_Enter_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave51_MI_SpaTopMenu_Enter_GetName.cpp",
+      "headers": [
+        "include/MI_SpaTopMenu_Enter.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00216268",
+          "source_name": "MI_SpaTopMenu_Enter::GetName(void)",
+          "reference_label": "fn_00216268",
+          "cxx_symbol": "_ZN19MI_SpaTopMenu_Enter7GetNameEv",
+          "retail_name": "MI_SpaTopMenu_Enter::GetName(void)",
+          "address": "0x00216268",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_00216268.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave51_MRTM_OtherCommunity_GetName",
+      "slug": "vps_wave51_MRTM_OtherCommunity_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave51_MRTM_OtherCommunity_GetName.cpp",
+      "headers": [
+        "include/vps_wave51_mrtm_other_community.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_002162B8",
+          "source_name": "MRTM_OtherCommunity::GetName(void)",
+          "reference_label": "fn_002162B8",
+          "cxx_symbol": "_ZN19MRTM_OtherCommunity7GetNameEv",
+          "retail_name": "MRTM_OtherCommunity::GetName(void)",
+          "address": "0x002162B8",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_002162B8.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave51_SystemMessageCaller_MessageClose",
+      "slug": "vps_wave51_SystemMessageCaller_MessageClose",
+      "state": "implemented",
+      "source": "src/vps_wave51_SystemMessageCaller_MessageClose.cpp",
+      "headers": [
+        "include/vps_wave51_system_message_caller.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00216B14",
+          "source_name": "SystemMessageCaller::MessageClose(void)",
+          "reference_label": "fn_00216B14",
+          "cxx_symbol": "_ZN19SystemMessageCaller12MessageCloseEv",
+          "retail_name": "SystemMessageCaller::MessageClose(void)",
+          "address": "0x00216B14",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_00216B14.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave51_SystemMessageCaller_FadeIn",
+      "slug": "vps_wave51_SystemMessageCaller_FadeIn",
+      "state": "implemented",
+      "source": "src/vps_wave51_SystemMessageCaller_FadeIn.cpp",
+      "headers": [
+        "include/vps_wave51_system_message_caller.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00216C08",
+          "source_name": "SystemMessageCaller::FadeIn(void)",
+          "reference_label": "fn_00216C08",
+          "cxx_symbol": "_ZN19SystemMessageCaller6FadeInEv",
+          "retail_name": "SystemMessageCaller::FadeIn(void)",
+          "address": "0x00216C08",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_00216C08.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave51_SystemMessageCaller_FadeOut",
+      "slug": "vps_wave51_SystemMessageCaller_FadeOut",
+      "state": "implemented",
+      "source": "src/vps_wave51_SystemMessageCaller_FadeOut.cpp",
+      "headers": [
+        "include/vps_wave51_system_message_caller.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00216C28",
+          "source_name": "SystemMessageCaller::FadeOut(void)",
+          "reference_label": "fn_00216C28",
+          "cxx_symbol": "_ZN19SystemMessageCaller7FadeOutEv",
+          "retail_name": "SystemMessageCaller::FadeOut(void)",
+          "address": "0x00216C28",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_00216C28.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave51_GameUserLinkExchange_SetVisited",
+      "slug": "vps_wave51_GameUserLinkExchange_SetVisited",
+      "state": "implemented",
+      "source": "src/vps_wave51_GameUserLinkExchange_SetVisited.cpp",
+      "headers": [
+        "include/vps_wave51_game_user_link_exchange.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00217A48",
+          "source_name": "GameUserLinkExchange::SetVisited(void)",
+          "reference_label": "fn_00217A48",
+          "cxx_symbol": "_ZN20GameUserLinkExchange10SetVisitedEv",
+          "retail_name": "GameUserLinkExchange::SetVisited(void)",
+          "address": "0x00217A48",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_00217A48.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave51_GameUserLinkExchange_Finalize",
+      "slug": "vps_wave51_GameUserLinkExchange_Finalize",
+      "state": "implemented",
+      "source": "src/vps_wave51_GameUserLinkExchange_Finalize.cpp",
+      "headers": [
+        "include/vps_wave51_game_user_link_exchange.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00217E0C",
+          "source_name": "GameUserLinkExchange::Finalize(void)",
+          "reference_label": "fn_00217E0C",
+          "cxx_symbol": "_ZN20GameUserLinkExchange8FinalizeEv",
+          "retail_name": "GameUserLinkExchange::Finalize(void)",
+          "address": "0x00217E0C",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_00217E0C.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave51_GameUserLinkExchange_GetCastle",
+      "slug": "vps_wave51_GameUserLinkExchange_GetCastle",
+      "state": "implemented",
+      "source": "src/vps_wave51_GameUserLinkExchange_GetCastle.cpp",
+      "headers": [
+        "include/vps_wave51_game_user_link_exchange.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00217E34",
+          "source_name": "GameUserLinkExchange::GetCastle(void)",
+          "reference_label": "fn_00217E34",
+          "cxx_symbol": "_ZN20GameUserLinkExchange9GetCastleEv",
+          "retail_name": "GameUserLinkExchange::GetCastle(void)",
+          "address": "0x00217E34",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_00217E34.s"
+        }
+      ]
     }
   ]
 }

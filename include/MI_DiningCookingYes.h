@@ -4,6 +4,7 @@
 struct MI_DiningCookingYes {
     int ACall(void);
     int BCall(void);
+    const char *GetName(void);
 };
 
 #endif

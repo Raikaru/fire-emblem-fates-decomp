@@ -4,6 +4,7 @@
 struct MI_SpaTopMenu_Enter {
     ~MI_SpaTopMenu_Enter(void);
     int BuildAttribute(void);
+    const char *GetName(void);
 };
 
 #endif
