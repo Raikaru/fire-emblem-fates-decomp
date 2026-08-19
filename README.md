@@ -111,14 +111,14 @@ generating the inventory rewrites the shared manifest and `objdiff.json`; run
 it only as part of the pipeline. `verify_tus.py` checks the manifest against
 retail symbols, and the objdiff CLI produces `build/verify/Fates_report.json`.
 The current report's `measures` block reports 26,117 code-bearing functions,
-1,819 matched (6.9648%), 21,292 matched code bytes (0.4011%), and a 0.5146%
-fuzzy-match score across 3,214 logical translation units. These values are
-regenerated artifacts, not estimates. Forty-three reviewed VPS waves now cover
-312 compact/accessor functions across `FileBase`,
+1,822 matched (6.9763%), 21,440 matched code bytes (0.4039%), and a 0.5178%
+fuzzy-match score across 3,217 logical translation units. These values are
+regenerated artifacts, not estimates. Forty-four reviewed VPS waves now cover
+316 compact/accessor functions across `FileBase`,
 `VertexBuffer`, `TalkLog`, `Model`, `Unit`, Live2D, title, debug, castle,
 network, sound, save, reliance, family, versus, light, sortie menus, AI, animation,
 camera, `PartsData`, `SceneNode`, `AABB`, `ObjectBase`, `BattleUnit`,
-`VariableSizeDataManager`, `MoveTime`, `EffectCallback`, `prim::State`, `Path`, `ICamera`, `ITexture`, `Graphics`, `GetStereoCamera`, `AutoCamera`, `BattleUnit`, `EffectNode`, `FieldWorld`, `PlantModel`, `OldDocItem`, `ProcFormat`, `ProcLive2D`, `ProcMuseum`, `ProcMyRoom`, and related data/range classes. One hundred fifteen
+`VariableSizeDataManager`, `MoveTime`, `EffectCallback`, `prim::State`, `Path`, `ICamera`, `ITexture`, `Graphics`, `GetStereoCamera`, `AutoCamera`, `BattleUnit`, `EffectNode`, `FieldWorld`, `PlantModel`, `OldDocItem`, `ProcFormat`, `ProcLive2D`, `ProcMuseum`, `ProcMyRoom`, and related data/range classes. One hundred eighteen
 standalone wave objects are 100% matched in objdiff;
 the wave18 `SceneNode::SetLocalBox` object is also standalone-exact, while its
 literal-pool and relocation companions remain fuzzy in standalone objdiff but
@@ -196,6 +196,11 @@ Wave43 adds `ViewerUnitStatus::AbilityWindow::ToDetail`,
 `ViewerUnitStatus::AbilityWindow::ToSimple`, and `ViewerUnitStatus::HideHelp`
 from the `0x001F4000`–`0x001F8000` sweep. All three source sections are
 byte-identical after canonical ARMCC/WiBo linking on the VPS.
+Wave44 adds `ActionDualSupport::Leave`, `BasicMenuPosition::Set`,
+`BattleUnitResName::ClearEventAnims`, and `BattleUnitResName::ClearBattleAnims`
+from the `0x001F8000`–`0x001FC000` sweep. All four source sections are
+byte-identical after canonical ARMCC/WiBo linking on the VPS; the latter three
+are standalone-exact in objdiff.
 
 The self-contained progress dashboard can be generated from the same evidence:
 
