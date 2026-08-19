@@ -7,6 +7,6 @@ void GameLinkGlobalData::Finalize(void) {
         *reinterpret_cast<GameLinkGlobalData **>(g_GameLinkGlobalData + 4);
     if (value) {
         delete value;
+        *reinterpret_cast<GameLinkGlobalData **>(g_GameLinkGlobalData + 4) = 0;
     }
-    *reinterpret_cast<GameLinkGlobalData **>(g_GameLinkGlobalData + 4) = 0;
 }
