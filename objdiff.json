@@ -20367,6 +20367,42 @@
       "base_path": "build/tu-base/vps_wave43_ViewerUnitStatus_HideHelp.o"
     },
     {
+      "name": "vps_wave44_ActionDualSupport_Leave",
+      "target_path": "build/tu-targets/vps_wave44_ActionDualSupport_Leave.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave44_ActionDualSupport_Leave.o"
+    },
+    {
+      "name": "vps_wave44_BasicMenuPosition_Set",
+      "target_path": "build/tu-targets/vps_wave44_BasicMenuPosition_Set.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave44_BasicMenuPosition_Set.o"
+    },
+    {
+      "name": "vps_wave44_BattleUnitResName_ClearBattleAnims",
+      "target_path": "build/tu-targets/vps_wave44_BattleUnitResName_ClearBattleAnims.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave44_BattleUnitResName_ClearBattleAnims.o"
+    },
+    {
+      "name": "vps_wave44_BattleUnitResName_ClearEventAnims",
+      "target_path": "build/tu-targets/vps_wave44_BattleUnitResName_ClearEventAnims.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave44_BattleUnitResName_ClearEventAnims.o"
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "target_path": "build/tu-targets/vps_wave7_CameraBase_IsBlending.o",
       "metadata": {
@@ -21267,14 +21303,6 @@
     {
       "name": "BasicMenuItem",
       "target_path": "build/tu-targets/BasicMenuItem.o",
-      "metadata": {
-        "auto_generated": true,
-        "complete": false
-      }
-    },
-    {
-      "name": "BasicMenuPosition",
-      "target_path": "build/tu-targets/BasicMenuPosition.o",
       "metadata": {
         "auto_generated": true,
         "complete": false

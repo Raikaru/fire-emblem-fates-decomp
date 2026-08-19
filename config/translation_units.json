@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 2307,
-  "translation_unit_count": 3214,
+  "implemented_function_count": 2311,
+  "translation_unit_count": 3217,
   "translation_units": [
     {
       "name": "AICannon_GetExclusive",
@@ -50202,6 +50202,95 @@
       "function_count": 1
     },
     {
+      "name": "vps_wave44_ActionDualSupport_Leave",
+      "slug": "vps_wave44_ActionDualSupport_Leave",
+      "state": "implemented",
+      "source": "src/vps_wave44_ActionDualSupport_Leave.cpp",
+      "headers": [
+        "include/ActionDualSupport.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001F83A8",
+          "source_name": "ActionDualSupport::Leave(void)",
+          "reference_label": "ActionDualSupport_Leave",
+          "cxx_symbol": "_ZN17ActionDualSupport5LeaveEv",
+          "retail_name": "ActionDualSupport::Leave(void)",
+          "address": "0x001F83A8",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_001F83A8.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave44_BasicMenuPosition_Set",
+      "slug": "vps_wave44_BasicMenuPosition_Set",
+      "state": "implemented",
+      "source": "src/vps_wave44_BasicMenuPosition_Set.cpp",
+      "headers": [
+        "include/BasicMenuPosition.h",
+        "include/BasicMenu.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001F89BC",
+          "source_name": "BasicMenuPosition::Set(const BasicMenu*)",
+          "reference_label": "BasicMenuPosition_Set",
+          "cxx_symbol": "_ZN17BasicMenuPosition3SetEPK9BasicMenu",
+          "retail_name": "BasicMenuPosition::Set(const BasicMenu*)",
+          "address": "0x001F89BC",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_001F89BC.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave44_BattleUnitResName_ClearBattleAnims",
+      "slug": "vps_wave44_BattleUnitResName_ClearBattleAnims",
+      "state": "implemented",
+      "source": "src/vps_wave44_BattleUnitResName_ClearBattleAnims.cpp",
+      "headers": [
+        "include/vps_wave44_battle_unit_res_name.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001F8E20",
+          "source_name": "BattleUnitResName::ClearBattleAnims(void)",
+          "reference_label": "BattleUnitResName_ClearBattleAnims",
+          "cxx_symbol": "_ZN17BattleUnitResName16ClearBattleAnimsEv",
+          "retail_name": "BattleUnitResName::ClearBattleAnims(void)",
+          "address": "0x001F8E20",
+          "size": 56,
+          "reference_assembly": "asm/retail/fn_001F8E20.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave44_BattleUnitResName_ClearEventAnims",
+      "slug": "vps_wave44_BattleUnitResName_ClearEventAnims",
+      "state": "implemented",
+      "source": "src/vps_wave44_BattleUnitResName_ClearEventAnims.cpp",
+      "headers": [
+        "include/vps_wave44_battle_unit_res_name.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001F8D78",
+          "source_name": "BattleUnitResName::ClearEventAnims(void)",
+          "reference_label": "BattleUnitResName_ClearEventAnims",
+          "cxx_symbol": "_ZN17BattleUnitResName15ClearEventAnimsEv",
+          "retail_name": "BattleUnitResName::ClearEventAnims(void)",
+          "address": "0x001F8D78",
+          "size": 56,
+          "reference_assembly": "asm/retail/fn_001F8D78.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "slug": "vps_wave7_CameraBase_IsBlending",
       "state": "implemented",
@@ -51212,10 +51301,9 @@
       "name": "ActionDualSupport",
       "slug": "ActionDualSupport",
       "state": "inventory",
-      "function_count": 3,
+      "function_count": 2,
       "function_labels": [
         "fn_001F825C",
-        "fn_001F83A8",
         "fn_001F83C4"
       ]
     },
@@ -51847,15 +51935,6 @@
       ]
     },
     {
-      "name": "BasicMenuPosition",
-      "slug": "BasicMenuPosition",
-      "state": "inventory",
-      "function_count": 1,
-      "function_labels": [
-        "fn_001F89BC"
-      ]
-    },
-    {
       "name": "BattleArgs",
       "slug": "BattleArgs",
       "state": "inventory",
@@ -52150,14 +52229,12 @@
       "name": "BattleUnitResName",
       "slug": "BattleUnitResName",
       "state": "inventory",
-      "function_count": 18,
+      "function_count": 16,
       "function_labels": [
         "fn_001F8A14",
         "fn_001F8A84",
         "fn_001F8BEC",
-        "fn_001F8D78",
         "fn_001F8DB0",
-        "fn_001F8E20",
         "fn_001F8E58",
         "fn_001F8F3C",
         "fn_001F9118",

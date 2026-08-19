@@ -3,6 +3,7 @@
 
 struct ActionDualSupport {
     int GetAnim(void) const;
+    void Leave(void);
 };
 
 #endif
