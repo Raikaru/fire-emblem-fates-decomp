@@ -24,17 +24,20 @@ struct IndividualAnimeMenuItem : UnitMenuItem {
     int GetNum(void);
     int GetValue(void);
     const char* GetSubName(int);
+    int GetSubWidth(int);
     ~IndividualAnimeMenuItem(void);
 };
 
 struct IndividualEntrustMenuItem : UnitMenuItem {
     int GetNum(void);
     int GetValue(void);
+    int GetSubWidth(int);
     void SetValue(int);
     ~IndividualEntrustMenuItem(void);
 };
 
 struct IndividualSettingMenuItem {
+    const char* GetSubName(int);
     int GetSubWidth(int);
     int GetNum(void);
     int GetValue(void);

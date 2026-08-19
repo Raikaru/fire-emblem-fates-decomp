@@ -4,6 +4,7 @@
 struct MRTM_OtherCommunity_Disable {
     int BuildAttribute(void);
     int ACall(void);
+    const char *GetName(void);
 };
 
 #endif

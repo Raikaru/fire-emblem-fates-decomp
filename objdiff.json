@@ -20952,6 +20952,60 @@
       "base_path": "build/tu-base/vps_wave53_MRTM_MarriageCommunity_GetName.o"
     },
     {
+      "name": "vps_wave54_CastleDefendSettingSequence_GetInstance",
+      "target_path": "build/tu-targets/vps_wave54_CastleDefendSettingSequence_GetInstance.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave54_CastleDefendSettingSequence_GetInstance.o"
+    },
+    {
+      "name": "vps_wave54_IndividualAnimeMenuItem_GetSubWidth",
+      "target_path": "build/tu-targets/vps_wave54_IndividualAnimeMenuItem_GetSubWidth.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave54_IndividualAnimeMenuItem_GetSubWidth.o"
+    },
+    {
+      "name": "vps_wave54_IndividualEntrustMenuItem_GetSubWidth",
+      "target_path": "build/tu-targets/vps_wave54_IndividualEntrustMenuItem_GetSubWidth.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave54_IndividualEntrustMenuItem_GetSubWidth.o"
+    },
+    {
+      "name": "vps_wave54_IndividualSettingMenuItem_GetSubName",
+      "target_path": "build/tu-targets/vps_wave54_IndividualSettingMenuItem_GetSubName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave54_IndividualSettingMenuItem_GetSubName.o"
+    },
+    {
+      "name": "vps_wave54_MI_MagicCardShopTopMenu_Buy_GetName",
+      "target_path": "build/tu-targets/vps_wave54_MI_MagicCardShopTopMenu_Buy_GetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave54_MI_MagicCardShopTopMenu_Buy_GetName.o"
+    },
+    {
+      "name": "vps_wave54_MRTM_OtherCommunity_Disable_GetName",
+      "target_path": "build/tu-targets/vps_wave54_MRTM_OtherCommunity_Disable_GetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave54_MRTM_OtherCommunity_Disable_GetName.o"
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "target_path": "build/tu-targets/vps_wave7_CameraBase_IsBlending.o",
       "metadata": {

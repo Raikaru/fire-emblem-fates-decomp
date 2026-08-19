@@ -49502,6 +49502,132 @@
           "reference_assembly": "asm/retail/fn_0021E11C.s"
         }
       ]
+    },
+    {
+      "name": "vps_wave54_IndividualAnimeMenuItem_GetSubWidth",
+      "slug": "vps_wave54_IndividualAnimeMenuItem_GetSubWidth",
+      "state": "implemented",
+      "source": "src/vps_wave54_IndividualAnimeMenuItem_GetSubWidth.cpp",
+      "headers": [
+        "include/IndividualMenus.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_002205EC",
+          "source_name": "IndividualAnimeMenuItem::GetSubWidth(int)",
+          "reference_label": "IndividualAnimeMenuItem_GetSubWidth",
+          "cxx_symbol": "_ZN23IndividualAnimeMenuItem11GetSubWidthEi",
+          "retail_name": "IndividualAnimeMenuItem::GetSubWidth(int)",
+          "address": "0x002205EC",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_002205EC.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave54_IndividualEntrustMenuItem_GetSubWidth",
+      "slug": "vps_wave54_IndividualEntrustMenuItem_GetSubWidth",
+      "state": "implemented",
+      "source": "src/vps_wave54_IndividualEntrustMenuItem_GetSubWidth.cpp",
+      "headers": [
+        "include/IndividualMenus.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_002214E8",
+          "source_name": "IndividualEntrustMenuItem::GetSubWidth(int)",
+          "reference_label": "IndividualEntrustMenuItem_GetSubWidth",
+          "cxx_symbol": "_ZN25IndividualEntrustMenuItem11GetSubWidthEi",
+          "retail_name": "IndividualEntrustMenuItem::GetSubWidth(int)",
+          "address": "0x002214E8",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_002214E8.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave54_IndividualSettingMenuItem_GetSubName",
+      "slug": "vps_wave54_IndividualSettingMenuItem_GetSubName",
+      "state": "implemented",
+      "source": "src/vps_wave54_IndividualSettingMenuItem_GetSubName.cpp",
+      "headers": [
+        "include/IndividualMenus.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00221664",
+          "source_name": "IndividualSettingMenuItem::GetSubName(int)",
+          "reference_label": "IndividualSettingMenuItem_GetSubName",
+          "cxx_symbol": "_ZN25IndividualSettingMenuItem10GetSubNameEi",
+          "retail_name": "IndividualSettingMenuItem::GetSubName(int)",
+          "address": "0x00221664",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_00221664.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave54_CastleDefendSettingSequence_GetInstance",
+      "slug": "vps_wave54_CastleDefendSettingSequence_GetInstance",
+      "state": "implemented",
+      "source": "src/vps_wave54_CastleDefendSettingSequence_GetInstance.cpp",
+      "headers": [
+        "include/vps_wave54_castle_defend_setting_sequence.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00222BDC",
+          "source_name": "CastleDefendSettingSequence::GetInstance(void)",
+          "reference_label": "CastleDefendSettingSequence_GetInstance",
+          "cxx_symbol": "_ZN27CastleDefendSettingSequence11GetInstanceEv",
+          "retail_name": "CastleDefendSettingSequence::GetInstance(void)",
+          "address": "0x00222BDC",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_00222BDC.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave54_MI_MagicCardShopTopMenu_Buy_GetName",
+      "slug": "vps_wave54_MI_MagicCardShopTopMenu_Buy_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave54_MI_MagicCardShopTopMenu_Buy_GetName.cpp",
+      "headers": [
+        "include/MI_MagicCardShopTopMenu_Buy.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00223290",
+          "source_name": "MI_MagicCardShopTopMenu_Buy::GetName(void)",
+          "reference_label": "MI_MagicCardShopTopMenu_Buy_GetName",
+          "cxx_symbol": "_ZN27MI_MagicCardShopTopMenu_Buy7GetNameEv",
+          "retail_name": "MI_MagicCardShopTopMenu_Buy::GetName(void)",
+          "address": "0x00223290",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_00223290.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave54_MRTM_OtherCommunity_Disable_GetName",
+      "slug": "vps_wave54_MRTM_OtherCommunity_Disable_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave54_MRTM_OtherCommunity_Disable_GetName.cpp",
+      "headers": [
+        "include/MRTM_OtherCommunity_Disable.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_002232BC",
+          "source_name": "MRTM_OtherCommunity_Disable::GetName(void)",
+          "reference_label": "MRTM_OtherCommunity_Disable_GetName",
+          "cxx_symbol": "_ZN27MRTM_OtherCommunity_Disable7GetNameEv",
+          "retail_name": "MRTM_OtherCommunity_Disable::GetName(void)",
+          "address": "0x002232BC",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_002232BC.s"
+        }
+      ]
     }
   ]
 }
