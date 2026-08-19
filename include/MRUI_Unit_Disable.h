@@ -4,6 +4,7 @@
 struct MRUI_Unit_Disable {
     int BuildAttribute(void);
     int ACall(void);
+    void OnSelect(void) __attribute__((noinline));
 };
 
 #endif

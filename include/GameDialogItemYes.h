@@ -5,6 +5,7 @@ struct GameDialogItemYes {
     ~GameDialogItemYes(void);
     int ACall(void);
     int BCall(void);
+    const char *GetName(void) __attribute__((noinline));
 };
 
 #endif

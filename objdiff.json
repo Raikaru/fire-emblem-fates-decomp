@@ -20448,6 +20448,87 @@
       "base_path": "build/tu-base/vps_wave45_CastleLowerDrawer_SetupTimeInfo.o"
     },
     {
+      "name": "vps_wave46_CastleLowerDrawer_CardInfo",
+      "target_path": "build/tu-targets/vps_wave46_CastleLowerDrawer_CardInfo.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave46_CastleLowerDrawer_CardInfo.o"
+    },
+    {
+      "name": "vps_wave46_CastleLowerDrawer_SetupTradeInfo",
+      "target_path": "build/tu-targets/vps_wave46_CastleLowerDrawer_SetupTradeInfo.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave46_CastleLowerDrawer_SetupTradeInfo.o"
+    },
+    {
+      "name": "vps_wave46_CommonWaitMessage_IsAlive",
+      "target_path": "build/tu-targets/vps_wave46_CommonWaitMessage_IsAlive.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave46_CommonWaitMessage_IsAlive.o"
+    },
+    {
+      "name": "vps_wave46_FlagManagerNoName_Set",
+      "target_path": "build/tu-targets/vps_wave46_FlagManagerNoName_Set.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave46_FlagManagerNoName_Set.o"
+    },
+    {
+      "name": "vps_wave46_GameDialogItemYes_GetName",
+      "target_path": "build/tu-targets/vps_wave46_GameDialogItemYes_GetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave46_GameDialogItemYes_GetName.o"
+    },
+    {
+      "name": "vps_wave46_MRUI_Unit_Disable_OnSelect",
+      "target_path": "build/tu-targets/vps_wave46_MRUI_Unit_Disable_OnSelect.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave46_MRUI_Unit_Disable_OnSelect.o"
+    },
+    {
+      "name": "vps_wave46_MealConfirmDialog_PoseItem",
+      "target_path": "build/tu-targets/vps_wave46_MealConfirmDialog_PoseItem.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave46_MealConfirmDialog_PoseItem.o"
+    },
+    {
+      "name": "vps_wave46_MyRoomTopMenuItem_BCall",
+      "target_path": "build/tu-targets/vps_wave46_MyRoomTopMenuItem_BCall.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave46_MyRoomTopMenuItem_BCall.o"
+    },
+    {
+      "name": "vps_wave46_MyRoomTopMenuItem_BuildW",
+      "target_path": "build/tu-targets/vps_wave46_MyRoomTopMenuItem_BuildW.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave46_MyRoomTopMenuItem_BuildW.o"
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "target_path": "build/tu-targets/vps_wave7_CameraBase_IsBlending.o",
       "metadata": {
@@ -23178,14 +23259,6 @@
       }
     },
     {
-      "name": "GameDialogItemYes",
-      "target_path": "build/tu-targets/GameDialogItemYes.o",
-      "metadata": {
-        "auto_generated": true,
-        "complete": false
-      }
-    },
-    {
       "name": "GameDialogYesNo",
       "target_path": "build/tu-targets/GameDialogYesNo.o",
       "metadata": {
@@ -25180,14 +25253,6 @@
     {
       "name": "MyRoomTopMenu",
       "target_path": "build/tu-targets/MyRoomTopMenu.o",
-      "metadata": {
-        "auto_generated": true,
-        "complete": false
-      }
-    },
-    {
-      "name": "MyRoomTopMenuItem",
-      "target_path": "build/tu-targets/MyRoomTopMenuItem.o",
       "metadata": {
         "auto_generated": true,
         "complete": false

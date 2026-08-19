@@ -3,6 +3,7 @@
 
 struct MealConfirmDialog {
     int BCall(void);
+    void PoseItem(void) __attribute__((noinline));
 };
 
 #endif

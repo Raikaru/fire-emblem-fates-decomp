@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 2316,
-  "translation_unit_count": 3222,
+  "implemented_function_count": 2325,
+  "translation_unit_count": 3229,
   "translation_units": [
     {
       "name": "AICannon_GetExclusive",
@@ -50401,6 +50401,204 @@
       "function_count": 1
     },
     {
+      "name": "vps_wave46_CastleLowerDrawer_CardInfo",
+      "slug": "vps_wave46_CastleLowerDrawer_CardInfo",
+      "state": "implemented",
+      "source": "src/vps_wave46_CastleLowerDrawer_CardInfo.cpp",
+      "headers": [
+        "include/vps_wave46_castle_lower_drawer.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00200CF0",
+          "source_name": "CastleLowerDrawer::CardInfo::CardInfo(void)",
+          "reference_label": "CastleLowerDrawer_CardInfo_Ctor",
+          "cxx_symbol": "_ZN17CastleLowerDrawer8CardInfoC1Ev",
+          "retail_name": "CastleLowerDrawer::CardInfo::CardInfo(void)",
+          "address": "0x00200CF0",
+          "size": 64,
+          "reference_assembly": "asm/retail/fn_00200CF0.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave46_CastleLowerDrawer_SetupTradeInfo",
+      "slug": "vps_wave46_CastleLowerDrawer_SetupTradeInfo",
+      "state": "implemented",
+      "source": "src/vps_wave46_CastleLowerDrawer_SetupTradeInfo.cpp",
+      "headers": [
+        "include/vps_wave46_castle_lower_drawer.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00200A34",
+          "source_name": "CastleLowerDrawer::SetupTradeInfo(const CastleLowerDrawer::TradeInfo&)",
+          "reference_label": "CastleLowerDrawer_SetupTradeInfo",
+          "cxx_symbol": "_ZN17CastleLowerDrawer14SetupTradeInfoERKNS_9TradeInfoE",
+          "retail_name": "CastleLowerDrawer::SetupTradeInfo(const CastleLowerDrawer::TradeInfo&)",
+          "address": "0x00200A34",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_00200A34.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave46_CommonWaitMessage_IsAlive",
+      "slug": "vps_wave46_CommonWaitMessage_IsAlive",
+      "state": "implemented",
+      "source": "src/vps_wave46_CommonWaitMessage_IsAlive.cpp",
+      "headers": [
+        "include/vps_wave46_common_wait_message.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_002028D8",
+          "source_name": "CommonWaitMessage::IsAlive(void)",
+          "reference_label": "CommonWaitMessage_IsAlive",
+          "cxx_symbol": "_ZN17CommonWaitMessage7IsAliveEv",
+          "retail_name": "CommonWaitMessage::IsAlive(void)",
+          "address": "0x002028D8",
+          "size": 44,
+          "reference_assembly": "asm/retail/fn_002028D8.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave46_FlagManagerNoName_Set",
+      "slug": "vps_wave46_FlagManagerNoName_Set",
+      "state": "implemented",
+      "source": "src/vps_wave46_FlagManagerNoName_Set.cpp",
+      "headers": [
+        "include/FlagManagerNoName.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00202BDC",
+          "source_name": "FlagManagerNoName::Set(int)",
+          "reference_label": "FlagManagerNoName_Set",
+          "cxx_symbol": "_ZN17FlagManagerNoName3SetEi",
+          "retail_name": "FlagManagerNoName::Set(int)",
+          "address": "0x00202BDC",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_00202BDC.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave46_GameDialogItemYes_GetName",
+      "slug": "vps_wave46_GameDialogItemYes_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave46_GameDialogItemYes_GetName.cpp",
+      "headers": [
+        "include/GameDialogItemYes.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00202CF0",
+          "source_name": "GameDialogItemYes::GetName(void)",
+          "reference_label": "GameDialogItemYes_GetName",
+          "cxx_symbol": "_ZN17GameDialogItemYes7GetNameEv",
+          "retail_name": "GameDialogItemYes::GetName(void)",
+          "address": "0x00202CF0",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_00202CF0.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave46_MRUI_Unit_Disable_OnSelect",
+      "slug": "vps_wave46_MRUI_Unit_Disable_OnSelect",
+      "state": "implemented",
+      "source": "src/vps_wave46_MRUI_Unit_Disable_OnSelect.cpp",
+      "headers": [
+        "include/MRUI_Unit_Disable.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_002039A4",
+          "source_name": "MRUI_Unit_Disable::OnSelect(void)",
+          "reference_label": "MRUI_Unit_Disable_OnSelect",
+          "cxx_symbol": "_ZN16MRUI_Unit_Disable8OnSelectEv",
+          "retail_name": "MRUI_Unit_Disable::OnSelect(void)",
+          "address": "0x002039A4",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_002039A4.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave46_MealConfirmDialog_PoseItem",
+      "slug": "vps_wave46_MealConfirmDialog_PoseItem",
+      "state": "implemented",
+      "source": "src/vps_wave46_MealConfirmDialog_PoseItem.cpp",
+      "headers": [
+        "include/MealConfirmDialog.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_002039C0",
+          "source_name": "MealConfirmDialog::PoseItem(void)",
+          "reference_label": "MealConfirmDialog_PoseItem",
+          "cxx_symbol": "_ZN17MealConfirmDialog8PoseItemEv",
+          "retail_name": "MealConfirmDialog::PoseItem(void)",
+          "address": "0x002039C0",
+          "size": 44,
+          "reference_assembly": "asm/retail/fn_002039C0.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave46_MyRoomTopMenuItem_BCall",
+      "slug": "vps_wave46_MyRoomTopMenuItem_BCall",
+      "state": "implemented",
+      "source": "src/vps_wave46_MyRoomTopMenuItem_BCall.cpp",
+      "headers": [
+        "include/MyRoomTopMenuItem.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00203A04",
+          "source_name": "MyRoomTopMenuItem::BCall(void)",
+          "reference_label": "MyRoomTopMenuItem_BCall",
+          "cxx_symbol": "_ZN17MyRoomTopMenuItem5BCallEv",
+          "retail_name": "MyRoomTopMenuItem::BCall(void)",
+          "address": "0x00203A04",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_00203A04.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave46_MyRoomTopMenuItem_BuildW",
+      "slug": "vps_wave46_MyRoomTopMenuItem_BuildW",
+      "state": "implemented",
+      "source": "src/vps_wave46_MyRoomTopMenuItem_BuildW.cpp",
+      "headers": [
+        "include/MyRoomTopMenuItem.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00203A28",
+          "source_name": "MyRoomTopMenuItem::BuildW(void)",
+          "reference_label": "MyRoomTopMenuItem_BuildW",
+          "cxx_symbol": "_ZN17MyRoomTopMenuItem6BuildWEv",
+          "retail_name": "MyRoomTopMenuItem::BuildW(void)",
+          "address": "0x00203A28",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_00203A28.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "slug": "vps_wave7_CameraBase_IsBlending",
       "state": "implemented",
@@ -52941,7 +53139,7 @@
       "name": "CastleLowerDrawer",
       "slug": "CastleLowerDrawer",
       "state": "inventory",
-      "function_count": 25,
+      "function_count": 23,
       "function_labels": [
         "fn_001FD0E0",
         "fn_001FD240",
@@ -52956,10 +53154,8 @@
         "fn_001FFF68",
         "fn_002001DC",
         "fn_002009F0",
-        "fn_00200A34",
         "fn_00200A4C",
         "fn_00200B68",
-        "fn_00200CF0",
         "fn_00200D30",
         "fn_00200D6C",
         "fn_00200F58",
@@ -53340,11 +53536,10 @@
       "name": "CommonWaitMessage",
       "slug": "CommonWaitMessage",
       "state": "inventory",
-      "function_count": 4,
+      "function_count": 3,
       "function_labels": [
         "fn_00202650",
         "fn_00202844",
-        "fn_002028D8",
         "fn_00202904"
       ]
     },
@@ -55006,11 +55201,10 @@
       "name": "FlagManagerNoName",
       "slug": "FlagManagerNoName",
       "state": "inventory",
-      "function_count": 6,
+      "function_count": 5,
       "function_labels": [
         "fn_0012A0C0",
         "fn_00202AF8",
-        "fn_00202BDC",
         "fn_00202C74",
         "fn_00202CB4",
         "fn_0050C9A4"
@@ -55398,15 +55592,6 @@
       "function_count": 1,
       "function_labels": [
         "fn_001C68C8"
-      ]
-    },
-    {
-      "name": "GameDialogItemYes",
-      "slug": "GameDialogItemYes",
-      "state": "inventory",
-      "function_count": 1,
-      "function_labels": [
-        "fn_00202CF0"
       ]
     },
     {
@@ -57921,9 +58106,8 @@
       "name": "MRUI_Unit_Disable",
       "slug": "MRUI_Unit_Disable",
       "state": "inventory",
-      "function_count": 2,
+      "function_count": 1,
       "function_labels": [
-        "fn_002039A4",
         "fn_002039A8"
       ]
     },
@@ -58218,9 +58402,8 @@
       "name": "MealConfirmDialog",
       "slug": "MealConfirmDialog",
       "state": "inventory",
-      "function_count": 2,
+      "function_count": 1,
       "function_labels": [
-        "fn_002039C0",
         "fn_002039EC"
       ]
     },
@@ -58667,16 +58850,6 @@
       "function_count": 1,
       "function_labels": [
         "fn_001C9A54"
-      ]
-    },
-    {
-      "name": "MyRoomTopMenuItem",
-      "slug": "MyRoomTopMenuItem",
-      "state": "inventory",
-      "function_count": 2,
-      "function_labels": [
-        "fn_00203A04",
-        "fn_00203A28"
       ]
     },
     {

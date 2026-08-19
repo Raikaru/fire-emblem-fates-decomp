@@ -6,6 +6,7 @@ struct Edit {
     unsigned char pad[0x2a];
     signed char voiceType;
 
+    void Clear(void);
     void SetVoiceType(int voiceType);
 };
 }

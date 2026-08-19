@@ -111,10 +111,10 @@ generating the inventory rewrites the shared manifest and `objdiff.json`; run
 it only as part of the pipeline. `verify_tus.py` checks the manifest against
 retail symbols, and the objdiff CLI produces `build/verify/Fates_report.json`.
 The current report's `measures` block reports 26,117 code-bearing functions,
-1,826 matched (6.9916%), 21,508 matched code bytes (0.4052%), and a 0.5196%
-fuzzy-match score across 3,222 logical translation units. These values are
-regenerated artifacts, not estimates. Forty-five reviewed VPS waves now cover
-321 compact/accessor functions across `FileBase`,
+1,831 matched (7.0108%), 21,688 matched code bytes (0.4085%), and a 0.5243%
+fuzzy-match score across 3,229 logical translation units. These values are
+regenerated artifacts, not estimates. Forty-six reviewed VPS waves now cover
+330 compact/accessor functions across `FileBase`,
 `VertexBuffer`, `TalkLog`, `Model`, `Unit`, Live2D, title, debug, castle,
 network, sound, save, reliance, family, versus, light, sortie menus, AI, animation,
 camera, `PartsData`, `SceneNode`, `AABB`, `ObjectBase`, `BattleUnit`,
@@ -206,6 +206,11 @@ methods, and `CastleLowerDrawer::SetupTimeInfo` from the
 `0x001FC000`–`0x00200000` sweep. All five source sections are byte-identical
 after canonical ARMCC/WiBo linking on the VPS; the four menu/time methods are
 standalone-exact in objdiff.
+Wave46 adds nine `CastleLowerDrawer`, `CommonWaitMessage`, flag-manager,
+`MyRoomTopMenuItem`, `GameDialogItemYes`, `MRUI_Unit_Disable`, and
+`MealConfirmDialog` methods from the `0x00200000`–`0x00204000` sweep. All nine
+source sections are byte-identical after canonical ARMCC/WiBo linking on the
+VPS; five are standalone-exact in objdiff.
 
 The self-contained progress dashboard can be generated from the same evidence:
 
