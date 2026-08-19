@@ -111,9 +111,10 @@ generating the inventory rewrites the shared manifest and `objdiff.json`; run
 it only as part of the pipeline. `verify_tus.py` checks the manifest against
 retail symbols, and the objdiff CLI produces `build/verify/Fates_report.json`.
 The current report's `measures` block reports 26,117 code-bearing functions,
-1,819 matched (6.9648%), 21,292 matched code bytes (0.4011%), and a 0.5119%
-fuzzy-match score. These values are regenerated artifacts, not estimates.
-Forty-two reviewed VPS waves now cover 309 compact/accessor functions across `FileBase`,
+1,819 matched (6.9648%), 21,292 matched code bytes (0.4011%), and a 0.5146%
+fuzzy-match score across 3,214 logical translation units. These values are
+regenerated artifacts, not estimates. Forty-three reviewed VPS waves now cover
+312 compact/accessor functions across `FileBase`,
 `VertexBuffer`, `TalkLog`, `Model`, `Unit`, Live2D, title, debug, castle,
 network, sound, save, reliance, family, versus, light, sortie menus, AI, animation,
 camera, `PartsData`, `SceneNode`, `AABB`, `ObjectBase`, `BattleUnit`,
@@ -191,6 +192,10 @@ Wave42 adds five `TalkWindowDrawer`, `TalkCodeDisposer`, and
 `ViewerUnitStatus::AbilityWindow` dispatch/cleanup methods from the
 `0x001F0000`–`0x001F4000` sweep. All five source sections are byte-identical
 after canonical ARMCC/WiBo linking on the VPS.
+Wave43 adds `ViewerUnitStatus::AbilityWindow::ToDetail`,
+`ViewerUnitStatus::AbilityWindow::ToSimple`, and `ViewerUnitStatus::HideHelp`
+from the `0x001F4000`–`0x001F8000` sweep. All three source sections are
+byte-identical after canonical ARMCC/WiBo linking on the VPS.
 
 The self-contained progress dashboard can be generated from the same evidence:
 
