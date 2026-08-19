@@ -3,8 +3,10 @@
 
 struct CameraButtonController {
     void Disable(void);
+    static void SetDisabled(bool disabled);
+    static void Hide(void);
+    static void Show(void);
+    static int IsDisable(void);
 };
-
-void SetDisabled(bool disabled);
 
 #endif

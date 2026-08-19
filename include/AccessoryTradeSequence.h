@@ -2,6 +2,9 @@
 #define FATES_ACCESSORY_TRADE_SEQUENCE_H
 
 struct AccessoryTradeSequence {
+    struct ATCYesItem {
+        const char *GetName(void);
+    };
     struct ATMenu {
         int RCall(void);
     };

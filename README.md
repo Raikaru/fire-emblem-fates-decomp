@@ -19,9 +19,9 @@ reconstructed.
   reconstruction, and a Nintendo-signed repacked CCI are not yet complete.
 
 The numbers below are the values observed from the current registries and
-`config/implemented_tus.json`: 2,326 implemented TUs and 2,362 implemented
-functions; the regenerated manifest holds 3,264 logical TUs (938 inventory +
-2,326 implemented). Keep both registries synchronized by running the
+`config/implemented_tus.json`: 2,336 implemented TUs and 2,372 implemented
+functions; the regenerated manifest holds 3,273 logical TUs (937 inventory +
+2,336 implemented). Keep both registries synchronized by running the
 documented inventory pipeline; do not hand-edit generated files.
 
 ## Toolchain
@@ -111,10 +111,10 @@ generating the inventory rewrites the shared manifest and `objdiff.json`; run
 it only as part of the pipeline. `verify_tus.py` checks the manifest against
 retail symbols, and the objdiff CLI produces `build/verify/Fates_report.json`.
 The current report's `measures` block reports 26,117 code-bearing functions,
-1,833 matched (7.0184%), 21,744 matched code bytes (0.4096%), and a 0.5436%
-fuzzy-match score across 3,264 logical translation units. These values are
-regenerated artifacts, not estimates. Fifty-two reviewed VPS waves now cover
-367 compact/accessor functions across `FileBase`,
+1,833 matched (7.0184%), 21,744 matched code bytes (0.4096%), and a 0.5470%
+fuzzy-match score across 3,273 logical translation units. These values are
+regenerated artifacts, not estimates. Fifty-three reviewed VPS waves now cover
+377 compact/accessor functions across `FileBase`,
 `VertexBuffer`, `TalkLog`, `Model`, `Unit`, Live2D, title, debug, castle,
 network, sound, save, reliance, family, versus, light, sortie menus, AI, animation,
 camera, `PartsData`, `SceneNode`, `AABB`, `ObjectBase`, `BattleUnit`,
@@ -241,6 +241,10 @@ Wave52 adds four `MI_JailTopMenu`, `MI_DiningTopMenu`, and
 four source sections are byte-identical after canonical ARMCC/WiBo linking on
 the VPS; their literal-pool and relocation companions remain fuzzy in
 standalone objdiff.
+Wave53 adds ten menu-name and `CameraButtonController` state methods from the
+`0x0021C000`–`0x00220000` sweep. All ten source sections are byte-identical
+after canonical ARMCC/WiBo linking on the VPS; their literal-pool and
+relocation companions remain fuzzy in standalone objdiff.
 
 The self-contained progress dashboard can be generated from the same evidence:
 

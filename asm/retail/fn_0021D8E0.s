@@ -6,6 +6,7 @@ _fates_text:
 .arm
 fn_0021D8E0:
     @ StackTrace: CameraButtonController::Hide(void)
+    @ CameraButtonController_Hide
     ldr r0, [pc, #0x10]    @ 0021D8E0
     ldr r0, [r0]    @ 0021D8E4
     cmp r0, #0    @ 0021D8E8

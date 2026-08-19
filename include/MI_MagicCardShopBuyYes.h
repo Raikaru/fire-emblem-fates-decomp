@@ -3,6 +3,7 @@
 
 struct MI_MagicCardShopBuyYes {
     ~MI_MagicCardShopBuyYes(void);
+    const char *GetName(void);
 };
 
 #endif

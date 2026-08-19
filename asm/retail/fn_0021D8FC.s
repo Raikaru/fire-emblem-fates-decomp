@@ -6,6 +6,7 @@ _fates_text:
 .arm
 fn_0021D8FC:
     @ StackTrace: CameraButtonController::Show(void)
+    @ CameraButtonController_Show
     ldr r0, [pc, #0x10]    @ 0021D8FC
     ldr r0, [r0]    @ 0021D900
     cmp r0, #0    @ 0021D904

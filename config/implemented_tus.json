@@ -49292,6 +49292,216 @@
           "reference_assembly": "asm/retail/fn_0021BF14.s"
         }
       ]
+    },
+    {
+      "name": "vps_wave53_MI_MagicCardShopBuyNo_GetName",
+      "slug": "vps_wave53_MI_MagicCardShopBuyNo_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave53_MI_MagicCardShopBuyNo_GetName.cpp",
+      "headers": [
+        "include/MI_MagicCardShopBuyNo.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0021C1C4",
+          "source_name": "MI_MagicCardShopBuyNo::GetName(void)",
+          "reference_label": "MI_MagicCardShopBuyNo_GetName",
+          "cxx_symbol": "_ZN21MI_MagicCardShopBuyNo7GetNameEv",
+          "retail_name": "MI_MagicCardShopBuyNo::GetName(void)",
+          "address": "0x0021C1C4",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_0021C1C4.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave53_AccessoryTradeSequence_ATCYesItem_GetName",
+      "slug": "vps_wave53_AccessoryTradeSequence_ATCYesItem_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave53_AccessoryTradeSequence_ATCYesItem_GetName.cpp",
+      "headers": [
+        "include/AccessoryTradeSequence.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0021C888",
+          "source_name": "AccessoryTradeSequence::ATCYesItem::GetName(void)",
+          "reference_label": "AccessoryTradeSequence_ATCYesItem_GetName",
+          "cxx_symbol": "_ZN22AccessoryTradeSequence10ATCYesItem7GetNameEv",
+          "retail_name": "AccessoryTradeSequence::ATCYesItem::GetName(void)",
+          "address": "0x0021C888",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_0021C888.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave53_CameraButtonController_SetDisabled",
+      "slug": "vps_wave53_CameraButtonController_SetDisabled",
+      "state": "implemented",
+      "source": "src/vps_wave53_CameraButtonController_SetDisabled.cpp",
+      "headers": [
+        "include/CameraButtonController.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0021D8C8",
+          "source_name": "CameraButtonController::SetDisabled(bool)",
+          "reference_label": "CameraButtonController_SetDisabled",
+          "cxx_symbol": "_ZN22CameraButtonController11SetDisabledEb",
+          "retail_name": "CameraButtonController::SetDisabled(bool)",
+          "address": "0x0021D8C8",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_0021D8C8.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave53_CameraButtonController_Hide",
+      "slug": "vps_wave53_CameraButtonController_Hide",
+      "state": "implemented",
+      "source": "src/vps_wave53_CameraButtonController_Hide.cpp",
+      "headers": [
+        "include/CameraButtonController.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0021D8E0",
+          "source_name": "CameraButtonController::Hide(void)",
+          "reference_label": "CameraButtonController_Hide",
+          "cxx_symbol": "_ZN22CameraButtonController4HideEv",
+          "retail_name": "CameraButtonController::Hide(void)",
+          "address": "0x0021D8E0",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_0021D8E0.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave53_CameraButtonController_Show",
+      "slug": "vps_wave53_CameraButtonController_Show",
+      "state": "implemented",
+      "source": "src/vps_wave53_CameraButtonController_Show.cpp",
+      "headers": [
+        "include/CameraButtonController.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0021D8FC",
+          "source_name": "CameraButtonController::Show(void)",
+          "reference_label": "CameraButtonController_Show",
+          "cxx_symbol": "_ZN22CameraButtonController4ShowEv",
+          "retail_name": "CameraButtonController::Show(void)",
+          "address": "0x0021D8FC",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_0021D8FC.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave53_CameraButtonController_IsDisable",
+      "slug": "vps_wave53_CameraButtonController_IsDisable",
+      "state": "implemented",
+      "source": "src/vps_wave53_CameraButtonController_IsDisable.cpp",
+      "headers": [
+        "include/CameraButtonController.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0021DB6C",
+          "source_name": "CameraButtonController::IsDisable(void)",
+          "reference_label": "CameraButtonController_IsDisable",
+          "cxx_symbol": "_ZN22CameraButtonController9IsDisableEv",
+          "retail_name": "CameraButtonController::IsDisable(void)",
+          "address": "0x0021DB6C",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_0021DB6C.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave53_MI_JailTopMenu_Prevail_GetName",
+      "slug": "vps_wave53_MI_JailTopMenu_Prevail_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave53_MI_JailTopMenu_Prevail_GetName.cpp",
+      "headers": [
+        "include/vps_wave53_mi_jail_top_menu_prevail.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0021DF2C",
+          "source_name": "MI_JailTopMenu_Prevail::GetName(void)",
+          "reference_label": "MI_JailTopMenu_Prevail_GetName",
+          "cxx_symbol": "_ZN22MI_JailTopMenu_Prevail7GetNameEv",
+          "retail_name": "MI_JailTopMenu_Prevail::GetName(void)",
+          "address": "0x0021DF2C",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_0021DF2C.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave53_MI_JailTopMenu_Release_GetName",
+      "slug": "vps_wave53_MI_JailTopMenu_Release_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave53_MI_JailTopMenu_Release_GetName.cpp",
+      "headers": [
+        "include/vps_wave53_mi_jail_top_menu_release.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0021DFEC",
+          "source_name": "MI_JailTopMenu_Release::GetName(void)",
+          "reference_label": "MI_JailTopMenu_Release_GetName",
+          "cxx_symbol": "_ZN22MI_JailTopMenu_Release7GetNameEv",
+          "retail_name": "MI_JailTopMenu_Release::GetName(void)",
+          "address": "0x0021DFEC",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_0021DFEC.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave53_MI_MagicCardShopBuyYes_GetName",
+      "slug": "vps_wave53_MI_MagicCardShopBuyYes_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave53_MI_MagicCardShopBuyYes_GetName.cpp",
+      "headers": [
+        "include/MI_MagicCardShopBuyYes.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0021E0C8",
+          "source_name": "MI_MagicCardShopBuyYes::GetName(void)",
+          "reference_label": "MI_MagicCardShopBuyYes_GetName",
+          "cxx_symbol": "_ZN22MI_MagicCardShopBuyYes7GetNameEv",
+          "retail_name": "MI_MagicCardShopBuyYes::GetName(void)",
+          "address": "0x0021E0C8",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_0021E0C8.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave53_MRTM_MarriageCommunity_GetName",
+      "slug": "vps_wave53_MRTM_MarriageCommunity_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave53_MRTM_MarriageCommunity_GetName.cpp",
+      "headers": [
+        "include/vps_wave53_mrtm_marriage_community.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0021E11C",
+          "source_name": "MRTM_MarriageCommunity::GetName(void)",
+          "reference_label": "MRTM_MarriageCommunity_GetName",
+          "cxx_symbol": "_ZN22MRTM_MarriageCommunity7GetNameEv",
+          "retail_name": "MRTM_MarriageCommunity::GetName(void)",
+          "address": "0x0021E11C",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_0021E11C.s"
+        }
+      ]
     }
   ]
 }

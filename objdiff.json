@@ -20862,6 +20862,96 @@
       "base_path": "build/tu-base/vps_wave52_RadialBlurController_Dispose.o"
     },
     {
+      "name": "vps_wave53_AccessoryTradeSequence_ATCYesItem_GetName",
+      "target_path": "build/tu-targets/vps_wave53_AccessoryTradeSequence_ATCYesItem_GetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave53_AccessoryTradeSequence_ATCYesItem_GetName.o"
+    },
+    {
+      "name": "vps_wave53_CameraButtonController_Hide",
+      "target_path": "build/tu-targets/vps_wave53_CameraButtonController_Hide.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave53_CameraButtonController_Hide.o"
+    },
+    {
+      "name": "vps_wave53_CameraButtonController_IsDisable",
+      "target_path": "build/tu-targets/vps_wave53_CameraButtonController_IsDisable.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave53_CameraButtonController_IsDisable.o"
+    },
+    {
+      "name": "vps_wave53_CameraButtonController_SetDisabled",
+      "target_path": "build/tu-targets/vps_wave53_CameraButtonController_SetDisabled.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave53_CameraButtonController_SetDisabled.o"
+    },
+    {
+      "name": "vps_wave53_CameraButtonController_Show",
+      "target_path": "build/tu-targets/vps_wave53_CameraButtonController_Show.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave53_CameraButtonController_Show.o"
+    },
+    {
+      "name": "vps_wave53_MI_JailTopMenu_Prevail_GetName",
+      "target_path": "build/tu-targets/vps_wave53_MI_JailTopMenu_Prevail_GetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave53_MI_JailTopMenu_Prevail_GetName.o"
+    },
+    {
+      "name": "vps_wave53_MI_JailTopMenu_Release_GetName",
+      "target_path": "build/tu-targets/vps_wave53_MI_JailTopMenu_Release_GetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave53_MI_JailTopMenu_Release_GetName.o"
+    },
+    {
+      "name": "vps_wave53_MI_MagicCardShopBuyNo_GetName",
+      "target_path": "build/tu-targets/vps_wave53_MI_MagicCardShopBuyNo_GetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave53_MI_MagicCardShopBuyNo_GetName.o"
+    },
+    {
+      "name": "vps_wave53_MI_MagicCardShopBuyYes_GetName",
+      "target_path": "build/tu-targets/vps_wave53_MI_MagicCardShopBuyYes_GetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave53_MI_MagicCardShopBuyYes_GetName.o"
+    },
+    {
+      "name": "vps_wave53_MRTM_MarriageCommunity_GetName",
+      "target_path": "build/tu-targets/vps_wave53_MRTM_MarriageCommunity_GetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave53_MRTM_MarriageCommunity_GetName.o"
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "target_path": "build/tu-targets/vps_wave7_CameraBase_IsBlending.o",
       "metadata": {
@@ -24970,14 +25060,6 @@
     {
       "name": "MI_MagicCardShopBuyMenu",
       "target_path": "build/tu-targets/MI_MagicCardShopBuyMenu.o",
-      "metadata": {
-        "auto_generated": true,
-        "complete": false
-      }
-    },
-    {
-      "name": "MI_MagicCardShopBuyNo",
-      "target_path": "build/tu-targets/MI_MagicCardShopBuyNo.o",
       "metadata": {
         "auto_generated": true,
         "complete": false
