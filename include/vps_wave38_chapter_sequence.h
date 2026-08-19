@@ -12,9 +12,9 @@ extern void wave38_SortieSortRestore(bool) __attribute__((noinline));
 
 extern "C" void wave38_ProcSequencePersistent(void)
     __attribute__((noinline,used));
-extern "C" void wave38_ChapterEndForComplete(void)
+extern "C" void wave38_ChapterEndForComplete(void *)
     __attribute__((noinline,used));
-extern "C" void wave38_ChapterEndForGameOver(void)
+extern "C" void wave38_ChapterEndForGameOver(void *)
     __attribute__((noinline,used));
 extern "C" void wave38_UnitPoolSortStoreForOpening(void)
     __attribute__((noinline,used));
