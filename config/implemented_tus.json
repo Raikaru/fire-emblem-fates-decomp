@@ -48830,6 +48830,174 @@
           "reference_assembly": "asm/retail/fn_0020EC24.s"
         }
       ]
+    },
+    {
+      "name": "vps_wave50_ProcTutorialViewer_Resume",
+      "slug": "vps_wave50_ProcTutorialViewer_Resume",
+      "state": "implemented",
+      "source": "src/vps_wave50_ProcTutorialViewer_Resume.cpp",
+      "headers": [
+        "include/vps_wave50_proc_tutorial_viewer.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0021038C",
+          "source_name": "ProcTutorialViewer::Resume(void)",
+          "reference_label": "fn_0021038C",
+          "cxx_symbol": "_ZN18ProcTutorialViewer6ResumeEv",
+          "retail_name": "ProcTutorialViewer::Resume(void)",
+          "address": "0x0021038C",
+          "size": 44,
+          "reference_assembly": "asm/retail/fn_0021038C.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave50_ProcTutorialViewer_IsExist",
+      "slug": "vps_wave50_ProcTutorialViewer_IsExist",
+      "state": "implemented",
+      "source": "src/vps_wave50_ProcTutorialViewer_IsExist.cpp",
+      "headers": [
+        "include/vps_wave50_proc_tutorial_viewer.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_002103B8",
+          "source_name": "ProcTutorialViewer::IsExist(void)",
+          "reference_label": "fn_002103B8",
+          "cxx_symbol": "_ZN18ProcTutorialViewer7IsExistEv",
+          "retail_name": "ProcTutorialViewer::IsExist(void)",
+          "address": "0x002103B8",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_002103B8.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave50_ProcTutorialViewer_Suspend",
+      "slug": "vps_wave50_ProcTutorialViewer_Suspend",
+      "state": "implemented",
+      "source": "src/vps_wave50_ProcTutorialViewer_Suspend.cpp",
+      "headers": [
+        "include/vps_wave50_proc_tutorial_viewer.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_002103D0",
+          "source_name": "ProcTutorialViewer::Suspend(void)",
+          "reference_label": "fn_002103D0",
+          "cxx_symbol": "_ZN18ProcTutorialViewer7SuspendEv",
+          "retail_name": "ProcTutorialViewer::Suspend(void)",
+          "address": "0x002103D0",
+          "size": 44,
+          "reference_assembly": "asm/retail/fn_002103D0.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave50_UnitConfirmYesItem_ACall",
+      "slug": "vps_wave50_UnitConfirmYesItem_ACall",
+      "state": "implemented",
+      "source": "src/vps_wave50_UnitConfirmYesItem_ACall.cpp",
+      "headers": [
+        "include/vps_wave50_unit_confirm_yes_item.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_002127E0",
+          "source_name": "UnitConfirmYesItem::ACall(void)",
+          "reference_label": "fn_002127E0",
+          "cxx_symbol": "_ZN18UnitConfirmYesItem5ACallEv",
+          "retail_name": "UnitConfirmYesItem::ACall(void)",
+          "address": "0x002127E0",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_002127E0.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave50_UnitConfirmYesItem_GetName",
+      "slug": "vps_wave50_UnitConfirmYesItem_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave50_UnitConfirmYesItem_GetName.cpp",
+      "headers": [
+        "include/vps_wave50_unit_confirm_yes_item.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00212804",
+          "source_name": "UnitConfirmYesItem::GetName(void)",
+          "reference_label": "fn_00212804",
+          "cxx_symbol": "_ZN18UnitConfirmYesItem7GetNameEv",
+          "retail_name": "UnitConfirmYesItem::GetName(void)",
+          "address": "0x00212804",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_00212804.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave50_AcceShopTopMenuItem_BCall",
+      "slug": "vps_wave50_AcceShopTopMenuItem_BCall",
+      "state": "implemented",
+      "source": "src/vps_wave50_AcceShopTopMenuItem_BCall.cpp",
+      "headers": [
+        "include/AcceShopTopMenuItem.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00212C00",
+          "source_name": "AcceShopTopMenuItem::BCall(void)",
+          "reference_label": "fn_00212C00",
+          "cxx_symbol": "_ZN19AcceShopTopMenuItem5BCallEv",
+          "retail_name": "AcceShopTopMenuItem::BCall(void)",
+          "address": "0x00212C00",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_00212C00.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave50_AcceShopTopMenuItem_BuildW",
+      "slug": "vps_wave50_AcceShopTopMenuItem_BuildW",
+      "state": "implemented",
+      "source": "src/vps_wave50_AcceShopTopMenuItem_BuildW.cpp",
+      "headers": [
+        "include/AcceShopTopMenuItem.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00212C24",
+          "source_name": "AcceShopTopMenuItem::BuildW(void)",
+          "reference_label": "fn_00212C24",
+          "cxx_symbol": "_ZN19AcceShopTopMenuItem6BuildWEv",
+          "retail_name": "AcceShopTopMenuItem::BuildW(void)",
+          "address": "0x00212C24",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_00212C24.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave50_AccessoryAcitonData_Initialize",
+      "slug": "vps_wave50_AccessoryAcitonData_Initialize",
+      "state": "implemented",
+      "source": "src/vps_wave50_AccessoryAcitonData_Initialize.cpp",
+      "headers": [
+        "include/AccessoryAcitonData.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00212C38",
+          "source_name": "AccessoryAcitonData::Initialize(void)",
+          "reference_label": "fn_00212C38",
+          "cxx_symbol": "_ZN19AccessoryAcitonData10InitializeEv",
+          "retail_name": "AccessoryAcitonData::Initialize(void)",
+          "address": "0x00212C38",
+          "size": 88,
+          "reference_assembly": "asm/retail/fn_00212C38.s"
+        }
+      ]
     }
   ]
 }

@@ -3,6 +3,7 @@
 
 struct StructList {
     static void Free(StructList* list, int index);
+    void Load(const char *, const char *, int, unsigned int);
 };
 
 struct AccessoryAcitonData {

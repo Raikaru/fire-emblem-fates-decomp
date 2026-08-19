@@ -19,9 +19,9 @@ reconstructed.
   reconstruction, and a Nintendo-signed repacked CCI are not yet complete.
 
 The numbers below are the values observed from the current registries and
-`config/implemented_tus.json`: 2,268 implemented TUs and 2,304 implemented
-functions; the regenerated manifest holds 3,211 logical TUs (943 inventory +
-2,268 implemented). Keep both registries synchronized by running the
+`config/implemented_tus.json`: 2,312 implemented TUs and 2,348 implemented
+functions; the regenerated manifest holds 3,250 logical TUs (938 inventory +
+2,312 implemented). Keep both registries synchronized by running the
 documented inventory pipeline; do not hand-edit generated files.
 
 ## Toolchain
@@ -111,10 +111,10 @@ generating the inventory rewrites the shared manifest and `objdiff.json`; run
 it only as part of the pipeline. `verify_tus.py` checks the manifest against
 retail symbols, and the objdiff CLI produces `build/verify/Fates_report.json`.
 The current report's `measures` block reports 26,117 code-bearing functions,
-1,831 matched (7.0108%), 21,688 matched code bytes (0.4085%), and a 0.5329%
-fuzzy-match score across 3,243 logical translation units. These values are
-regenerated artifacts, not estimates. Forty-nine reviewed VPS waves now cover
-345 compact/accessor functions across `FileBase`,
+1,832 matched (7.0146%), 21,708 matched code bytes (0.4089%), and a 0.5376%
+fuzzy-match score across 3,250 logical translation units. These values are
+regenerated artifacts, not estimates. Fifty reviewed VPS waves now cover
+353 compact/accessor functions across `FileBase`,
 `VertexBuffer`, `TalkLog`, `Model`, `Unit`, Live2D, title, debug, castle,
 network, sound, save, reliance, family, versus, light, sortie menus, AI, animation,
 camera, `PartsData`, `SceneNode`, `AABB`, `ObjectBase`, `BattleUnit`,
@@ -226,6 +226,11 @@ dispatch methods from the `0x0020C000`–`0x00210000` sweep. All eight source
 sections are byte-identical after canonical ARMCC/WiBo linking on the VPS;
 their literal-pool and relocation companions remain fuzzy in standalone
 objdiff.
+Wave50 adds eight `ProcTutorialViewer`, `UnitConfirmYesItem`,
+`AccessoryAcitonData`, and `AcceShopTopMenuItem` methods from the
+`0x00210000`–`0x00214000` sweep. All eight source sections are byte-identical
+after canonical ARMCC/WiBo linking on the VPS; their literal-pool and
+relocation companions remain fuzzy in standalone objdiff.
 
 The self-contained progress dashboard can be generated from the same evidence:
 
