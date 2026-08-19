@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 2332,
-  "translation_unit_count": 3236,
+  "implemented_function_count": 2340,
+  "translation_unit_count": 3243,
   "translation_units": [
     {
       "name": "AICannon_GetExclusive",
@@ -50753,6 +50753,184 @@
       "function_count": 1
     },
     {
+      "name": "vps_wave49_GameUserGlobalData_Initialize",
+      "slug": "vps_wave49_GameUserGlobalData_Initialize",
+      "state": "implemented",
+      "source": "src/vps_wave49_GameUserGlobalData_Initialize.cpp",
+      "headers": [
+        "include/fn_003D43A8.h",
+        "include/GameUserGlobalData.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0020C300",
+          "source_name": "GameUserGlobalData::Initialize(void)",
+          "reference_label": "GameUserGlobalData_Initialize",
+          "cxx_symbol": "_ZN18GameUserGlobalData10InitializeEv",
+          "retail_name": "GameUserGlobalData::Initialize(void)",
+          "address": "0x0020C300",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_0020C300.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave49_GameUserGlobalData_IsUsedJapaneseVoice",
+      "slug": "vps_wave49_GameUserGlobalData_IsUsedJapaneseVoice",
+      "state": "implemented",
+      "source": "src/vps_wave49_GameUserGlobalData_IsUsedJapaneseVoice.cpp",
+      "headers": [
+        "include/GameUserGlobalData.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0020C5E0",
+          "source_name": "GameUserGlobalData::IsUsedJapaneseVoice(void)",
+          "reference_label": "GameUserGlobalData_IsUsedJapaneseVoice",
+          "cxx_symbol": "_ZN18GameUserGlobalData19IsUsedJapaneseVoiceEv",
+          "retail_name": "GameUserGlobalData::IsUsedJapaneseVoice(void)",
+          "address": "0x0020C5E0",
+          "size": 44,
+          "reference_assembly": "asm/retail/fn_0020C5E0.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave49_GameUserGlobalData_ShowMovieSubtitle",
+      "slug": "vps_wave49_GameUserGlobalData_ShowMovieSubtitle",
+      "state": "implemented",
+      "source": "src/vps_wave49_GameUserGlobalData_ShowMovieSubtitle.cpp",
+      "headers": [
+        "include/GameUserGlobalData.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0020C5B4",
+          "source_name": "GameUserGlobalData::ShowMovieSubtitle(bool)",
+          "reference_label": "GameUserGlobalData_ShowMovieSubtitle",
+          "cxx_symbol": "_ZN18GameUserGlobalData17ShowMovieSubtitleEb",
+          "retail_name": "GameUserGlobalData::ShowMovieSubtitle(bool)",
+          "address": "0x0020C5B4",
+          "size": 44,
+          "reference_assembly": "asm/retail/fn_0020C5B4.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave49_GameUserLinkRating_Finalize",
+      "slug": "vps_wave49_GameUserLinkRating_Finalize",
+      "state": "implemented",
+      "source": "src/vps_wave49_GameUserLinkRating_Finalize.cpp",
+      "headers": [
+        "include/vps_wave49_game_user_link_rating.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0020CAC4",
+          "source_name": "GameUserLinkRating::Finalize(void)",
+          "reference_label": "GameUserLinkRating_Finalize",
+          "cxx_symbol": "_ZN18GameUserLinkRating8FinalizeEv",
+          "retail_name": "GameUserLinkRating::Finalize(void)",
+          "address": "0x0020CAC4",
+          "size": 48,
+          "reference_assembly": "asm/retail/fn_0020CAC4.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave49_GameUserLinkRating_Initialize",
+      "slug": "vps_wave49_GameUserLinkRating_Initialize",
+      "state": "implemented",
+      "source": "src/vps_wave49_GameUserLinkRating_Initialize.cpp",
+      "headers": [
+        "include/fn_003D43A8.h",
+        "include/vps_wave49_game_user_link_rating.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0020CA6C",
+          "source_name": "GameUserLinkRating::Initialize(void)",
+          "reference_label": "GameUserLinkRating_Initialize",
+          "cxx_symbol": "_ZN18GameUserLinkRating10InitializeEv",
+          "retail_name": "GameUserLinkRating::Initialize(void)",
+          "address": "0x0020CA6C",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_0020CA6C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave49_MI_DiningCookingNo_GetName",
+      "slug": "vps_wave49_MI_DiningCookingNo_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave49_MI_DiningCookingNo_GetName.cpp",
+      "headers": [
+        "include/MI_DiningCookingNo.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0020E9F4",
+          "source_name": "MI_DiningCookingNo::GetName(void)",
+          "reference_label": "MI_DiningCookingNo_GetName",
+          "cxx_symbol": "_ZN18MI_DiningCookingNo7GetNameEv",
+          "retail_name": "MI_DiningCookingNo::GetName(void)",
+          "address": "0x0020E9F4",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_0020E9F4.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave49_MI_FoodMenuNothing_GetName",
+      "slug": "vps_wave49_MI_FoodMenuNothing_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave49_MI_FoodMenuNothing_GetName.cpp",
+      "headers": [
+        "include/MI_FoodMenuNothing.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0020EC04",
+          "source_name": "MI_FoodMenuNothing::GetName(void)",
+          "reference_label": "MI_FoodMenuNothing_GetName",
+          "cxx_symbol": "_ZN18MI_FoodMenuNothing7GetNameEv",
+          "retail_name": "MI_FoodMenuNothing::GetName(void)",
+          "address": "0x0020EC04",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_0020EC04.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave49_MI_FoodMenuNothing_OnSelect",
+      "slug": "vps_wave49_MI_FoodMenuNothing_OnSelect",
+      "state": "implemented",
+      "source": "src/vps_wave49_MI_FoodMenuNothing_OnSelect.cpp",
+      "headers": [
+        "include/MI_FoodMenuNothing.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0020EC24",
+          "source_name": "MI_FoodMenuNothing::OnSelect(void)",
+          "reference_label": "MI_FoodMenuNothing_OnSelect",
+          "cxx_symbol": "_ZN18MI_FoodMenuNothing8OnSelectEv",
+          "retail_name": "MI_FoodMenuNothing::OnSelect(void)",
+          "address": "0x0020EC24",
+          "size": 48,
+          "reference_assembly": "asm/retail/fn_0020EC24.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "slug": "vps_wave7_CameraBase_IsBlending",
       "state": "implemented",
@@ -56238,13 +56416,10 @@
       "name": "GameUserGlobalData",
       "slug": "GameUserGlobalData",
       "state": "inventory",
-      "function_count": 12,
+      "function_count": 9,
       "function_labels": [
-        "fn_0020C300",
         "fn_0020C324",
         "fn_0020C570",
-        "fn_0020C5B4",
-        "fn_0020C5E0",
         "fn_0020C61C",
         "fn_0020C6C8",
         "fn_0020C6E4",
@@ -56280,11 +56455,9 @@
       "name": "GameUserLinkRating",
       "slug": "GameUserLinkRating",
       "state": "inventory",
-      "function_count": 6,
+      "function_count": 4,
       "function_labels": [
-        "fn_0020CA6C",
         "fn_0020CA90",
-        "fn_0020CAC4",
         "fn_0020CAF4",
         "fn_0020CBEC",
         "fn_0050D210"
@@ -57741,15 +57914,6 @@
       ]
     },
     {
-      "name": "MI_DiningCookingNo",
-      "slug": "MI_DiningCookingNo",
-      "state": "inventory",
-      "function_count": 1,
-      "function_labels": [
-        "fn_0020E9F4"
-      ]
-    },
-    {
       "name": "MI_DiningCookingYes",
       "slug": "MI_DiningCookingYes",
       "state": "inventory",
@@ -57829,12 +57993,10 @@
       "name": "MI_FoodMenuNothing",
       "slug": "MI_FoodMenuNothing",
       "state": "inventory",
-      "function_count": 4,
+      "function_count": 2,
       "function_labels": [
         "fn_0020EA44",
-        "fn_0020EA90",
-        "fn_0020EC04",
-        "fn_0020EC24"
+        "fn_0020EA90"
       ]
     },
     {

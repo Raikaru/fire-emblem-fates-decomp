@@ -2,6 +2,8 @@
 #define FATES_GAME_USER_GLOBAL_DATA_H
 
 struct GameUserGlobalData {
+    unsigned char data[0x94];
+    GameUserGlobalData(void) __attribute__((noinline));
     static GameUserGlobalData* Get(void);
     void Initialize(void);
     void Reset(void);
@@ -9,7 +11,7 @@ struct GameUserGlobalData {
     void Serialize(class Stream* stream);
     void Deserialize(class Stream* stream);
     void ShowMovieSubtitle(bool visible);
-    int IsUsedJapaneseVoice(void) const;
+    int IsUsedJapaneseVoice(void);
     int IsCheatRTC(void) const;
     void UpdateLastRoute(void);
 };

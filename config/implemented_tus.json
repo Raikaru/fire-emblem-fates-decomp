@@ -48660,6 +48660,176 @@
           "reference_assembly": "asm/retail/fn_0020BE7C.s"
         }
       ]
+    },
+    {
+      "name": "vps_wave49_GameUserGlobalData_Initialize",
+      "slug": "vps_wave49_GameUserGlobalData_Initialize",
+      "state": "implemented",
+      "source": "src/vps_wave49_GameUserGlobalData_Initialize.cpp",
+      "headers": [
+        "include/fn_003D43A8.h",
+        "include/GameUserGlobalData.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0020C300",
+          "source_name": "GameUserGlobalData::Initialize(void)",
+          "reference_label": "GameUserGlobalData_Initialize",
+          "cxx_symbol": "_ZN18GameUserGlobalData10InitializeEv",
+          "retail_name": "GameUserGlobalData::Initialize(void)",
+          "address": "0x0020C300",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_0020C300.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave49_GameUserGlobalData_ShowMovieSubtitle",
+      "slug": "vps_wave49_GameUserGlobalData_ShowMovieSubtitle",
+      "state": "implemented",
+      "source": "src/vps_wave49_GameUserGlobalData_ShowMovieSubtitle.cpp",
+      "headers": [
+        "include/GameUserGlobalData.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0020C5B4",
+          "source_name": "GameUserGlobalData::ShowMovieSubtitle(bool)",
+          "reference_label": "GameUserGlobalData_ShowMovieSubtitle",
+          "cxx_symbol": "_ZN18GameUserGlobalData17ShowMovieSubtitleEb",
+          "retail_name": "GameUserGlobalData::ShowMovieSubtitle(bool)",
+          "address": "0x0020C5B4",
+          "size": 44,
+          "reference_assembly": "asm/retail/fn_0020C5B4.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave49_GameUserGlobalData_IsUsedJapaneseVoice",
+      "slug": "vps_wave49_GameUserGlobalData_IsUsedJapaneseVoice",
+      "state": "implemented",
+      "source": "src/vps_wave49_GameUserGlobalData_IsUsedJapaneseVoice.cpp",
+      "headers": [
+        "include/GameUserGlobalData.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0020C5E0",
+          "source_name": "GameUserGlobalData::IsUsedJapaneseVoice(void)",
+          "reference_label": "GameUserGlobalData_IsUsedJapaneseVoice",
+          "cxx_symbol": "_ZN18GameUserGlobalData19IsUsedJapaneseVoiceEv",
+          "retail_name": "GameUserGlobalData::IsUsedJapaneseVoice(void)",
+          "address": "0x0020C5E0",
+          "size": 44,
+          "reference_assembly": "asm/retail/fn_0020C5E0.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave49_GameUserLinkRating_Initialize",
+      "slug": "vps_wave49_GameUserLinkRating_Initialize",
+      "state": "implemented",
+      "source": "src/vps_wave49_GameUserLinkRating_Initialize.cpp",
+      "headers": [
+        "include/fn_003D43A8.h",
+        "include/vps_wave49_game_user_link_rating.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0020CA6C",
+          "source_name": "GameUserLinkRating::Initialize(void)",
+          "reference_label": "GameUserLinkRating_Initialize",
+          "cxx_symbol": "_ZN18GameUserLinkRating10InitializeEv",
+          "retail_name": "GameUserLinkRating::Initialize(void)",
+          "address": "0x0020CA6C",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_0020CA6C.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave49_GameUserLinkRating_Finalize",
+      "slug": "vps_wave49_GameUserLinkRating_Finalize",
+      "state": "implemented",
+      "source": "src/vps_wave49_GameUserLinkRating_Finalize.cpp",
+      "headers": [
+        "include/vps_wave49_game_user_link_rating.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0020CAC4",
+          "source_name": "GameUserLinkRating::Finalize(void)",
+          "reference_label": "GameUserLinkRating_Finalize",
+          "cxx_symbol": "_ZN18GameUserLinkRating8FinalizeEv",
+          "retail_name": "GameUserLinkRating::Finalize(void)",
+          "address": "0x0020CAC4",
+          "size": 48,
+          "reference_assembly": "asm/retail/fn_0020CAC4.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave49_MI_DiningCookingNo_GetName",
+      "slug": "vps_wave49_MI_DiningCookingNo_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave49_MI_DiningCookingNo_GetName.cpp",
+      "headers": [
+        "include/MI_DiningCookingNo.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0020E9F4",
+          "source_name": "MI_DiningCookingNo::GetName(void)",
+          "reference_label": "MI_DiningCookingNo_GetName",
+          "cxx_symbol": "_ZN18MI_DiningCookingNo7GetNameEv",
+          "retail_name": "MI_DiningCookingNo::GetName(void)",
+          "address": "0x0020E9F4",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_0020E9F4.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave49_MI_FoodMenuNothing_GetName",
+      "slug": "vps_wave49_MI_FoodMenuNothing_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave49_MI_FoodMenuNothing_GetName.cpp",
+      "headers": [
+        "include/MI_FoodMenuNothing.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0020EC04",
+          "source_name": "MI_FoodMenuNothing::GetName(void)",
+          "reference_label": "MI_FoodMenuNothing_GetName",
+          "cxx_symbol": "_ZN18MI_FoodMenuNothing7GetNameEv",
+          "retail_name": "MI_FoodMenuNothing::GetName(void)",
+          "address": "0x0020EC04",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_0020EC04.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave49_MI_FoodMenuNothing_OnSelect",
+      "slug": "vps_wave49_MI_FoodMenuNothing_OnSelect",
+      "state": "implemented",
+      "source": "src/vps_wave49_MI_FoodMenuNothing_OnSelect.cpp",
+      "headers": [
+        "include/MI_FoodMenuNothing.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0020EC24",
+          "source_name": "MI_FoodMenuNothing::OnSelect(void)",
+          "reference_label": "MI_FoodMenuNothing_OnSelect",
+          "cxx_symbol": "_ZN18MI_FoodMenuNothing8OnSelectEv",
+          "retail_name": "MI_FoodMenuNothing::OnSelect(void)",
+          "address": "0x0020EC24",
+          "size": 48,
+          "reference_assembly": "asm/retail/fn_0020EC24.s"
+        }
+      ]
     }
   ]
 }

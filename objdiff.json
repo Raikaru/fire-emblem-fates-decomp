@@ -20592,6 +20592,78 @@
       "base_path": "build/tu-base/vps_wave48_GameLinkGlobalData_Finalize.o"
     },
     {
+      "name": "vps_wave49_GameUserGlobalData_Initialize",
+      "target_path": "build/tu-targets/vps_wave49_GameUserGlobalData_Initialize.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave49_GameUserGlobalData_Initialize.o"
+    },
+    {
+      "name": "vps_wave49_GameUserGlobalData_IsUsedJapaneseVoice",
+      "target_path": "build/tu-targets/vps_wave49_GameUserGlobalData_IsUsedJapaneseVoice.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave49_GameUserGlobalData_IsUsedJapaneseVoice.o"
+    },
+    {
+      "name": "vps_wave49_GameUserGlobalData_ShowMovieSubtitle",
+      "target_path": "build/tu-targets/vps_wave49_GameUserGlobalData_ShowMovieSubtitle.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave49_GameUserGlobalData_ShowMovieSubtitle.o"
+    },
+    {
+      "name": "vps_wave49_GameUserLinkRating_Finalize",
+      "target_path": "build/tu-targets/vps_wave49_GameUserLinkRating_Finalize.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave49_GameUserLinkRating_Finalize.o"
+    },
+    {
+      "name": "vps_wave49_GameUserLinkRating_Initialize",
+      "target_path": "build/tu-targets/vps_wave49_GameUserLinkRating_Initialize.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave49_GameUserLinkRating_Initialize.o"
+    },
+    {
+      "name": "vps_wave49_MI_DiningCookingNo_GetName",
+      "target_path": "build/tu-targets/vps_wave49_MI_DiningCookingNo_GetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave49_MI_DiningCookingNo_GetName.o"
+    },
+    {
+      "name": "vps_wave49_MI_FoodMenuNothing_GetName",
+      "target_path": "build/tu-targets/vps_wave49_MI_FoodMenuNothing_GetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave49_MI_FoodMenuNothing_GetName.o"
+    },
+    {
+      "name": "vps_wave49_MI_FoodMenuNothing_OnSelect",
+      "target_path": "build/tu-targets/vps_wave49_MI_FoodMenuNothing_OnSelect.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave49_MI_FoodMenuNothing_OnSelect.o"
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "target_path": "build/tu-targets/vps_wave7_CameraBase_IsBlending.o",
       "metadata": {
@@ -24468,14 +24540,6 @@
     {
       "name": "MIMassageName",
       "target_path": "build/tu-targets/MIMassageName.o",
-      "metadata": {
-        "auto_generated": true,
-        "complete": false
-      }
-    },
-    {
-      "name": "MI_DiningCookingNo",
-      "target_path": "build/tu-targets/MI_DiningCookingNo.o",
       "metadata": {
         "auto_generated": true,
         "complete": false

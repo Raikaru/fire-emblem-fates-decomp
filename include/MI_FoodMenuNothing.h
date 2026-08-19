@@ -5,6 +5,8 @@ struct MI_FoodMenuNothing {
     char pad[0xc];
     void* target;
     int BuildAttribute(void);
+    const char *GetName(void) __attribute__((noinline));
+    void OnSelect(void) __attribute__((noinline));
 };
 
 #endif

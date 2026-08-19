@@ -111,10 +111,10 @@ generating the inventory rewrites the shared manifest and `objdiff.json`; run
 it only as part of the pipeline. `verify_tus.py` checks the manifest against
 retail symbols, and the objdiff CLI produces `build/verify/Fates_report.json`.
 The current report's `measures` block reports 26,117 code-bearing functions,
-1,831 matched (7.0108%), 21,688 matched code bytes (0.4085%), and a 0.5281%
-fuzzy-match score across 3,236 logical translation units. These values are
-regenerated artifacts, not estimates. Forty-eight reviewed VPS waves now cover
-337 compact/accessor functions across `FileBase`,
+1,831 matched (7.0108%), 21,688 matched code bytes (0.4085%), and a 0.5329%
+fuzzy-match score across 3,243 logical translation units. These values are
+regenerated artifacts, not estimates. Forty-nine reviewed VPS waves now cover
+345 compact/accessor functions across `FileBase`,
 `VertexBuffer`, `TalkLog`, `Model`, `Unit`, Live2D, title, debug, castle,
 network, sound, save, reliance, family, versus, light, sortie menus, AI, animation,
 camera, `PartsData`, `SceneNode`, `AABB`, `ObjectBase`, `BattleUnit`,
@@ -221,6 +221,11 @@ and `GameLinkGlobalData::Finalize` from the `0x00208000`–`0x0020C000` sweep.
 All four source sections are byte-identical after canonical ARMCC/WiBo linking
 on the VPS; their literal-pool and relocation companions remain fuzzy in
 standalone objdiff.
+Wave49 adds eight `GameUserGlobalData`, `GameUserLinkRating`, and menu name/
+dispatch methods from the `0x0020C000`–`0x00210000` sweep. All eight source
+sections are byte-identical after canonical ARMCC/WiBo linking on the VPS;
+their literal-pool and relocation companions remain fuzzy in standalone
+objdiff.
 
 The self-contained progress dashboard can be generated from the same evidence:
 
