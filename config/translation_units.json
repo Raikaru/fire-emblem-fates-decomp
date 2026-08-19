@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 2126,
-  "translation_unit_count": 3042,
+  "implemented_function_count": 2138,
+  "translation_unit_count": 3054,
   "translation_units": [
     {
       "name": "AICannon_GetExclusive",
@@ -46219,6 +46219,270 @@
       "function_count": 1
     },
     {
+      "name": "vps_wave29_BattleUnit_Stabilize",
+      "slug": "vps_wave29_BattleUnit_Stabilize",
+      "state": "implemented",
+      "source": "src/vps_wave29_BattleUnit_Stabilize.cpp",
+      "headers": [
+        "include/vps_wave29_battleunit_stabilize.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00171E44",
+          "source_name": "BattleUnit::Stabilize(void)",
+          "reference_label": "BattleUnit_Stabilize",
+          "cxx_symbol": "_ZN10BattleUnit9StabilizeEv",
+          "retail_name": "BattleUnit::Stabilize(void)",
+          "address": "0x00171E44",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_00171E44.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave29_BattleUtil_GetCurrentUnitSide",
+      "slug": "vps_wave29_BattleUtil_GetCurrentUnitSide",
+      "state": "implemented",
+      "source": "src/vps_wave29_BattleUtil_GetCurrentUnitSide.cpp",
+      "headers": [
+        "include/vps_wave29_battleutil_current_side.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0017304C",
+          "source_name": "BattleUtil::GetCurrentUnitSide(void)",
+          "reference_label": "BattleUtil_GetCurrentUnitSide",
+          "cxx_symbol": "_Z18GetCurrentUnitSidev",
+          "retail_name": "BattleUtil::GetCurrentUnitSide(void)",
+          "address": "0x0017304C",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_0017304C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave29_BattleUtil_IsBossBattle",
+      "slug": "vps_wave29_BattleUtil_IsBossBattle",
+      "state": "implemented",
+      "source": "src/vps_wave29_BattleUtil_IsBossBattle.cpp",
+      "headers": [
+        "include/vps_wave29_battleutil_boss.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00172920",
+          "source_name": "BattleUtil::IsBossBattle(void)",
+          "reference_label": "BattleUtil_IsBossBattle",
+          "cxx_symbol": "_Z12IsBossBattlev",
+          "retail_name": "BattleUtil::IsBossBattle(void)",
+          "address": "0x00172920",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_00172920.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave29_EffectNode_SetAnimFrame",
+      "slug": "vps_wave29_EffectNode_SetAnimFrame",
+      "state": "implemented",
+      "source": "src/vps_wave29_EffectNode_SetAnimFrame.cpp",
+      "headers": [
+        "include/vps_wave29_effectnode_anim.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00174F70",
+          "source_name": "EffectNode::SetAnimFrame(float)",
+          "reference_label": "EffectNode_SetAnimFrame",
+          "cxx_symbol": "_ZN10EffectNode12SetAnimFrameEf",
+          "retail_name": "EffectNode::SetAnimFrame(float)",
+          "address": "0x00174F70",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_00174F70.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave29_EffectNode_SetEmitterAlpha",
+      "slug": "vps_wave29_EffectNode_SetEmitterAlpha",
+      "state": "implemented",
+      "source": "src/vps_wave29_EffectNode_SetEmitterAlpha.cpp",
+      "headers": [
+        "include/vps_wave29_effectnode_setters.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00174FE0",
+          "source_name": "EffectNode::SetEmitterAlpha(unsigned char)",
+          "reference_label": "EffectNode_SetEmitterAlpha",
+          "cxx_symbol": "_ZN10EffectNode15SetEmitterAlphaEh",
+          "retail_name": "EffectNode::SetEmitterAlpha(unsigned char)",
+          "address": "0x00174FE0",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_00174FE0.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave29_EffectNode_SetEmitterRatio",
+      "slug": "vps_wave29_EffectNode_SetEmitterRatio",
+      "state": "implemented",
+      "source": "src/vps_wave29_EffectNode_SetEmitterRatio.cpp",
+      "headers": [
+        "include/vps_wave29_effectnode_setters.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00175018",
+          "source_name": "EffectNode::SetEmitterRatio(float)",
+          "reference_label": "EffectNode_SetEmitterRatio",
+          "cxx_symbol": "_ZN10EffectNode15SetEmitterRatioEf",
+          "retail_name": "EffectNode::SetEmitterRatio(float)",
+          "address": "0x00175018",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_00175018.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave29_EffectNode_SetModelAlpha",
+      "slug": "vps_wave29_EffectNode_SetModelAlpha",
+      "state": "implemented",
+      "source": "src/vps_wave29_EffectNode_SetModelAlpha.cpp",
+      "headers": [
+        "include/vps_wave29_effectnode_setters.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00174FA8",
+          "source_name": "EffectNode::SetModelAlpha(unsigned char)",
+          "reference_label": "EffectNode_SetModelAlpha",
+          "cxx_symbol": "_ZN10EffectNode13SetModelAlphaEh",
+          "retail_name": "EffectNode::SetModelAlpha(unsigned char)",
+          "address": "0x00174FA8",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_00174FA8.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave29_EffectNode_SetStepFrame",
+      "slug": "vps_wave29_EffectNode_SetStepFrame",
+      "state": "implemented",
+      "source": "src/vps_wave29_EffectNode_SetStepFrame.cpp",
+      "headers": [
+        "include/vps_wave29_effectnode_setters.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00174F8C",
+          "source_name": "EffectNode::SetStepFrame(float)",
+          "reference_label": "EffectNode_SetStepFrame",
+          "cxx_symbol": "_ZN10EffectNode12SetStepFrameEf",
+          "retail_name": "EffectNode::SetStepFrame(float)",
+          "address": "0x00174F8C",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_00174F8C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave29_EffectNode_UpdateTransform",
+      "slug": "vps_wave29_EffectNode_UpdateTransform",
+      "state": "implemented",
+      "source": "src/vps_wave29_EffectNode_UpdateTransform.cpp",
+      "headers": [
+        "include/vps_wave29_effectnode_setters.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00175034",
+          "source_name": "EffectNode::UpdateTransform(void)",
+          "reference_label": "EffectNode_UpdateTransform",
+          "cxx_symbol": "_ZN10EffectNode15UpdateTransformEv",
+          "retail_name": "EffectNode::UpdateTransform(void)",
+          "address": "0x00175034",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_00175034.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave29_FieldWorld_EntryData",
+      "slug": "vps_wave29_FieldWorld_EntryData",
+      "state": "implemented",
+      "source": "src/vps_wave29_FieldWorld_EntryData.cpp",
+      "headers": [
+        "include/vps_wave29_fieldworld_entrydata.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001782DC",
+          "source_name": "FieldWorld::EntryData(const char*)",
+          "reference_label": "FieldWorld_EntryData",
+          "cxx_symbol": "_ZN10FieldWorld9EntryDataEPKc",
+          "retail_name": "FieldWorld::EntryData(const char*)",
+          "address": "0x001782DC",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_001782DC.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave29_FieldWorld_GetGeometry",
+      "slug": "vps_wave29_FieldWorld_GetGeometry",
+      "state": "implemented",
+      "source": "src/vps_wave29_FieldWorld_GetGeometry.cpp",
+      "headers": [
+        "include/vps_wave29_fieldworld_geometry.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00177B8C",
+          "source_name": "FieldWorld::GetGeometry(void)",
+          "reference_label": "FieldWorld_GetGeometry",
+          "cxx_symbol": "_ZN10FieldWorld11GetGeometryEv",
+          "retail_name": "FieldWorld::GetGeometry(void)",
+          "address": "0x00177B8C",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_00177B8C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave29_FieldWorld_IsLoaded",
+      "slug": "vps_wave29_FieldWorld_IsLoaded",
+      "state": "implemented",
+      "source": "src/vps_wave29_FieldWorld_IsLoaded.cpp",
+      "headers": [
+        "include/vps_wave29_fieldworld_isloaded.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001782AC",
+          "source_name": "FieldWorld::IsLoaded(const char*)",
+          "reference_label": "FieldWorld_IsLoaded",
+          "cxx_symbol": "_ZN10FieldWorld8IsLoadedEPKc",
+          "retail_name": "FieldWorld::IsLoaded(const char*)",
+          "address": "0x001782AC",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_001782AC.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "slug": "vps_wave7_CameraBase_IsBlending",
       "state": "implemented",
@@ -48030,7 +48294,7 @@
       "name": "BattleUnit",
       "slug": "BattleUnit",
       "state": "inventory",
-      "function_count": 96,
+      "function_count": 95,
       "function_labels": [
         "fn_0016C688",
         "fn_0016C6B8",
@@ -48098,7 +48362,6 @@
         "fn_0017197C",
         "fn_00171B28",
         "fn_00171DD8",
-        "fn_00171E44",
         "fn_00171E64",
         "fn_00171ED4",
         "fn_00172084",
@@ -48220,7 +48483,7 @@
       "name": "BattleUtil",
       "slug": "BattleUtil",
       "state": "inventory",
-      "function_count": 31,
+      "function_count": 29,
       "function_labels": [
         "fn_001726A0",
         "fn_0017270C",
@@ -48228,7 +48491,6 @@
         "fn_001728B4",
         "fn_001728D4",
         "fn_00172904",
-        "fn_00172920",
         "fn_00172938",
         "fn_00172988",
         "fn_00172A10",
@@ -48244,7 +48506,6 @@
         "fn_00172ED8",
         "fn_00172F2C",
         "fn_00172FAC",
-        "fn_0017304C",
         "fn_00173070",
         "fn_001736B0",
         "fn_00173700",
@@ -49819,17 +50080,11 @@
       "name": "EffectNode",
       "slug": "EffectNode",
       "state": "inventory",
-      "function_count": 23,
+      "function_count": 17,
       "function_labels": [
         "fn_00174F40",
-        "fn_00174F70",
-        "fn_00174F8C",
-        "fn_00174FA8",
         "fn_00174FC4",
-        "fn_00174FE0",
         "fn_00174FFC",
-        "fn_00175018",
-        "fn_00175034",
         "fn_0017504C",
         "fn_001751FC",
         "fn_00175364",
@@ -50653,7 +50908,7 @@
       "name": "FieldWorld",
       "slug": "FieldWorld",
       "state": "inventory",
-      "function_count": 45,
+      "function_count": 42,
       "function_labels": [
         "fn_0017794C",
         "fn_001779C4",
@@ -50664,7 +50919,6 @@
         "fn_00177AA4",
         "fn_00177ACC",
         "fn_00177AE4",
-        "fn_00177B8C",
         "fn_00177BCC",
         "fn_00177BEC",
         "fn_00177C04",
@@ -50693,9 +50947,7 @@
         "fn_00178238",
         "fn_00178280",
         "fn_00178298",
-        "fn_001782AC",
         "fn_001782C4",
-        "fn_001782DC",
         "fn_001782F8",
         "fn_0017830C",
         "fn_00178320",

@@ -18738,6 +18738,114 @@
       "base_path": "build/tu-base/vps_wave28_BattleUnit_SetMagicMissed.o"
     },
     {
+      "name": "vps_wave29_BattleUnit_Stabilize",
+      "target_path": "build/tu-targets/vps_wave29_BattleUnit_Stabilize.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave29_BattleUnit_Stabilize.o"
+    },
+    {
+      "name": "vps_wave29_BattleUtil_GetCurrentUnitSide",
+      "target_path": "build/tu-targets/vps_wave29_BattleUtil_GetCurrentUnitSide.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave29_BattleUtil_GetCurrentUnitSide.o"
+    },
+    {
+      "name": "vps_wave29_BattleUtil_IsBossBattle",
+      "target_path": "build/tu-targets/vps_wave29_BattleUtil_IsBossBattle.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave29_BattleUtil_IsBossBattle.o"
+    },
+    {
+      "name": "vps_wave29_EffectNode_SetAnimFrame",
+      "target_path": "build/tu-targets/vps_wave29_EffectNode_SetAnimFrame.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave29_EffectNode_SetAnimFrame.o"
+    },
+    {
+      "name": "vps_wave29_EffectNode_SetEmitterAlpha",
+      "target_path": "build/tu-targets/vps_wave29_EffectNode_SetEmitterAlpha.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave29_EffectNode_SetEmitterAlpha.o"
+    },
+    {
+      "name": "vps_wave29_EffectNode_SetEmitterRatio",
+      "target_path": "build/tu-targets/vps_wave29_EffectNode_SetEmitterRatio.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave29_EffectNode_SetEmitterRatio.o"
+    },
+    {
+      "name": "vps_wave29_EffectNode_SetModelAlpha",
+      "target_path": "build/tu-targets/vps_wave29_EffectNode_SetModelAlpha.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave29_EffectNode_SetModelAlpha.o"
+    },
+    {
+      "name": "vps_wave29_EffectNode_SetStepFrame",
+      "target_path": "build/tu-targets/vps_wave29_EffectNode_SetStepFrame.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave29_EffectNode_SetStepFrame.o"
+    },
+    {
+      "name": "vps_wave29_EffectNode_UpdateTransform",
+      "target_path": "build/tu-targets/vps_wave29_EffectNode_UpdateTransform.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave29_EffectNode_UpdateTransform.o"
+    },
+    {
+      "name": "vps_wave29_FieldWorld_EntryData",
+      "target_path": "build/tu-targets/vps_wave29_FieldWorld_EntryData.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave29_FieldWorld_EntryData.o"
+    },
+    {
+      "name": "vps_wave29_FieldWorld_GetGeometry",
+      "target_path": "build/tu-targets/vps_wave29_FieldWorld_GetGeometry.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave29_FieldWorld_GetGeometry.o"
+    },
+    {
+      "name": "vps_wave29_FieldWorld_IsLoaded",
+      "target_path": "build/tu-targets/vps_wave29_FieldWorld_IsLoaded.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave29_FieldWorld_IsLoaded.o"
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "target_path": "build/tu-targets/vps_wave7_CameraBase_IsBlending.o",
       "metadata": {
