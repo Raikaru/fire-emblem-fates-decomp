@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 2118,
-  "translation_unit_count": 3034,
+  "implemented_function_count": 2119,
+  "translation_unit_count": 3035,
   "translation_units": [
     {
       "name": "AICannon_GetExclusive",
@@ -46043,6 +46043,28 @@
       "function_count": 1
     },
     {
+      "name": "vps_wave22_Path_IsCompressPath",
+      "slug": "vps_wave22_Path_IsCompressPath",
+      "state": "implemented",
+      "source": "src/vps_wave22_Path_IsCompressPath.cpp",
+      "headers": [
+        "include/vps_wave22_path.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00125F54",
+          "source_name": "Path::IsCompressPath(const char*)",
+          "reference_label": "Path_IsCompressPath",
+          "cxx_symbol": "_ZN4Path14IsCompressPathEPKc",
+          "retail_name": "Path::IsCompressPath(const char*)",
+          "address": "0x00125F54",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_00125F54.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "slug": "vps_wave7_CameraBase_IsBlending",
       "state": "implemented",
@@ -54772,9 +54794,8 @@
       "name": "Path",
       "slug": "Path",
       "state": "inventory",
-      "function_count": 7,
+      "function_count": 6,
       "function_labels": [
-        "fn_00125F54",
         "fn_0012FD68",
         "fn_003D1FC8",
         "fn_003D2070",

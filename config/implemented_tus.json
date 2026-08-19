@@ -44164,6 +44164,27 @@
           "reference_assembly": "asm/retail/fn_0011BCC0.s"
         }
       ]
+    },
+    {
+      "name": "vps_wave22_Path_IsCompressPath",
+      "slug": "vps_wave22_Path_IsCompressPath",
+      "state": "implemented",
+      "source": "src/vps_wave22_Path_IsCompressPath.cpp",
+      "headers": [
+        "include/vps_wave22_path.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00125F54",
+          "source_name": "Path::IsCompressPath(const char*)",
+          "reference_label": "Path_IsCompressPath",
+          "cxx_symbol": "_ZN4Path14IsCompressPathEPKc",
+          "retail_name": "Path::IsCompressPath(const char*)",
+          "address": "0x00125F54",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_00125F54.s"
+        }
+      ]
     }
   ]
 }

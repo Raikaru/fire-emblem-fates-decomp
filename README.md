@@ -19,9 +19,9 @@ reconstructed.
   reconstruction, and a Nintendo-signed repacked CCI are not yet complete.
 
 The numbers below are the values observed from the current registries and
-`config/implemented_tus.json`: 2,082 implemented TUs and 2,118 implemented
-functions; the regenerated manifest holds 3,034 logical TUs (952 inventory +
-2,082 implemented). Keep both registries synchronized by running the
+`config/implemented_tus.json`: 2,083 implemented TUs and 2,119 implemented
+functions; the regenerated manifest holds 3,035 logical TUs (952 inventory +
+2,083 implemented). Keep both registries synchronized by running the
 documented inventory pipeline; do not hand-edit generated files.
 
 ## Toolchain
@@ -111,13 +111,13 @@ generating the inventory rewrites the shared manifest and `objdiff.json`; run
 it only as part of the pipeline. `verify_tus.py` checks the manifest against
 retail symbols, and the objdiff CLI produces `build/verify/Fates_report.json`.
 The current report's `measures` block reports 26,117 code-bearing functions,
-1,764 matched (6.7542%), 19,748 matched code bytes (0.3720%), and a 0.4367%
+1,764 matched (6.7542%), 19,748 matched code bytes (0.3720%), and a 0.4369%
 fuzzy-match score. These values are regenerated artifacts, not estimates.
-Twenty-one reviewed VPS waves now cover 123 compact/accessor functions across `FileBase`,
+Twenty-two reviewed VPS waves now cover 124 compact/accessor functions across `FileBase`,
 `VertexBuffer`, `TalkLog`, `Model`, `Unit`, Live2D, title, debug, castle,
 network, sound, save, reliance, family, versus, light, sortie menus, AI, animation,
 camera, `PartsData`, `SceneNode`, `AABB`, `ObjectBase`, `BattleUnit`,
-`VariableSizeDataManager`, `MoveTime`, `EffectCallback`, `prim::State`, and related data/range classes. One hundred
+`VariableSizeDataManager`, `MoveTime`, `EffectCallback`, `prim::State`, `Path`, and related data/range classes. One hundred
 standalone objects are 100% matched in objdiff;
 the wave18 `SceneNode::SetLocalBox` object is also standalone-exact, while its
 literal-pool and relocation companions remain fuzzy in standalone objdiff but
@@ -127,6 +127,8 @@ is instruction-identical before its three expected `Stream` call relocations.
 Wave20's `util::MoveTime::Evaluate` is exact through its recovered frame-rate
 anchor at `0x006DCA9C`.
 Wave21's `prim::State::SortComp` is a standalone 24-byte exact comparator.
+Wave22's `Path::IsCompressPath` is canonical-link exact through the recovered
+`sut::hasext` call at `0x0012FCF8`.
 The wave objects are independently reproducible with ARMCC/WiBo.
 
 The self-contained progress dashboard can be generated from the same evidence:

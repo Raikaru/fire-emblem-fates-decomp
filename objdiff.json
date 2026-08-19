@@ -18666,6 +18666,15 @@
       "base_path": "build/tu-base/vps_wave21_prim_State_SortComp.o"
     },
     {
+      "name": "vps_wave22_Path_IsCompressPath",
+      "target_path": "build/tu-targets/vps_wave22_Path_IsCompressPath.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave22_Path_IsCompressPath.o"
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "target_path": "build/tu-targets/vps_wave7_CameraBase_IsBlending.o",
       "metadata": {
