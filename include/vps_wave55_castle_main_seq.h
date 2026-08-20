@@ -5,6 +5,11 @@ namespace castle {
 
 struct MainSeq {
     static MainSeq *GetInstance(void);
+    void *GetAreaList(void);
+    void *GetActorList(void);
+    int GetResultType(void);
+    void *GetGrid(void);
+    int IsSleep(void);
 };
 
 }

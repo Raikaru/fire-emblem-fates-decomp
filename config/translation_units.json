@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 2384,
-  "translation_unit_count": 3285,
+  "implemented_function_count": 2389,
+  "translation_unit_count": 3290,
   "translation_units": [
     {
       "name": "AICannon_GetExclusive",
@@ -51897,6 +51897,116 @@
       "function_count": 1
     },
     {
+      "name": "vps_wave56_castle_MainSeq_GetActorList",
+      "slug": "vps_wave56_castle_MainSeq_GetActorList",
+      "state": "implemented",
+      "source": "src/vps_wave56_castle_MainSeq_GetActorList.cpp",
+      "headers": [
+        "include/vps_wave55_castle_main_seq.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00494934",
+          "source_name": "castle::MainSeq::GetActorList(void)",
+          "reference_label": "castle_MainSeq_GetActorList",
+          "cxx_symbol": "_ZN6castle7MainSeq12GetActorListEv",
+          "retail_name": "castle::MainSeq::GetActorList(void)",
+          "address": "0x00494934",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_00494934.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave56_castle_MainSeq_GetAreaList",
+      "slug": "vps_wave56_castle_MainSeq_GetAreaList",
+      "state": "implemented",
+      "source": "src/vps_wave56_castle_MainSeq_GetAreaList.cpp",
+      "headers": [
+        "include/vps_wave55_castle_main_seq.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004948EC",
+          "source_name": "castle::MainSeq::GetAreaList(void)",
+          "reference_label": "castle_MainSeq_GetAreaList",
+          "cxx_symbol": "_ZN6castle7MainSeq11GetAreaListEv",
+          "retail_name": "castle::MainSeq::GetAreaList(void)",
+          "address": "0x004948EC",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_004948EC.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave56_castle_MainSeq_GetGrid",
+      "slug": "vps_wave56_castle_MainSeq_GetGrid",
+      "state": "implemented",
+      "source": "src/vps_wave56_castle_MainSeq_GetGrid.cpp",
+      "headers": [
+        "include/vps_wave55_castle_main_seq.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00494A80",
+          "source_name": "castle::MainSeq::GetGrid(void)",
+          "reference_label": "castle_MainSeq_GetGrid",
+          "cxx_symbol": "_ZN6castle7MainSeq7GetGridEv",
+          "retail_name": "castle::MainSeq::GetGrid(void)",
+          "address": "0x00494A80",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_00494A80.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave56_castle_MainSeq_GetResultType",
+      "slug": "vps_wave56_castle_MainSeq_GetResultType",
+      "state": "implemented",
+      "source": "src/vps_wave56_castle_MainSeq_GetResultType.cpp",
+      "headers": [
+        "include/vps_wave55_castle_main_seq.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00494A14",
+          "source_name": "castle::MainSeq::GetResultType(void)",
+          "reference_label": "castle_MainSeq_GetResultType",
+          "cxx_symbol": "_ZN6castle7MainSeq13GetResultTypeEv",
+          "retail_name": "castle::MainSeq::GetResultType(void)",
+          "address": "0x00494A14",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_00494A14.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave56_castle_MainSeq_IsSleep",
+      "slug": "vps_wave56_castle_MainSeq_IsSleep",
+      "state": "implemented",
+      "source": "src/vps_wave56_castle_MainSeq_IsSleep.cpp",
+      "headers": [
+        "include/vps_wave55_castle_main_seq.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00494A98",
+          "source_name": "castle::MainSeq::IsSleep(void)",
+          "reference_label": "castle_MainSeq_IsSleep",
+          "cxx_symbol": "_ZN6castle7MainSeq7IsSleepEv",
+          "retail_name": "castle::MainSeq::IsSleep(void)",
+          "address": "0x00494A98",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_00494A98.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "slug": "vps_wave7_CameraBase_IsBlending",
       "state": "implemented",
@@ -66355,7 +66465,7 @@
       "name": "castle",
       "slug": "castle_36e473c8",
       "state": "inventory",
-      "function_count": 2389,
+      "function_count": 2384,
       "function_labels": [
         "fn_00105020",
         "fn_00108960",
@@ -68428,19 +68538,14 @@
         "fn_00494728",
         "fn_00494880",
         "fn_004948D8",
-        "fn_004948EC",
         "fn_00494910",
         "fn_00494914",
-        "fn_00494934",
         "fn_00494948",
         "fn_00494998",
         "fn_004949F8",
-        "fn_00494A14",
         "fn_00494A28",
         "fn_00494A44",
         "fn_00494A60",
-        "fn_00494A80",
-        "fn_00494A98",
         "fn_00494CC8",
         "fn_00494CDC",
         "fn_00494D44",

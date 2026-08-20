@@ -21060,6 +21060,51 @@
       "base_path": "build/tu-base/vps_wave55_sortie_Sequence_GetInstance.o"
     },
     {
+      "name": "vps_wave56_castle_MainSeq_GetActorList",
+      "target_path": "build/tu-targets/vps_wave56_castle_MainSeq_GetActorList.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave56_castle_MainSeq_GetActorList.o"
+    },
+    {
+      "name": "vps_wave56_castle_MainSeq_GetAreaList",
+      "target_path": "build/tu-targets/vps_wave56_castle_MainSeq_GetAreaList.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave56_castle_MainSeq_GetAreaList.o"
+    },
+    {
+      "name": "vps_wave56_castle_MainSeq_GetGrid",
+      "target_path": "build/tu-targets/vps_wave56_castle_MainSeq_GetGrid.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave56_castle_MainSeq_GetGrid.o"
+    },
+    {
+      "name": "vps_wave56_castle_MainSeq_GetResultType",
+      "target_path": "build/tu-targets/vps_wave56_castle_MainSeq_GetResultType.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave56_castle_MainSeq_GetResultType.o"
+    },
+    {
+      "name": "vps_wave56_castle_MainSeq_IsSleep",
+      "target_path": "build/tu-targets/vps_wave56_castle_MainSeq_IsSleep.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave56_castle_MainSeq_IsSleep.o"
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "target_path": "build/tu-targets/vps_wave7_CameraBase_IsBlending.o",
       "metadata": {
