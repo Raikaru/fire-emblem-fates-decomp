@@ -7,11 +7,12 @@ struct DispType {
 };
 
 namespace Graphics {
-extern unsigned char g_graphics_state[];
+extern unsigned char g_graphics_clear_state[];
 enum ClearType { ClearValue };
 
 void SetClearType(DispType::Type type, ClearType value) {
-    g_graphics_state[static_cast<int>(type)] = static_cast<unsigned char>(value);
+    g_graphics_clear_state[static_cast<int>(type)] = static_cast<unsigned char>(value);
 }
 }
+
 
