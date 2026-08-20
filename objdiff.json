@@ -23319,6 +23319,186 @@
       "base_path": "build/tu-base/vps_wave68_00527EC8_map_Situation_CanGainReliance.o"
     },
     {
+      "name": "vps_wave69_005261A8_map_ProcSequence_IsShow",
+      "target_path": "build/tu-targets/vps_wave69_005261A8_map_ProcSequence_IsShow.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave69_005261A8_map_ProcSequence_IsShow.o"
+    },
+    {
+      "name": "vps_wave69_005263A0_map_Actor_GetCenterPos",
+      "target_path": "build/tu-targets/vps_wave69_005263A0_map_Actor_GetCenterPos.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave69_005263A0_map_Actor_GetCenterPos.o"
+    },
+    {
+      "name": "vps_wave69_00526400_map_Actor_GetOverheadPos",
+      "target_path": "build/tu-targets/vps_wave69_00526400_map_Actor_GetOverheadPos.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave69_00526400_map_Actor_GetOverheadPos.o"
+    },
+    {
+      "name": "vps_wave69_00526424_map_Image_Unit_GetUnit",
+      "target_path": "build/tu-targets/vps_wave69_00526424_map_Image_Unit_GetUnit.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave69_00526424_map_Image_Unit_GetUnit.o"
+    },
+    {
+      "name": "vps_wave69_00526470_map_Panel_Route_IsShowUnitIcon",
+      "target_path": "build/tu-targets/vps_wave69_00526470_map_Panel_Route_IsShowUnitIcon.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave69_00526470_map_Panel_Route_IsShowUnitIcon.o"
+    },
+    {
+      "name": "vps_wave69_005264A8_map_Panel_Route_IsHide",
+      "target_path": "build/tu-targets/vps_wave69_005264A8_map_Panel_Route_IsHide.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave69_005264A8_map_Panel_Route_IsHide.o"
+    },
+    {
+      "name": "vps_wave69_005264C4_map_Panel_Danger_IsHide",
+      "target_path": "build/tu-targets/vps_wave69_005264C4_map_Panel_Danger_IsHide.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave69_005264C4_map_Panel_Danger_IsHide.o"
+    },
+    {
+      "name": "vps_wave69_005264E0_map_Panel_Deploy_IsHide",
+      "target_path": "build/tu-targets/vps_wave69_005264E0_map_Panel_Deploy_IsHide.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave69_005264E0_map_Panel_Deploy_IsHide.o"
+    },
+    {
+      "name": "vps_wave69_005281B8_map_Situation_CanDual",
+      "target_path": "build/tu-targets/vps_wave69_005281B8_map_Situation_CanDual.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave69_005281B8_map_Situation_CanDual.o"
+    },
+    {
+      "name": "vps_wave69_005281F8_map_Situation_IsCasual",
+      "target_path": "build/tu-targets/vps_wave69_005281F8_map_Situation_IsCasual.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave69_005281F8_map_Situation_IsCasual.o"
+    },
+    {
+      "name": "vps_wave69_00528238_map_Situation_IsVersus",
+      "target_path": "build/tu-targets/vps_wave69_00528238_map_Situation_IsVersus.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave69_00528238_map_Situation_IsVersus.o"
+    },
+    {
+      "name": "vps_wave69_0052824C_map_Situation_IsPhoenix",
+      "target_path": "build/tu-targets/vps_wave69_0052824C_map_Situation_IsPhoenix.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave69_0052824C_map_Situation_IsPhoenix.o"
+    },
+    {
+      "name": "vps_wave69_00528B94_AABB_GetSqRadius",
+      "target_path": "build/tu-targets/vps_wave69_00528B94_AABB_GetSqRadius.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave69_00528B94_AABB_GetSqRadius.o"
+    },
+    {
+      "name": "vps_wave69_00528E68_Item_IsDownload",
+      "target_path": "build/tu-targets/vps_wave69_00528E68_Item_IsDownload.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave69_00528E68_Item_IsDownload.o"
+    },
+    {
+      "name": "vps_wave69_00529164_Item_IsWeapon",
+      "target_path": "build/tu-targets/vps_wave69_00529164_Item_IsWeapon.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave69_00529164_Item_IsWeapon.o"
+    },
+    {
+      "name": "vps_wave69_0052C61C_Unit_IsInvisible",
+      "target_path": "build/tu-targets/vps_wave69_0052C61C_Unit_IsInvisible.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave69_0052C61C_Unit_IsInvisible.o"
+    },
+    {
+      "name": "vps_wave69_0052E594_Unit_GetHasItemNum",
+      "target_path": "build/tu-targets/vps_wave69_0052E594_Unit_GetHasItemNum.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave69_0052E594_Unit_GetHasItemNum.o"
+    },
+    {
+      "name": "vps_wave69_0052E5EC_Unit_GetLimitLevel",
+      "target_path": "build/tu-targets/vps_wave69_0052E5EC_Unit_GetLimitLevel.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave69_0052E5EC_Unit_GetLimitLevel.o"
+    },
+    {
+      "name": "vps_wave69_0052F274_Unit_GetDualExpDamage",
+      "target_path": "build/tu-targets/vps_wave69_0052F274_Unit_GetDualExpDamage.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave69_0052F274_Unit_GetDualExpDamage.o"
+    },
+    {
+      "name": "vps_wave69_0052F4FC_Unit_GetMarrigePerson",
+      "target_path": "build/tu-targets/vps_wave69_0052F4FC_Unit_GetMarrigePerson.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave69_0052F4FC_Unit_GetMarrigePerson.o"
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "target_path": "build/tu-targets/vps_wave7_CameraBase_IsBlending.o",
       "metadata": {
