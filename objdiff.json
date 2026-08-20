@@ -23184,6 +23184,51 @@
       "base_path": "build/tu-base/vps_wave67_00515954_nn_pia_common_InetAddress_IsValid.o"
     },
     {
+      "name": "vps_wave68_00519224_nnpia_ProtocolMessageReader_GetDestination",
+      "target_path": "build/tu-targets/vps_wave68_00519224_nnpia_ProtocolMessageReader_GetDestination.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave68_00519224_nnpia_ProtocolMessageReader_GetDestination.o"
+    },
+    {
+      "name": "vps_wave68_00519238_nnpia_ProtocolMessageReader_GetReservedData",
+      "target_path": "build/tu-targets/vps_wave68_00519238_nnpia_ProtocolMessageReader_GetReservedData.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave68_00519238_nnpia_ProtocolMessageReader_GetReservedData.o"
+    },
+    {
+      "name": "vps_wave68_00519264_nnpia_ProtocolMessageReader_GetSourceStationKey",
+      "target_path": "build/tu-targets/vps_wave68_00519264_nnpia_ProtocolMessageReader_GetSourceStationKey.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave68_00519264_nnpia_ProtocolMessageReader_GetSourceStationKey.o"
+    },
+    {
+      "name": "vps_wave68_005193E0_nnpia_TransportThreadStream_GetLastResult",
+      "target_path": "build/tu-targets/vps_wave68_005193E0_nnpia_TransportThreadStream_GetLastResult.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave68_005193E0_nnpia_TransportThreadStream_GetLastResult.o"
+    },
+    {
+      "name": "vps_wave68_0051A974_nwh3d_CullingCommand_MakeCommand",
+      "target_path": "build/tu-targets/vps_wave68_0051A974_nwh3d_CullingCommand_MakeCommand.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave68_0051A974_nwh3d_CullingCommand_MakeCommand.o"
+    },
+    {
       "name": "vps_wave68_0051F740_nw_snd_StreamSoundFile_GetTrackInfoTable",
       "target_path": "build/tu-targets/vps_wave68_0051F740_nw_snd_StreamSoundFile_GetTrackInfoTable.o",
       "metadata": {

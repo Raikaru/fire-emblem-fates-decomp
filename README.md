@@ -19,9 +19,9 @@ reconstructed.
   reconstruction, and a Nintendo-signed repacked CCI are not yet complete.
 
 The numbers below are the values observed from the current registries and
-`config/implemented_tus.json`: 2,594 implemented TUs and 2,630 implemented
-functions; the regenerated manifest holds 3,526 logical TUs (932 inventory +
-2,594 implemented). Keep both registries synchronized by running the
+`config/implemented_tus.json`: 2,599 implemented TUs and 2,635 implemented
+functions; the regenerated manifest holds 3,531 logical TUs (932 inventory +
+2,599 implemented). Keep both registries synchronized by running the
 documented inventory pipeline; do not hand-edit generated files.
 
 ## Toolchain
@@ -111,10 +111,10 @@ generating the inventory rewrites the shared manifest and `objdiff.json`; run
 it only as part of the pipeline. `verify_tus.py` checks the manifest against
 retail symbols, and the objdiff CLI produces `build/verify/Fates_report.json`.
 The current report's `measures` block reports 26,117 code-bearing functions,
-1,888 matched (7.2290%), 23,364 matched code bytes (0.4401%), and a 0.6422%
-fuzzy-match score across 3,526 logical translation units. These values are
+1,891 matched (7.2405%), 23,424 matched code bytes (0.4412%), and a 0.6437%
+fuzzy-match score across 3,531 logical translation units. These values are
 regenerated artifacts, not estimates. Sixty-eight reviewed VPS waves now cover
-615 compact/accessor functions across `FileBase`,
+620 compact/accessor functions across `FileBase`,
 `VertexBuffer`, `TalkLog`, `Model`, `Unit`, Live2D, title, debug, castle,
 network, sound, save, reliance, family, versus, light, sortie menus, AI, animation,
 camera, `PartsData`, `SceneNode`, `AABB`, `ObjectBase`, `BattleUnit`,
@@ -308,11 +308,11 @@ CameraStateMachine, and Nintendo networking accessors from the
 byte-verified against the retail image; `InetAddress::GetKey` remains deferred
 because its redundant word-assembly schedule is not reproduced by the simple
 layout probe.
-Wave68 adds ten `nw::snd::internal::StreamSoundFile` table getters and
-`map::Camera`/`map::Situation` accessors from the `0x0051F740`–`0x00527EC8`
-sweeps. Their source sections were byte-verified against the retail image;
-the remaining `nw::snd` filter/runtime methods and larger `UnitPose_t` setup
-remain deferred pending SDK layout recovery.
+Wave68 adds fifteen `nn::pia`/`nw::snd`/`nw::h3d` transport and stream accessors
+plus `map::Camera`/`map::Situation` methods from the
+`0x0051F740`–`0x00527EC8` sweeps. Their source sections were byte-verified
+against the retail image; the remaining SDK filter/runtime methods and larger
+`UnitPose_t` setup remain deferred pending layout recovery.
 
 The self-contained progress dashboard can be generated from the same evidence:
 

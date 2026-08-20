@@ -54548,6 +54548,101 @@
           "reference_assembly": "asm/retail/fn_0051F774.s"
         }
       ]
+    },
+    {
+      "name": "vps_wave68_00519224_nnpia_ProtocolMessageReader_GetDestination",
+      "slug": "vps_wave68_00519224_nnpia_ProtocolMessageReader_GetDestination",
+      "state": "implemented",
+      "source": "src/vps_wave68_00519224_nnpia_ProtocolMessageReader_GetDestination.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_00519224",
+          "source_name": "nn::pia::transport::ProtocolMessageReader::GetDestination",
+          "reference_label": "fn_00519224",
+          "cxx_symbol": "_ZNK2nn3pia9transport21ProtocolMessageReader14GetDestinationEv",
+          "retail_name": "nn::pia::transport::ProtocolMessageReader::GetDestination(void) const",
+          "address": "0x00519224",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_00519224.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave68_00519238_nnpia_ProtocolMessageReader_GetReservedData",
+      "slug": "vps_wave68_00519238_nnpia_ProtocolMessageReader_GetReservedData",
+      "state": "implemented",
+      "source": "src/vps_wave68_00519238_nnpia_ProtocolMessageReader_GetReservedData.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_00519238",
+          "source_name": "nn::pia::transport::ProtocolMessageReader::GetReservedData",
+          "reference_label": "fn_00519238",
+          "cxx_symbol": "_ZNK2nn3pia9transport21ProtocolMessageReader15GetReservedDataEv",
+          "retail_name": "nn::pia::transport::ProtocolMessageReader::GetReservedData(void) const",
+          "address": "0x00519238",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_00519238.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave68_00519264_nnpia_ProtocolMessageReader_GetSourceStationKey",
+      "slug": "vps_wave68_00519264_nnpia_ProtocolMessageReader_GetSourceStationKey",
+      "state": "implemented",
+      "source": "src/vps_wave68_00519264_nnpia_ProtocolMessageReader_GetSourceStationKey.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_00519264",
+          "source_name": "nn::pia::transport::ProtocolMessageReader::GetSourceStationKey",
+          "reference_label": "fn_00519264",
+          "cxx_symbol": "_ZNK2nn3pia9transport21ProtocolMessageReader19GetSourceStationKeyEv",
+          "retail_name": "nn::pia::transport::ProtocolMessageReader::GetSourceStationKey(void) const",
+          "address": "0x00519264",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_00519264.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave68_005193E0_nnpia_TransportThreadStream_GetLastResult",
+      "slug": "vps_wave68_005193E0_nnpia_TransportThreadStream_GetLastResult",
+      "state": "implemented",
+      "source": "src/vps_wave68_005193E0_nnpia_TransportThreadStream_GetLastResult.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_005193E0",
+          "source_name": "nn::pia::transport::TransportThreadStream::GetLastResult",
+          "reference_label": "fn_005193E0",
+          "cxx_symbol": "_ZNK2nn3pia9transport22TransportThreadStream13GetLastResultEv",
+          "retail_name": "nn::pia::transport::TransportThreadStream::GetLastResult(void) const",
+          "address": "0x005193E0",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_005193E0.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave68_0051A974_nwh3d_CullingCommand_MakeCommand",
+      "slug": "vps_wave68_0051A974_nwh3d_CullingCommand_MakeCommand",
+      "state": "implemented",
+      "source": "src/vps_wave68_0051A974_nwh3d_CullingCommand_MakeCommand.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_0051A974",
+          "source_name": "nw::h3d::CullingCommand::MakeCommand",
+          "reference_label": "fn_0051A974",
+          "cxx_symbol": "_ZNK2nw3h3d14CullingCommand11MakeCommandEPj",
+          "retail_name": "nw::h3d::CullingCommand::MakeCommand(unsigned int*) const",
+          "address": "0x0051A974",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_0051A974.s"
+        }
+      ]
     }
   ]
 }
