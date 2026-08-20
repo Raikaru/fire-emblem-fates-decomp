@@ -53389,6 +53389,595 @@
           "reference_assembly": "asm/retail/fn_00503854.s"
         }
       ]
+    },
+    {
+      "name": "vps_wave66_004FC048_BattleSeq_CreateBattleUnits",
+      "slug": "vps_wave66_004FC048_BattleSeq_CreateBattleUnits",
+      "state": "implemented",
+      "source": "src/vps_wave66_004FC048_BattleSeq_CreateBattleUnits.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_004FC048",
+          "source_name": "BattleSeq::CreateBattleUnits",
+          "reference_label": "fn_004FC048",
+          "cxx_symbol": "_ZN9BattleSeq17CreateBattleUnitsEv",
+          "retail_name": "BattleSeq::CreateBattleUnits(void)",
+          "address": "0x004FC048",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_004FC048.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave66_004FC058_BattleSeq_EndFadeBattleSound",
+      "slug": "vps_wave66_004FC058_BattleSeq_EndFadeBattleSound",
+      "state": "implemented",
+      "source": "src/vps_wave66_004FC058_BattleSeq_EndFadeBattleSound.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_004FC058",
+          "source_name": "BattleSeq::EndFadeBattleSound",
+          "reference_label": "fn_004FC058",
+          "cxx_symbol": "_ZN9BattleSeq18EndFadeBattleSoundEv",
+          "retail_name": "BattleSeq::EndFadeBattleSound(void)",
+          "address": "0x004FC058",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_004FC058.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave66_004FC118_BattleSeq_BeginFadeBattleSound",
+      "slug": "vps_wave66_004FC118_BattleSeq_BeginFadeBattleSound",
+      "state": "implemented",
+      "source": "src/vps_wave66_004FC118_BattleSeq_BeginFadeBattleSound.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_004FC118",
+          "source_name": "BattleSeq::BeginFadeBattleSound",
+          "reference_label": "fn_004FC118",
+          "cxx_symbol": "_ZN9BattleSeq20BeginFadeBattleSoundEv",
+          "retail_name": "BattleSeq::BeginFadeBattleSound(void)",
+          "address": "0x004FC118",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_004FC118.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave66_004FC134_BattleSeq_ResetInitialLocation",
+      "slug": "vps_wave66_004FC134_BattleSeq_ResetInitialLocation",
+      "state": "implemented",
+      "source": "src/vps_wave66_004FC134_BattleSeq_ResetInitialLocation.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_004FC134",
+          "source_name": "BattleSeq::ResetInitialLocation",
+          "reference_label": "fn_004FC134",
+          "cxx_symbol": "_ZN9BattleSeq20ResetInitialLocationEv",
+          "retail_name": "BattleSeq::ResetInitialLocation(void)",
+          "address": "0x004FC134",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_004FC134.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave66_004FC8FC_BodyActor_DrawLocus",
+      "slug": "vps_wave66_004FC8FC_BodyActor_DrawLocus",
+      "state": "implemented",
+      "source": "src/vps_wave66_004FC8FC_BodyActor_DrawLocus.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_004FC8FC",
+          "source_name": "BodyActor::DrawLocus",
+          "reference_label": "fn_004FC8FC",
+          "cxx_symbol": "_ZN9BodyActor9DrawLocusERK6Color8",
+          "retail_name": "BodyActor::DrawLocus(const Color8&)",
+          "address": "0x004FC8FC",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_004FC8FC.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave66_004FD6B8_FaceCutIn_GetProc",
+      "slug": "vps_wave66_004FD6B8_FaceCutIn_GetProc",
+      "state": "implemented",
+      "source": "src/vps_wave66_004FD6B8_FaceCutIn_GetProc.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_004FD6B8",
+          "source_name": "FaceCutIn::GetProc",
+          "reference_label": "fn_004FD6B8",
+          "cxx_symbol": "_ZN9FaceCutIn7GetProcEv",
+          "retail_name": "FaceCutIn::GetProc(void)",
+          "address": "0x004FD6B8",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_004FD6B8.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave66_004FDF2C_FieldArea_CalcBattleArea2",
+      "slug": "vps_wave66_004FDF2C_FieldArea_CalcBattleArea2",
+      "state": "implemented",
+      "source": "src/vps_wave66_004FDF2C_FieldArea_CalcBattleArea2.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_004FDF2C",
+          "source_name": "FieldArea::CalcBattleArea",
+          "reference_label": "fn_004FDF2C",
+          "cxx_symbol": "_ZN9FieldArea14CalcBattleAreaEii",
+          "retail_name": "FieldArea::CalcBattleArea(int,int)",
+          "address": "0x004FDF2C",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_004FDF2C.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave66_004FDF4C_FieldArea_CalcBattleArea4",
+      "slug": "vps_wave66_004FDF4C_FieldArea_CalcBattleArea4",
+      "state": "implemented",
+      "source": "src/vps_wave66_004FDF4C_FieldArea_CalcBattleArea4.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_004FDF4C",
+          "source_name": "FieldArea::CalcBattleArea",
+          "reference_label": "fn_004FDF4C",
+          "cxx_symbol": "_ZN9FieldArea14CalcBattleAreaEiiii",
+          "retail_name": "FieldArea::CalcBattleArea(int,int,int,int)",
+          "address": "0x004FDF4C",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_004FDF4C.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave66_00509434_EffectObject_GetAllocator",
+      "slug": "vps_wave66_00509434_EffectObject_GetAllocator",
+      "state": "implemented",
+      "source": "src/vps_wave66_00509434_EffectObject_GetAllocator.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_00509434",
+          "source_name": "EffectObject::GetAllocator",
+          "reference_label": "fn_00509434",
+          "cxx_symbol": "_ZNK12EffectObject11GetAllocatorEv",
+          "retail_name": "EffectObject::GetAllocator(void) const",
+          "address": "0x00509434",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_00509434.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave66_0050998C_JobIntroData_GetTelop",
+      "slug": "vps_wave66_0050998C_JobIntroData_GetTelop",
+      "state": "implemented",
+      "source": "src/vps_wave66_0050998C_JobIntroData_GetTelop.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_0050998C",
+          "source_name": "JobIntroData::Data::GetTelop",
+          "reference_label": "fn_0050998C",
+          "cxx_symbol": "_ZNK12JobIntroData4Data8GetTelopEv",
+          "retail_name": "JobIntroData::Data::GetTelop(void) const",
+          "address": "0x0050998C",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_0050998C.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave66_0050A300_ContentsLocal_Dump",
+      "slug": "vps_wave66_0050A300_ContentsLocal_Dump",
+      "state": "implemented",
+      "source": "src/vps_wave66_0050A300_ContentsLocal_Dump.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_0050A300",
+          "source_name": "ContentsLocal::Dump",
+          "reference_label": "fn_0050A300",
+          "cxx_symbol": "_ZNK12ContentsLocal4DumpEv",
+          "retail_name": "ContentsLocal::Dump(void) const",
+          "address": "0x0050A300",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_0050A300.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave66_0050A51C_RawFileObject_GetAllocator",
+      "slug": "vps_wave66_0050A51C_RawFileObject_GetAllocator",
+      "state": "implemented",
+      "source": "src/vps_wave66_0050A51C_RawFileObject_GetAllocator.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_0050A51C",
+          "source_name": "RawFileObject::GetAllocator",
+          "reference_label": "fn_0050A51C",
+          "cxx_symbol": "_ZNK13RawFileObject11GetAllocatorEv",
+          "retail_name": "RawFileObject::GetAllocator(void) const",
+          "address": "0x0050A51C",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_0050A51C.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave66_0050AA4C_GameConfigData_IsSkipInput",
+      "slug": "vps_wave66_0050AA4C_GameConfigData_IsSkipInput",
+      "state": "implemented",
+      "source": "src/vps_wave66_0050AA4C_GameConfigData_IsSkipInput.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_0050AA4C",
+          "source_name": "GameConfigData::IsSkipInput",
+          "reference_label": "fn_0050AA4C",
+          "cxx_symbol": "_ZNK14GameConfigData11IsSkipInputEv",
+          "retail_name": "GameConfigData::IsSkipInput(void) const",
+          "address": "0x0050AA4C",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_0050AA4C.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave66_0050AA68_GameConfigData_IsSpeedFast",
+      "slug": "vps_wave66_0050AA68_GameConfigData_IsSpeedFast",
+      "state": "implemented",
+      "source": "src/vps_wave66_0050AA68_GameConfigData_IsSpeedFast.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_0050AA68",
+          "source_name": "GameConfigData::IsSpeedFast",
+          "reference_label": "fn_0050AA68",
+          "cxx_symbol": "_ZNK14GameConfigData11IsSpeedFastEv",
+          "retail_name": "GameConfigData::IsSpeedFast(void) const",
+          "address": "0x0050AA68",
+          "size": 56,
+          "reference_assembly": "asm/retail/fn_0050AA68.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave66_0050AE40_GameConfigData_GetInfoCapability",
+      "slug": "vps_wave66_0050AE40_GameConfigData_GetInfoCapability",
+      "state": "implemented",
+      "source": "src/vps_wave66_0050AE40_GameConfigData_GetInfoCapability.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_0050AE40",
+          "source_name": "GameConfigData::GetInfoCapability",
+          "reference_label": "fn_0050AE40",
+          "cxx_symbol": "_ZNK14GameConfigData17GetInfoCapabilityEv",
+          "retail_name": "GameConfigData::GetInfoCapability(void) const",
+          "address": "0x0050AE40",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_0050AE40.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave66_0050B454_SoundFactoryEN_GetSoundArchivePath",
+      "slug": "vps_wave66_0050B454_SoundFactoryEN_GetSoundArchivePath",
+      "state": "implemented",
+      "source": "src/vps_wave66_0050B454_SoundFactoryEN_GetSoundArchivePath.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_0050B454",
+          "source_name": "SoundFactoryEN::GetSoundArchivePath",
+          "reference_label": "fn_0050B454",
+          "cxx_symbol": "_ZNK14SoundFactoryEN19GetSoundArchivePathEv",
+          "retail_name": "SoundFactoryEN::GetSoundArchivePath(void) const",
+          "address": "0x0050B454",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_0050B454.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave66_0050B47C_SoundFactoryEN_GetIndirectSoundFilename",
+      "slug": "vps_wave66_0050B47C_SoundFactoryEN_GetIndirectSoundFilename",
+      "state": "implemented",
+      "source": "src/vps_wave66_0050B47C_SoundFactoryEN_GetIndirectSoundFilename.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_0050B47C",
+          "source_name": "SoundFactoryEN::GetIndirectSoundFilename",
+          "reference_label": "fn_0050B47C",
+          "cxx_symbol": "_ZNK14SoundFactoryEN24GetIndirectSoundFilenameEv",
+          "retail_name": "SoundFactoryEN::GetIndirectSoundFilename(void) const",
+          "address": "0x0050B47C",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_0050B47C.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave66_0050B4AC_SoundFactoryJP_GetIndirectSoundFilename",
+      "slug": "vps_wave66_0050B4AC_SoundFactoryJP_GetIndirectSoundFilename",
+      "state": "implemented",
+      "source": "src/vps_wave66_0050B4AC_SoundFactoryJP_GetIndirectSoundFilename.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_0050B4AC",
+          "source_name": "SoundFactoryJP::GetIndirectSoundFilename",
+          "reference_label": "fn_0050B4AC",
+          "cxx_symbol": "_ZNK14SoundFactoryJP24GetIndirectSoundFilenameEv",
+          "retail_name": "SoundFactoryJP::GetIndirectSoundFilename(void) const",
+          "address": "0x0050B4AC",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_0050B4AC.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave66_0050BA9C_GameSkipControl_IsSkip",
+      "slug": "vps_wave66_0050BA9C_GameSkipControl_IsSkip",
+      "state": "implemented",
+      "source": "src/vps_wave66_0050BA9C_GameSkipControl_IsSkip.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_0050BA9C",
+          "source_name": "GameSkipControl::IsSkip",
+          "reference_label": "fn_0050BA9C",
+          "cxx_symbol": "_ZNK15GameSkipControl6IsSkipEv",
+          "retail_name": "GameSkipControl::IsSkip(void) const",
+          "address": "0x0050BA9C",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_0050BA9C.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave66_0050BAFC_GameSkipControl_IsEscape",
+      "slug": "vps_wave66_0050BAFC_GameSkipControl_IsEscape",
+      "state": "implemented",
+      "source": "src/vps_wave66_0050BAFC_GameSkipControl_IsEscape.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_0050BAFC",
+          "source_name": "GameSkipControl::IsEscape",
+          "reference_label": "fn_0050BAFC",
+          "cxx_symbol": "_ZNK15GameSkipControl8IsEscapeEv",
+          "retail_name": "GameSkipControl::IsEscape(void) const",
+          "address": "0x0050BAFC",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_0050BAFC.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave66_0050BD38_BattleUnitParams_GetWeaponData",
+      "slug": "vps_wave66_0050BD38_BattleUnitParams_GetWeaponData",
+      "state": "implemented",
+      "source": "src/vps_wave66_0050BD38_BattleUnitParams_GetWeaponData.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_0050BD38",
+          "source_name": "BattleUnitParams::GetWeaponData",
+          "reference_label": "fn_0050BD38",
+          "cxx_symbol": "_ZNK15BattleUnitParams13GetWeaponDataEv",
+          "retail_name": "BattleUnitParams::GetWeaponData(void) const",
+          "address": "0x0050BD38",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_0050BD38.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave66_005055CC_BattleUnit_GetMaterialOpacity",
+      "slug": "vps_wave66_005055CC_BattleUnit_GetMaterialOpacity",
+      "state": "implemented",
+      "source": "src/vps_wave66_005055CC_BattleUnit_GetMaterialOpacity.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_005055CC",
+          "source_name": "BattleUnit::GetMaterialOpacity",
+          "reference_label": "fn_005055CC",
+          "cxx_symbol": "_ZNK10BattleUnit18GetMaterialOpacityEv",
+          "retail_name": "BattleUnit::GetMaterialOpacity(void) const",
+          "address": "0x005055CC",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_005055CC.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave66_00505E30_BattleUnit_IsStealth",
+      "slug": "vps_wave66_00505E30_BattleUnit_IsStealth",
+      "state": "implemented",
+      "source": "src/vps_wave66_00505E30_BattleUnit_IsStealth.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_00505E30",
+          "source_name": "BattleUnit::IsStealth",
+          "reference_label": "fn_00505E30",
+          "cxx_symbol": "_ZNK10BattleUnit9IsStealthEv",
+          "retail_name": "BattleUnit::IsStealth(void) const",
+          "address": "0x00505E30",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_00505E30.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave66_00505E48_EffectData_HasBBox",
+      "slug": "vps_wave66_00505E48_EffectData_HasBBox",
+      "state": "implemented",
+      "source": "src/vps_wave66_00505E48_EffectData_HasBBox.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_00505E48",
+          "source_name": "EffectData::HasBBox",
+          "reference_label": "fn_00505E48",
+          "cxx_symbol": "_ZNK10EffectData7HasBBoxEv",
+          "retail_name": "EffectData::HasBBox(void) const",
+          "address": "0x00505E48",
+          "size": 48,
+          "reference_assembly": "asm/retail/fn_00505E48.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave66_00506680_GameEffect_IsFinished",
+      "slug": "vps_wave66_00506680_GameEffect_IsFinished",
+      "state": "implemented",
+      "source": "src/vps_wave66_00506680_GameEffect_IsFinished.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_00506680",
+          "source_name": "GameEffect::IsFinished",
+          "reference_label": "fn_00506680",
+          "cxx_symbol": "_ZNK10GameEffect10IsFinishedEv",
+          "retail_name": "GameEffect::IsFinished(void) const",
+          "address": "0x00506680",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_00506680.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave66_00506710_GameEffect_IsAsyncLoading",
+      "slug": "vps_wave66_00506710_GameEffect_IsAsyncLoading",
+      "state": "implemented",
+      "source": "src/vps_wave66_00506710_GameEffect_IsAsyncLoading.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_00506710",
+          "source_name": "GameEffect::IsAsyncLoading",
+          "reference_label": "fn_00506710",
+          "cxx_symbol": "_ZNK10GameEffect14IsAsyncLoadingEv",
+          "retail_name": "GameEffect::IsAsyncLoading(void) const",
+          "address": "0x00506710",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_00506710.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave66_00506744_GameEffect_IsAlive",
+      "slug": "vps_wave66_00506744_GameEffect_IsAlive",
+      "state": "implemented",
+      "source": "src/vps_wave66_00506744_GameEffect_IsAlive.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_00506744",
+          "source_name": "GameEffect::IsAlive",
+          "reference_label": "fn_00506744",
+          "cxx_symbol": "_ZNK10GameEffect7IsAliveEv",
+          "retail_name": "GameEffect::IsAlive(void) const",
+          "address": "0x00506744",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_00506744.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave66_00506758_GameEffect_GetFrame",
+      "slug": "vps_wave66_00506758_GameEffect_GetFrame",
+      "state": "implemented",
+      "source": "src/vps_wave66_00506758_GameEffect_GetFrame.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_00506758",
+          "source_name": "GameEffect::GetFrame",
+          "reference_label": "fn_00506758",
+          "cxx_symbol": "_ZNK10GameEffect8GetFrameEv",
+          "retail_name": "GameEffect::GetFrame(void) const",
+          "address": "0x00506758",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_00506758.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave66_00506780_GameEffect_GetModel",
+      "slug": "vps_wave66_00506780_GameEffect_GetModel",
+      "state": "implemented",
+      "source": "src/vps_wave66_00506780_GameEffect_GetModel.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_00506780",
+          "source_name": "GameEffect::GetModel",
+          "reference_label": "fn_00506780",
+          "cxx_symbol": "_ZNK10GameEffect8GetModelEv",
+          "retail_name": "GameEffect::GetModel(void) const",
+          "address": "0x00506780",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_00506780.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave66_00506794_GameEffect_GetElapse",
+      "slug": "vps_wave66_00506794_GameEffect_GetElapse",
+      "state": "implemented",
+      "source": "src/vps_wave66_00506794_GameEffect_GetElapse.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_00506794",
+          "source_name": "GameEffect::GetElapse",
+          "reference_label": "fn_00506794",
+          "cxx_symbol": "_ZNK10GameEffect9GetElapseEv",
+          "retail_name": "GameEffect::GetElapse(void) const",
+          "address": "0x00506794",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_00506794.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave66_005067B0_GameEffect_GetRemain",
+      "slug": "vps_wave66_005067B0_GameEffect_GetRemain",
+      "state": "implemented",
+      "source": "src/vps_wave66_005067B0_GameEffect_GetRemain.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_005067B0",
+          "source_name": "GameEffect::GetRemain",
+          "reference_label": "fn_005067B0",
+          "cxx_symbol": "_ZNK10GameEffect9GetRemainEv",
+          "retail_name": "GameEffect::GetRemain(void) const",
+          "address": "0x005067B0",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_005067B0.s"
+        }
+      ]
     }
   ]
 }

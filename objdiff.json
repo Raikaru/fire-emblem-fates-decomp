@@ -22725,6 +22725,285 @@
       "base_path": "build/tu-base/vps_wave65_00503854_map_World_HideUnit.o"
     },
     {
+      "name": "vps_wave66_004FC048_BattleSeq_CreateBattleUnits",
+      "target_path": "build/tu-targets/vps_wave66_004FC048_BattleSeq_CreateBattleUnits.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave66_004FC048_BattleSeq_CreateBattleUnits.o"
+    },
+    {
+      "name": "vps_wave66_004FC058_BattleSeq_EndFadeBattleSound",
+      "target_path": "build/tu-targets/vps_wave66_004FC058_BattleSeq_EndFadeBattleSound.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave66_004FC058_BattleSeq_EndFadeBattleSound.o"
+    },
+    {
+      "name": "vps_wave66_004FC118_BattleSeq_BeginFadeBattleSound",
+      "target_path": "build/tu-targets/vps_wave66_004FC118_BattleSeq_BeginFadeBattleSound.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave66_004FC118_BattleSeq_BeginFadeBattleSound.o"
+    },
+    {
+      "name": "vps_wave66_004FC134_BattleSeq_ResetInitialLocation",
+      "target_path": "build/tu-targets/vps_wave66_004FC134_BattleSeq_ResetInitialLocation.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave66_004FC134_BattleSeq_ResetInitialLocation.o"
+    },
+    {
+      "name": "vps_wave66_004FC8FC_BodyActor_DrawLocus",
+      "target_path": "build/tu-targets/vps_wave66_004FC8FC_BodyActor_DrawLocus.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave66_004FC8FC_BodyActor_DrawLocus.o"
+    },
+    {
+      "name": "vps_wave66_004FD6B8_FaceCutIn_GetProc",
+      "target_path": "build/tu-targets/vps_wave66_004FD6B8_FaceCutIn_GetProc.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave66_004FD6B8_FaceCutIn_GetProc.o"
+    },
+    {
+      "name": "vps_wave66_004FDF2C_FieldArea_CalcBattleArea2",
+      "target_path": "build/tu-targets/vps_wave66_004FDF2C_FieldArea_CalcBattleArea2.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave66_004FDF2C_FieldArea_CalcBattleArea2.o"
+    },
+    {
+      "name": "vps_wave66_004FDF4C_FieldArea_CalcBattleArea4",
+      "target_path": "build/tu-targets/vps_wave66_004FDF4C_FieldArea_CalcBattleArea4.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave66_004FDF4C_FieldArea_CalcBattleArea4.o"
+    },
+    {
+      "name": "vps_wave66_005055CC_BattleUnit_GetMaterialOpacity",
+      "target_path": "build/tu-targets/vps_wave66_005055CC_BattleUnit_GetMaterialOpacity.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave66_005055CC_BattleUnit_GetMaterialOpacity.o"
+    },
+    {
+      "name": "vps_wave66_00505E30_BattleUnit_IsStealth",
+      "target_path": "build/tu-targets/vps_wave66_00505E30_BattleUnit_IsStealth.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave66_00505E30_BattleUnit_IsStealth.o"
+    },
+    {
+      "name": "vps_wave66_00505E48_EffectData_HasBBox",
+      "target_path": "build/tu-targets/vps_wave66_00505E48_EffectData_HasBBox.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave66_00505E48_EffectData_HasBBox.o"
+    },
+    {
+      "name": "vps_wave66_00506680_GameEffect_IsFinished",
+      "target_path": "build/tu-targets/vps_wave66_00506680_GameEffect_IsFinished.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave66_00506680_GameEffect_IsFinished.o"
+    },
+    {
+      "name": "vps_wave66_00506710_GameEffect_IsAsyncLoading",
+      "target_path": "build/tu-targets/vps_wave66_00506710_GameEffect_IsAsyncLoading.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave66_00506710_GameEffect_IsAsyncLoading.o"
+    },
+    {
+      "name": "vps_wave66_00506744_GameEffect_IsAlive",
+      "target_path": "build/tu-targets/vps_wave66_00506744_GameEffect_IsAlive.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave66_00506744_GameEffect_IsAlive.o"
+    },
+    {
+      "name": "vps_wave66_00506758_GameEffect_GetFrame",
+      "target_path": "build/tu-targets/vps_wave66_00506758_GameEffect_GetFrame.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave66_00506758_GameEffect_GetFrame.o"
+    },
+    {
+      "name": "vps_wave66_00506780_GameEffect_GetModel",
+      "target_path": "build/tu-targets/vps_wave66_00506780_GameEffect_GetModel.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave66_00506780_GameEffect_GetModel.o"
+    },
+    {
+      "name": "vps_wave66_00506794_GameEffect_GetElapse",
+      "target_path": "build/tu-targets/vps_wave66_00506794_GameEffect_GetElapse.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave66_00506794_GameEffect_GetElapse.o"
+    },
+    {
+      "name": "vps_wave66_005067B0_GameEffect_GetRemain",
+      "target_path": "build/tu-targets/vps_wave66_005067B0_GameEffect_GetRemain.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave66_005067B0_GameEffect_GetRemain.o"
+    },
+    {
+      "name": "vps_wave66_00509434_EffectObject_GetAllocator",
+      "target_path": "build/tu-targets/vps_wave66_00509434_EffectObject_GetAllocator.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave66_00509434_EffectObject_GetAllocator.o"
+    },
+    {
+      "name": "vps_wave66_0050998C_JobIntroData_GetTelop",
+      "target_path": "build/tu-targets/vps_wave66_0050998C_JobIntroData_GetTelop.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave66_0050998C_JobIntroData_GetTelop.o"
+    },
+    {
+      "name": "vps_wave66_0050A300_ContentsLocal_Dump",
+      "target_path": "build/tu-targets/vps_wave66_0050A300_ContentsLocal_Dump.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave66_0050A300_ContentsLocal_Dump.o"
+    },
+    {
+      "name": "vps_wave66_0050A51C_RawFileObject_GetAllocator",
+      "target_path": "build/tu-targets/vps_wave66_0050A51C_RawFileObject_GetAllocator.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave66_0050A51C_RawFileObject_GetAllocator.o"
+    },
+    {
+      "name": "vps_wave66_0050AA4C_GameConfigData_IsSkipInput",
+      "target_path": "build/tu-targets/vps_wave66_0050AA4C_GameConfigData_IsSkipInput.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave66_0050AA4C_GameConfigData_IsSkipInput.o"
+    },
+    {
+      "name": "vps_wave66_0050AA68_GameConfigData_IsSpeedFast",
+      "target_path": "build/tu-targets/vps_wave66_0050AA68_GameConfigData_IsSpeedFast.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave66_0050AA68_GameConfigData_IsSpeedFast.o"
+    },
+    {
+      "name": "vps_wave66_0050AE40_GameConfigData_GetInfoCapability",
+      "target_path": "build/tu-targets/vps_wave66_0050AE40_GameConfigData_GetInfoCapability.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave66_0050AE40_GameConfigData_GetInfoCapability.o"
+    },
+    {
+      "name": "vps_wave66_0050B454_SoundFactoryEN_GetSoundArchivePath",
+      "target_path": "build/tu-targets/vps_wave66_0050B454_SoundFactoryEN_GetSoundArchivePath.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave66_0050B454_SoundFactoryEN_GetSoundArchivePath.o"
+    },
+    {
+      "name": "vps_wave66_0050B47C_SoundFactoryEN_GetIndirectSoundFilename",
+      "target_path": "build/tu-targets/vps_wave66_0050B47C_SoundFactoryEN_GetIndirectSoundFilename.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave66_0050B47C_SoundFactoryEN_GetIndirectSoundFilename.o"
+    },
+    {
+      "name": "vps_wave66_0050B4AC_SoundFactoryJP_GetIndirectSoundFilename",
+      "target_path": "build/tu-targets/vps_wave66_0050B4AC_SoundFactoryJP_GetIndirectSoundFilename.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave66_0050B4AC_SoundFactoryJP_GetIndirectSoundFilename.o"
+    },
+    {
+      "name": "vps_wave66_0050BA9C_GameSkipControl_IsSkip",
+      "target_path": "build/tu-targets/vps_wave66_0050BA9C_GameSkipControl_IsSkip.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave66_0050BA9C_GameSkipControl_IsSkip.o"
+    },
+    {
+      "name": "vps_wave66_0050BAFC_GameSkipControl_IsEscape",
+      "target_path": "build/tu-targets/vps_wave66_0050BAFC_GameSkipControl_IsEscape.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave66_0050BAFC_GameSkipControl_IsEscape.o"
+    },
+    {
+      "name": "vps_wave66_0050BD38_BattleUnitParams_GetWeaponData",
+      "target_path": "build/tu-targets/vps_wave66_0050BD38_BattleUnitParams_GetWeaponData.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave66_0050BD38_BattleUnitParams_GetWeaponData.o"
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "target_path": "build/tu-targets/vps_wave7_CameraBase_IsBlending.o",
       "metadata": {
@@ -28697,14 +28976,6 @@
     {
       "name": "SoundFactoryEN",
       "target_path": "build/tu-targets/SoundFactoryEN.o",
-      "metadata": {
-        "auto_generated": true,
-        "complete": false
-      }
-    },
-    {
-      "name": "SoundFactoryJP",
-      "target_path": "build/tu-targets/SoundFactoryJP.o",
       "metadata": {
         "auto_generated": true,
         "complete": false

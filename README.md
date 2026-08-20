@@ -19,9 +19,9 @@ reconstructed.
   reconstruction, and a Nintendo-signed repacked CCI are not yet complete.
 
 The numbers below are the values observed from the current registries and
-`config/implemented_tus.json`: 2,533 implemented TUs and 2,569 implemented
-functions; the regenerated manifest holds 3,466 logical TUs (933 inventory +
-2,533 implemented). Keep both registries synchronized by running the
+`config/implemented_tus.json`: 2,564 implemented TUs and 2,600 implemented
+functions; the regenerated manifest holds 3,496 logical TUs (932 inventory +
+2,564 implemented). Keep both registries synchronized by running the
 documented inventory pipeline; do not hand-edit generated files.
 
 ## Toolchain
@@ -111,10 +111,10 @@ generating the inventory rewrites the shared manifest and `objdiff.json`; run
 it only as part of the pipeline. `verify_tus.py` checks the manifest against
 retail symbols, and the objdiff CLI produces `build/verify/Fates_report.json`.
 The current report's `measures` block reports 26,117 code-bearing functions,
-1,862 matched (7.1295%), 22,652 matched code bytes (0.4267%), and a 0.6175%
-fuzzy-match score across 3,466 logical translation units. These values are
-regenerated artifacts, not estimates. Sixty-five reviewed VPS waves now cover
-574 compact/accessor functions across `FileBase`,
+1,871 matched (7.1639%), 22,888 matched code bytes (0.4311%), and a 0.6299%
+fuzzy-match score across 3,496 logical translation units. These values are
+regenerated artifacts, not estimates. Sixty-six reviewed VPS waves now cover
+605 compact/accessor functions across `FileBase`,
 `VertexBuffer`, `TalkLog`, `Model`, `Unit`, Live2D, title, debug, castle,
 network, sound, save, reliance, family, versus, light, sortie menus, AI, animation,
 camera, `PartsData`, `SceneNode`, `AABB`, `ObjectBase`, `BattleUnit`,
@@ -296,6 +296,12 @@ Wave65 adds three ItemSkill, MRUI_Unit, and `map::World` accessors from the
 `0x00500CB0`–`0x00503854` sweep. Their source sections were exact-probed with
 ARMCC/WiBo on the VPS; the larger SceneNode and route-table candidates remain
 deferred.
+Wave66 adds thirty-one new BattleSeq, BodyActor, FaceCutIn, FieldArea,
+BattleUnit, EffectData, GameEffect, EffectObject, JobIntroData, ContentsLocal,
+RawFileObject, GameConfigData, SoundFactory, GameSkipControl, and
+BattleUnitParams accessors across the `0x004FC048`–`0x0050BD38` sweeps. Their
+source sections were exact-probed with ARMCC/WiBo on the VPS; DebugDraw,
+ColsArray, emitter-alive, and destructor/thunk candidates remain deferred.
 
 The self-contained progress dashboard can be generated from the same evidence:
 

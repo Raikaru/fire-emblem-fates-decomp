@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 2569,
-  "translation_unit_count": 3466,
+  "implemented_function_count": 2600,
+  "translation_unit_count": 3496,
   "translation_units": [
     {
       "name": "AICannon_GetExclusive",
@@ -55719,6 +55719,626 @@
       "function_count": 1
     },
     {
+      "name": "vps_wave66_004FC048_BattleSeq_CreateBattleUnits",
+      "slug": "vps_wave66_004FC048_BattleSeq_CreateBattleUnits",
+      "state": "implemented",
+      "source": "src/vps_wave66_004FC048_BattleSeq_CreateBattleUnits.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_004FC048",
+          "source_name": "BattleSeq::CreateBattleUnits",
+          "reference_label": "fn_004FC048",
+          "cxx_symbol": "_ZN9BattleSeq17CreateBattleUnitsEv",
+          "retail_name": "BattleSeq::CreateBattleUnits(void)",
+          "address": "0x004FC048",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_004FC048.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave66_004FC058_BattleSeq_EndFadeBattleSound",
+      "slug": "vps_wave66_004FC058_BattleSeq_EndFadeBattleSound",
+      "state": "implemented",
+      "source": "src/vps_wave66_004FC058_BattleSeq_EndFadeBattleSound.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_004FC058",
+          "source_name": "BattleSeq::EndFadeBattleSound",
+          "reference_label": "fn_004FC058",
+          "cxx_symbol": "_ZN9BattleSeq18EndFadeBattleSoundEv",
+          "retail_name": "BattleSeq::EndFadeBattleSound(void)",
+          "address": "0x004FC058",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_004FC058.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave66_004FC118_BattleSeq_BeginFadeBattleSound",
+      "slug": "vps_wave66_004FC118_BattleSeq_BeginFadeBattleSound",
+      "state": "implemented",
+      "source": "src/vps_wave66_004FC118_BattleSeq_BeginFadeBattleSound.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_004FC118",
+          "source_name": "BattleSeq::BeginFadeBattleSound",
+          "reference_label": "fn_004FC118",
+          "cxx_symbol": "_ZN9BattleSeq20BeginFadeBattleSoundEv",
+          "retail_name": "BattleSeq::BeginFadeBattleSound(void)",
+          "address": "0x004FC118",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_004FC118.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave66_004FC134_BattleSeq_ResetInitialLocation",
+      "slug": "vps_wave66_004FC134_BattleSeq_ResetInitialLocation",
+      "state": "implemented",
+      "source": "src/vps_wave66_004FC134_BattleSeq_ResetInitialLocation.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_004FC134",
+          "source_name": "BattleSeq::ResetInitialLocation",
+          "reference_label": "fn_004FC134",
+          "cxx_symbol": "_ZN9BattleSeq20ResetInitialLocationEv",
+          "retail_name": "BattleSeq::ResetInitialLocation(void)",
+          "address": "0x004FC134",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_004FC134.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave66_004FC8FC_BodyActor_DrawLocus",
+      "slug": "vps_wave66_004FC8FC_BodyActor_DrawLocus",
+      "state": "implemented",
+      "source": "src/vps_wave66_004FC8FC_BodyActor_DrawLocus.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_004FC8FC",
+          "source_name": "BodyActor::DrawLocus",
+          "reference_label": "fn_004FC8FC",
+          "cxx_symbol": "_ZN9BodyActor9DrawLocusERK6Color8",
+          "retail_name": "BodyActor::DrawLocus(const Color8&)",
+          "address": "0x004FC8FC",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_004FC8FC.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave66_004FD6B8_FaceCutIn_GetProc",
+      "slug": "vps_wave66_004FD6B8_FaceCutIn_GetProc",
+      "state": "implemented",
+      "source": "src/vps_wave66_004FD6B8_FaceCutIn_GetProc.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_004FD6B8",
+          "source_name": "FaceCutIn::GetProc",
+          "reference_label": "fn_004FD6B8",
+          "cxx_symbol": "_ZN9FaceCutIn7GetProcEv",
+          "retail_name": "FaceCutIn::GetProc(void)",
+          "address": "0x004FD6B8",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_004FD6B8.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave66_004FDF2C_FieldArea_CalcBattleArea2",
+      "slug": "vps_wave66_004FDF2C_FieldArea_CalcBattleArea2",
+      "state": "implemented",
+      "source": "src/vps_wave66_004FDF2C_FieldArea_CalcBattleArea2.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_004FDF2C",
+          "source_name": "FieldArea::CalcBattleArea",
+          "reference_label": "fn_004FDF2C",
+          "cxx_symbol": "_ZN9FieldArea14CalcBattleAreaEii",
+          "retail_name": "FieldArea::CalcBattleArea(int,int)",
+          "address": "0x004FDF2C",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_004FDF2C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave66_004FDF4C_FieldArea_CalcBattleArea4",
+      "slug": "vps_wave66_004FDF4C_FieldArea_CalcBattleArea4",
+      "state": "implemented",
+      "source": "src/vps_wave66_004FDF4C_FieldArea_CalcBattleArea4.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_004FDF4C",
+          "source_name": "FieldArea::CalcBattleArea",
+          "reference_label": "fn_004FDF4C",
+          "cxx_symbol": "_ZN9FieldArea14CalcBattleAreaEiiii",
+          "retail_name": "FieldArea::CalcBattleArea(int,int,int,int)",
+          "address": "0x004FDF4C",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_004FDF4C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave66_005055CC_BattleUnit_GetMaterialOpacity",
+      "slug": "vps_wave66_005055CC_BattleUnit_GetMaterialOpacity",
+      "state": "implemented",
+      "source": "src/vps_wave66_005055CC_BattleUnit_GetMaterialOpacity.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_005055CC",
+          "source_name": "BattleUnit::GetMaterialOpacity",
+          "reference_label": "fn_005055CC",
+          "cxx_symbol": "_ZNK10BattleUnit18GetMaterialOpacityEv",
+          "retail_name": "BattleUnit::GetMaterialOpacity(void) const",
+          "address": "0x005055CC",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_005055CC.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave66_00505E30_BattleUnit_IsStealth",
+      "slug": "vps_wave66_00505E30_BattleUnit_IsStealth",
+      "state": "implemented",
+      "source": "src/vps_wave66_00505E30_BattleUnit_IsStealth.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_00505E30",
+          "source_name": "BattleUnit::IsStealth",
+          "reference_label": "fn_00505E30",
+          "cxx_symbol": "_ZNK10BattleUnit9IsStealthEv",
+          "retail_name": "BattleUnit::IsStealth(void) const",
+          "address": "0x00505E30",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_00505E30.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave66_00505E48_EffectData_HasBBox",
+      "slug": "vps_wave66_00505E48_EffectData_HasBBox",
+      "state": "implemented",
+      "source": "src/vps_wave66_00505E48_EffectData_HasBBox.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_00505E48",
+          "source_name": "EffectData::HasBBox",
+          "reference_label": "fn_00505E48",
+          "cxx_symbol": "_ZNK10EffectData7HasBBoxEv",
+          "retail_name": "EffectData::HasBBox(void) const",
+          "address": "0x00505E48",
+          "size": 48,
+          "reference_assembly": "asm/retail/fn_00505E48.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave66_00506680_GameEffect_IsFinished",
+      "slug": "vps_wave66_00506680_GameEffect_IsFinished",
+      "state": "implemented",
+      "source": "src/vps_wave66_00506680_GameEffect_IsFinished.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_00506680",
+          "source_name": "GameEffect::IsFinished",
+          "reference_label": "fn_00506680",
+          "cxx_symbol": "_ZNK10GameEffect10IsFinishedEv",
+          "retail_name": "GameEffect::IsFinished(void) const",
+          "address": "0x00506680",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_00506680.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave66_00506710_GameEffect_IsAsyncLoading",
+      "slug": "vps_wave66_00506710_GameEffect_IsAsyncLoading",
+      "state": "implemented",
+      "source": "src/vps_wave66_00506710_GameEffect_IsAsyncLoading.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_00506710",
+          "source_name": "GameEffect::IsAsyncLoading",
+          "reference_label": "fn_00506710",
+          "cxx_symbol": "_ZNK10GameEffect14IsAsyncLoadingEv",
+          "retail_name": "GameEffect::IsAsyncLoading(void) const",
+          "address": "0x00506710",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_00506710.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave66_00506744_GameEffect_IsAlive",
+      "slug": "vps_wave66_00506744_GameEffect_IsAlive",
+      "state": "implemented",
+      "source": "src/vps_wave66_00506744_GameEffect_IsAlive.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_00506744",
+          "source_name": "GameEffect::IsAlive",
+          "reference_label": "fn_00506744",
+          "cxx_symbol": "_ZNK10GameEffect7IsAliveEv",
+          "retail_name": "GameEffect::IsAlive(void) const",
+          "address": "0x00506744",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_00506744.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave66_00506758_GameEffect_GetFrame",
+      "slug": "vps_wave66_00506758_GameEffect_GetFrame",
+      "state": "implemented",
+      "source": "src/vps_wave66_00506758_GameEffect_GetFrame.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_00506758",
+          "source_name": "GameEffect::GetFrame",
+          "reference_label": "fn_00506758",
+          "cxx_symbol": "_ZNK10GameEffect8GetFrameEv",
+          "retail_name": "GameEffect::GetFrame(void) const",
+          "address": "0x00506758",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_00506758.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave66_00506780_GameEffect_GetModel",
+      "slug": "vps_wave66_00506780_GameEffect_GetModel",
+      "state": "implemented",
+      "source": "src/vps_wave66_00506780_GameEffect_GetModel.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_00506780",
+          "source_name": "GameEffect::GetModel",
+          "reference_label": "fn_00506780",
+          "cxx_symbol": "_ZNK10GameEffect8GetModelEv",
+          "retail_name": "GameEffect::GetModel(void) const",
+          "address": "0x00506780",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_00506780.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave66_00506794_GameEffect_GetElapse",
+      "slug": "vps_wave66_00506794_GameEffect_GetElapse",
+      "state": "implemented",
+      "source": "src/vps_wave66_00506794_GameEffect_GetElapse.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_00506794",
+          "source_name": "GameEffect::GetElapse",
+          "reference_label": "fn_00506794",
+          "cxx_symbol": "_ZNK10GameEffect9GetElapseEv",
+          "retail_name": "GameEffect::GetElapse(void) const",
+          "address": "0x00506794",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_00506794.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave66_005067B0_GameEffect_GetRemain",
+      "slug": "vps_wave66_005067B0_GameEffect_GetRemain",
+      "state": "implemented",
+      "source": "src/vps_wave66_005067B0_GameEffect_GetRemain.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_005067B0",
+          "source_name": "GameEffect::GetRemain",
+          "reference_label": "fn_005067B0",
+          "cxx_symbol": "_ZNK10GameEffect9GetRemainEv",
+          "retail_name": "GameEffect::GetRemain(void) const",
+          "address": "0x005067B0",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_005067B0.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave66_00509434_EffectObject_GetAllocator",
+      "slug": "vps_wave66_00509434_EffectObject_GetAllocator",
+      "state": "implemented",
+      "source": "src/vps_wave66_00509434_EffectObject_GetAllocator.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_00509434",
+          "source_name": "EffectObject::GetAllocator",
+          "reference_label": "fn_00509434",
+          "cxx_symbol": "_ZNK12EffectObject11GetAllocatorEv",
+          "retail_name": "EffectObject::GetAllocator(void) const",
+          "address": "0x00509434",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_00509434.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave66_0050998C_JobIntroData_GetTelop",
+      "slug": "vps_wave66_0050998C_JobIntroData_GetTelop",
+      "state": "implemented",
+      "source": "src/vps_wave66_0050998C_JobIntroData_GetTelop.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_0050998C",
+          "source_name": "JobIntroData::Data::GetTelop",
+          "reference_label": "fn_0050998C",
+          "cxx_symbol": "_ZNK12JobIntroData4Data8GetTelopEv",
+          "retail_name": "JobIntroData::Data::GetTelop(void) const",
+          "address": "0x0050998C",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_0050998C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave66_0050A300_ContentsLocal_Dump",
+      "slug": "vps_wave66_0050A300_ContentsLocal_Dump",
+      "state": "implemented",
+      "source": "src/vps_wave66_0050A300_ContentsLocal_Dump.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_0050A300",
+          "source_name": "ContentsLocal::Dump",
+          "reference_label": "fn_0050A300",
+          "cxx_symbol": "_ZNK12ContentsLocal4DumpEv",
+          "retail_name": "ContentsLocal::Dump(void) const",
+          "address": "0x0050A300",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_0050A300.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave66_0050A51C_RawFileObject_GetAllocator",
+      "slug": "vps_wave66_0050A51C_RawFileObject_GetAllocator",
+      "state": "implemented",
+      "source": "src/vps_wave66_0050A51C_RawFileObject_GetAllocator.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_0050A51C",
+          "source_name": "RawFileObject::GetAllocator",
+          "reference_label": "fn_0050A51C",
+          "cxx_symbol": "_ZNK13RawFileObject11GetAllocatorEv",
+          "retail_name": "RawFileObject::GetAllocator(void) const",
+          "address": "0x0050A51C",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_0050A51C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave66_0050AA4C_GameConfigData_IsSkipInput",
+      "slug": "vps_wave66_0050AA4C_GameConfigData_IsSkipInput",
+      "state": "implemented",
+      "source": "src/vps_wave66_0050AA4C_GameConfigData_IsSkipInput.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_0050AA4C",
+          "source_name": "GameConfigData::IsSkipInput",
+          "reference_label": "fn_0050AA4C",
+          "cxx_symbol": "_ZNK14GameConfigData11IsSkipInputEv",
+          "retail_name": "GameConfigData::IsSkipInput(void) const",
+          "address": "0x0050AA4C",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_0050AA4C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave66_0050AA68_GameConfigData_IsSpeedFast",
+      "slug": "vps_wave66_0050AA68_GameConfigData_IsSpeedFast",
+      "state": "implemented",
+      "source": "src/vps_wave66_0050AA68_GameConfigData_IsSpeedFast.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_0050AA68",
+          "source_name": "GameConfigData::IsSpeedFast",
+          "reference_label": "fn_0050AA68",
+          "cxx_symbol": "_ZNK14GameConfigData11IsSpeedFastEv",
+          "retail_name": "GameConfigData::IsSpeedFast(void) const",
+          "address": "0x0050AA68",
+          "size": 56,
+          "reference_assembly": "asm/retail/fn_0050AA68.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave66_0050AE40_GameConfigData_GetInfoCapability",
+      "slug": "vps_wave66_0050AE40_GameConfigData_GetInfoCapability",
+      "state": "implemented",
+      "source": "src/vps_wave66_0050AE40_GameConfigData_GetInfoCapability.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_0050AE40",
+          "source_name": "GameConfigData::GetInfoCapability",
+          "reference_label": "fn_0050AE40",
+          "cxx_symbol": "_ZNK14GameConfigData17GetInfoCapabilityEv",
+          "retail_name": "GameConfigData::GetInfoCapability(void) const",
+          "address": "0x0050AE40",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_0050AE40.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave66_0050B454_SoundFactoryEN_GetSoundArchivePath",
+      "slug": "vps_wave66_0050B454_SoundFactoryEN_GetSoundArchivePath",
+      "state": "implemented",
+      "source": "src/vps_wave66_0050B454_SoundFactoryEN_GetSoundArchivePath.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_0050B454",
+          "source_name": "SoundFactoryEN::GetSoundArchivePath",
+          "reference_label": "fn_0050B454",
+          "cxx_symbol": "_ZNK14SoundFactoryEN19GetSoundArchivePathEv",
+          "retail_name": "SoundFactoryEN::GetSoundArchivePath(void) const",
+          "address": "0x0050B454",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_0050B454.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave66_0050B47C_SoundFactoryEN_GetIndirectSoundFilename",
+      "slug": "vps_wave66_0050B47C_SoundFactoryEN_GetIndirectSoundFilename",
+      "state": "implemented",
+      "source": "src/vps_wave66_0050B47C_SoundFactoryEN_GetIndirectSoundFilename.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_0050B47C",
+          "source_name": "SoundFactoryEN::GetIndirectSoundFilename",
+          "reference_label": "fn_0050B47C",
+          "cxx_symbol": "_ZNK14SoundFactoryEN24GetIndirectSoundFilenameEv",
+          "retail_name": "SoundFactoryEN::GetIndirectSoundFilename(void) const",
+          "address": "0x0050B47C",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_0050B47C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave66_0050B4AC_SoundFactoryJP_GetIndirectSoundFilename",
+      "slug": "vps_wave66_0050B4AC_SoundFactoryJP_GetIndirectSoundFilename",
+      "state": "implemented",
+      "source": "src/vps_wave66_0050B4AC_SoundFactoryJP_GetIndirectSoundFilename.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_0050B4AC",
+          "source_name": "SoundFactoryJP::GetIndirectSoundFilename",
+          "reference_label": "fn_0050B4AC",
+          "cxx_symbol": "_ZNK14SoundFactoryJP24GetIndirectSoundFilenameEv",
+          "retail_name": "SoundFactoryJP::GetIndirectSoundFilename(void) const",
+          "address": "0x0050B4AC",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_0050B4AC.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave66_0050BA9C_GameSkipControl_IsSkip",
+      "slug": "vps_wave66_0050BA9C_GameSkipControl_IsSkip",
+      "state": "implemented",
+      "source": "src/vps_wave66_0050BA9C_GameSkipControl_IsSkip.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_0050BA9C",
+          "source_name": "GameSkipControl::IsSkip",
+          "reference_label": "fn_0050BA9C",
+          "cxx_symbol": "_ZNK15GameSkipControl6IsSkipEv",
+          "retail_name": "GameSkipControl::IsSkip(void) const",
+          "address": "0x0050BA9C",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_0050BA9C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave66_0050BAFC_GameSkipControl_IsEscape",
+      "slug": "vps_wave66_0050BAFC_GameSkipControl_IsEscape",
+      "state": "implemented",
+      "source": "src/vps_wave66_0050BAFC_GameSkipControl_IsEscape.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_0050BAFC",
+          "source_name": "GameSkipControl::IsEscape",
+          "reference_label": "fn_0050BAFC",
+          "cxx_symbol": "_ZNK15GameSkipControl8IsEscapeEv",
+          "retail_name": "GameSkipControl::IsEscape(void) const",
+          "address": "0x0050BAFC",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_0050BAFC.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave66_0050BD38_BattleUnitParams_GetWeaponData",
+      "slug": "vps_wave66_0050BD38_BattleUnitParams_GetWeaponData",
+      "state": "implemented",
+      "source": "src/vps_wave66_0050BD38_BattleUnitParams_GetWeaponData.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_0050BD38",
+          "source_name": "BattleUnitParams::GetWeaponData",
+          "reference_label": "fn_0050BD38",
+          "cxx_symbol": "_ZNK15BattleUnitParams13GetWeaponDataEv",
+          "retail_name": "BattleUnitParams::GetWeaponData(void) const",
+          "address": "0x0050BD38",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_0050BD38.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "slug": "vps_wave7_CameraBase_IsBlending",
       "state": "implemented",
@@ -57410,7 +58030,7 @@
       "name": "BattleSeq",
       "slug": "BattleSeq",
       "state": "inventory",
-      "function_count": 26,
+      "function_count": 22,
       "function_labels": [
         "fn_00172F18",
         "fn_003D2924",
@@ -57428,12 +58048,8 @@
         "fn_004FBF28",
         "fn_004FBFA4",
         "fn_004FC00C",
-        "fn_004FC048",
-        "fn_004FC058",
         "fn_004FC074",
         "fn_004FC0C0",
-        "fn_004FC118",
-        "fn_004FC134",
         "fn_004FC144",
         "fn_004FC180",
         "fn_004FC478",
@@ -57456,7 +58072,7 @@
       "name": "BattleUnit",
       "slug": "BattleUnit",
       "state": "inventory",
-      "function_count": 95,
+      "function_count": 93,
       "function_labels": [
         "fn_0016C688",
         "fn_0016C6B8",
@@ -57539,7 +58155,6 @@
         "fn_005053E0",
         "fn_00505430",
         "fn_0050554C",
-        "fn_005055CC",
         "fn_005055E4",
         "fn_0050566C",
         "fn_00505720",
@@ -57551,8 +58166,7 @@
         "fn_00505A40",
         "fn_00505C68",
         "fn_00505CB8",
-        "fn_00505D74",
-        "fn_00505E30"
+        "fn_00505D74"
       ]
     },
     {
@@ -57569,13 +58183,12 @@
       "name": "BattleUnitParams",
       "slug": "BattleUnitParams",
       "state": "inventory",
-      "function_count": 5,
+      "function_count": 4,
       "function_labels": [
         "fn_001E9BD4",
         "fn_001E9C58",
         "fn_001E9D5C",
-        "fn_001E9D8C",
-        "fn_0050BD38"
+        "fn_001E9D8C"
       ]
     },
     {
@@ -57781,11 +58394,10 @@
       "name": "BodyActor",
       "slug": "BodyActor",
       "state": "inventory",
-      "function_count": 7,
+      "function_count": 6,
       "function_labels": [
         "fn_004FC7E8",
         "fn_004FC85C",
-        "fn_004FC8FC",
         "fn_004FC910",
         "fn_004FC974",
         "fn_004FC984",
@@ -58645,12 +59257,11 @@
       "name": "ContentsLocal",
       "slug": "ContentsLocal",
       "state": "inventory",
-      "function_count": 6,
+      "function_count": 5,
       "function_labels": [
         "fn_001C7124",
         "fn_001C71E8",
         "fn_001C7218",
-        "fn_0050A300",
         "fn_0050A314",
         "fn_0050A434"
       ]
@@ -59154,12 +59765,11 @@
       "name": "EffectData",
       "slug": "EffectData",
       "state": "inventory",
-      "function_count": 4,
+      "function_count": 3,
       "function_labels": [
         "fn_00174E74",
         "fn_00174ECC",
-        "fn_00174F2C",
-        "fn_00505E48"
+        "fn_00174F2C"
       ]
     },
     {
@@ -59216,13 +59826,12 @@
       "name": "EffectObject",
       "slug": "EffectObject",
       "state": "inventory",
-      "function_count": 5,
+      "function_count": 4,
       "function_labels": [
         "fn_001ADB0C",
         "fn_001ADB7C",
         "fn_001ADBBC",
-        "fn_001ADBDC",
-        "fn_00509434"
+        "fn_001ADBDC"
       ]
     },
     {
@@ -59512,14 +60121,13 @@
       "name": "FaceCutIn",
       "slug": "FaceCutIn",
       "state": "inventory",
-      "function_count": 9,
+      "function_count": 8,
       "function_labels": [
         "fn_004FD1EC",
         "fn_004FD2B0",
         "fn_004FD32C",
         "fn_004FD574",
         "fn_004FD678",
-        "fn_004FD6B8",
         "fn_004FD6CC",
         "fn_004FD77C",
         "fn_004FD890"
@@ -59703,13 +60311,11 @@
       "name": "FieldArea",
       "slug": "FieldArea",
       "state": "inventory",
-      "function_count": 20,
+      "function_count": 18,
       "function_labels": [
         "fn_004FD944",
         "fn_004FDAA0",
         "fn_004FDCF0",
-        "fn_004FDF2C",
-        "fn_004FDF4C",
         "fn_004FDF6C",
         "fn_004FE5F4",
         "fn_004FE610",
@@ -60549,7 +61155,7 @@
       "name": "GameConfigData",
       "slug": "GameConfigData",
       "state": "inventory",
-      "function_count": 17,
+      "function_count": 14,
       "function_labels": [
         "fn_001D0374",
         "fn_001D0494",
@@ -60562,11 +61168,8 @@
         "fn_0041F5E8",
         "fn_0041F874",
         "fn_0041F92C",
-        "fn_0050AA4C",
-        "fn_0050AA68",
         "fn_0050AAA0",
         "fn_0050AC04",
-        "fn_0050AE40",
         "fn_0050AEA0"
       ]
     },
@@ -60632,7 +61235,7 @@
       "name": "GameEffect",
       "slug": "GameEffect",
       "state": "inventory",
-      "function_count": 53,
+      "function_count": 46,
       "function_labels": [
         "fn_0017A584",
         "fn_0017A6E0",
@@ -60678,15 +61281,8 @@
         "fn_0017BC00",
         "fn_0017BCDC",
         "fn_0017BDAC",
-        "fn_00506680",
         "fn_005066A4",
-        "fn_005066E4",
-        "fn_00506710",
-        "fn_00506744",
-        "fn_00506758",
-        "fn_00506780",
-        "fn_00506794",
-        "fn_005067B0"
+        "fn_005066E4"
       ]
     },
     {
@@ -61035,13 +61631,11 @@
       "name": "GameSkipControl",
       "slug": "GameSkipControl",
       "state": "inventory",
-      "function_count": 5,
+      "function_count": 3,
       "function_labels": [
         "fn_001E0B24",
         "fn_001E0B9C",
-        "fn_0050BA9C",
-        "fn_0050BAC0",
-        "fn_0050BAFC"
+        "fn_0050BAC0"
       ]
     },
     {
@@ -62033,12 +62627,11 @@
       "name": "JobIntroData",
       "slug": "JobIntroData",
       "state": "inventory",
-      "function_count": 4,
+      "function_count": 3,
       "function_labels": [
         "fn_003D0E40",
         "fn_0044A4B4",
-        "fn_00509918",
-        "fn_0050998C"
+        "fn_00509918"
       ]
     },
     {
@@ -65577,10 +66170,9 @@
       "name": "RawFileObject",
       "slug": "RawFileObject",
       "state": "inventory",
-      "function_count": 2,
+      "function_count": 1,
       "function_labels": [
-        "fn_001CAA90",
-        "fn_0050A51C"
+        "fn_001CAA90"
       ]
     },
     {
@@ -66300,20 +66892,9 @@
       "name": "SoundFactoryEN",
       "slug": "SoundFactoryEN",
       "state": "inventory",
-      "function_count": 3,
-      "function_labels": [
-        "fn_0050B418",
-        "fn_0050B454",
-        "fn_0050B47C"
-      ]
-    },
-    {
-      "name": "SoundFactoryJP",
-      "slug": "SoundFactoryJP",
-      "state": "inventory",
       "function_count": 1,
       "function_labels": [
-        "fn_0050B4AC"
+        "fn_0050B418"
       ]
     },
     {
