@@ -3,8 +3,9 @@
 
 #pragma Otime
 
-extern void *g_state;
+extern void *g_battleutil_state;
 
 bool GetCurrentUnitSide(void) __attribute__((noinline,used));
 
 #endif
+
