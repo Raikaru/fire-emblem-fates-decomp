@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 2432,
-  "translation_unit_count": 3333,
+  "implemented_function_count": 2453,
+  "translation_unit_count": 3354,
   "translation_units": [
     {
       "name": "AICannon_GetExclusive",
@@ -52953,6 +52953,452 @@
       "function_count": 1
     },
     {
+      "name": "vps_wave60_004C08C8_CreateItem_GetName",
+      "slug": "vps_wave60_004C08C8_CreateItem_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave60_004C08C8_CreateItem_GetName.cpp",
+      "headers": [
+        "include/vps_wave60_versus_strings.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004C08C8",
+          "source_name": "versus::TeamSelectMenu::anonymous_namespace::CreateItem::GetName(void)",
+          "reference_label": "versus_CreateItem_GetName",
+          "cxx_symbol": "_ZN6versus14TeamSelectMenu3c0010CreateItem7GetNameEv",
+          "retail_name": "versus::TeamSelectMenu::anonymous_namespace::CreateItem::GetName(void)",
+          "address": "0x004C08C8",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_004C08C8.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave60_004C0B10_DeleteItem_GetName",
+      "slug": "vps_wave60_004C0B10_DeleteItem_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave60_004C0B10_DeleteItem_GetName.cpp",
+      "headers": [
+        "include/vps_wave60_versus_strings.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004C0B10",
+          "source_name": "versus::TeamSelectMenu::anonymous_namespace::DeleteItem::GetName(void)",
+          "reference_label": "versus_DeleteItem_GetName",
+          "cxx_symbol": "_ZN6versus14TeamSelectMenu3c0110DeleteItem7GetNameEv",
+          "retail_name": "versus::TeamSelectMenu::anonymous_namespace::DeleteItem::GetName(void)",
+          "address": "0x004C0B10",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_004C0B10.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave60_004C19E0_ViewItem_GetName",
+      "slug": "vps_wave60_004C19E0_ViewItem_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave60_004C19E0_ViewItem_GetName.cpp",
+      "headers": [
+        "include/vps_wave60_versus_strings.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004C19E0",
+          "source_name": "versus::TeamSelectMenu::anonymous_namespace::ViewItem::GetName(void)",
+          "reference_label": "versus_ViewItem_GetName",
+          "cxx_symbol": "_ZN6versus14TeamSelectMenu3c028ViewItem7GetNameEv",
+          "retail_name": "versus::TeamSelectMenu::anonymous_namespace::ViewItem::GetName(void)",
+          "address": "0x004C19E0",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_004C19E0.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave60_004C1E10_TeamSelectMenu_GetResult",
+      "slug": "vps_wave60_004C1E10_TeamSelectMenu_GetResult",
+      "state": "implemented",
+      "source": "src/vps_wave60_004C1E10_TeamSelectMenu_GetResult.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_004C1E10",
+          "source_name": "versus::TeamSelectMenu::GetResult(void)",
+          "reference_label": "versus_TeamSelectMenu_GetResult",
+          "cxx_symbol": "_ZN6versus14TeamSelectMenu9GetResultEv",
+          "retail_name": "versus::TeamSelectMenu::GetResult(void)",
+          "address": "0x004C1E10",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_004C1E10.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave60_004C29C4_SyncMessageOpen",
+      "slug": "vps_wave60_004C29C4_SyncMessageOpen",
+      "state": "implemented",
+      "source": "src/vps_wave60_004C29C4_SyncMessageOpen.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_004C29C4",
+          "source_name": "versus::SequenceMatched::anonymous_namespace::ProcSequence::SyncMessageOpen(void)",
+          "reference_label": "versus_SyncMessageOpen",
+          "cxx_symbol": "_ZN6versus15SequenceMatched3c1312ProcSequence15SyncMessageOpenEv",
+          "retail_name": "versus::SequenceMatched::anonymous_namespace::ProcSequence::SyncMessageOpen(void)",
+          "address": "0x004C29C4",
+          "size": 44,
+          "reference_assembly": "asm/retail/fn_004C29C4.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave60_004C2E68_EditEternal_GetHelp",
+      "slug": "vps_wave60_004C2E68_EditEternal_GetHelp",
+      "state": "implemented",
+      "source": "src/vps_wave60_004C2E68_EditEternal_GetHelp.cpp",
+      "headers": [
+        "include/vps_wave60_versus_strings.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004C2E68",
+          "source_name": "versus::SequenceRuleEdit::anonymous_namespace::EditEternal::GetHelp(void)",
+          "reference_label": "versus_EditEternal_GetHelp",
+          "cxx_symbol": "_ZN6versus16SequenceRuleEdit3c0311EditEternal7GetHelpEv",
+          "retail_name": "versus::SequenceRuleEdit::anonymous_namespace::EditEternal::GetHelp(void)",
+          "address": "0x004C2E68",
+          "size": 48,
+          "reference_assembly": "asm/retail/fn_004C2E68.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave60_004C2E98_EditEternal_GetName",
+      "slug": "vps_wave60_004C2E98_EditEternal_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave60_004C2E98_EditEternal_GetName.cpp",
+      "headers": [
+        "include/vps_wave60_versus_strings.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004C2E98",
+          "source_name": "versus::SequenceRuleEdit::anonymous_namespace::EditEternal::GetName(void)",
+          "reference_label": "versus_EditEternal_GetName",
+          "cxx_symbol": "_ZN6versus16SequenceRuleEdit3c0411EditEternal7GetNameEv",
+          "retail_name": "versus::SequenceRuleEdit::anonymous_namespace::EditEternal::GetName(void)",
+          "address": "0x004C2E98",
+          "size": 48,
+          "reference_assembly": "asm/retail/fn_004C2E98.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave60_004C2F74_EditHandicap_GetHelp",
+      "slug": "vps_wave60_004C2F74_EditHandicap_GetHelp",
+      "state": "implemented",
+      "source": "src/vps_wave60_004C2F74_EditHandicap_GetHelp.cpp",
+      "headers": [
+        "include/vps_wave60_versus_strings.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004C2F74",
+          "source_name": "versus::SequenceRuleEdit::anonymous_namespace::EditHandicap::GetHelp(void)",
+          "reference_label": "versus_EditHandicap_GetHelp",
+          "cxx_symbol": "_ZN6versus16SequenceRuleEdit3c0512EditHandicap7GetHelpEv",
+          "retail_name": "versus::SequenceRuleEdit::anonymous_namespace::EditHandicap::GetHelp(void)",
+          "address": "0x004C2F74",
+          "size": 52,
+          "reference_assembly": "asm/retail/fn_004C2F74.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave60_004C2FA8_EditHandicap_GetName",
+      "slug": "vps_wave60_004C2FA8_EditHandicap_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave60_004C2FA8_EditHandicap_GetName.cpp",
+      "headers": [
+        "include/vps_wave60_versus_strings.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004C2FA8",
+          "source_name": "versus::SequenceRuleEdit::anonymous_namespace::EditHandicap::GetName(void)",
+          "reference_label": "versus_EditHandicap_GetName",
+          "cxx_symbol": "_ZN6versus16SequenceRuleEdit3c0612EditHandicap7GetNameEv",
+          "retail_name": "versus::SequenceRuleEdit::anonymous_namespace::EditHandicap::GetName(void)",
+          "address": "0x004C2FA8",
+          "size": 48,
+          "reference_assembly": "asm/retail/fn_004C2FA8.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave60_004C3964_EditTimeLimit_GetHelp",
+      "slug": "vps_wave60_004C3964_EditTimeLimit_GetHelp",
+      "state": "implemented",
+      "source": "src/vps_wave60_004C3964_EditTimeLimit_GetHelp.cpp",
+      "headers": [
+        "include/vps_wave60_versus_strings.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004C3964",
+          "source_name": "versus::SequenceRuleEdit::anonymous_namespace::EditTimeLimit::GetHelp(void)",
+          "reference_label": "versus_EditTimeLimit_GetHelp",
+          "cxx_symbol": "_ZN6versus16SequenceRuleEdit3c0713EditTimeLimit7GetHelpEv",
+          "retail_name": "versus::SequenceRuleEdit::anonymous_namespace::EditTimeLimit::GetHelp(void)",
+          "address": "0x004C3964",
+          "size": 44,
+          "reference_assembly": "asm/retail/fn_004C3964.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave60_004C3990_EditTimeLimit_GetName",
+      "slug": "vps_wave60_004C3990_EditTimeLimit_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave60_004C3990_EditTimeLimit_GetName.cpp",
+      "headers": [
+        "include/vps_wave60_versus_strings.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004C3990",
+          "source_name": "versus::SequenceRuleEdit::anonymous_namespace::EditTimeLimit::GetName(void)",
+          "reference_label": "versus_EditTimeLimit_GetName",
+          "cxx_symbol": "_ZN6versus16SequenceRuleEdit3c0813EditTimeLimit7GetNameEv",
+          "retail_name": "versus::SequenceRuleEdit::anonymous_namespace::EditTimeLimit::GetName(void)",
+          "address": "0x004C3990",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_004C3990.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave60_004C3A08_EditDisposRandom_GetHelp",
+      "slug": "vps_wave60_004C3A08_EditDisposRandom_GetHelp",
+      "state": "implemented",
+      "source": "src/vps_wave60_004C3A08_EditDisposRandom_GetHelp.cpp",
+      "headers": [
+        "include/vps_wave60_versus_strings.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004C3A08",
+          "source_name": "versus::SequenceRuleEdit::anonymous_namespace::EditDisposRandom::GetHelp(void)",
+          "reference_label": "versus_EditDisposRandom_GetHelp",
+          "cxx_symbol": "_ZN6versus16SequenceRuleEdit3c0916EditDisposRandom7GetHelpEv",
+          "retail_name": "versus::SequenceRuleEdit::anonymous_namespace::EditDisposRandom::GetHelp(void)",
+          "address": "0x004C3A08",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_004C3A08.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave60_004C3A30_EditDisposRandom_GetName",
+      "slug": "vps_wave60_004C3A30_EditDisposRandom_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave60_004C3A30_EditDisposRandom_GetName.cpp",
+      "headers": [
+        "include/vps_wave60_versus_strings.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004C3A30",
+          "source_name": "versus::SequenceRuleEdit::anonymous_namespace::EditDisposRandom::GetName(void)",
+          "reference_label": "versus_EditDisposRandom_GetName",
+          "cxx_symbol": "_ZN6versus16SequenceRuleEdit3c1016EditDisposRandom7GetNameEv",
+          "retail_name": "versus::SequenceRuleEdit::anonymous_namespace::EditDisposRandom::GetName(void)",
+          "address": "0x004C3A30",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_004C3A30.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave60_004C3B54_EditMap_GetHelp",
+      "slug": "vps_wave60_004C3B54_EditMap_GetHelp",
+      "state": "implemented",
+      "source": "src/vps_wave60_004C3B54_EditMap_GetHelp.cpp",
+      "headers": [
+        "include/vps_wave60_versus_strings.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004C3B54",
+          "source_name": "versus::SequenceRuleEdit::anonymous_namespace::EditMap::GetHelp(void)",
+          "reference_label": "versus_EditMap_GetHelp",
+          "cxx_symbol": "_ZN6versus16SequenceRuleEdit3c117EditMap7GetHelpEv",
+          "retail_name": "versus::SequenceRuleEdit::anonymous_namespace::EditMap::GetHelp(void)",
+          "address": "0x004C3B54",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_004C3B54.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave60_004C3B7C_EditMap_GetName",
+      "slug": "vps_wave60_004C3B7C_EditMap_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave60_004C3B7C_EditMap_GetName.cpp",
+      "headers": [
+        "include/vps_wave60_versus_strings.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004C3B7C",
+          "source_name": "versus::SequenceRuleEdit::anonymous_namespace::EditMap::GetName(void)",
+          "reference_label": "versus_EditMap_GetName",
+          "cxx_symbol": "_ZN6versus16SequenceRuleEdit3c127EditMap7GetNameEv",
+          "retail_name": "versus::SequenceRuleEdit::anonymous_namespace::EditMap::GetName(void)",
+          "address": "0x004C3B7C",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_004C3B7C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave60_004C4ADC_SequenceRuleEdit_IsDecide",
+      "slug": "vps_wave60_004C4ADC_SequenceRuleEdit_IsDecide",
+      "state": "implemented",
+      "source": "src/vps_wave60_004C4ADC_SequenceRuleEdit_IsDecide.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_004C4ADC",
+          "source_name": "versus::SequenceRuleEdit::IsDecide(void)",
+          "reference_label": "versus_SequenceRuleEdit_IsDecide",
+          "cxx_symbol": "_ZN6versus16SequenceRuleEdit8IsDecideEv",
+          "retail_name": "versus::SequenceRuleEdit::IsDecide(void)",
+          "address": "0x004C4ADC",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_004C4ADC.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave60_004C5344_Config_Get",
+      "slug": "vps_wave60_004C5344_Config_Get",
+      "state": "implemented",
+      "source": "src/vps_wave60_004C5344_Config_Get.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_004C5344",
+          "source_name": "versus::Config::Get(void)",
+          "reference_label": "versus_Config_Get",
+          "cxx_symbol": "_ZN6versus6Config3GetEv",
+          "retail_name": "versus::Config::Get(void)",
+          "address": "0x004C5344",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_004C5344.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave60_004C5730_TopMenu_BeforeTick",
+      "slug": "vps_wave60_004C5730_TopMenu_BeforeTick",
+      "state": "implemented",
+      "source": "src/vps_wave60_004C5730_TopMenu_BeforeTick.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_004C5730",
+          "source_name": "versus::TopMenu::anonymous_namespace::TopMenu::BeforeTick(void)",
+          "reference_label": "versus_TopMenu_BeforeTick",
+          "cxx_symbol": "_ZN6versus7TopMenu19anonymous_namespace7TopMenu10BeforeTickEv",
+          "retail_name": "versus::TopMenu::anonymous_namespace::TopMenu::BeforeTick(void)",
+          "address": "0x004C5730",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_004C5730.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave60_004C61CC_WiFiMenu_BeforeTick",
+      "slug": "vps_wave60_004C61CC_WiFiMenu_BeforeTick",
+      "state": "implemented",
+      "source": "src/vps_wave60_004C61CC_WiFiMenu_BeforeTick.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_004C61CC",
+          "source_name": "versus::WiFiMenu::anonymous_namespace::WiFiMenu::BeforeTick(void)",
+          "reference_label": "versus_WiFiMenu_BeforeTick",
+          "cxx_symbol": "_ZN6versus8WiFiMenu19anonymous_namespace8WiFiMenu10BeforeTickEv",
+          "retail_name": "versus::WiFiMenu::anonymous_namespace::WiFiMenu::BeforeTick(void)",
+          "address": "0x004C61CC",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_004C61CC.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave60_004C801C_AIOrder_TurnEnd",
+      "slug": "vps_wave60_004C801C_AIOrder_TurnEnd",
+      "state": "implemented",
+      "source": "src/vps_wave60_004C801C_AIOrder_TurnEnd.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_004C801C",
+          "source_name": "AIOrder::TurnEnd(void)",
+          "reference_label": "AIOrder_TurnEnd",
+          "cxx_symbol": "_ZN7AIOrder7TurnEndEv",
+          "retail_name": "AIOrder::TurnEnd(void)",
+          "address": "0x004C801C",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_004C801C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave60_004C8584_AIThink_IsMoveOver",
+      "slug": "vps_wave60_004C8584_AIThink_IsMoveOver",
+      "state": "implemented",
+      "source": "src/vps_wave60_004C8584_AIThink_IsMoveOver.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_004C8584",
+          "source_name": "AIThink::IsMoveOver(void)",
+          "reference_label": "AIThink_IsMoveOver",
+          "cxx_symbol": "_ZN7AIThink10IsMoveOverEv",
+          "retail_name": "AIThink::IsMoveOver(void)",
+          "address": "0x004C8584",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_004C8584.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "slug": "vps_wave7_CameraBase_IsBlending",
       "state": "implemented",
@@ -53302,7 +53748,7 @@
       "name": "AIOrder",
       "slug": "AIOrder",
       "state": "inventory",
-      "function_count": 29,
+      "function_count": 28,
       "function_labels": [
         "fn_004C6954",
         "fn_004C69EC",
@@ -53329,7 +53775,6 @@
         "fn_004C7F04",
         "fn_004C7F54",
         "fn_004C7FE8",
-        "fn_004C801C",
         "fn_004C8034",
         "fn_004C80FC",
         "fn_004C8194"
@@ -53339,12 +53784,11 @@
       "name": "AIThink",
       "slug": "AIThink",
       "state": "inventory",
-      "function_count": 116,
+      "function_count": 115,
       "function_labels": [
         "fn_004C829C",
         "fn_004C83F4",
         "fn_004C8544",
-        "fn_004C8584",
         "fn_004C85A4",
         "fn_004C882C",
         "fn_004C8A80",
@@ -84136,7 +84580,7 @@
       "name": "versus",
       "slug": "versus",
       "state": "inventory",
-      "function_count": 198,
+      "function_count": 179,
       "function_labels": [
         "fn_001D06AC",
         "fn_003DDDD8",
@@ -84149,11 +84593,9 @@
         "fn_004C0578",
         "fn_004C0874",
         "fn_004C0890",
-        "fn_004C08C8",
         "fn_004C08EC",
         "fn_004C08F0",
         "fn_004C090C",
-        "fn_004C0B10",
         "fn_004C0B34",
         "fn_004C0B38",
         "fn_004C0B74",
@@ -84174,7 +84616,6 @@
         "fn_004C197C",
         "fn_004C198C",
         "fn_004C19A8",
-        "fn_004C19E0",
         "fn_004C1A04",
         "fn_004C1A08",
         "fn_004C1A1C",
@@ -84184,7 +84625,6 @@
         "fn_004C1AD8",
         "fn_004C1ADC",
         "fn_004C1AE8",
-        "fn_004C1E10",
         "fn_004C1E1C",
         "fn_004C1E34",
         "fn_004C1F44",
@@ -84195,7 +84635,6 @@
         "fn_004C268C",
         "fn_004C2700",
         "fn_004C2730",
-        "fn_004C29C4",
         "fn_004C29F0",
         "fn_004C2A60",
         "fn_004C2A8C",
@@ -84207,13 +84646,9 @@
         "fn_004C2CC0",
         "fn_004C2D2C",
         "fn_004C2DB4",
-        "fn_004C2E68",
-        "fn_004C2E98",
         "fn_004C2EC8",
         "fn_004C2EE0",
         "fn_004C2F70",
-        "fn_004C2F74",
-        "fn_004C2FA8",
         "fn_004C2FD8",
         "fn_004C2FF0",
         "fn_004C3014",
@@ -84226,22 +84661,16 @@
         "fn_004C386C",
         "fn_004C38C4",
         "fn_004C3934",
-        "fn_004C3964",
-        "fn_004C3990",
         "fn_004C39B8",
         "fn_004C39C8",
         "fn_004C39DC",
         "fn_004C39E0",
-        "fn_004C3A08",
-        "fn_004C3A30",
         "fn_004C3A54",
         "fn_004C3A6C",
         "fn_004C3A90",
         "fn_004C3A94",
         "fn_004C3AF8",
         "fn_004C3B08",
-        "fn_004C3B54",
-        "fn_004C3B7C",
         "fn_004C3BA4",
         "fn_004C3BF8",
         "fn_004C3C08",
@@ -84264,7 +84693,6 @@
         "fn_004C4934",
         "fn_004C4938",
         "fn_004C493C",
-        "fn_004C4ADC",
         "fn_004C4AEC",
         "fn_004C4B6C",
         "fn_004C4B8C",
@@ -84288,7 +84716,6 @@
         "fn_004C51F4",
         "fn_004C5250",
         "fn_004C526C",
-        "fn_004C5344",
         "fn_004C5354",
         "fn_004C5400",
         "fn_004C5460",
@@ -84300,7 +84727,6 @@
         "fn_004C5638",
         "fn_004C56F4",
         "fn_004C572C",
-        "fn_004C5730",
         "fn_004C5740",
         "fn_004C5774",
         "fn_004C5784",
@@ -84328,7 +84754,6 @@
         "fn_004C60D8",
         "fn_004C6190",
         "fn_004C61C8",
-        "fn_004C61CC",
         "fn_004C61DC",
         "fn_004C61EC",
         "fn_004C620C",
