@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 2400,
-  "translation_unit_count": 3301,
+  "implemented_function_count": 2432,
+  "translation_unit_count": 3333,
   "translation_units": [
     {
       "name": "AICannon_GetExclusive",
@@ -52249,6 +52249,710 @@
       "function_count": 1
     },
     {
+      "name": "vps_wave59_004B43E4_SaveItem_GetHelp",
+      "slug": "vps_wave59_004B43E4_SaveItem_GetHelp",
+      "state": "implemented",
+      "source": "src/vps_wave59_004B43E4_SaveItem_GetHelp.cpp",
+      "headers": [
+        "include/vps_wave59_sortie_strings.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004B43E4",
+          "source_name": "sortie::anonymous_namespace::SaveItem::GetHelp(void)",
+          "reference_label": "sortie_SaveItem_GetHelp",
+          "cxx_symbol": "_ZN6sortie64_GLOBAL__N__40_vps_wave59_004B43E4_SaveItem_GetHelp_cpp_957fa8778SaveItem7GetHelpEv",
+          "retail_name": "sortie::anonymous_namespace::SaveItem::GetHelp(void)",
+          "address": "0x004B43E4",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_004B43E4.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave59_004B4400_SaveItem_GetName",
+      "slug": "vps_wave59_004B4400_SaveItem_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave59_004B4400_SaveItem_GetName.cpp",
+      "headers": [
+        "include/vps_wave59_sortie_strings.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004B4400",
+          "source_name": "sortie::anonymous_namespace::SaveItem::GetName(void)",
+          "reference_label": "sortie_SaveItem_GetName",
+          "cxx_symbol": "_ZN6sortie64_GLOBAL__N__40_vps_wave59_004B4400_SaveItem_GetName_cpp_f8f95b2d8SaveItem7GetNameEv",
+          "retail_name": "sortie::anonymous_namespace::SaveItem::GetName(void)",
+          "address": "0x004B4400",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_004B4400.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave59_004B4480_SkillItem_GetHelp",
+      "slug": "vps_wave59_004B4480_SkillItem_GetHelp",
+      "state": "implemented",
+      "source": "src/vps_wave59_004B4480_SkillItem_GetHelp.cpp",
+      "headers": [
+        "include/vps_wave59_sortie_strings.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004B4480",
+          "source_name": "sortie::anonymous_namespace::SkillItem::GetHelp(void)",
+          "reference_label": "sortie_SkillItem_GetHelp",
+          "cxx_symbol": "_ZN6sortie65_GLOBAL__N__41_vps_wave59_004B4480_SkillItem_GetHelp_cpp_23f4bd999SkillItem7GetHelpEv",
+          "retail_name": "sortie::anonymous_namespace::SkillItem::GetHelp(void)",
+          "address": "0x004B4480",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_004B4480.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave59_004B44A0_SkillItem_GetName",
+      "slug": "vps_wave59_004B44A0_SkillItem_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave59_004B44A0_SkillItem_GetName.cpp",
+      "headers": [
+        "include/vps_wave59_sortie_strings.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004B44A0",
+          "source_name": "sortie::anonymous_namespace::SkillItem::GetName(void)",
+          "reference_label": "sortie_SkillItem_GetName",
+          "cxx_symbol": "_ZN6sortie65_GLOBAL__N__41_vps_wave59_004B44A0_SkillItem_GetName_cpp_0776ecaf9SkillItem7GetNameEv",
+          "retail_name": "sortie::anonymous_namespace::SkillItem::GetName(void)",
+          "address": "0x004B44A0",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_004B44A0.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave59_004B503C_TakeOffItem_GetName",
+      "slug": "vps_wave59_004B503C_TakeOffItem_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave59_004B503C_TakeOffItem_GetName.cpp",
+      "headers": [
+        "include/vps_wave59_sortie_strings.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004B503C",
+          "source_name": "sortie::anonymous_namespace::TakeOffItem::GetName(void)",
+          "reference_label": "sortie_TakeOffItem_GetName_A",
+          "cxx_symbol": "_ZN6sortie67_GLOBAL__N__43_vps_wave59_004B503C_TakeOffItem_GetName_cpp_6af01ff511TakeOffItem7GetNameEv",
+          "retail_name": "sortie::anonymous_namespace::TakeOffItem::GetName(void)",
+          "address": "0x004B503C",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_004B503C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave59_004B5180_SortItem_GetName_A",
+      "slug": "vps_wave59_004B5180_SortItem_GetName_A",
+      "state": "implemented",
+      "source": "src/vps_wave59_004B5180_SortItem_GetName_A.cpp",
+      "headers": [
+        "include/vps_wave59_sortie_strings.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004B5180",
+          "source_name": "sortie::anonymous_namespace::SortItem::GetName(void)",
+          "reference_label": "sortie_SortItem_GetName_A",
+          "cxx_symbol": "_ZN6sortie66_GLOBAL__N__42_vps_wave59_004B5180_SortItem_GetName_A_cpp_4e724ec38SortItem7GetNameEv",
+          "retail_name": "sortie::anonymous_namespace::SortItem::GetName(void)",
+          "address": "0x004B5180",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_004B5180.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave59_004B5258_EquipItem_GetName_A",
+      "slug": "vps_wave59_004B5258_EquipItem_GetName_A",
+      "state": "implemented",
+      "source": "src/vps_wave59_004B5258_EquipItem_GetName_A.cpp",
+      "headers": [
+        "include/vps_wave59_sortie_strings.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004B5258",
+          "source_name": "sortie::anonymous_namespace::EquipItem::GetName(void)",
+          "reference_label": "sortie_EquipItem_GetName_A",
+          "cxx_symbol": "_ZN6sortie67_GLOBAL__N__43_vps_wave59_004B5258_EquipItem_GetName_A_cpp_6a1c27869EquipItem7GetNameEv",
+          "retail_name": "sortie::anonymous_namespace::EquipItem::GetName(void)",
+          "address": "0x004B5258",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_004B5258.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave59_004B5398_TradeItem_GetName_A",
+      "slug": "vps_wave59_004B5398_TradeItem_GetName_A",
+      "state": "implemented",
+      "source": "src/vps_wave59_004B5398_TradeItem_GetName_A.cpp",
+      "headers": [
+        "include/vps_wave59_sortie_strings.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004B5398",
+          "source_name": "sortie::anonymous_namespace::TradeItem::GetName(void)",
+          "reference_label": "sortie_TradeItem_GetName_A",
+          "cxx_symbol": "_ZN6sortie67_GLOBAL__N__43_vps_wave59_004B5398_TradeItem_GetName_A_cpp_7e63ee899TradeItem7GetNameEv",
+          "retail_name": "sortie::anonymous_namespace::TradeItem::GetName(void)",
+          "address": "0x004B5398",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_004B5398.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave59_004B63B4_ReciveItem_GetName",
+      "slug": "vps_wave59_004B63B4_ReciveItem_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave59_004B63B4_ReciveItem_GetName.cpp",
+      "headers": [
+        "include/vps_wave59_sortie_strings.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004B63B4",
+          "source_name": "sortie::anonymous_namespace::ReciveItem::GetName(void)",
+          "reference_label": "sortie_ReciveItem_GetName",
+          "cxx_symbol": "_ZN6sortie66_GLOBAL__N__42_vps_wave59_004B63B4_ReciveItem_GetName_cpp_5ae1bfbf10ReciveItem7GetNameEv",
+          "retail_name": "sortie::anonymous_namespace::ReciveItem::GetName(void)",
+          "address": "0x004B63B4",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_004B63B4.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave59_004B646C_TakeOffItem_GetName",
+      "slug": "vps_wave59_004B646C_TakeOffItem_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave59_004B646C_TakeOffItem_GetName.cpp",
+      "headers": [
+        "include/vps_wave59_sortie_strings.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004B646C",
+          "source_name": "sortie::anonymous_namespace::TakeOffItem::GetName(void)",
+          "reference_label": "sortie_TakeOffItem_GetName_B",
+          "cxx_symbol": "_ZN6sortie67_GLOBAL__N__43_vps_wave59_004B646C_TakeOffItem_GetName_cpp_13e51dd311TakeOffItem7GetNameEv",
+          "retail_name": "sortie::anonymous_namespace::TakeOffItem::GetName(void)",
+          "address": "0x004B646C",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_004B646C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave59_004B65BC_IntegrateItem_GetName",
+      "slug": "vps_wave59_004B65BC_IntegrateItem_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave59_004B65BC_IntegrateItem_GetName.cpp",
+      "headers": [
+        "include/vps_wave59_sortie_strings.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004B65BC",
+          "source_name": "sortie::anonymous_namespace::IntegrateItem::GetName(void)",
+          "reference_label": "sortie_IntegrateItem_GetName",
+          "cxx_symbol": "_ZN6sortie69_GLOBAL__N__45_vps_wave59_004B65BC_IntegrateItem_GetName_cpp_ec6aaa5113IntegrateItem7GetNameEv",
+          "retail_name": "sortie::anonymous_namespace::IntegrateItem::GetName(void)",
+          "address": "0x004B65BC",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_004B65BC.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave59_004B6C2C_UseItem_GetName",
+      "slug": "vps_wave59_004B6C2C_UseItem_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave59_004B6C2C_UseItem_GetName.cpp",
+      "headers": [
+        "include/vps_wave59_sortie_strings.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004B6C2C",
+          "source_name": "sortie::anonymous_namespace::UseItem::GetName(void)",
+          "reference_label": "sortie_UseItem_GetName",
+          "cxx_symbol": "_ZN6sortie63_GLOBAL__N__39_vps_wave59_004B6C2C_UseItem_GetName_cpp_c8e8fb677UseItem7GetNameEv",
+          "retail_name": "sortie::anonymous_namespace::UseItem::GetName(void)",
+          "address": "0x004B6C2C",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_004B6C2C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave59_004B6D4C_SortItem_GetName",
+      "slug": "vps_wave59_004B6D4C_SortItem_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave59_004B6D4C_SortItem_GetName.cpp",
+      "headers": [
+        "include/vps_wave59_sortie_strings.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004B6D4C",
+          "source_name": "sortie::anonymous_namespace::SortItem::GetName(void)",
+          "reference_label": "sortie_SortItem_GetName_B",
+          "cxx_symbol": "_ZN6sortie64_GLOBAL__N__40_vps_wave59_004B6D4C_SortItem_GetName_cpp_a56e083d8SortItem7GetNameEv",
+          "retail_name": "sortie::anonymous_namespace::SortItem::GetName(void)",
+          "address": "0x004B6D4C",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_004B6D4C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave59_004B6E4C_EquipItem_GetName",
+      "slug": "vps_wave59_004B6E4C_EquipItem_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave59_004B6E4C_EquipItem_GetName.cpp",
+      "headers": [
+        "include/vps_wave59_sortie_strings.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004B6E4C",
+          "source_name": "sortie::anonymous_namespace::EquipItem::GetName(void)",
+          "reference_label": "sortie_EquipItem_GetName_B",
+          "cxx_symbol": "_ZN6sortie65_GLOBAL__N__41_vps_wave59_004B6E4C_EquipItem_GetName_cpp_810061789EquipItem7GetNameEv",
+          "retail_name": "sortie::anonymous_namespace::EquipItem::GetName(void)",
+          "address": "0x004B6E4C",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_004B6E4C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave59_004B6FE8_StoreItem_GetName",
+      "slug": "vps_wave59_004B6FE8_StoreItem_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave59_004B6FE8_StoreItem_GetName.cpp",
+      "headers": [
+        "include/vps_wave59_sortie_strings.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004B6FE8",
+          "source_name": "sortie::anonymous_namespace::StoreItem::GetName(void)",
+          "reference_label": "sortie_StoreItem_GetName_A",
+          "cxx_symbol": "_ZN6sortie65_GLOBAL__N__41_vps_wave59_004B6FE8_StoreItem_GetName_cpp_a582304e9StoreItem7GetNameEv",
+          "retail_name": "sortie::anonymous_namespace::StoreItem::GetName(void)",
+          "address": "0x004B6FE8",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_004B6FE8.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave59_004B7204_TradeItem_GetName",
+      "slug": "vps_wave59_004B7204_TradeItem_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave59_004B7204_TradeItem_GetName.cpp",
+      "headers": [
+        "include/vps_wave59_sortie_strings.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004B7204",
+          "source_name": "sortie::anonymous_namespace::TradeItem::GetName(void)",
+          "reference_label": "sortie_TradeItem_GetName_B",
+          "cxx_symbol": "_ZN6sortie65_GLOBAL__N__41_vps_wave59_004B7204_TradeItem_GetName_cpp_7d2a83329TradeItem7GetNameEv",
+          "retail_name": "sortie::anonymous_namespace::TradeItem::GetName(void)",
+          "address": "0x004B7204",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_004B7204.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave59_004B77D0_GetBackDialogMessage",
+      "slug": "vps_wave59_004B77D0_GetBackDialogMessage",
+      "state": "implemented",
+      "source": "src/vps_wave59_004B77D0_GetBackDialogMessage.cpp",
+      "headers": [
+        "include/vps_wave59_sortie_strings.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004B77D0",
+          "source_name": "sortie::util::GetBackDialogMessage(void)",
+          "reference_label": "sortie_util_GetBackDialogMessage",
+          "cxx_symbol": "_ZN6sortie4util20GetBackDialogMessageEv",
+          "retail_name": "sortie::util::GetBackDialogMessage(void)",
+          "address": "0x004B77D0",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_004B77D0.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave59_004B790C_EntrustItem_GetHelp_A",
+      "slug": "vps_wave59_004B790C_EntrustItem_GetHelp_A",
+      "state": "implemented",
+      "source": "src/vps_wave59_004B790C_EntrustItem_GetHelp_A.cpp",
+      "headers": [
+        "include/vps_wave59_sortie_strings.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004B790C",
+          "source_name": "sortie::anonymous_namespace::EntrustItem::GetHelp(void)",
+          "reference_label": "sortie_EntrustItem_GetHelp_A",
+          "cxx_symbol": "_ZN6sortie69_GLOBAL__N__45_vps_wave59_004B790C_EntrustItem_GetHelp_A_cpp_342e215e11EntrustItem7GetHelpEv",
+          "retail_name": "sortie::anonymous_namespace::EntrustItem::GetHelp(void)",
+          "address": "0x004B790C",
+          "size": 48,
+          "reference_assembly": "asm/retail/fn_004B790C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave59_004B793C_EntrustItem_GetName_A",
+      "slug": "vps_wave59_004B793C_EntrustItem_GetName_A",
+      "state": "implemented",
+      "source": "src/vps_wave59_004B793C_EntrustItem_GetName_A.cpp",
+      "headers": [
+        "include/vps_wave59_sortie_strings.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004B793C",
+          "source_name": "sortie::anonymous_namespace::EntrustItem::GetName(void)",
+          "reference_label": "sortie_EntrustItem_GetName_A",
+          "cxx_symbol": "_ZN6sortie69_GLOBAL__N__45_vps_wave59_004B793C_EntrustItem_GetName_A_cpp_10ac706811EntrustItem7GetNameEv",
+          "retail_name": "sortie::anonymous_namespace::EntrustItem::GetName(void)",
+          "address": "0x004B793C",
+          "size": 44,
+          "reference_assembly": "asm/retail/fn_004B793C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave59_004B79A4_PropertyItem_GetHelp",
+      "slug": "vps_wave59_004B79A4_PropertyItem_GetHelp",
+      "state": "implemented",
+      "source": "src/vps_wave59_004B79A4_PropertyItem_GetHelp.cpp",
+      "headers": [
+        "include/vps_wave59_sortie_strings.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004B79A4",
+          "source_name": "sortie::anonymous_namespace::PropertyItem::GetHelp(void)",
+          "reference_label": "sortie_PropertyItem_GetHelp",
+          "cxx_symbol": "_ZN6sortie68_GLOBAL__N__44_vps_wave59_004B79A4_PropertyItem_GetHelp_cpp_ef23c7ea12PropertyItem7GetHelpEv",
+          "retail_name": "sortie::anonymous_namespace::PropertyItem::GetHelp(void)",
+          "address": "0x004B79A4",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_004B79A4.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave59_004B79CC_PropertyItem_GetName",
+      "slug": "vps_wave59_004B79CC_PropertyItem_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave59_004B79CC_PropertyItem_GetName.cpp",
+      "headers": [
+        "include/vps_wave59_sortie_strings.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004B79CC",
+          "source_name": "sortie::anonymous_namespace::PropertyItem::GetName(void)",
+          "reference_label": "sortie_PropertyItem_GetName",
+          "cxx_symbol": "_ZN6sortie68_GLOBAL__N__44_vps_wave59_004B79CC_PropertyItem_GetName_cpp_cba196dc12PropertyItem7GetNameEv",
+          "retail_name": "sortie::anonymous_namespace::PropertyItem::GetName(void)",
+          "address": "0x004B79CC",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_004B79CC.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave59_004B7B78_StoreItem_GetHelp",
+      "slug": "vps_wave59_004B7B78_StoreItem_GetHelp",
+      "state": "implemented",
+      "source": "src/vps_wave59_004B7B78_StoreItem_GetHelp.cpp",
+      "headers": [
+        "include/vps_wave59_sortie_strings.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004B7B78",
+          "source_name": "sortie::anonymous_namespace::StoreItem::GetHelp(void)",
+          "reference_label": "sortie_StoreItem_GetHelp_A",
+          "cxx_symbol": "_ZN6sortie65_GLOBAL__N__41_vps_wave59_004B7B78_StoreItem_GetHelp_cpp_82a534b09StoreItem7GetHelpEv",
+          "retail_name": "sortie::anonymous_namespace::StoreItem::GetHelp(void)",
+          "address": "0x004B7B78",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_004B7B78.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave59_004B7BA0_StoreItem_GetName",
+      "slug": "vps_wave59_004B7BA0_StoreItem_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave59_004B7BA0_StoreItem_GetName.cpp",
+      "headers": [
+        "include/vps_wave59_sortie_strings.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004B7BA0",
+          "source_name": "sortie::anonymous_namespace::StoreItem::GetName(void)",
+          "reference_label": "sortie_StoreItem_GetName_B",
+          "cxx_symbol": "_ZN6sortie65_GLOBAL__N__41_vps_wave59_004B7BA0_StoreItem_GetName_cpp_82490cc39StoreItem7GetNameEv",
+          "retail_name": "sortie::anonymous_namespace::StoreItem::GetName(void)",
+          "address": "0x004B7BA0",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_004B7BA0.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave59_004B7C94_TradeItem_GetHelp",
+      "slug": "vps_wave59_004B7C94_TradeItem_GetHelp",
+      "state": "implemented",
+      "source": "src/vps_wave59_004B7C94_TradeItem_GetHelp.cpp",
+      "headers": [
+        "include/vps_wave59_sortie_strings.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004B7C94",
+          "source_name": "sortie::anonymous_namespace::TradeItem::GetHelp(void)",
+          "reference_label": "sortie_TradeItem_GetHelp",
+          "cxx_symbol": "_ZN6sortie65_GLOBAL__N__41_vps_wave59_004B7C94_TradeItem_GetHelp_cpp_a6cb5df59TradeItem7GetHelpEv",
+          "retail_name": "sortie::anonymous_namespace::TradeItem::GetHelp(void)",
+          "address": "0x004B7C94",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_004B7C94.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave59_004B7CBC_TradeItem_GetName",
+      "slug": "vps_wave59_004B7CBC_TradeItem_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave59_004B7CBC_TradeItem_GetName.cpp",
+      "headers": [
+        "include/vps_wave59_sortie_strings.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004B7CBC",
+          "source_name": "sortie::anonymous_namespace::TradeItem::GetName(void)",
+          "reference_label": "sortie_TradeItem_GetName_C",
+          "cxx_symbol": "_ZN6sortie65_GLOBAL__N__41_vps_wave59_004B7CBC_TradeItem_GetName_cpp_b2b494fa9TradeItem7GetNameEv",
+          "retail_name": "sortie::anonymous_namespace::TradeItem::GetName(void)",
+          "address": "0x004B7CBC",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_004B7CBC.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave59_004B7F44_EntrustItem_GetHelp_B",
+      "slug": "vps_wave59_004B7F44_EntrustItem_GetHelp_B",
+      "state": "implemented",
+      "source": "src/vps_wave59_004B7F44_EntrustItem_GetHelp_B.cpp",
+      "headers": [
+        "include/vps_wave59_sortie_strings.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004B7F44",
+          "source_name": "sortie::anonymous_namespace::EntrustItem::GetHelp(void)",
+          "reference_label": "sortie_EntrustItem_GetHelp_B",
+          "cxx_symbol": "_ZN6sortie69_GLOBAL__N__45_vps_wave59_004B7F44_EntrustItem_GetHelp_B_cpp_fbb0369611EntrustItem7GetHelpEv",
+          "retail_name": "sortie::anonymous_namespace::EntrustItem::GetHelp(void)",
+          "address": "0x004B7F44",
+          "size": 44,
+          "reference_assembly": "asm/retail/fn_004B7F44.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave59_004B7F70_EntrustItem_GetName_B",
+      "slug": "vps_wave59_004B7F70_EntrustItem_GetName_B",
+      "state": "implemented",
+      "source": "src/vps_wave59_004B7F70_EntrustItem_GetName_B.cpp",
+      "headers": [
+        "include/vps_wave59_sortie_strings.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004B7F70",
+          "source_name": "sortie::anonymous_namespace::EntrustItem::GetName(void)",
+          "reference_label": "sortie_EntrustItem_GetName_B",
+          "cxx_symbol": "_ZN6sortie69_GLOBAL__N__45_vps_wave59_004B7F70_EntrustItem_GetName_B_cpp_df3267a011EntrustItem7GetNameEv",
+          "retail_name": "sortie::anonymous_namespace::EntrustItem::GetName(void)",
+          "address": "0x004B7F70",
+          "size": 44,
+          "reference_assembly": "asm/retail/fn_004B7F70.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave59_004B82F0_StoreItem_GetHelp",
+      "slug": "vps_wave59_004B82F0_StoreItem_GetHelp",
+      "state": "implemented",
+      "source": "src/vps_wave59_004B82F0_StoreItem_GetHelp.cpp",
+      "headers": [
+        "include/vps_wave59_sortie_strings.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004B82F0",
+          "source_name": "sortie::anonymous_namespace::StoreItem::GetHelp(void)",
+          "reference_label": "sortie_StoreItem_GetHelp_B",
+          "cxx_symbol": "_ZN6sortie65_GLOBAL__N__41_vps_wave59_004B82F0_StoreItem_GetHelp_cpp_20bdd0229StoreItem7GetHelpEv",
+          "retail_name": "sortie::anonymous_namespace::StoreItem::GetHelp(void)",
+          "address": "0x004B82F0",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_004B82F0.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave59_004B8318_StoreItem_GetName",
+      "slug": "vps_wave59_004B8318_StoreItem_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave59_004B8318_StoreItem_GetName.cpp",
+      "headers": [
+        "include/vps_wave59_sortie_strings.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004B8318",
+          "source_name": "sortie::anonymous_namespace::StoreItem::GetName(void)",
+          "reference_label": "sortie_StoreItem_GetName_C",
+          "cxx_symbol": "_ZN6sortie65_GLOBAL__N__41_vps_wave59_004B8318_StoreItem_GetName_cpp_69b9724e9StoreItem7GetNameEv",
+          "retail_name": "sortie::anonymous_namespace::StoreItem::GetName(void)",
+          "address": "0x004B8318",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_004B8318.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave59_004B8DB0_CommonMenuItem_BuildW",
+      "slug": "vps_wave59_004B8DB0_CommonMenuItem_BuildW",
+      "state": "implemented",
+      "source": "src/vps_wave59_004B8DB0_CommonMenuItem_BuildW.cpp",
+      "headers": [
+        "include/vps_wave59_sortie_strings.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004B8DB0",
+          "source_name": "sortie::skill::CommonMenuItem::BuildW(void)",
+          "reference_label": "sortie_skill_CommonMenuItem_BuildW",
+          "cxx_symbol": "_ZN6sortie5skill14CommonMenuItem6BuildWEv",
+          "retail_name": "sortie::skill::CommonMenuItem::BuildW(void)",
+          "address": "0x004B8DB0",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_004B8DB0.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave59_004BD510_Sequence_Decide",
+      "slug": "vps_wave59_004BD510_Sequence_Decide",
+      "state": "implemented",
+      "source": "src/vps_wave59_004BD510_Sequence_Decide.cpp",
+      "headers": [
+        "include/vps_wave59_sortie_strings.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004BD510",
+          "source_name": "sortie::Sequence::Decide(void)",
+          "reference_label": "sortie_Sequence_Decide",
+          "cxx_symbol": "_ZN6sortie8Sequence6DecideEv",
+          "retail_name": "sortie::Sequence::Decide(void)",
+          "address": "0x004BD510",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_004BD510.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave59_004BD524_Sequence_IsDecide",
+      "slug": "vps_wave59_004BD524_Sequence_IsDecide",
+      "state": "implemented",
+      "source": "src/vps_wave59_004BD524_Sequence_IsDecide.cpp",
+      "headers": [
+        "include/vps_wave59_sortie_strings.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004BD524",
+          "source_name": "sortie::Sequence::IsDecide(void)",
+          "reference_label": "sortie_Sequence_IsDecide",
+          "cxx_symbol": "_ZN6sortie8Sequence8IsDecideEv",
+          "retail_name": "sortie::Sequence::IsDecide(void)",
+          "address": "0x004BD524",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_004BD524.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "slug": "vps_wave7_CameraBase_IsBlending",
       "state": "implemented",
@@ -82474,7 +83178,7 @@
       "name": "sortie",
       "slug": "sortie",
       "state": "inventory",
-      "function_count": 408,
+      "function_count": 376,
       "function_labels": [
         "fn_001758D8",
         "fn_004AF654",
@@ -82595,13 +83299,9 @@
         "fn_004B4380",
         "fn_004B4384",
         "fn_004B43B0",
-        "fn_004B43E4",
-        "fn_004B4400",
         "fn_004B4418",
         "fn_004B441C",
         "fn_004B444C",
-        "fn_004B4480",
-        "fn_004B44A0",
         "fn_004B44C0",
         "fn_004B44F8",
         "fn_004B4548",
@@ -82618,20 +83318,16 @@
         "fn_004B4F88",
         "fn_004B4FC4",
         "fn_004B4FE0",
-        "fn_004B503C",
         "fn_004B5060",
         "fn_004B5064",
         "fn_004B50B4",
         "fn_004B50E4",
-        "fn_004B5180",
         "fn_004B51A8",
         "fn_004B51AC",
         "fn_004B51E0",
-        "fn_004B5258",
         "fn_004B527C",
         "fn_004B5280",
         "fn_004B52D8",
-        "fn_004B5398",
         "fn_004B53BC",
         "fn_004B53C0",
         "fn_004B53DC",
@@ -82653,15 +83349,12 @@
         "fn_004B5EB8",
         "fn_004B61D4",
         "fn_004B6264",
-        "fn_004B63B4",
         "fn_004B63DC",
         "fn_004B63E0",
         "fn_004B6428",
-        "fn_004B646C",
         "fn_004B6490",
         "fn_004B6494",
         "fn_004B6548",
-        "fn_004B65BC",
         "fn_004B65E0",
         "fn_004B65E4",
         "fn_004B663C",
@@ -82670,23 +83363,18 @@
         "fn_004B6750",
         "fn_004B6754",
         "fn_004B67B8",
-        "fn_004B6C2C",
         "fn_004B6C50",
         "fn_004B6C54",
         "fn_004B6CD8",
-        "fn_004B6D4C",
         "fn_004B6D74",
         "fn_004B6D78",
         "fn_004B6DF0",
-        "fn_004B6E4C",
         "fn_004B6E70",
         "fn_004B6E74",
         "fn_004B6EAC",
-        "fn_004B6FE8",
         "fn_004B7010",
         "fn_004B7014",
         "fn_004B7074",
-        "fn_004B7204",
         "fn_004B7228",
         "fn_004B722C",
         "fn_004B74F8",
@@ -82698,43 +83386,30 @@
         "fn_004B76E4",
         "fn_004B7744",
         "fn_004B7784",
-        "fn_004B77D0",
         "fn_004B77EC",
         "fn_004B788C",
         "fn_004B78A8",
-        "fn_004B790C",
-        "fn_004B793C",
         "fn_004B7968",
         "fn_004B7974",
-        "fn_004B79A4",
-        "fn_004B79CC",
         "fn_004B79F4",
         "fn_004B79F8",
         "fn_004B7A40",
         "fn_004B7A78",
         "fn_004B7ACC",
-        "fn_004B7B78",
-        "fn_004B7BA0",
         "fn_004B7BC8",
         "fn_004B7BCC",
         "fn_004B7BF8",
-        "fn_004B7C94",
-        "fn_004B7CBC",
         "fn_004B7CE0",
         "fn_004B7CE4",
         "fn_004B7D2C",
         "fn_004B7D30",
         "fn_004B7D5C",
-        "fn_004B7F44",
-        "fn_004B7F70",
         "fn_004B7F9C",
         "fn_004B7FA8",
         "fn_004B7FE0",
         "fn_004B80A0",
         "fn_004B80A4",
         "fn_004B8110",
-        "fn_004B82F0",
-        "fn_004B8318",
         "fn_004B833C",
         "fn_004B8358",
         "fn_004B837C",
@@ -82758,7 +83433,6 @@
         "fn_004B8B9C",
         "fn_004B8D1C",
         "fn_004B8D54",
-        "fn_004B8DB0",
         "fn_004B8DC4",
         "fn_004B8E44",
         "fn_004B8EEC",
@@ -82818,8 +83492,6 @@
         "fn_004BD42C",
         "fn_004BD480",
         "fn_004BD4A4",
-        "fn_004BD510",
-        "fn_004BD524",
         "fn_004BD550",
         "fn_004BD644",
         "fn_004BD668",

@@ -21204,6 +21204,294 @@
       "base_path": "build/tu-base/vps_wave58_sortie_UnitSelectItem_GetName.o"
     },
     {
+      "name": "vps_wave59_004B43E4_SaveItem_GetHelp",
+      "target_path": "build/tu-targets/vps_wave59_004B43E4_SaveItem_GetHelp.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave59_004B43E4_SaveItem_GetHelp.o"
+    },
+    {
+      "name": "vps_wave59_004B4400_SaveItem_GetName",
+      "target_path": "build/tu-targets/vps_wave59_004B4400_SaveItem_GetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave59_004B4400_SaveItem_GetName.o"
+    },
+    {
+      "name": "vps_wave59_004B4480_SkillItem_GetHelp",
+      "target_path": "build/tu-targets/vps_wave59_004B4480_SkillItem_GetHelp.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave59_004B4480_SkillItem_GetHelp.o"
+    },
+    {
+      "name": "vps_wave59_004B44A0_SkillItem_GetName",
+      "target_path": "build/tu-targets/vps_wave59_004B44A0_SkillItem_GetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave59_004B44A0_SkillItem_GetName.o"
+    },
+    {
+      "name": "vps_wave59_004B503C_TakeOffItem_GetName",
+      "target_path": "build/tu-targets/vps_wave59_004B503C_TakeOffItem_GetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave59_004B503C_TakeOffItem_GetName.o"
+    },
+    {
+      "name": "vps_wave59_004B5180_SortItem_GetName_A",
+      "target_path": "build/tu-targets/vps_wave59_004B5180_SortItem_GetName_A.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave59_004B5180_SortItem_GetName_A.o"
+    },
+    {
+      "name": "vps_wave59_004B5258_EquipItem_GetName_A",
+      "target_path": "build/tu-targets/vps_wave59_004B5258_EquipItem_GetName_A.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave59_004B5258_EquipItem_GetName_A.o"
+    },
+    {
+      "name": "vps_wave59_004B5398_TradeItem_GetName_A",
+      "target_path": "build/tu-targets/vps_wave59_004B5398_TradeItem_GetName_A.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave59_004B5398_TradeItem_GetName_A.o"
+    },
+    {
+      "name": "vps_wave59_004B63B4_ReciveItem_GetName",
+      "target_path": "build/tu-targets/vps_wave59_004B63B4_ReciveItem_GetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave59_004B63B4_ReciveItem_GetName.o"
+    },
+    {
+      "name": "vps_wave59_004B646C_TakeOffItem_GetName",
+      "target_path": "build/tu-targets/vps_wave59_004B646C_TakeOffItem_GetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave59_004B646C_TakeOffItem_GetName.o"
+    },
+    {
+      "name": "vps_wave59_004B65BC_IntegrateItem_GetName",
+      "target_path": "build/tu-targets/vps_wave59_004B65BC_IntegrateItem_GetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave59_004B65BC_IntegrateItem_GetName.o"
+    },
+    {
+      "name": "vps_wave59_004B6C2C_UseItem_GetName",
+      "target_path": "build/tu-targets/vps_wave59_004B6C2C_UseItem_GetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave59_004B6C2C_UseItem_GetName.o"
+    },
+    {
+      "name": "vps_wave59_004B6D4C_SortItem_GetName",
+      "target_path": "build/tu-targets/vps_wave59_004B6D4C_SortItem_GetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave59_004B6D4C_SortItem_GetName.o"
+    },
+    {
+      "name": "vps_wave59_004B6E4C_EquipItem_GetName",
+      "target_path": "build/tu-targets/vps_wave59_004B6E4C_EquipItem_GetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave59_004B6E4C_EquipItem_GetName.o"
+    },
+    {
+      "name": "vps_wave59_004B6FE8_StoreItem_GetName",
+      "target_path": "build/tu-targets/vps_wave59_004B6FE8_StoreItem_GetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave59_004B6FE8_StoreItem_GetName.o"
+    },
+    {
+      "name": "vps_wave59_004B7204_TradeItem_GetName",
+      "target_path": "build/tu-targets/vps_wave59_004B7204_TradeItem_GetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave59_004B7204_TradeItem_GetName.o"
+    },
+    {
+      "name": "vps_wave59_004B77D0_GetBackDialogMessage",
+      "target_path": "build/tu-targets/vps_wave59_004B77D0_GetBackDialogMessage.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave59_004B77D0_GetBackDialogMessage.o"
+    },
+    {
+      "name": "vps_wave59_004B790C_EntrustItem_GetHelp_A",
+      "target_path": "build/tu-targets/vps_wave59_004B790C_EntrustItem_GetHelp_A.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave59_004B790C_EntrustItem_GetHelp_A.o"
+    },
+    {
+      "name": "vps_wave59_004B793C_EntrustItem_GetName_A",
+      "target_path": "build/tu-targets/vps_wave59_004B793C_EntrustItem_GetName_A.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave59_004B793C_EntrustItem_GetName_A.o"
+    },
+    {
+      "name": "vps_wave59_004B79A4_PropertyItem_GetHelp",
+      "target_path": "build/tu-targets/vps_wave59_004B79A4_PropertyItem_GetHelp.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave59_004B79A4_PropertyItem_GetHelp.o"
+    },
+    {
+      "name": "vps_wave59_004B79CC_PropertyItem_GetName",
+      "target_path": "build/tu-targets/vps_wave59_004B79CC_PropertyItem_GetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave59_004B79CC_PropertyItem_GetName.o"
+    },
+    {
+      "name": "vps_wave59_004B7B78_StoreItem_GetHelp",
+      "target_path": "build/tu-targets/vps_wave59_004B7B78_StoreItem_GetHelp.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave59_004B7B78_StoreItem_GetHelp.o"
+    },
+    {
+      "name": "vps_wave59_004B7BA0_StoreItem_GetName",
+      "target_path": "build/tu-targets/vps_wave59_004B7BA0_StoreItem_GetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave59_004B7BA0_StoreItem_GetName.o"
+    },
+    {
+      "name": "vps_wave59_004B7C94_TradeItem_GetHelp",
+      "target_path": "build/tu-targets/vps_wave59_004B7C94_TradeItem_GetHelp.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave59_004B7C94_TradeItem_GetHelp.o"
+    },
+    {
+      "name": "vps_wave59_004B7CBC_TradeItem_GetName",
+      "target_path": "build/tu-targets/vps_wave59_004B7CBC_TradeItem_GetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave59_004B7CBC_TradeItem_GetName.o"
+    },
+    {
+      "name": "vps_wave59_004B7F44_EntrustItem_GetHelp_B",
+      "target_path": "build/tu-targets/vps_wave59_004B7F44_EntrustItem_GetHelp_B.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave59_004B7F44_EntrustItem_GetHelp_B.o"
+    },
+    {
+      "name": "vps_wave59_004B7F70_EntrustItem_GetName_B",
+      "target_path": "build/tu-targets/vps_wave59_004B7F70_EntrustItem_GetName_B.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave59_004B7F70_EntrustItem_GetName_B.o"
+    },
+    {
+      "name": "vps_wave59_004B82F0_StoreItem_GetHelp",
+      "target_path": "build/tu-targets/vps_wave59_004B82F0_StoreItem_GetHelp.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave59_004B82F0_StoreItem_GetHelp.o"
+    },
+    {
+      "name": "vps_wave59_004B8318_StoreItem_GetName",
+      "target_path": "build/tu-targets/vps_wave59_004B8318_StoreItem_GetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave59_004B8318_StoreItem_GetName.o"
+    },
+    {
+      "name": "vps_wave59_004B8DB0_CommonMenuItem_BuildW",
+      "target_path": "build/tu-targets/vps_wave59_004B8DB0_CommonMenuItem_BuildW.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave59_004B8DB0_CommonMenuItem_BuildW.o"
+    },
+    {
+      "name": "vps_wave59_004BD510_Sequence_Decide",
+      "target_path": "build/tu-targets/vps_wave59_004BD510_Sequence_Decide.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave59_004BD510_Sequence_Decide.o"
+    },
+    {
+      "name": "vps_wave59_004BD524_Sequence_IsDecide",
+      "target_path": "build/tu-targets/vps_wave59_004BD524_Sequence_IsDecide.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave59_004BD524_Sequence_IsDecide.o"
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "target_path": "build/tu-targets/vps_wave7_CameraBase_IsBlending.o",
       "metadata": {
