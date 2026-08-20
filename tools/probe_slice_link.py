@@ -93,7 +93,7 @@ def main() -> int:
             )
             scatter = probe.write_scatter(
                 work / "source-link.scat", text_address, text_max_size,
-                prepared, stub_object,
+                prepared, stub_object, [], [],
             )
             inputs = [probe.relative_to_root(p) for _, _, p in prepared]
             inputs.append(probe.relative_to_root(stub_object))
