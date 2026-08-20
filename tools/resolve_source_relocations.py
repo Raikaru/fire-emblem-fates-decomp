@@ -178,6 +178,18 @@ def resolve_relocation(
     struct.pack_into("<I", text, offset, patched)
 
 
+def local_section_address(
+    text: bytes,
+    offset: int,
+    function_address: int,
+    function_text_offset: int,
+    retail_word: int,
+) -> int:
+    """Recover an ARMCC local .data/.bss anchor from its literal pool word."""
+    source_addend = struct.unpack_from("<I", text, offset)[0]
+    return (retail_word - source_addend) & 0xFFFFFFFF
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
@@ -242,6 +254,17 @@ def main() -> int:
             )
         for offset, relocation_type, symbol in relocations:
             if not symbol_offset <= offset < symbol_offset + size:
+                continue
+            if symbol in {".data", ".bss", ".constdata"}:
+                retail_slot = address + offset - symbol_offset
+                retail_offset = retail_slot - image_base
+                if retail_offset < 0 or retail_offset + 4 > len(code):
+                    raise ValueError(f"{name}: local section relocation lies outside code.bin")
+                retail_word = struct.unpack_from("<I", code, retail_offset)[0]
+                target = local_section_address(
+                    text, offset, address, symbol_offset, retail_word
+                )
+                struct.pack_into("<I", text, offset, target)
                 continue
             resolve_relocation(
                 text,
