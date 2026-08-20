@@ -21105,6 +21105,33 @@
       "base_path": "build/tu-base/vps_wave56_castle_MainSeq_IsSleep.o"
     },
     {
+      "name": "vps_wave57_castle_Accessory_AddAccessory",
+      "target_path": "build/tu-targets/vps_wave57_castle_Accessory_AddAccessory.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave57_castle_Accessory_AddAccessory.o"
+    },
+    {
+      "name": "vps_wave57_castle_Accessory_AddAccessoryByIndex",
+      "target_path": "build/tu-targets/vps_wave57_castle_Accessory_AddAccessoryByIndex.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave57_castle_Accessory_AddAccessoryByIndex.o"
+    },
+    {
+      "name": "vps_wave57_castle_Accessory_SubAccessory",
+      "target_path": "build/tu-targets/vps_wave57_castle_Accessory_SubAccessory.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave57_castle_Accessory_SubAccessory.o"
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "target_path": "build/tu-targets/vps_wave7_CameraBase_IsBlending.o",
       "metadata": {

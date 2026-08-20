@@ -19,9 +19,9 @@ reconstructed.
   reconstruction, and a Nintendo-signed repacked CCI are not yet complete.
 
 The numbers below are the values observed from the current registries and
-`config/implemented_tus.json`: 2,353 implemented TUs and 2,389 implemented
-functions; the regenerated manifest holds 3,290 logical TUs (937 inventory +
-2,353 implemented). Keep both registries synchronized by running the
+`config/implemented_tus.json`: 2,356 implemented TUs and 2,392 implemented
+functions; the regenerated manifest holds 3,293 logical TUs (937 inventory +
+2,356 implemented). Keep both registries synchronized by running the
 documented inventory pipeline; do not hand-edit generated files.
 
 ## Toolchain
@@ -111,10 +111,10 @@ generating the inventory rewrites the shared manifest and `objdiff.json`; run
 it only as part of the pipeline. `verify_tus.py` checks the manifest against
 retail symbols, and the objdiff CLI produces `build/verify/Fates_report.json`.
 The current report's `measures` block reports 26,117 code-bearing functions,
-1,833 matched (7.0184%), 21,744 matched code bytes (0.4096%), and a 0.5514%
-fuzzy-match score across 3,290 logical translation units. These values are
-regenerated artifacts, not estimates. Fifty-six reviewed VPS waves now cover
-394 compact/accessor functions across `FileBase`,
+1,834 matched (7.0222%), 21,764 matched code bytes (0.4100%), and a 0.5531%
+fuzzy-match score across 3,293 logical translation units. These values are
+regenerated artifacts, not estimates. Fifty-seven reviewed VPS waves now cover
+397 compact/accessor functions across `FileBase`,
 `VertexBuffer`, `TalkLog`, `Model`, `Unit`, Live2D, title, debug, castle,
 network, sound, save, reliance, family, versus, light, sortie menus, AI, animation,
 camera, `PartsData`, `SceneNode`, `AABB`, `ObjectBase`, `BattleUnit`,
@@ -255,6 +255,10 @@ byte-identical after canonical ARMCC/WiBo linking on the VPS; their
 literal-pool and relocation companions remain fuzzy in standalone objdiff.
 Wave56 adds five `castle::MainSeq` state accessors from the
 `0x004948EC`–`0x00494A98` sweep. All five source sections are byte-identical
+after canonical ARMCC/WiBo linking on the VPS; their literal-pool and
+relocation companions remain fuzzy in standalone objdiff.
+Wave57 adds three `castle::Accessory` byte-count updates from the
+`0x00499AE8`–`0x00499B48` sweep. All three source sections are byte-identical
 after canonical ARMCC/WiBo linking on the VPS; their literal-pool and
 relocation companions remain fuzzy in standalone objdiff.
 

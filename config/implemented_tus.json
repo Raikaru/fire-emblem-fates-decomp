@@ -49857,6 +49857,69 @@
           "reference_assembly": "asm/retail/fn_00494A98.s"
         }
       ]
+    },
+    {
+      "name": "vps_wave57_castle_Accessory_AddAccessory",
+      "slug": "vps_wave57_castle_Accessory_AddAccessory",
+      "state": "implemented",
+      "source": "src/vps_wave57_castle_Accessory_AddAccessory.cpp",
+      "headers": [
+        "include/vps_wave57_castle_accessory.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00499AE8",
+          "source_name": "castle::Accessory::AddAccessory(const AccessoryData*)",
+          "reference_label": "castle_Accessory_AddAccessory",
+          "cxx_symbol": "_ZN6castle9Accessory12AddAccessoryEPK13AccessoryData",
+          "retail_name": "castle::Accessory::AddAccessory(const AccessoryData*)",
+          "address": "0x00499AE8",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_00499AE8.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave57_castle_Accessory_SubAccessory",
+      "slug": "vps_wave57_castle_Accessory_SubAccessory",
+      "state": "implemented",
+      "source": "src/vps_wave57_castle_Accessory_SubAccessory.cpp",
+      "headers": [
+        "include/vps_wave57_castle_accessory.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00499B10",
+          "source_name": "castle::Accessory::SubAccessory(const AccessoryData*)",
+          "reference_label": "castle_Accessory_SubAccessory",
+          "cxx_symbol": "_ZN6castle9Accessory12SubAccessoryEPK13AccessoryData",
+          "retail_name": "castle::Accessory::SubAccessory(const AccessoryData*)",
+          "address": "0x00499B10",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_00499B10.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave57_castle_Accessory_AddAccessoryByIndex",
+      "slug": "vps_wave57_castle_Accessory_AddAccessoryByIndex",
+      "state": "implemented",
+      "source": "src/vps_wave57_castle_Accessory_AddAccessoryByIndex.cpp",
+      "headers": [
+        "include/vps_wave57_castle_accessory.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00499B38",
+          "source_name": "castle::Accessory::AddAccessoryByIndex(int)",
+          "reference_label": "castle_Accessory_AddAccessoryByIndex",
+          "cxx_symbol": "_ZN6castle9Accessory19AddAccessoryByIndexEi",
+          "retail_name": "castle::Accessory::AddAccessoryByIndex(int)",
+          "address": "0x00499B38",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_00499B38.s"
+        }
+      ]
     }
   ]
 }
