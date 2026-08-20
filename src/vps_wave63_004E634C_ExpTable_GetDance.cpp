@@ -1,0 +1,5 @@
+#pragma Otime
+struct ExpTableData { unsigned char *battle; unsigned char *battleThreshold; unsigned char *rodDecline; unsigned char *rodHighDecline; unsigned char *dance; unsigned char *supportDecline; };
+extern ExpTableData *g_exp_table;
+struct ExpTable { static unsigned char *GetDance(int) __attribute__((noinline,used)); };
+unsigned char *ExpTable::GetDance(int index) { return g_exp_table->dance + index * 40; }
