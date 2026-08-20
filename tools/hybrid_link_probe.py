@@ -73,7 +73,6 @@ KNOWN_NONMATCHING: frozenset[str] = frozenset(
         "fn_0021C1B8",  # MI_MagicCardShopBuyNo::BCall
         "fn_0021C418",  # TimerButtonController::Disable
         "fn_0021D8C0",  # CameraButtonController::Disable
-        "fn_00342574",  # Map::Get
         "fn_00442494",  # ProcTitle::SetMainMenuSelectIndex
         "fn_00445278",  # Belong::Initialize
         "fn_0044598C",  # IActor::OnDrawOpa
