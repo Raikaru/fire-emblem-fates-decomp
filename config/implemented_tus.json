@@ -55061,6 +55061,216 @@
           "reference_assembly": "asm/retail/fn_0054947C.s"
         }
       ]
+    },
+    {
+      "name": "vps_wave74_AchieveBonus_GetRoute",
+      "slug": "vps_wave74_AchieveBonus_GetRoute",
+      "state": "implemented",
+      "source": "src/vps_wave74_AchieveBonus_GetRoute.cpp",
+      "headers": [
+        "include/AchieveBonus.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001A8134",
+          "source_name": "AchieveBonus::GetRoute",
+          "reference_label": "fn_001A8134",
+          "cxx_symbol": "_ZN12AchieveBonus8GetRouteEv",
+          "retail_name": "AchieveBonus::GetRoute(void)",
+          "address": "0x001A8134",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_001A8134.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave74_AchieveBonus_GetVisit",
+      "slug": "vps_wave74_AchieveBonus_GetVisit",
+      "state": "implemented",
+      "source": "src/vps_wave74_AchieveBonus_GetVisit.cpp",
+      "headers": [
+        "include/AchieveBonus.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001A8144",
+          "source_name": "AchieveBonus::GetVisit",
+          "reference_label": "fn_001A8144",
+          "cxx_symbol": "_ZN12AchieveBonus8GetVisitEv",
+          "retail_name": "AchieveBonus::GetVisit(void)",
+          "address": "0x001A8144",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_001A8144.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave74_AchieveBonus_GetBattle",
+      "slug": "vps_wave74_AchieveBonus_GetBattle",
+      "state": "implemented",
+      "source": "src/vps_wave74_AchieveBonus_GetBattle.cpp",
+      "headers": [
+        "include/AchieveBonus.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001A8154",
+          "source_name": "AchieveBonus::GetBattle",
+          "reference_label": "fn_001A8154",
+          "cxx_symbol": "_ZN12AchieveBonus9GetBattleEv",
+          "retail_name": "AchieveBonus::GetBattle(void)",
+          "address": "0x001A8154",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_001A8154.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave75_FieldWorld_GetCollision",
+      "slug": "vps_wave75_FieldWorld_GetCollision",
+      "state": "implemented",
+      "source": "src/vps_wave75_FieldWorld_GetCollision.cpp",
+      "headers": [
+        "include/vps_wave75_direct_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00177D44",
+          "source_name": "FieldWorld::GetCollision",
+          "reference_label": "fn_00177D44",
+          "cxx_symbol": "_ZN10FieldWorld12GetCollisionEv",
+          "retail_name": "FieldWorld::GetCollision(void)",
+          "address": "0x00177D44",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_00177D44.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave75_FieldWorld_GetHeightMap",
+      "slug": "vps_wave75_FieldWorld_GetHeightMap",
+      "state": "implemented",
+      "source": "src/vps_wave75_FieldWorld_GetHeightMap.cpp",
+      "headers": [
+        "include/vps_wave75_direct_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00177D58",
+          "source_name": "FieldWorld::GetHeightMap",
+          "reference_label": "fn_00177D58",
+          "cxx_symbol": "_ZN10FieldWorld12GetHeightMapEv",
+          "retail_name": "FieldWorld::GetHeightMap(void)",
+          "address": "0x00177D58",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_00177D58.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave75_FieldWorld_GetObjectList",
+      "slug": "vps_wave75_FieldWorld_GetObjectList",
+      "state": "implemented",
+      "source": "src/vps_wave75_FieldWorld_GetObjectList.cpp",
+      "headers": [
+        "include/vps_wave75_direct_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00177E18",
+          "source_name": "FieldWorld::GetObjectList",
+          "reference_label": "fn_00177E18",
+          "cxx_symbol": "_ZN10FieldWorld13GetObjectListEv",
+          "retail_name": "FieldWorld::GetObjectList(void)",
+          "address": "0x00177E18",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_00177E18.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave75_GameDialog_GetResultIndex",
+      "slug": "vps_wave75_GameDialog_GetResultIndex",
+      "state": "implemented",
+      "source": "src/vps_wave75_GameDialog_GetResultIndex.cpp",
+      "headers": [
+        "include/vps_wave75_direct_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0017A02C",
+          "source_name": "GameDialog::GetResultIndex",
+          "reference_label": "fn_0017A02C",
+          "cxx_symbol": "_ZN10GameDialog14GetResultIndexEv",
+          "retail_name": "GameDialog::GetResultIndex(void)",
+          "address": "0x0017A02C",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_0017A02C.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave75_HomeButton_GetState",
+      "slug": "vps_wave75_HomeButton_GetState",
+      "state": "implemented",
+      "source": "src/vps_wave75_HomeButton_GetState.cpp",
+      "headers": [
+        "include/vps_wave75_direct_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0017CD28",
+          "source_name": "HomeButton::GetState",
+          "reference_label": "fn_0017CD28",
+          "cxx_symbol": "_ZN10HomeButton8GetStateEv",
+          "retail_name": "HomeButton::GetState(void)",
+          "address": "0x0017CD28",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_0017CD28.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave75_WeaponLevel_Get",
+      "slug": "vps_wave75_WeaponLevel_Get",
+      "state": "implemented",
+      "source": "src/vps_wave75_WeaponLevel_Get.cpp",
+      "headers": [
+        "include/vps_wave75_direct_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001A80D4",
+          "source_name": "WeaponLevel::Get",
+          "reference_label": "fn_001A80D4",
+          "cxx_symbol": "_ZN11WeaponLevel3GetEv",
+          "retail_name": "WeaponLevel::Get(void)",
+          "address": "0x001A80D4",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_001A80D4.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave75_Font_GetCurrent",
+      "slug": "vps_wave75_Font_GetCurrent",
+      "state": "implemented",
+      "source": "src/vps_wave75_Font_GetCurrent.cpp",
+      "headers": [
+        "include/vps_wave75_direct_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003CF9A4",
+          "source_name": "Font::GetCurrent",
+          "reference_label": "fn_003CF9A4",
+          "cxx_symbol": "_ZN4Font10GetCurrentEv",
+          "retail_name": "Font::GetCurrent(void)",
+          "address": "0x003CF9A4",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_003CF9A4.s"
+        }
+      ]
     }
   ]
 }

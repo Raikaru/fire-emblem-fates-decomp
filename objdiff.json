@@ -23517,6 +23517,96 @@
       "base_path": "build/tu-base/vps_wave73_0054947C_UniqueArchiveObject_GetSurely.o"
     },
     {
+      "name": "vps_wave74_AchieveBonus_GetBattle",
+      "target_path": "build/tu-targets/vps_wave74_AchieveBonus_GetBattle.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave74_AchieveBonus_GetBattle.o"
+    },
+    {
+      "name": "vps_wave74_AchieveBonus_GetRoute",
+      "target_path": "build/tu-targets/vps_wave74_AchieveBonus_GetRoute.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave74_AchieveBonus_GetRoute.o"
+    },
+    {
+      "name": "vps_wave74_AchieveBonus_GetVisit",
+      "target_path": "build/tu-targets/vps_wave74_AchieveBonus_GetVisit.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave74_AchieveBonus_GetVisit.o"
+    },
+    {
+      "name": "vps_wave75_FieldWorld_GetCollision",
+      "target_path": "build/tu-targets/vps_wave75_FieldWorld_GetCollision.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave75_FieldWorld_GetCollision.o"
+    },
+    {
+      "name": "vps_wave75_FieldWorld_GetHeightMap",
+      "target_path": "build/tu-targets/vps_wave75_FieldWorld_GetHeightMap.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave75_FieldWorld_GetHeightMap.o"
+    },
+    {
+      "name": "vps_wave75_FieldWorld_GetObjectList",
+      "target_path": "build/tu-targets/vps_wave75_FieldWorld_GetObjectList.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave75_FieldWorld_GetObjectList.o"
+    },
+    {
+      "name": "vps_wave75_Font_GetCurrent",
+      "target_path": "build/tu-targets/vps_wave75_Font_GetCurrent.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave75_Font_GetCurrent.o"
+    },
+    {
+      "name": "vps_wave75_GameDialog_GetResultIndex",
+      "target_path": "build/tu-targets/vps_wave75_GameDialog_GetResultIndex.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave75_GameDialog_GetResultIndex.o"
+    },
+    {
+      "name": "vps_wave75_HomeButton_GetState",
+      "target_path": "build/tu-targets/vps_wave75_HomeButton_GetState.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave75_HomeButton_GetState.o"
+    },
+    {
+      "name": "vps_wave75_WeaponLevel_Get",
+      "target_path": "build/tu-targets/vps_wave75_WeaponLevel_Get.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave75_WeaponLevel_Get.o"
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "target_path": "build/tu-targets/vps_wave7_CameraBase_IsBlending.o",
       "metadata": {
