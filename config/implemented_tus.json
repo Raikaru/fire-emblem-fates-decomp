@@ -54358,6 +54358,196 @@
           "reference_assembly": "asm/retail/fn_00515954.s"
         }
       ]
+    },
+    {
+      "name": "vps_wave68_005270DC_map_Camera_GetPlayAreaH",
+      "slug": "vps_wave68_005270DC_map_Camera_GetPlayAreaH",
+      "state": "implemented",
+      "source": "src/vps_wave68_005270DC_map_Camera_GetPlayAreaH.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_005270DC",
+          "source_name": "map::Camera::GetPlayAreaH",
+          "reference_label": "fn_005270DC",
+          "cxx_symbol": "_ZNK3map6Camera12GetPlayAreaHEv",
+          "retail_name": "map::Camera::GetPlayAreaH(void) const",
+          "address": "0x005270DC",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_005270DC.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave68_005270FC_map_Camera_GetPlayAreaW",
+      "slug": "vps_wave68_005270FC_map_Camera_GetPlayAreaW",
+      "state": "implemented",
+      "source": "src/vps_wave68_005270FC_map_Camera_GetPlayAreaW.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_005270FC",
+          "source_name": "map::Camera::GetPlayAreaW",
+          "reference_label": "fn_005270FC",
+          "cxx_symbol": "_ZNK3map6Camera12GetPlayAreaWEv",
+          "retail_name": "map::Camera::GetPlayAreaW(void) const",
+          "address": "0x005270FC",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_005270FC.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave68_0052711C_map_Camera_GetPlayAreaX",
+      "slug": "vps_wave68_0052711C_map_Camera_GetPlayAreaX",
+      "state": "implemented",
+      "source": "src/vps_wave68_0052711C_map_Camera_GetPlayAreaX.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_0052711C",
+          "source_name": "map::Camera::GetPlayAreaX",
+          "reference_label": "fn_0052711C",
+          "cxx_symbol": "_ZNK3map6Camera12GetPlayAreaXEv",
+          "retail_name": "map::Camera::GetPlayAreaX(void) const",
+          "address": "0x0052711C",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_0052711C.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave68_00527130_map_Camera_GetPlayAreaY",
+      "slug": "vps_wave68_00527130_map_Camera_GetPlayAreaY",
+      "state": "implemented",
+      "source": "src/vps_wave68_00527130_map_Camera_GetPlayAreaY.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_00527130",
+          "source_name": "map::Camera::GetPlayAreaY",
+          "reference_label": "fn_00527130",
+          "cxx_symbol": "_ZNK3map6Camera12GetPlayAreaYEv",
+          "retail_name": "map::Camera::GetPlayAreaY(void) const",
+          "address": "0x00527130",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_00527130.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave68_00527D90_map_Situation_CanGainExp",
+      "slug": "vps_wave68_00527D90_map_Situation_CanGainExp",
+      "state": "implemented",
+      "source": "src/vps_wave68_00527D90_map_Situation_CanGainExp.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_00527D90",
+          "source_name": "map::Situation::CanGainExp",
+          "reference_label": "fn_00527D90",
+          "cxx_symbol": "_ZNK3map9Situation10CanGainExpEN5Force4TypeE",
+          "retail_name": "map::Situation::CanGainExp(Force::Type) const",
+          "address": "0x00527D90",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_00527D90.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave68_00527E80_map_Situation_IsRecordDead",
+      "slug": "vps_wave68_00527E80_map_Situation_IsRecordDead",
+      "state": "implemented",
+      "source": "src/vps_wave68_00527E80_map_Situation_IsRecordDead.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_00527E80",
+          "source_name": "map::Situation::IsRecordDead",
+          "reference_label": "fn_00527E80",
+          "cxx_symbol": "_ZNK3map9Situation12IsRecordDeadEN5Force4TypeE",
+          "retail_name": "map::Situation::IsRecordDead(Force::Type) const",
+          "address": "0x00527E80",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_00527E80.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave68_00527EA4_map_Situation_IsRecordKill",
+      "slug": "vps_wave68_00527EA4_map_Situation_IsRecordKill",
+      "state": "implemented",
+      "source": "src/vps_wave68_00527EA4_map_Situation_IsRecordKill.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_00527EA4",
+          "source_name": "map::Situation::IsRecordKill",
+          "reference_label": "fn_00527EA4",
+          "cxx_symbol": "_ZNK3map9Situation12IsRecordKillEN5Force4TypeE",
+          "retail_name": "map::Situation::IsRecordKill(Force::Type) const",
+          "address": "0x00527EA4",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_00527EA4.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave68_00527EC8_map_Situation_CanGainReliance",
+      "slug": "vps_wave68_00527EC8_map_Situation_CanGainReliance",
+      "state": "implemented",
+      "source": "src/vps_wave68_00527EC8_map_Situation_CanGainReliance.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_00527EC8",
+          "source_name": "map::Situation::CanGainReliance",
+          "reference_label": "fn_00527EC8",
+          "cxx_symbol": "_ZNK3map9Situation15CanGainRelianceEN5Force4TypeE",
+          "retail_name": "map::Situation::CanGainReliance(Force::Type) const",
+          "address": "0x00527EC8",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_00527EC8.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave68_0051F740_nw_snd_StreamSoundFile_GetTrackInfoTable",
+      "slug": "vps_wave68_0051F740_nw_snd_StreamSoundFile_GetTrackInfoTable",
+      "state": "implemented",
+      "source": "src/vps_wave68_0051F740_nw_snd_StreamSoundFile_GetTrackInfoTable.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_0051F740",
+          "source_name": "nw::snd::internal::StreamSoundFile::InfoBlockBody::GetTrackInfoTable",
+          "reference_label": "fn_0051F740",
+          "cxx_symbol": "_ZNK2nw3snd8internal15StreamSoundFile13InfoBlockBody17GetTrackInfoTableEv",
+          "retail_name": "nw::snd::internal::StreamSoundFile::InfoBlockBody::GetTrackInfoTable(void) const",
+          "address": "0x0051F740",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_0051F740.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave68_0051F774_nw_snd_StreamSoundFile_GetChannelInfoTable",
+      "slug": "vps_wave68_0051F774_nw_snd_StreamSoundFile_GetChannelInfoTable",
+      "state": "implemented",
+      "source": "src/vps_wave68_0051F774_nw_snd_StreamSoundFile_GetChannelInfoTable.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_0051F774",
+          "source_name": "nw::snd::internal::StreamSoundFile::InfoBlockBody::GetChannelInfoTable",
+          "reference_label": "fn_0051F774",
+          "cxx_symbol": "_ZNK2nw3snd8internal15StreamSoundFile13InfoBlockBody19GetChannelInfoTableEv",
+          "retail_name": "nw::snd::internal::StreamSoundFile::InfoBlockBody::GetChannelInfoTable(void) const",
+          "address": "0x0051F774",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_0051F774.s"
+        }
+      ]
     }
   ]
 }

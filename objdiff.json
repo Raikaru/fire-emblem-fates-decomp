@@ -23184,6 +23184,96 @@
       "base_path": "build/tu-base/vps_wave67_00515954_nn_pia_common_InetAddress_IsValid.o"
     },
     {
+      "name": "vps_wave68_0051F740_nw_snd_StreamSoundFile_GetTrackInfoTable",
+      "target_path": "build/tu-targets/vps_wave68_0051F740_nw_snd_StreamSoundFile_GetTrackInfoTable.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave68_0051F740_nw_snd_StreamSoundFile_GetTrackInfoTable.o"
+    },
+    {
+      "name": "vps_wave68_0051F774_nw_snd_StreamSoundFile_GetChannelInfoTable",
+      "target_path": "build/tu-targets/vps_wave68_0051F774_nw_snd_StreamSoundFile_GetChannelInfoTable.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave68_0051F774_nw_snd_StreamSoundFile_GetChannelInfoTable.o"
+    },
+    {
+      "name": "vps_wave68_005270DC_map_Camera_GetPlayAreaH",
+      "target_path": "build/tu-targets/vps_wave68_005270DC_map_Camera_GetPlayAreaH.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave68_005270DC_map_Camera_GetPlayAreaH.o"
+    },
+    {
+      "name": "vps_wave68_005270FC_map_Camera_GetPlayAreaW",
+      "target_path": "build/tu-targets/vps_wave68_005270FC_map_Camera_GetPlayAreaW.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave68_005270FC_map_Camera_GetPlayAreaW.o"
+    },
+    {
+      "name": "vps_wave68_0052711C_map_Camera_GetPlayAreaX",
+      "target_path": "build/tu-targets/vps_wave68_0052711C_map_Camera_GetPlayAreaX.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave68_0052711C_map_Camera_GetPlayAreaX.o"
+    },
+    {
+      "name": "vps_wave68_00527130_map_Camera_GetPlayAreaY",
+      "target_path": "build/tu-targets/vps_wave68_00527130_map_Camera_GetPlayAreaY.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave68_00527130_map_Camera_GetPlayAreaY.o"
+    },
+    {
+      "name": "vps_wave68_00527D90_map_Situation_CanGainExp",
+      "target_path": "build/tu-targets/vps_wave68_00527D90_map_Situation_CanGainExp.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave68_00527D90_map_Situation_CanGainExp.o"
+    },
+    {
+      "name": "vps_wave68_00527E80_map_Situation_IsRecordDead",
+      "target_path": "build/tu-targets/vps_wave68_00527E80_map_Situation_IsRecordDead.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave68_00527E80_map_Situation_IsRecordDead.o"
+    },
+    {
+      "name": "vps_wave68_00527EA4_map_Situation_IsRecordKill",
+      "target_path": "build/tu-targets/vps_wave68_00527EA4_map_Situation_IsRecordKill.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave68_00527EA4_map_Situation_IsRecordKill.o"
+    },
+    {
+      "name": "vps_wave68_00527EC8_map_Situation_CanGainReliance",
+      "target_path": "build/tu-targets/vps_wave68_00527EC8_map_Situation_CanGainReliance.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave68_00527EC8_map_Situation_CanGainReliance.o"
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "target_path": "build/tu-targets/vps_wave7_CameraBase_IsBlending.o",
       "metadata": {
