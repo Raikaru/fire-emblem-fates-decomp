@@ -53978,6 +53978,386 @@
           "reference_assembly": "asm/retail/fn_005067B0.s"
         }
       ]
+    },
+    {
+      "name": "vps_wave67_0050C9A4_FlagManagerNoName_Get",
+      "slug": "vps_wave67_0050C9A4_FlagManagerNoName_Get",
+      "state": "implemented",
+      "source": "src/vps_wave67_0050C9A4_FlagManagerNoName_Get.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_0050C9A4",
+          "source_name": "FlagManagerNoName::Get",
+          "reference_label": "fn_0050C9A4",
+          "cxx_symbol": "_ZNK17FlagManagerNoName3GetEi",
+          "retail_name": "FlagManagerNoName::Get(int) const",
+          "address": "0x0050C9A4",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_0050C9A4.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave67_0050CA1C_GameChapterRecord_Mvp_GetPerson",
+      "slug": "vps_wave67_0050CA1C_GameChapterRecord_Mvp_GetPerson",
+      "state": "implemented",
+      "source": "src/vps_wave67_0050CA1C_GameChapterRecord_Mvp_GetPerson.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_0050CA1C",
+          "source_name": "GameChapterRecord::Mvp::GetPerson",
+          "reference_label": "fn_0050CA1C",
+          "cxx_symbol": "_ZNK17GameChapterRecord3Mvp9GetPersonEv",
+          "retail_name": "GameChapterRecord::Mvp::GetPerson(void) const",
+          "address": "0x0050CA1C",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_0050CA1C.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave67_0050CCA0_RatingHistoryPool_Dump",
+      "slug": "vps_wave67_0050CCA0_RatingHistoryPool_Dump",
+      "state": "implemented",
+      "source": "src/vps_wave67_0050CCA0_RatingHistoryPool_Dump.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_0050CCA0",
+          "source_name": "RatingHistoryPool::Dump",
+          "reference_label": "fn_0050CCA0",
+          "cxx_symbol": "_ZNK17RatingHistoryPool4DumpEv",
+          "retail_name": "RatingHistoryPool::Dump(void) const",
+          "address": "0x0050CCA0",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_0050CCA0.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave67_0050CF98_CameraStateMachine_GetCurrentState",
+      "slug": "vps_wave67_0050CF98_CameraStateMachine_GetCurrentState",
+      "state": "implemented",
+      "source": "src/vps_wave67_0050CF98_CameraStateMachine_GetCurrentState.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_0050CF98",
+          "source_name": "CameraStateMachine::GetCurrentState",
+          "reference_label": "fn_0050CF98",
+          "cxx_symbol": "_ZNK18CameraStateMachine15GetCurrentStateEv",
+          "retail_name": "CameraStateMachine::GetCurrentState(void) const",
+          "address": "0x0050CF98",
+          "size": 56,
+          "reference_assembly": "asm/retail/fn_0050CF98.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave67_005142CC_nn_nex_DateTime_operator_uint64",
+      "slug": "vps_wave67_005142CC_nn_nex_DateTime_operator_uint64",
+      "state": "implemented",
+      "source": "src/vps_wave67_005142CC_nn_nex_DateTime_operator_uint64.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_005142CC",
+          "source_name": "nn::nex::DateTime::operator unsigned long long",
+          "reference_label": "fn_005142CC",
+          "cxx_symbol": "_ZNK2nn3nex8DateTimecvyEv",
+          "retail_name": "nn::nex::DateTime::operator unsigned long long(void) const",
+          "address": "0x005142CC",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_005142CC.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave67_00514318_nn_nex_Protocol_FlagIsSet",
+      "slug": "vps_wave67_00514318_nn_nex_Protocol_FlagIsSet",
+      "state": "implemented",
+      "source": "src/vps_wave67_00514318_nn_nex_Protocol_FlagIsSet.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_00514318",
+          "source_name": "nn::nex::Protocol::FlagIsSet",
+          "reference_label": "fn_00514318",
+          "cxx_symbol": "_ZNK2nn3nex8Protocol10FlagIsSetEj",
+          "retail_name": "nn::nex::Protocol::FlagIsSet(unsigned int) const",
+          "address": "0x00514318",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_00514318.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave67_00514424_nn_nex_DDL_Data_GetDataType",
+      "slug": "vps_wave67_00514424_nn_nex_DDL_Data_GetDataType",
+      "state": "implemented",
+      "source": "src/vps_wave67_00514424_nn_nex_DDL_Data_GetDataType.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_00514424",
+          "source_name": "nn::nex::_DDL_Data::GetDataType",
+          "reference_label": "fn_00514424",
+          "cxx_symbol": "_ZNK2nn3nex9_DDL_Data11GetDataTypeEv",
+          "retail_name": "nn::nex::_DDL_Data::GetDataType(void) const",
+          "address": "0x00514424",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_00514424.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave67_00514504_nn_nwm_ScanResultReaderBase_GetCount",
+      "slug": "vps_wave67_00514504_nn_nwm_ScanResultReaderBase_GetCount",
+      "state": "implemented",
+      "source": "src/vps_wave67_00514504_nn_nwm_ScanResultReaderBase_GetCount.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_00514504",
+          "source_name": "nn::nwm::ScanResultReaderBase::GetCount",
+          "reference_label": "fn_00514504",
+          "cxx_symbol": "_ZNK2nn3nwm20ScanResultReaderBase9GetCountEv",
+          "retail_name": "nn::nwm::ScanResultReaderBase::GetCount(void) const",
+          "address": "0x00514504",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_00514504.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave67_00514514_nn_nwm_BssDescriptionReaderBase_GetChannel",
+      "slug": "vps_wave67_00514514_nn_nwm_BssDescriptionReaderBase_GetChannel",
+      "state": "implemented",
+      "source": "src/vps_wave67_00514514_nn_nwm_BssDescriptionReaderBase_GetChannel.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_00514514",
+          "source_name": "nn::nwm::BssDescriptionReaderBase::GetChannel",
+          "reference_label": "fn_00514514",
+          "cxx_symbol": "_ZNK2nn3nwm24BssDescriptionReaderBase10GetChannelEv",
+          "retail_name": "nn::nwm::BssDescriptionReaderBase::GetChannel(void) const",
+          "address": "0x00514514",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_00514514.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave67_00514564_nn_nwm_CTR_BeaconReader_GetIeFieldHead",
+      "slug": "vps_wave67_00514564_nn_nwm_CTR_BeaconReader_GetIeFieldHead",
+      "state": "implemented",
+      "source": "src/vps_wave67_00514564_nn_nwm_CTR_BeaconReader_GetIeFieldHead.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_00514564",
+          "source_name": "nn::nwm::CTR::BeaconReader::GetIeFieldHead",
+          "reference_label": "fn_00514564",
+          "cxx_symbol": "_ZNK2nn3nwm3CTR12BeaconReader15GetIeFieldHeadEv",
+          "retail_name": "nn::nwm::CTR::BeaconReader::GetIeFieldHead(void) const",
+          "address": "0x00514564",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_00514564.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave67_00514574_nn_nwm_CTR_BeaconReader_GetIeFieldLength",
+      "slug": "vps_wave67_00514574_nn_nwm_CTR_BeaconReader_GetIeFieldLength",
+      "state": "implemented",
+      "source": "src/vps_wave67_00514574_nn_nwm_CTR_BeaconReader_GetIeFieldLength.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_00514574",
+          "source_name": "nn::nwm::CTR::BeaconReader::GetIeFieldLength",
+          "reference_label": "fn_00514574",
+          "cxx_symbol": "_ZNK2nn3nwm3CTR12BeaconReader17GetIeFieldLengthEv",
+          "retail_name": "nn::nwm::CTR::BeaconReader::GetIeFieldLength(void) const",
+          "address": "0x00514574",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_00514574.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave67_005146EC_nn_pia_inet_NatPropertyDetecter_GetDetectionTimeout",
+      "slug": "vps_wave67_005146EC_nn_pia_inet_NatPropertyDetecter_GetDetectionTimeout",
+      "state": "implemented",
+      "source": "src/vps_wave67_005146EC_nn_pia_inet_NatPropertyDetecter_GetDetectionTimeout.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_005146EC",
+          "source_name": "nn::pia::inet::NatPropertyDetecter::GetDetectionTimeout",
+          "reference_label": "fn_005146EC",
+          "cxx_symbol": "_ZNK2nn3pia4inet19NatPropertyDetecter19GetDetectionTimeoutEv",
+          "retail_name": "nn::pia::inet::NatPropertyDetecter::GetDetectionTimeout(void) const",
+          "address": "0x005146EC",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_005146EC.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave67_005149F4_nn_pia_local_LocalNetwork_IsEnableHostMigration",
+      "slug": "vps_wave67_005149F4_nn_pia_local_LocalNetwork_IsEnableHostMigration",
+      "state": "implemented",
+      "source": "src/vps_wave67_005149F4_nn_pia_local_LocalNetwork_IsEnableHostMigration.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_005149F4",
+          "source_name": "nn::pia::local::LocalNetwork::IsEnableHostMigration",
+          "reference_label": "fn_005149F4",
+          "cxx_symbol": "_ZNK2nn3pia5local12LocalNetwork21IsEnableHostMigrationEv",
+          "retail_name": "nn::pia::local::LocalNetwork::IsEnableHostMigration(void) const",
+          "address": "0x005149F4",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_005149F4.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave67_00514A88_nn_pia_local_LocalNetwork_IsEnableAroundNetworkSearch",
+      "slug": "vps_wave67_00514A88_nn_pia_local_LocalNetwork_IsEnableAroundNetworkSearch",
+      "state": "implemented",
+      "source": "src/vps_wave67_00514A88_nn_pia_local_LocalNetwork_IsEnableAroundNetworkSearch.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_00514A88",
+          "source_name": "nn::pia::local::LocalNetwork::IsEnableAroundNetworkSearch",
+          "reference_label": "fn_00514A88",
+          "cxx_symbol": "_ZNK2nn3pia5local12LocalNetwork27IsEnableAroundNetworkSearchEv",
+          "retail_name": "nn::pia::local::LocalNetwork::IsEnableAroundNetworkSearch(void) const",
+          "address": "0x00514A88",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_00514A88.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave67_0051539C_nn_pia_local_LocalNetworkManager_IsWaitingUpdateSessionAckMessage",
+      "slug": "vps_wave67_0051539C_nn_pia_local_LocalNetworkManager_IsWaitingUpdateSessionAckMessage",
+      "state": "implemented",
+      "source": "src/vps_wave67_0051539C_nn_pia_local_LocalNetworkManager_IsWaitingUpdateSessionAckMessage.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_0051539C",
+          "source_name": "nn::pia::local::LocalNetworkManager::IsWaitingUpdateSessionAckMessage",
+          "reference_label": "fn_0051539C",
+          "cxx_symbol": "_ZNK2nn3pia5local19LocalNetworkManager32IsWaitingUpdateSessionAckMessageEv",
+          "retail_name": "nn::pia::local::LocalNetworkManager::IsWaitingUpdateSessionAckMessage(void) const",
+          "address": "0x0051539C",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_0051539C.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave67_00515724_nn_pia_local_UdsNetworkDescription_GetMaxParticipants",
+      "slug": "vps_wave67_00515724_nn_pia_local_UdsNetworkDescription_GetMaxParticipants",
+      "state": "implemented",
+      "source": "src/vps_wave67_00515724_nn_pia_local_UdsNetworkDescription_GetMaxParticipants.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_00515724",
+          "source_name": "nn::pia::local::UdsNetworkDescription::GetMaxParticipants",
+          "reference_label": "fn_00515724",
+          "cxx_symbol": "_ZNK2nn3pia5local21UdsNetworkDescription18GetMaxParticipantsEv",
+          "retail_name": "nn::pia::local::UdsNetworkDescription::GetMaxParticipants(void) const",
+          "address": "0x00515724",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_00515724.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave67_00515738_nn_pia_local_UdsNetworkDescription_GetCurrentParticipants",
+      "slug": "vps_wave67_00515738_nn_pia_local_UdsNetworkDescription_GetCurrentParticipants",
+      "state": "implemented",
+      "source": "src/vps_wave67_00515738_nn_pia_local_UdsNetworkDescription_GetCurrentParticipants.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_00515738",
+          "source_name": "nn::pia::local::UdsNetworkDescription::GetCurrentParticipants",
+          "reference_label": "fn_00515738",
+          "cxx_symbol": "_ZNK2nn3pia5local21UdsNetworkDescription22GetCurrentParticipantsEv",
+          "retail_name": "nn::pia::local::UdsNetworkDescription::GetCurrentParticipants(void) const",
+          "address": "0x00515738",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_00515738.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave67_00515764_nn_pia_local_UdsNetworkDescription_GetSubId",
+      "slug": "vps_wave67_00515764_nn_pia_local_UdsNetworkDescription_GetSubId",
+      "state": "implemented",
+      "source": "src/vps_wave67_00515764_nn_pia_local_UdsNetworkDescription_GetSubId.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_00515764",
+          "source_name": "nn::pia::local::UdsNetworkDescription::GetSubId",
+          "reference_label": "fn_00515764",
+          "cxx_symbol": "_ZNK2nn3pia5local21UdsNetworkDescription8GetSubIdEv",
+          "retail_name": "nn::pia::local::UdsNetworkDescription::GetSubId(void) const",
+          "address": "0x00515764",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_00515764.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave67_005158B4_nn_pia_local_LocalAroundNetworkSearchManager_IsSendingCommandMessage",
+      "slug": "vps_wave67_005158B4_nn_pia_local_LocalAroundNetworkSearchManager_IsSendingCommandMessage",
+      "state": "implemented",
+      "source": "src/vps_wave67_005158B4_nn_pia_local_LocalAroundNetworkSearchManager_IsSendingCommandMessage.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_005158B4",
+          "source_name": "nn::pia::local::LocalAroundNetworkSearchManager::IsSendingCommandMessage",
+          "reference_label": "fn_005158B4",
+          "cxx_symbol": "_ZNK2nn3pia5local31LocalAroundNetworkSearchManager23IsSendingCommandMessageEv",
+          "retail_name": "nn::pia::local::LocalAroundNetworkSearchManager::IsSendingCommandMessage(void) const",
+          "address": "0x005158B4",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_005158B4.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave67_00515954_nn_pia_common_InetAddress_IsValid",
+      "slug": "vps_wave67_00515954_nn_pia_common_InetAddress_IsValid",
+      "state": "implemented",
+      "source": "src/vps_wave67_00515954_nn_pia_common_InetAddress_IsValid.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_00515954",
+          "source_name": "nn::pia::common::InetAddress::IsValid",
+          "reference_label": "fn_00515954",
+          "cxx_symbol": "_ZNK2nn3pia6common11InetAddress7IsValidEv",
+          "retail_name": "nn::pia::common::InetAddress::IsValid(void) const",
+          "address": "0x00515954",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_00515954.s"
+        }
+      ]
     }
   ]
 }

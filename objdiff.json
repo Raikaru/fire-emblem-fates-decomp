@@ -23004,6 +23004,186 @@
       "base_path": "build/tu-base/vps_wave66_0050BD38_BattleUnitParams_GetWeaponData.o"
     },
     {
+      "name": "vps_wave67_0050C9A4_FlagManagerNoName_Get",
+      "target_path": "build/tu-targets/vps_wave67_0050C9A4_FlagManagerNoName_Get.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave67_0050C9A4_FlagManagerNoName_Get.o"
+    },
+    {
+      "name": "vps_wave67_0050CA1C_GameChapterRecord_Mvp_GetPerson",
+      "target_path": "build/tu-targets/vps_wave67_0050CA1C_GameChapterRecord_Mvp_GetPerson.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave67_0050CA1C_GameChapterRecord_Mvp_GetPerson.o"
+    },
+    {
+      "name": "vps_wave67_0050CCA0_RatingHistoryPool_Dump",
+      "target_path": "build/tu-targets/vps_wave67_0050CCA0_RatingHistoryPool_Dump.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave67_0050CCA0_RatingHistoryPool_Dump.o"
+    },
+    {
+      "name": "vps_wave67_0050CF98_CameraStateMachine_GetCurrentState",
+      "target_path": "build/tu-targets/vps_wave67_0050CF98_CameraStateMachine_GetCurrentState.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave67_0050CF98_CameraStateMachine_GetCurrentState.o"
+    },
+    {
+      "name": "vps_wave67_005142CC_nn_nex_DateTime_operator_uint64",
+      "target_path": "build/tu-targets/vps_wave67_005142CC_nn_nex_DateTime_operator_uint64.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave67_005142CC_nn_nex_DateTime_operator_uint64.o"
+    },
+    {
+      "name": "vps_wave67_00514318_nn_nex_Protocol_FlagIsSet",
+      "target_path": "build/tu-targets/vps_wave67_00514318_nn_nex_Protocol_FlagIsSet.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave67_00514318_nn_nex_Protocol_FlagIsSet.o"
+    },
+    {
+      "name": "vps_wave67_00514424_nn_nex_DDL_Data_GetDataType",
+      "target_path": "build/tu-targets/vps_wave67_00514424_nn_nex_DDL_Data_GetDataType.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave67_00514424_nn_nex_DDL_Data_GetDataType.o"
+    },
+    {
+      "name": "vps_wave67_00514504_nn_nwm_ScanResultReaderBase_GetCount",
+      "target_path": "build/tu-targets/vps_wave67_00514504_nn_nwm_ScanResultReaderBase_GetCount.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave67_00514504_nn_nwm_ScanResultReaderBase_GetCount.o"
+    },
+    {
+      "name": "vps_wave67_00514514_nn_nwm_BssDescriptionReaderBase_GetChannel",
+      "target_path": "build/tu-targets/vps_wave67_00514514_nn_nwm_BssDescriptionReaderBase_GetChannel.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave67_00514514_nn_nwm_BssDescriptionReaderBase_GetChannel.o"
+    },
+    {
+      "name": "vps_wave67_00514564_nn_nwm_CTR_BeaconReader_GetIeFieldHead",
+      "target_path": "build/tu-targets/vps_wave67_00514564_nn_nwm_CTR_BeaconReader_GetIeFieldHead.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave67_00514564_nn_nwm_CTR_BeaconReader_GetIeFieldHead.o"
+    },
+    {
+      "name": "vps_wave67_00514574_nn_nwm_CTR_BeaconReader_GetIeFieldLength",
+      "target_path": "build/tu-targets/vps_wave67_00514574_nn_nwm_CTR_BeaconReader_GetIeFieldLength.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave67_00514574_nn_nwm_CTR_BeaconReader_GetIeFieldLength.o"
+    },
+    {
+      "name": "vps_wave67_005146EC_nn_pia_inet_NatPropertyDetecter_GetDetectionTimeout",
+      "target_path": "build/tu-targets/vps_wave67_005146EC_nn_pia_inet_NatPropertyDetecter_GetDetectionTimeout.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave67_005146EC_nn_pia_inet_NatPropertyDetecter_GetDetectionTimeout.o"
+    },
+    {
+      "name": "vps_wave67_005149F4_nn_pia_local_LocalNetwork_IsEnableHostMigration",
+      "target_path": "build/tu-targets/vps_wave67_005149F4_nn_pia_local_LocalNetwork_IsEnableHostMigration.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave67_005149F4_nn_pia_local_LocalNetwork_IsEnableHostMigration.o"
+    },
+    {
+      "name": "vps_wave67_00514A88_nn_pia_local_LocalNetwork_IsEnableAroundNetworkSearch",
+      "target_path": "build/tu-targets/vps_wave67_00514A88_nn_pia_local_LocalNetwork_IsEnableAroundNetworkSearch.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave67_00514A88_nn_pia_local_LocalNetwork_IsEnableAroundNetworkSearch.o"
+    },
+    {
+      "name": "vps_wave67_0051539C_nn_pia_local_LocalNetworkManager_IsWaitingUpdateSessionAckMessage",
+      "target_path": "build/tu-targets/vps_wave67_0051539C_nn_pia_local_LocalNetworkManager_IsWaitingUpdateSessionAckMessage.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave67_0051539C_nn_pia_local_LocalNetworkManager_IsWaitingUpdateSessionAckMessage.o"
+    },
+    {
+      "name": "vps_wave67_00515724_nn_pia_local_UdsNetworkDescription_GetMaxParticipants",
+      "target_path": "build/tu-targets/vps_wave67_00515724_nn_pia_local_UdsNetworkDescription_GetMaxParticipants.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave67_00515724_nn_pia_local_UdsNetworkDescription_GetMaxParticipants.o"
+    },
+    {
+      "name": "vps_wave67_00515738_nn_pia_local_UdsNetworkDescription_GetCurrentParticipants",
+      "target_path": "build/tu-targets/vps_wave67_00515738_nn_pia_local_UdsNetworkDescription_GetCurrentParticipants.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave67_00515738_nn_pia_local_UdsNetworkDescription_GetCurrentParticipants.o"
+    },
+    {
+      "name": "vps_wave67_00515764_nn_pia_local_UdsNetworkDescription_GetSubId",
+      "target_path": "build/tu-targets/vps_wave67_00515764_nn_pia_local_UdsNetworkDescription_GetSubId.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave67_00515764_nn_pia_local_UdsNetworkDescription_GetSubId.o"
+    },
+    {
+      "name": "vps_wave67_005158B4_nn_pia_local_LocalAroundNetworkSearchManager_IsSendingCommandMessage",
+      "target_path": "build/tu-targets/vps_wave67_005158B4_nn_pia_local_LocalAroundNetworkSearchManager_IsSendingCommandMessage.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave67_005158B4_nn_pia_local_LocalAroundNetworkSearchManager_IsSendingCommandMessage.o"
+    },
+    {
+      "name": "vps_wave67_00515954_nn_pia_common_InetAddress_IsValid",
+      "target_path": "build/tu-targets/vps_wave67_00515954_nn_pia_common_InetAddress_IsValid.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave67_00515954_nn_pia_common_InetAddress_IsValid.o"
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "target_path": "build/tu-targets/vps_wave7_CameraBase_IsBlending.o",
       "metadata": {

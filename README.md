@@ -19,9 +19,9 @@ reconstructed.
   reconstruction, and a Nintendo-signed repacked CCI are not yet complete.
 
 The numbers below are the values observed from the current registries and
-`config/implemented_tus.json`: 2,564 implemented TUs and 2,600 implemented
-functions; the regenerated manifest holds 3,496 logical TUs (932 inventory +
-2,564 implemented). Keep both registries synchronized by running the
+`config/implemented_tus.json`: 2,584 implemented TUs and 2,620 implemented
+functions; the regenerated manifest holds 3,516 logical TUs (932 inventory +
+2,584 implemented). Keep both registries synchronized by running the
 documented inventory pipeline; do not hand-edit generated files.
 
 ## Toolchain
@@ -111,9 +111,9 @@ generating the inventory rewrites the shared manifest and `objdiff.json`; run
 it only as part of the pipeline. `verify_tus.py` checks the manifest against
 retail symbols, and the objdiff CLI produces `build/verify/Fates_report.json`.
 The current report's `measures` block reports 26,117 code-bearing functions,
-1,871 matched (7.1639%), 22,888 matched code bytes (0.4311%), and a 0.6299%
-fuzzy-match score across 3,496 logical translation units. These values are
-regenerated artifacts, not estimates. Sixty-six reviewed VPS waves now cover
+1,882 matched (7.2060%), 23,160 matched code bytes (0.4363%), and a 0.6367%
+fuzzy-match score across 3,516 logical translation units. These values are
+regenerated artifacts, not estimates. Sixty-seven reviewed VPS waves now cover
 605 compact/accessor functions across `FileBase`,
 `VertexBuffer`, `TalkLog`, `Model`, `Unit`, Live2D, title, debug, castle,
 network, sound, save, reliance, family, versus, light, sortie menus, AI, animation,
@@ -302,6 +302,12 @@ RawFileObject, GameConfigData, SoundFactory, GameSkipControl, and
 BattleUnitParams accessors across the `0x004FC048`–`0x0050BD38` sweeps. Their
 source sections were exact-probed with ARMCC/WiBo on the VPS; DebugDraw,
 ColsArray, emitter-alive, and destructor/thunk candidates remain deferred.
+Wave67 adds twenty FlagManagerNoName, GameChapterRecord, RatingHistoryPool,
+CameraStateMachine, and Nintendo networking accessors from the
+`0x0050C9A4`–`0x00515954` sweeps. Their source sections were exact-probed and
+byte-verified against the retail image; `InetAddress::GetKey` remains deferred
+because its redundant word-assembly schedule is not reproduced by the simple
+layout probe.
 
 The self-contained progress dashboard can be generated from the same evidence:
 
