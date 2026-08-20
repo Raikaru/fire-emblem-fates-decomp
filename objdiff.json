@@ -23499,6 +23499,15 @@
       "base_path": "build/tu-base/vps_wave69_0052F4FC_Unit_GetMarrigePerson.o"
     },
     {
+      "name": "vps_wave70_005306C0_Unit_GetFamilyChild",
+      "target_path": "build/tu-targets/vps_wave70_005306C0_Unit_GetFamilyChild.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave70_005306C0_Unit_GetFamilyChild.o"
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "target_path": "build/tu-targets/vps_wave7_CameraBase_IsBlending.o",
       "metadata": {

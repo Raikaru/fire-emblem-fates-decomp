@@ -55023,6 +55023,25 @@
           "reference_assembly": "asm/retail/fn_00529164.s"
         }
       ]
+    },
+    {
+      "name": "vps_wave70_005306C0_Unit_GetFamilyChild",
+      "slug": "vps_wave70_005306C0_Unit_GetFamilyChild",
+      "state": "implemented",
+      "source": "src/vps_wave70_005306C0_Unit_GetFamilyChild.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_005306C0",
+          "source_name": "Unit::GetFamilyChild",
+          "reference_label": "fn_005306C0",
+          "cxx_symbol": "_ZNK4Unit14GetFamilyChildEPKS_",
+          "retail_name": "Unit::GetFamilyChild(const Unit*) const",
+          "address": "0x005306C0",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_005306C0.s"
+        }
+      ]
     }
   ]
 }

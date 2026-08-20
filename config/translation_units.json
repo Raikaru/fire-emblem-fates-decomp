@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 2655,
-  "translation_unit_count": 3551,
+  "implemented_function_count": 2656,
+  "translation_unit_count": 3552,
   "translation_units": [
     {
       "name": "AICannon_GetExclusive",
@@ -57439,6 +57439,26 @@
       "function_count": 1
     },
     {
+      "name": "vps_wave70_005306C0_Unit_GetFamilyChild",
+      "slug": "vps_wave70_005306C0_Unit_GetFamilyChild",
+      "state": "implemented",
+      "source": "src/vps_wave70_005306C0_Unit_GetFamilyChild.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_005306C0",
+          "source_name": "Unit::GetFamilyChild",
+          "reference_label": "fn_005306C0",
+          "cxx_symbol": "_ZNK4Unit14GetFamilyChildEPKS_",
+          "retail_name": "Unit::GetFamilyChild(const Unit*) const",
+          "address": "0x005306C0",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_005306C0.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "slug": "vps_wave7_CameraBase_IsBlending",
       "state": "implemented",
@@ -69359,7 +69379,7 @@
       "name": "Unit",
       "slug": "Unit",
       "state": "inventory",
-      "function_count": 199,
+      "function_count": 198,
       "function_labels": [
         "fn_003D3914",
         "fn_003D3954",
@@ -69493,7 +69513,6 @@
         "fn_0053059C",
         "fn_005305C8",
         "fn_0053068C",
-        "fn_005306C0",
         "fn_005306C4",
         "fn_005307A8",
         "fn_00530814",
