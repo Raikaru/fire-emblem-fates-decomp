@@ -21132,6 +21132,78 @@
       "base_path": "build/tu-base/vps_wave57_castle_Accessory_SubAccessory.o"
     },
     {
+      "name": "vps_wave58_sortie_PositionChangeItem_GetHelp",
+      "target_path": "build/tu-targets/vps_wave58_sortie_PositionChangeItem_GetHelp.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave58_sortie_PositionChangeItem_GetHelp.o"
+    },
+    {
+      "name": "vps_wave58_sortie_PositionChangeItem_GetName",
+      "target_path": "build/tu-targets/vps_wave58_sortie_PositionChangeItem_GetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave58_sortie_PositionChangeItem_GetName.o"
+    },
+    {
+      "name": "vps_wave58_sortie_PropertyItem_GetHelp",
+      "target_path": "build/tu-targets/vps_wave58_sortie_PropertyItem_GetHelp.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave58_sortie_PropertyItem_GetHelp.o"
+    },
+    {
+      "name": "vps_wave58_sortie_PropertyItem_GetName",
+      "target_path": "build/tu-targets/vps_wave58_sortie_PropertyItem_GetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave58_sortie_PropertyItem_GetName.o"
+    },
+    {
+      "name": "vps_wave58_sortie_RelianceItem_GetHelp",
+      "target_path": "build/tu-targets/vps_wave58_sortie_RelianceItem_GetHelp.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave58_sortie_RelianceItem_GetHelp.o"
+    },
+    {
+      "name": "vps_wave58_sortie_RelianceItem_GetName",
+      "target_path": "build/tu-targets/vps_wave58_sortie_RelianceItem_GetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave58_sortie_RelianceItem_GetName.o"
+    },
+    {
+      "name": "vps_wave58_sortie_UnitSelectItem_GetHelp",
+      "target_path": "build/tu-targets/vps_wave58_sortie_UnitSelectItem_GetHelp.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave58_sortie_UnitSelectItem_GetHelp.o"
+    },
+    {
+      "name": "vps_wave58_sortie_UnitSelectItem_GetName",
+      "target_path": "build/tu-targets/vps_wave58_sortie_UnitSelectItem_GetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave58_sortie_UnitSelectItem_GetName.o"
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "target_path": "build/tu-targets/vps_wave7_CameraBase_IsBlending.o",
       "metadata": {
