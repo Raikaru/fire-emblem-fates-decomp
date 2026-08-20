@@ -19,9 +19,9 @@ reconstructed.
   reconstruction, and a Nintendo-signed repacked CCI are not yet complete.
 
 The numbers below are the values observed from the current registries and
-`config/implemented_tus.json`: 2,503 implemented TUs and 2,539 implemented
-functions; the regenerated manifest holds 3,437 logical TUs (934 inventory +
-2,503 implemented). Keep both registries synchronized by running the
+`config/implemented_tus.json`: 2,519 implemented TUs and 2,555 implemented
+functions; the regenerated manifest holds 3,453 logical TUs (934 inventory +
+2,519 implemented). Keep both registries synchronized by running the
 documented inventory pipeline; do not hand-edit generated files.
 
 ## Toolchain
@@ -111,10 +111,10 @@ generating the inventory rewrites the shared manifest and `objdiff.json`; run
 it only as part of the pipeline. `verify_tus.py` checks the manifest against
 retail symbols, and the objdiff CLI produces `build/verify/Fates_report.json`.
 The current report's `measures` block reports 26,117 code-bearing functions,
-1,853 matched (7.0950%), 22,388 matched code bytes (0.4217%), and a 0.6054%
-fuzzy-match score across 3,437 logical translation units. These values are
-regenerated artifacts, not estimates. Sixty-three reviewed VPS waves now cover
-544 compact/accessor functions across `FileBase`,
+1,856 matched (7.1065%), 22,460 matched code bytes (0.4231%), and a 0.6115%
+fuzzy-match score across 3,453 logical translation units. These values are
+regenerated artifacts, not estimates. Sixty-four reviewed VPS waves now cover
+560 compact/accessor functions across `FileBase`,
 `VertexBuffer`, `TalkLog`, `Model`, `Unit`, Live2D, title, debug, castle,
 network, sound, save, reliance, family, versus, light, sortie menus, AI, animation,
 camera, `PartsData`, `SceneNode`, `AABB`, `ObjectBase`, `BattleUnit`,
@@ -287,6 +287,11 @@ InfoHelp, ItemKind, MainMenu, MapRange, MovieBGM, ProcInst, and ProcJail
 accessors from the `0x004E629C`–`0x004EEA48` sweeps. Their source sections
 were exact-probed with ARMCC/WiBo on the VPS; relocation-bearing sections
 remain represented by their canonical reference bytes in standalone objdiff.
+Wave64 adds sixteen BasicMenu and BattleSeq accessors, sound thunks, map/sound
+wrappers, a branch dispatcher, and the BasicMenu D0 destructor thunk from the
+`0x004F89A0`–`0x004FBEA4` sweeps. Their source sections were exact-probed with
+ARMCC/WiBo on the VPS; `BasicMenu::SetVisibleOpenClose` remains deferred as a
+documented compiler-scheduling near miss.
 
 The self-contained progress dashboard can be generated from the same evidence:
 
