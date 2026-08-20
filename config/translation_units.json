@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 2453,
-  "translation_unit_count": 3354,
+  "implemented_function_count": 2466,
+  "translation_unit_count": 3367,
   "translation_units": [
     {
       "name": "AICannon_GetExclusive",
@@ -53399,6 +53399,266 @@
       "function_count": 1
     },
     {
+      "name": "vps_wave61_004CE254_AIThink_ResultCauseAttack",
+      "slug": "vps_wave61_004CE254_AIThink_ResultCauseAttack",
+      "state": "implemented",
+      "source": "src/vps_wave61_004CE254_AIThink_ResultCauseAttack.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_004CE254",
+          "source_name": "AIThink::ResultCauseAttack(int,AIValue*,AIValue*)",
+          "reference_label": "AIThink_ResultCauseAttack",
+          "cxx_symbol": "_ZN7AIThink17ResultCauseAttackEiP7AIValueS1_",
+          "retail_name": "AIThink::ResultCauseAttack(int,AIValue*,AIValue*)",
+          "address": "0x004CE254",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_004CE254.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave61_004CF624_AIThink_IsAttackPermission",
+      "slug": "vps_wave61_004CF624_AIThink_IsAttackPermission",
+      "state": "implemented",
+      "source": "src/vps_wave61_004CF624_AIThink_IsAttackPermission.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_004CF624",
+          "source_name": "AIThink::IsAttackPermission(Unit*,Unit*,bool)",
+          "reference_label": "AIThink_IsAttackPermission",
+          "cxx_symbol": "_ZN7AIThink19IsAttackPermissionEP4UnitS1_b",
+          "retail_name": "AIThink::IsAttackPermission(Unit*,Unit*,bool)",
+          "address": "0x004CF624",
+          "size": 52,
+          "reference_assembly": "asm/retail/fn_004CF624.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave61_004CFD50_AIThink_ActionAttackDefault",
+      "slug": "vps_wave61_004CFD50_AIThink_ActionAttackDefault",
+      "state": "implemented",
+      "source": "src/vps_wave61_004CFD50_AIThink_ActionAttackDefault.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_004CFD50",
+          "source_name": "AIThink::ActionAttackDefault(int,AIValue*,AIValue*)",
+          "reference_label": "AIThink_ActionAttackDefault",
+          "cxx_symbol": "_ZN7AIThink19ActionAttackDefaultEiP7AIValueS1_",
+          "retail_name": "AIThink::ActionAttackDefault(int,AIValue*,AIValue*)",
+          "address": "0x004CFD50",
+          "size": 60,
+          "reference_assembly": "asm/retail/fn_004CFD50.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave61_004D06B4_AIThink_ActiveCauseFlagTrue",
+      "slug": "vps_wave61_004D06B4_AIThink_ActiveCauseFlagTrue",
+      "state": "implemented",
+      "source": "src/vps_wave61_004D06B4_AIThink_ActiveCauseFlagTrue.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_004D06B4",
+          "source_name": "AIThink::ActiveCauseFlagTrue(int,AIValue*,AIValue*)",
+          "reference_label": "AIThink_ActiveCauseFlagTrue",
+          "cxx_symbol": "_ZN7AIThink19ActiveCauseFlagTrueEiP7AIValueS1_",
+          "retail_name": "AIThink::ActiveCauseFlagTrue(int,AIValue*,AIValue*)",
+          "address": "0x004D06B4",
+          "size": 48,
+          "reference_assembly": "asm/retail/fn_004D06B4.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave61_004D0AC0_AIThink_IsAllowIdleMutation",
+      "slug": "vps_wave61_004D0AC0_AIThink_IsAllowIdleMutation",
+      "state": "implemented",
+      "source": "src/vps_wave61_004D0AC0_AIThink_IsAllowIdleMutation.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_004D0AC0",
+          "source_name": "AIThink::IsAllowIdleMutation(void)",
+          "reference_label": "AIThink_IsAllowIdleMutation",
+          "cxx_symbol": "_ZN7AIThink19IsAllowIdleMutationEv",
+          "retail_name": "AIThink::IsAllowIdleMutation(void)",
+          "address": "0x004D0AC0",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_004D0AC0.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave61_004D0ADC_AIThink_IsHealRodPermission",
+      "slug": "vps_wave61_004D0ADC_AIThink_IsHealRodPermission",
+      "state": "implemented",
+      "source": "src/vps_wave61_004D0ADC_AIThink_IsHealRodPermission.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_004D0ADC",
+          "source_name": "AIThink::IsHealRodPermission(Unit*)",
+          "reference_label": "AIThink_IsHealRodPermission",
+          "cxx_symbol": "_ZN7AIThink19IsHealRodPermissionEP4Unit",
+          "retail_name": "AIThink::IsHealRodPermission(Unit*)",
+          "address": "0x004D0ADC",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_004D0ADC.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave61_004D0F20_AIThink_ActiveCauseFlagFalse",
+      "slug": "vps_wave61_004D0F20_AIThink_ActiveCauseFlagFalse",
+      "state": "implemented",
+      "source": "src/vps_wave61_004D0F20_AIThink_ActiveCauseFlagFalse.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_004D0F20",
+          "source_name": "AIThink::ActiveCauseFlagFalse(int,AIValue*,AIValue*)",
+          "reference_label": "AIThink_ActiveCauseFlagFalse",
+          "cxx_symbol": "_ZN7AIThink20ActiveCauseFlagFalseEiP7AIValueS1_",
+          "retail_name": "AIThink::ActiveCauseFlagFalse(int,AIValue*,AIValue*)",
+          "address": "0x004D0F20",
+          "size": 52,
+          "reference_assembly": "asm/retail/fn_004D0F20.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave61_004D24D4_AIThink_GetDeployFreeMoveFlag",
+      "slug": "vps_wave61_004D24D4_AIThink_GetDeployFreeMoveFlag",
+      "state": "implemented",
+      "source": "src/vps_wave61_004D24D4_AIThink_GetDeployFreeMoveFlag.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_004D24D4",
+          "source_name": "AIThink::GetDeployFreeMoveFlag(const Unit*)",
+          "reference_label": "AIThink_GetDeployFreeMoveFlag",
+          "cxx_symbol": "_ZN7AIThink21GetDeployFreeMoveFlagEPK4Unit",
+          "retail_name": "AIThink::GetDeployFreeMoveFlag(const Unit*)",
+          "address": "0x004D24D4",
+          "size": 68,
+          "reference_assembly": "asm/retail/fn_004D24D4.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave61_004D29E4_AIThink_ActionMindCastleOffense",
+      "slug": "vps_wave61_004D29E4_AIThink_ActionMindCastleOffense",
+      "state": "implemented",
+      "source": "src/vps_wave61_004D29E4_AIThink_ActionMindCastleOffense.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_004D29E4",
+          "source_name": "AIThink::ActionMindCastleOffense(int,AIValue*,AIValue*)",
+          "reference_label": "AIThink_ActionMindCastleOffense",
+          "cxx_symbol": "_ZN7AIThink23ActionMindCastleOffenseEiP7AIValueS1_",
+          "retail_name": "AIThink::ActionMindCastleOffense(int,AIValue*,AIValue*)",
+          "address": "0x004D29E4",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_004D29E4.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave61_004D36EC_AIThink_ActionMindTerrainDestroy",
+      "slug": "vps_wave61_004D36EC_AIThink_ActionMindTerrainDestroy",
+      "state": "implemented",
+      "source": "src/vps_wave61_004D36EC_AIThink_ActionMindTerrainDestroy.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_004D36EC",
+          "source_name": "AIThink::ActionMindTerrainDestroy(int,AIValue*,AIValue*)",
+          "reference_label": "AIThink_ActionMindTerrainDestroy",
+          "cxx_symbol": "_ZN7AIThink24ActionMindTerrainDestroyEiP7AIValueS1_",
+          "retail_name": "AIThink::ActionMindTerrainDestroy(int,AIValue*,AIValue*)",
+          "address": "0x004D36EC",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_004D36EC.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave61_004D61E4_AIThink_IsClever",
+      "slug": "vps_wave61_004D61E4_AIThink_IsClever",
+      "state": "implemented",
+      "source": "src/vps_wave61_004D61E4_AIThink_IsClever.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_004D61E4",
+          "source_name": "AIThink::IsClever(void)",
+          "reference_label": "AIThink_IsClever",
+          "cxx_symbol": "_ZN7AIThink8IsCleverEv",
+          "retail_name": "AIThink::IsClever(void)",
+          "address": "0x004D61E4",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_004D61E4.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave61_004D6EBC_ASBMenu_RCall",
+      "slug": "vps_wave61_004D6EBC_ASBMenu_RCall",
+      "state": "implemented",
+      "source": "src/vps_wave61_004D6EBC_ASBMenu_RCall.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_004D6EBC",
+          "source_name": "ASBMenu::RCall(void)",
+          "reference_label": "ASBMenu_RCall",
+          "cxx_symbol": "_ZN7ASBMenu5RCallEv",
+          "retail_name": "ASBMenu::RCall(void)",
+          "address": "0x004D6EBC",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_004D6EBC.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave61_004D718C_ASWMenu_RCall",
+      "slug": "vps_wave61_004D718C_ASWMenu_RCall",
+      "state": "implemented",
+      "source": "src/vps_wave61_004D718C_ASWMenu_RCall.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_004D718C",
+          "source_name": "ASWMenu::RCall(void)",
+          "reference_label": "ASWMenu_RCall",
+          "cxx_symbol": "_ZN7ASWMenu5RCallEv",
+          "retail_name": "ASWMenu::RCall(void)",
+          "address": "0x004D718C",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_004D718C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "slug": "vps_wave7_CameraBase_IsBlending",
       "state": "implemented",
@@ -53784,7 +54044,7 @@
       "name": "AIThink",
       "slug": "AIThink",
       "state": "inventory",
-      "function_count": 115,
+      "function_count": 104,
       "function_labels": [
         "fn_004C829C",
         "fn_004C83F4",
@@ -53835,7 +54095,6 @@
         "fn_004CDF40",
         "fn_004CE0D0",
         "fn_004CE1A0",
-        "fn_004CE254",
         "fn_004CE270",
         "fn_004CE520",
         "fn_004CE63C",
@@ -53843,25 +54102,19 @@
         "fn_004CEF04",
         "fn_004CF360",
         "fn_004CF5B4",
-        "fn_004CF624",
         "fn_004CF658",
         "fn_004CF694",
-        "fn_004CFD50",
         "fn_004CFD8C",
         "fn_004CFDE4",
         "fn_004CFF2C",
         "fn_004D01B8",
         "fn_004D03A0",
-        "fn_004D06B4",
         "fn_004D06E4",
         "fn_004D0820",
         "fn_004D09C4",
-        "fn_004D0AC0",
-        "fn_004D0ADC",
         "fn_004D0AFC",
         "fn_004D0B8C",
         "fn_004D0C50",
-        "fn_004D0F20",
         "fn_004D0F54",
         "fn_004D10FC",
         "fn_004D1678",
@@ -53872,17 +54125,14 @@
         "fn_004D1F60",
         "fn_004D1FC4",
         "fn_004D2358",
-        "fn_004D24D4",
         "fn_004D2518",
         "fn_004D25F8",
         "fn_004D26CC",
-        "fn_004D29E4",
         "fn_004D29F8",
         "fn_004D2C1C",
         "fn_004D2E00",
         "fn_004D3154",
         "fn_004D359C",
-        "fn_004D36EC",
         "fn_004D3700",
         "fn_004D3748",
         "fn_004D397C",
@@ -53896,7 +54146,6 @@
         "fn_004D574C",
         "fn_004D57E8",
         "fn_004D5A9C",
-        "fn_004D61E4",
         "fn_004D6204",
         "fn_004D6208",
         "fn_004D682C",
@@ -53944,9 +54193,8 @@
       "name": "ASBMenu",
       "slug": "ASBMenu",
       "state": "inventory",
-      "function_count": 2,
+      "function_count": 1,
       "function_labels": [
-        "fn_004D6EBC",
         "fn_004D6EE0"
       ]
     },
@@ -54062,12 +54310,11 @@
       "name": "ASWMenu",
       "slug": "ASWMenu",
       "state": "inventory",
-      "function_count": 8,
+      "function_count": 7,
       "function_labels": [
         "fn_004D6F4C",
         "fn_004D70D4",
         "fn_004D7120",
-        "fn_004D718C",
         "fn_004D71B0",
         "fn_004D72A8",
         "fn_004D733C",

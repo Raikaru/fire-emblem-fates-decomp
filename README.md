@@ -19,9 +19,9 @@ reconstructed.
   reconstruction, and a Nintendo-signed repacked CCI are not yet complete.
 
 The numbers below are the values observed from the current registries and
-`config/implemented_tus.json`: 2,417 implemented TUs and 2,453 implemented
-functions; the regenerated manifest holds 3,354 logical TUs (937 inventory +
-2,417 implemented). Keep both registries synchronized by running the
+`config/implemented_tus.json`: 2,430 implemented TUs and 2,466 implemented
+functions; the regenerated manifest holds 3,367 logical TUs (937 inventory +
+2,430 implemented). Keep both registries synchronized by running the
 documented inventory pipeline; do not hand-edit generated files.
 
 ## Toolchain
@@ -111,10 +111,10 @@ generating the inventory rewrites the shared manifest and `objdiff.json`; run
 it only as part of the pipeline. `verify_tus.py` checks the manifest against
 retail symbols, and the objdiff CLI produces `build/verify/Fates_report.json`.
 The current report's `measures` block reports 26,117 code-bearing functions,
-1,836 matched (7.0299%), 21,796 matched code bytes (0.4106%), and a 0.5704%
-fuzzy-match score across 3,354 logical translation units. These values are
-regenerated artifacts, not estimates. Sixty reviewed VPS waves now cover
-458 compact/accessor functions across `FileBase`,
+1,843 matched (7.0567%), 22,064 matched code bytes (0.4156%), and a 0.5786%
+fuzzy-match score across 3,367 logical translation units. These values are
+regenerated artifacts, not estimates. Sixty-one reviewed VPS waves now cover
+471 compact/accessor functions across `FileBase`,
 `VertexBuffer`, `TalkLog`, `Model`, `Unit`, Live2D, title, debug, castle,
 network, sound, save, reliance, family, versus, light, sortie menus, AI, animation,
 camera, `PartsData`, `SceneNode`, `AABB`, `ObjectBase`, `BattleUnit`,
@@ -271,6 +271,10 @@ byte-identical after canonical ARMCC/WiBo linking on the VPS; their inline
 string data and relocation companions remain fuzzy in standalone objdiff.
 Wave60 adds twenty-one versus-menu and AI accessors from the
 `0x004C08C8`–`0x004C8584` sweep. All twenty-one source sections are
+byte-identical after canonical ARMCC/WiBo linking on the VPS; their literal
+pool and relocation companions remain fuzzy in standalone objdiff.
+Wave61 adds thirteen AIThink and battle/menu accessors from the
+`0x004CE254`–`0x004D718C` sweep. All thirteen source sections are
 byte-identical after canonical ARMCC/WiBo linking on the VPS; their literal
 pool and relocation companions remain fuzzy in standalone objdiff.
 
