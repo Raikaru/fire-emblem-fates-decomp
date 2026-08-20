@@ -1456,6 +1456,11 @@ def main() -> int:
         action="store_true",
         help="report every linked source-section mismatch before returning nonzero",
     )
+    parser.add_argument(
+        "--unit",
+        action="append",
+        help="link only the named implemented TU (repeat for multiple units)",
+    )
     args = parser.parse_args()
 
     project = load_json(args.project)
@@ -1470,6 +1475,15 @@ def main() -> int:
     text_address = int(project["code"]["text_address"], 0)
     text_max_size = int(project["code"]["text_max_size"], 0)
     implemented = implemented_functions(registry, objects)
+    if args.unit:
+        selected = set(args.unit)
+        implemented = [
+            item for item in implemented
+            if str(item[0].get("name")) in selected
+            or str(item[0].get("slug", "")) in selected
+        ]
+        if not implemented:
+            raise ValueError("no implemented source functions matched --unit")
     if not implemented:
         raise ValueError("no implemented source functions found")
 
