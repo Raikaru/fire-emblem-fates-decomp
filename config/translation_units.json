@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 2555,
-  "translation_unit_count": 3453,
+  "implemented_function_count": 2569,
+  "translation_unit_count": 3466,
   "translation_units": [
     {
       "name": "AICannon_GetExclusive",
@@ -55119,6 +55119,226 @@
       "function_count": 1
     },
     {
+      "name": "vps_wave64_004F45D4_UnitIcon_GetForceColor",
+      "slug": "vps_wave64_004F45D4_UnitIcon_GetForceColor",
+      "state": "implemented",
+      "source": "src/vps_wave64_004F45D4_UnitIcon_GetForceColor.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_004F45D4",
+          "source_name": "UnitIcon::GetForceColor",
+          "reference_label": "fn_004F45D4",
+          "cxx_symbol": "_ZN8UnitIcon13GetForceColorEN5Force4TypeEb",
+          "retail_name": "UnitIcon::GetForceColor(Force::Type,bool)",
+          "address": "0x004F45D4",
+          "size": 44,
+          "reference_assembly": "asm/retail/fn_004F45D4.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave64_004F59C4_UnitMenu_DrawFrontCursorDirect",
+      "slug": "vps_wave64_004F59C4_UnitMenu_DrawFrontCursorDirect",
+      "state": "implemented",
+      "source": "src/vps_wave64_004F59C4_UnitMenu_DrawFrontCursorDirect.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_004F59C4",
+          "source_name": "UnitMenu::DrawFrontCursorDirect",
+          "reference_label": "fn_004F59C4",
+          "cxx_symbol": "_ZN8UnitMenu21DrawFrontCursorDirectEiii",
+          "retail_name": "UnitMenu::DrawFrontCursorDirect(int,int,int)",
+          "address": "0x004F59C4",
+          "size": 8,
+          "reference_assembly": "asm/retail/fn_004F59C4.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave64_004F5A2C_UnitMenu_Tick",
+      "slug": "vps_wave64_004F5A2C_UnitMenu_Tick",
+      "state": "implemented",
+      "source": "src/vps_wave64_004F5A2C_UnitMenu_Tick.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_004F5A2C",
+          "source_name": "UnitMenu::Tick",
+          "reference_label": "fn_004F5A2C",
+          "cxx_symbol": "_ZN8UnitMenu4TickEv",
+          "retail_name": "UnitMenu::Tick(void)",
+          "address": "0x004F5A2C",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_004F5A2C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave64_004F6174_UnitPool_Get",
+      "slug": "vps_wave64_004F6174_UnitPool_Get",
+      "state": "implemented",
+      "source": "src/vps_wave64_004F6174_UnitPool_Get.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_004F6174",
+          "source_name": "UnitPool::Get",
+          "reference_label": "fn_004F6174",
+          "cxx_symbol": "_ZN8UnitPool3GetEi",
+          "retail_name": "UnitPool::Get(int)",
+          "address": "0x004F6174",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_004F6174.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave64_004F6310_UnitPool_GetForce",
+      "slug": "vps_wave64_004F6310_UnitPool_GetForce",
+      "state": "implemented",
+      "source": "src/vps_wave64_004F6310_UnitPool_GetForce.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_004F6310",
+          "source_name": "UnitPool::GetForce",
+          "reference_label": "fn_004F6310",
+          "cxx_symbol": "_ZN8UnitPool8GetForceEi",
+          "retail_name": "UnitPool::GetForce(int)",
+          "address": "0x004F6310",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_004F6310.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave64_004F6328_UnitPool_GetDirect",
+      "slug": "vps_wave64_004F6328_UnitPool_GetDirect",
+      "state": "implemented",
+      "source": "src/vps_wave64_004F6328_UnitPool_GetDirect.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_004F6328",
+          "source_name": "UnitPool::GetDirect",
+          "reference_label": "fn_004F6328",
+          "cxx_symbol": "_ZN8UnitPool9GetDirectEi",
+          "retail_name": "UnitPool::GetDirect(int)",
+          "address": "0x004F6328",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_004F6328.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave64_004F66B0_handicap_SortCompare",
+      "slug": "vps_wave64_004F66B0_handicap_SortCompare",
+      "state": "implemented",
+      "source": "src/vps_wave64_004F66B0_handicap_SortCompare.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_004F66B0",
+          "source_name": "handicap::anonymous_namespace::SortCompare",
+          "reference_label": "fn_004F66B0",
+          "cxx_symbol": "_ZN8handicap19anonymous_namespace11SortCompareEjjPv",
+          "retail_name": "handicap::anonymous_namespace::SortCompare(unsigned int,unsigned int,void*)",
+          "address": "0x004F66B0",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_004F66B0.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave64_004F797C_murakami_GetTCParamXY",
+      "slug": "vps_wave64_004F797C_murakami_GetTCParamXY",
+      "state": "implemented",
+      "source": "src/vps_wave64_004F797C_murakami_GetTCParamXY.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_004F797C",
+          "source_name": "murakami::GetTCParamXY",
+          "reference_label": "fn_004F797C",
+          "cxx_symbol": "_ZN8murakami12GetTCParamXYEPKcPiS2_",
+          "retail_name": "murakami::GetTCParamXY(const char*,int*,int*)",
+          "address": "0x004F797C",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_004F797C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave64_004F7B18_murakami_GetTCParamUV0",
+      "slug": "vps_wave64_004F7B18_murakami_GetTCParamUV0",
+      "state": "implemented",
+      "source": "src/vps_wave64_004F7B18_murakami_GetTCParamUV0.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_004F7B18",
+          "source_name": "murakami::GetTCParamUV0",
+          "reference_label": "fn_004F7B18",
+          "cxx_symbol": "_ZN8murakami13GetTCParamUV0EPKcPiS2_",
+          "retail_name": "murakami::GetTCParamUV0(const char*,int*,int*)",
+          "address": "0x004F7B18",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_004F7B18.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave64_004F7BD0_murakami_GetTCParamDepth",
+      "slug": "vps_wave64_004F7BD0_murakami_GetTCParamDepth",
+      "state": "implemented",
+      "source": "src/vps_wave64_004F7BD0_murakami_GetTCParamDepth.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_004F7BD0",
+          "source_name": "murakami::GetTCParamDepth",
+          "reference_label": "fn_004F7BD0",
+          "cxx_symbol": "_ZN8murakami15GetTCParamDepthEPKcPi",
+          "retail_name": "murakami::GetTCParamDepth(const char*,int*)",
+          "address": "0x004F7BD0",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_004F7BD0.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave64_004F7C88_ASBU_Acce_GetName",
+      "slug": "vps_wave64_004F7C88_ASBU_Acce_GetName",
+      "state": "implemented",
+      "source": "src/vps_wave64_004F7C88_ASBU_Acce_GetName.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_004F7C88",
+          "source_name": "ASBU_Acce::GetName",
+          "reference_label": "fn_004F7C88",
+          "cxx_symbol": "_ZNK9ASBU_Acce7GetNameEv",
+          "retail_name": "ASBU_Acce::GetName(void)",
+          "address": "0x004F7C88",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_004F7C88.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "vps_wave64_004F89A0_BasicMenu_SetVisible",
       "slug": "vps_wave64_004F89A0_BasicMenu_SetVisible",
       "state": "implemented",
@@ -55434,6 +55654,66 @@
           "address": "0x004FBEA4",
           "size": 28,
           "reference_assembly": "asm/retail/fn_004FBEA4.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave65_00500CB0_ItemSkill_Get",
+      "slug": "vps_wave65_00500CB0_ItemSkill_Get",
+      "state": "implemented",
+      "source": "src/vps_wave65_00500CB0_ItemSkill_Get.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_00500CB0",
+          "source_name": "ItemSkill::Get",
+          "reference_label": "fn_00500CB0",
+          "cxx_symbol": "_ZN9ItemSkill3GetEPKc",
+          "retail_name": "ItemSkill::Get(const char*)",
+          "address": "0x00500CB0",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_00500CB0.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave65_0050172C_MRUI_Unit_OnSelect",
+      "slug": "vps_wave65_0050172C_MRUI_Unit_OnSelect",
+      "state": "implemented",
+      "source": "src/vps_wave65_0050172C_MRUI_Unit_OnSelect.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_0050172C",
+          "source_name": "MRUI_Unit::OnSelect",
+          "reference_label": "fn_0050172C",
+          "cxx_symbol": "_ZN9MRUI_Unit8OnSelectEv",
+          "retail_name": "MRUI_Unit::OnSelect(void)",
+          "address": "0x0050172C",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_0050172C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "vps_wave65_00503854_map_World_HideUnit",
+      "slug": "vps_wave65_00503854_map_World_HideUnit",
+      "state": "implemented",
+      "source": "src/vps_wave65_00503854_map_World_HideUnit.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_00503854",
+          "source_name": "map::World::HideUnit",
+          "reference_label": "fn_00503854",
+          "cxx_symbol": "_ZN3map5World8HideUnitEv",
+          "retail_name": "map::World::HideUnit(void)",
+          "address": "0x00503854",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_00503854.s"
         }
       ],
       "function_count": 1
@@ -55996,11 +56276,10 @@
       "name": "ASBU_Acce",
       "slug": "ASBU_Acce",
       "state": "inventory",
-      "function_count": 5,
+      "function_count": 4,
       "function_labels": [
         "fn_004F7BE8",
         "fn_004F7C08",
-        "fn_004F7C88",
         "fn_004F7CB0",
         "fn_004F7E48"
       ]
@@ -61653,15 +61932,6 @@
       ]
     },
     {
-      "name": "ItemSkill",
-      "slug": "ItemSkill",
-      "state": "inventory",
-      "function_count": 1,
-      "function_labels": [
-        "fn_00500CB0"
-      ]
-    },
-    {
       "name": "ItemSubKind",
       "slug": "ItemSubKind",
       "state": "inventory",
@@ -62768,10 +63038,9 @@
       "name": "MRUI_Unit",
       "slug": "MRUI_Unit",
       "state": "inventory",
-      "function_count": 3,
+      "function_count": 2,
       "function_labels": [
         "fn_005014C0",
-        "fn_0050172C",
         "fn_00501730"
       ]
     },
@@ -67696,7 +67965,7 @@
       "name": "UnitIcon",
       "slug": "UnitIcon",
       "state": "inventory",
-      "function_count": 54,
+      "function_count": 53,
       "function_labels": [
         "fn_001D5FAC",
         "fn_004F345C",
@@ -67715,7 +67984,6 @@
         "fn_004F41FC",
         "fn_004F4200",
         "fn_004F43C0",
-        "fn_004F45D4",
         "fn_004F4600",
         "fn_004F4638",
         "fn_004F4674",
@@ -67947,16 +68215,14 @@
       "name": "UnitMenu",
       "slug": "UnitMenu",
       "state": "inventory",
-      "function_count": 11,
+      "function_count": 9,
       "function_labels": [
         "fn_004F58B0",
         "fn_004F58BC",
         "fn_004F5910",
         "fn_004F595C",
         "fn_004F598C",
-        "fn_004F59C4",
         "fn_004F59CC",
-        "fn_004F5A2C",
         "fn_004F5A4C",
         "fn_004F5AA8",
         "fn_004F5AB8"
@@ -67985,7 +68251,7 @@
       "name": "UnitPool",
       "slug": "UnitPool",
       "state": "inventory",
-      "function_count": 21,
+      "function_count": 18,
       "function_labels": [
         "fn_004F5ABC",
         "fn_004F5B8C",
@@ -67998,14 +68264,11 @@
         "fn_004F5F6C",
         "fn_004F5FE4",
         "fn_004F60BC",
-        "fn_004F6174",
         "fn_004F6198",
         "fn_004F6204",
         "fn_004F6240",
         "fn_004F6284",
         "fn_004F62CC",
-        "fn_004F6310",
-        "fn_004F6328",
         "fn_004F6340",
         "fn_004F6440"
       ]
@@ -73152,10 +73415,9 @@
       "name": "handicap",
       "slug": "handicap",
       "state": "inventory",
-      "function_count": 6,
+      "function_count": 5,
       "function_labels": [
         "fn_004F6578",
-        "fn_004F66B0",
         "fn_004F66C0",
         "fn_004F6BD4",
         "fn_004F6D2C",
@@ -75252,7 +75514,7 @@
       "name": "map",
       "slug": "map_37745ed7",
       "state": "inventory",
-      "function_count": 1538,
+      "function_count": 1537,
       "function_labels": [
         "fn_00176E20",
         "fn_0017AB50",
@@ -76717,7 +76979,6 @@
         "fn_004F616C",
         "fn_004F89F0",
         "fn_004F9198",
-        "fn_00503854",
         "fn_00504CD8",
         "fn_00506678",
         "fn_00525090",
@@ -76825,15 +77086,12 @@
       "name": "murakami",
       "slug": "murakami",
       "state": "inventory",
-      "function_count": 7,
+      "function_count": 4,
       "function_labels": [
         "fn_004F7830",
         "fn_004F7910",
-        "fn_004F797C",
         "fn_004F79A0",
-        "fn_004F7B18",
-        "fn_004F7B40",
-        "fn_004F7BD0"
+        "fn_004F7B40"
       ]
     },
     {
