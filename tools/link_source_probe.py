@@ -1573,22 +1573,31 @@ def main() -> int:
     via_file = work_dir / "link-inputs.via"
     via_file.write_text("\n".join(input_objects) + "\n", encoding="utf-8")
     output.parent.mkdir(parents=True, exist_ok=True)
-    subprocess.run(
-        [
-            str(linker),
-            "--no_debug",
-            "--scatter",
-            relative_to_root(scatter),
-            "--output",
-            relative_to_root(output),
-            "--via",
-            relative_to_root(via_file),
-        ],
-        check=True,
+    link_command = [
+        str(linker),
+        "--no_debug",
+        "--scatter",
+        relative_to_root(scatter),
+        "--output",
+        relative_to_root(output),
+        "--via",
+        relative_to_root(via_file),
+    ]
+    link_result = subprocess.run(
+        link_command,
         cwd=ROOT,
         capture_output=True,
         text=True,
     )
+    if link_result.returncode:
+        diagnostics = "\n".join(
+            part for part in (link_result.stdout, link_result.stderr) if part
+        ).strip()
+        raise RuntimeError(
+            "armlink failed (exit "
+            f"{link_result.returncode}):\n"
+            f"{' '.join(link_command)}\n{diagnostics}"
+        )
 
     checked = 0
     mismatches: list[str] = []
