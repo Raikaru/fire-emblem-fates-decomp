@@ -19,9 +19,9 @@ reconstructed.
   reconstruction, and a Nintendo-signed repacked CCI are not yet complete.
 
 The numbers below are the values observed from the current registries and
-`config/implemented_tus.json`: 2,620 implemented TUs and 2,656 implemented
-functions; the regenerated manifest holds 3,552 logical TUs (932 inventory +
-2,620 implemented). Keep both registries synchronized by running the
+`config/implemented_tus.json`: 2,621 implemented TUs and 2,657 implemented
+functions; the regenerated manifest holds 3,553 logical TUs (932 inventory +
+2,621 implemented). Keep both registries synchronized by running the
 documented inventory pipeline; do not hand-edit generated files.
 
 ## Toolchain
@@ -112,9 +112,9 @@ it only as part of the pipeline. `verify_tus.py` checks the manifest against
 retail symbols, and the objdiff CLI produces `build/verify/Fates_report.json`.
 The current report's `measures` block reports 26,117 code-bearing functions,
 1,904 matched (7.2903%), 23,980 matched code bytes (0.4517%), and a 0.6580%
-fuzzy-match score across 3,552 logical translation units. These values are
-regenerated artifacts, not estimates. Seventy reviewed VPS waves now cover
-641 compact/accessor functions across `FileBase`,
+fuzzy-match score across 3,553 logical translation units. These values are
+regenerated artifacts, not estimates. Seventy-three reviewed VPS waves now
+cover 642 compact/accessor functions across `FileBase`,
 `VertexBuffer`, `TalkLog`, `Model`, `Unit`, Live2D, title, debug, castle,
 network, sound, save, reliance, family, versus, light, sortie menus, AI, animation,
 camera, `PartsData`, `SceneNode`, `AABB`, `ObjectBase`, `BattleUnit`,
@@ -321,6 +321,9 @@ byte-verified against the retail image; `AABB` intersection/center helpers,
 Wave70 adds `Unit::GetFamilyChild` from the `0x005306C0` sweep; the adjacent
 packet, graphics, and serialization-heavy candidates remain deferred pending
 ABI/layout reconstruction.
+Wave73 adds `UniqueArchiveObject::GetSurely` from the `0x0054947C` sweep;
+resource and field helpers that require additional ABI/layout reconstruction
+remain deferred.
 
 The self-contained progress dashboard can be generated from the same evidence:
 

@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 2656,
-  "translation_unit_count": 3552,
+  "implemented_function_count": 2657,
+  "translation_unit_count": 3553,
   "translation_units": [
     {
       "name": "AICannon_GetExclusive",
@@ -57459,6 +57459,26 @@
       "function_count": 1
     },
     {
+      "name": "vps_wave73_0054947C_UniqueArchiveObject_GetSurely",
+      "slug": "vps_wave73_0054947C_UniqueArchiveObject_GetSurely",
+      "state": "implemented",
+      "source": "src/vps_wave73_0054947C_UniqueArchiveObject_GetSurely.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_0054947C",
+          "source_name": "UniqueArchiveObject::GetSurely",
+          "reference_label": "fn_0054947C",
+          "cxx_symbol": "_ZNK19UniqueArchiveObject9GetSurelyEPKc",
+          "retail_name": "UniqueArchiveObject::GetSurely(const char*) const",
+          "address": "0x0054947C",
+          "size": 8,
+          "reference_assembly": "asm/retail/fn_0054947C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "slug": "vps_wave7_CameraBase_IsBlending",
       "state": "implemented",
@@ -69367,12 +69387,11 @@
       "name": "UniqueArchiveObject",
       "slug": "UniqueArchiveObject",
       "state": "inventory",
-      "function_count": 4,
+      "function_count": 3,
       "function_labels": [
         "fn_00216DB8",
         "fn_00216DE8",
-        "fn_00216E20",
-        "fn_0054947C"
+        "fn_00216E20"
       ]
     },
     {

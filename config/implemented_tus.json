@@ -55042,6 +55042,25 @@
           "reference_assembly": "asm/retail/fn_005306C0.s"
         }
       ]
+    },
+    {
+      "name": "vps_wave73_0054947C_UniqueArchiveObject_GetSurely",
+      "slug": "vps_wave73_0054947C_UniqueArchiveObject_GetSurely",
+      "state": "implemented",
+      "source": "src/vps_wave73_0054947C_UniqueArchiveObject_GetSurely.cpp",
+      "headers": [],
+      "functions": [
+        {
+          "label": "fn_0054947C",
+          "source_name": "UniqueArchiveObject::GetSurely",
+          "reference_label": "fn_0054947C",
+          "cxx_symbol": "_ZNK19UniqueArchiveObject9GetSurelyEPKc",
+          "retail_name": "UniqueArchiveObject::GetSurely(const char*) const",
+          "address": "0x0054947C",
+          "size": 8,
+          "reference_assembly": "asm/retail/fn_0054947C.s"
+        }
+      ]
     }
   ]
 }
