@@ -1,12 +1,11 @@
 #pragma Otime
-struct BasicMenu {
-    unsigned char pad[0x50];
-    volatile unsigned int flags;
-    void SetVisible(bool) __attribute__((noinline,used));
-};
+#include "BasicMenu.h"
+
 void BasicMenu::SetVisible(bool visible) {
+    // Retail tests the argument before it loads the flags.
+    volatile BasicMenu *self = this;
     if (visible)
-        flags &= ~0x01000000u;
+        self->menuFlags &= ~FLAG_HIDDEN;
     else
-        flags |= 0x01000000u;
+        self->menuFlags |= FLAG_HIDDEN;
 }

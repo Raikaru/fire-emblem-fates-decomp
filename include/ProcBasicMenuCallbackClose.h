@@ -4,7 +4,7 @@
 struct ProcInst;
 
 struct ProcBasicMenuCallbackClose {
-    static void Callback(void* unused, ProcInst* proc);
+    void Callback(ProcInst *proc);
 };
 
 #endif

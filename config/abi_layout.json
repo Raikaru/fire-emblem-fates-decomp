@@ -130,12 +130,129 @@
       "known_size": null,
       "fields": [
         {
+          "name": "parentMenu",
+          "offset": "0x030",
+          "type": "BasicMenu *",
+          "evidence": {
+            "function": "0x004FBAA0",
+            "instruction": "ldrne r0, [r5, #48] @ 004FBAB8"
+          }
+        },
+        {
+          "name": "items",
+          "offset": "0x034",
+          "type": "BasicMenuItem **",
+          "evidence": {
+            "function": "0x004FA7D0",
+            "instruction": "ldr r0, [r5, #52] @ 004FA7F8"
+          }
+        },
+        {
+          "name": "itemNum",
+          "offset": "0x038",
+          "type": "int",
+          "evidence": {
+            "function": "0x004FA7D0",
+            "instruction": "ldr r0, [r5, #56] @ 004FA7E4"
+          }
+        },
+        {
+          "name": "allItems",
+          "offset": "0x03C",
+          "type": "BasicMenuItem **",
+          "evidence": {
+            "function": "0x004FA880",
+            "instruction": "str r0, [r4, #60] @ 004FA8DC"
+          }
+        },
+        {
+          "name": "allItemNum",
+          "offset": "0x040",
+          "type": "int",
+          "evidence": {
+            "function": "0x004FA880",
+            "instruction": "str r0, [r4, #64] @ 004FA8BC"
+          }
+        },
+        {
+          "name": "customCall",
+          "offset": "0x044",
+          "type": "int",
+          "evidence": {
+            "function": "0x004F9A80",
+            "instruction": "ldr r0, [r0, #68] @ 004F9A80"
+          }
+        },
+        {
+          "name": "childMenuNum",
+          "offset": "0x048",
+          "type": "int",
+          "evidence": {
+            "function": "0x004FBAA0",
+            "instruction": "str r1, [r0, #72] @ 004FBACC"
+          }
+        },
+        {
+          "name": "closingChildNum",
+          "offset": "0x04C",
+          "type": "int",
+          "evidence": {
+            "function": "0x004F9F7C",
+            "instruction": "str r2, [r1, #76] @ 004F9FA0"
+          }
+        },
+        {
           "name": "menuFlags",
           "offset": "0x050",
           "type": "unsigned int",
           "evidence": {
-            "function": "0x0011D2EC",
-            "instruction": "ldr r1, [r1, #0x50]"
+            "function": "0x004FB94C",
+            "instruction": "str r1, [r0, #80] @ 004FB968"
+          }
+        },
+        {
+          "name": "text",
+          "offset": "0x098",
+          "type": "wchar_t *",
+          "evidence": {
+            "function": "0x004FAFAC",
+            "instruction": "str r0, [r4, #152] @ 004FAFF0"
+          }
+        },
+        {
+          "name": "select",
+          "offset": "0x09C",
+          "type": "int",
+          "evidence": {
+            "function": "0x004F948C",
+            "instruction": "str r0, [r4, #156] @ 004F94D0"
+          }
+        },
+        {
+          "name": "openRate",
+          "offset": "0x0B8",
+          "type": "float",
+          "evidence": {
+            "function": "0x004FB94C",
+            "instruction": "vstr s0, [r0, #184] @ 004FB9F4"
+          }
+        },
+        {
+          "name": "target",
+          "offset": "0x124",
+          "type": "unsigned char",
+          "evidence": {
+            "function": "0x004FBAA0",
+            "instruction": "ldrb r0, [r5, #292] @ 004FBB78"
+          }
+        },
+        {
+          "name": "fadeTargets",
+          "offset": "0x130",
+          "type": "unsigned int",
+          "evidence": {
+            "function": "0x004F8694",
+            "instruction": "ldr r0, [r5, #304] @ 004F86B0"
           }
         }
       ]

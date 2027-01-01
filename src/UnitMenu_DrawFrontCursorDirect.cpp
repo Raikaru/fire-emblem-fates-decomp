@@ -1,8 +1,8 @@
 #pragma Otime
-struct GameMenu {
-    void DrawFrontCursorDirect(int, int, int) __attribute__((noinline));
-};
+#include "GameMenu.h"
+
 struct UnitMenu : GameMenu {
+    virtual ~UnitMenu(void);
     void DrawFrontCursorDirect(int, int, int) __attribute__((noinline,used));
 };
 void UnitMenu::DrawFrontCursorDirect(int x, int y, int z) {

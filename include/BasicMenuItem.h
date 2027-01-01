@@ -2,6 +2,8 @@
 #define FATES_BASIC_MENU_ITEM_H
 
 struct BasicMenuItem {
+    virtual ~BasicMenuItem(void);
+
     void Tick(void);
     void OnSelect(void);
     const char *GetHelp(void);
@@ -10,6 +12,7 @@ struct BasicMenuItem {
     int BuildBlankH(void);
     int BuildAttribute(void);
     int ACall(void);
+    int BCall(void);
     int LCall(void);
     int RCall(void);
     int XCall(void);

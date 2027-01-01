@@ -1,7 +1,11 @@
 #ifndef FATES_GAME_FILE_MENU_H
 #define FATES_GAME_FILE_MENU_H
 
-struct GameFileMenu {
+#include "game_menu_SplitMenu.h"
+
+struct GameFileMenu : GameMenu {
+    virtual ~GameFileMenu(void);
+
     int IsIdle(void) const;
 };
 

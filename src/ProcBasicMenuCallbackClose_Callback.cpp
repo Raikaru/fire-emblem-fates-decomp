@@ -1,8 +1,8 @@
+#include "BasicMenu.h"
 #include "ProcBasicMenuCallbackClose.h"
 
-void ProcBasicMenuCallbackClose::Callback(void* unused, ProcInst* proc) {
-    (void)unused;
-    unsigned int* flags = (unsigned int*)((char*)proc + 0x50);
-    *flags &= ~0x4000000;
-    *flags |= 0x100000;
+void ProcBasicMenuCallbackClose::Callback(ProcInst *proc) {
+    BasicMenu *menu = static_cast<BasicMenu *>(proc);
+    menu->menuFlags &= ~BasicMenu::FLAG_IN_PARENT;
+    menu->menuFlags |= BasicMenu::FLAG_CLOSING;
 }

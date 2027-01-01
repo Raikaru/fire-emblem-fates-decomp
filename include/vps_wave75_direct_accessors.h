@@ -3,12 +3,10 @@
 
 #pragma Otime
 
+#include "GameDialog.h"
+
 struct WeaponLevel {
     static WeaponLevel *Get(void) __attribute__((noinline,used));
-};
-
-struct GameDialog {
-    static int GetResultIndex(void) __attribute__((noinline,used));
 };
 
 struct HomeButton {

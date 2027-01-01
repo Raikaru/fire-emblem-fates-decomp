@@ -36459,6 +36459,7 @@
       "state": "implemented",
       "source": "src/ProcBasicMenuCallbackClose_Callback.cpp",
       "headers": [
+        "include/BasicMenu.h",
         "include/ProcBasicMenuCallbackClose.h"
       ],
       "functions": [
@@ -36466,7 +36467,7 @@
           "label": "fn_00222B58",
           "source_name": "ProcBasicMenuCallbackClose::Callback",
           "reference_label": "ProcBasicMenuCallbackClose_Callback",
-          "cxx_symbol": "_ZN26ProcBasicMenuCallbackClose8CallbackEPvP8ProcInst",
+          "cxx_symbol": "_ZN26ProcBasicMenuCallbackClose8CallbackEP8ProcInst",
           "retail_name": "ProcBasicMenuCallbackClose::Callback(ProcInst*)",
           "address": "0x00222B58",
           "size": 20,
@@ -39260,7 +39261,7 @@
           "label": "fn_001D8E44",
           "source_name": "ChapterFileMenu::Pose",
           "reference_label": "ChapterFileMenu_Pose",
-          "cxx_symbol": "_ZN16ChapterFileMenu4PoseEv",
+          "cxx_symbol": "_ZN15ChapterFileMenu4PoseEv",
           "retail_name": "ChapterFileMenu::Pose(void)",
           "address": "0x001D8E44",
           "size": 12,
@@ -46336,7 +46337,7 @@
       "state": "implemented",
       "source": "src/BasicMenuItem_BCall.cpp",
       "headers": [
-        "include/vps_wave36_basic_menu_item.h"
+        "include/BasicMenuItem.h"
       ],
       "functions": [
         {
@@ -48185,13 +48186,13 @@
       "state": "implemented",
       "source": "src/BasicMenuPosition_Set.cpp",
       "headers": [
-        "include/BasicMenuPosition.h",
-        "include/BasicMenu.h"
+        "include/BasicMenu.h",
+        "include/BasicMenuPosition.h"
       ],
       "functions": [
         {
           "label": "fn_001F89BC",
-          "source_name": "BasicMenuPosition::Set(const BasicMenu*)",
+          "source_name": "BasicMenuPosition::Set",
           "reference_label": "BasicMenuPosition_Set",
           "cxx_symbol": "_ZN17BasicMenuPosition3SetEPK9BasicMenu",
           "retail_name": "BasicMenuPosition::Set(const BasicMenu*)",
@@ -52693,7 +52694,9 @@
       "slug": "MainMenu_DrawFrontCursorDirect",
       "state": "implemented",
       "source": "src/MainMenu_DrawFrontCursorDirect.cpp",
-      "headers": [],
+      "headers": [
+        "include/MainMenu.h"
+      ],
       "functions": [
         {
           "label": "fn_004ED090",
@@ -52712,7 +52715,9 @@
       "slug": "MainMenu_KeyLeft",
       "state": "implemented",
       "source": "src/MainMenu_KeyLeft.cpp",
-      "headers": [],
+      "headers": [
+        "include/MainMenu.h"
+      ],
       "functions": [
         {
           "label": "fn_004ED508",
@@ -52731,7 +52736,9 @@
       "slug": "MainMenu_KeyRight",
       "state": "implemented",
       "source": "src/MainMenu_KeyRight.cpp",
-      "headers": [],
+      "headers": [
+        "include/MainMenu.h"
+      ],
       "functions": [
         {
           "label": "fn_004ED51C",
@@ -52769,7 +52776,9 @@
       "slug": "MealMenu_DrawFrontCursor",
       "state": "implemented",
       "source": "src/MealMenu_DrawFrontCursor.cpp",
-      "headers": [],
+      "headers": [
+        "include/MealMenu.h"
+      ],
       "functions": [
         {
           "label": "fn_004EDA80",
@@ -52889,7 +52898,9 @@
       "slug": "BasicMenu_SetVisible",
       "state": "implemented",
       "source": "src/BasicMenu_SetVisible.cpp",
-      "headers": [],
+      "headers": [
+        "include/BasicMenu.h"
+      ],
       "functions": [
         {
           "label": "fn_004F89A0",
@@ -52908,7 +52919,9 @@
       "slug": "BasicMenu_IsInactiveDraw",
       "state": "implemented",
       "source": "src/BasicMenu_IsInactiveDraw.cpp",
-      "headers": [],
+      "headers": [
+        "include/BasicMenu.h"
+      ],
       "functions": [
         {
           "label": "fn_004F8F98",
@@ -52927,7 +52940,10 @@
       "slug": "BasicMenu_SetSelectFromPosition",
       "state": "implemented",
       "source": "src/BasicMenu_SetSelectFromPosition.cpp",
-      "headers": [],
+      "headers": [
+        "include/BasicMenu.h",
+        "include/BasicMenuPosition.h"
+      ],
       "functions": [
         {
           "label": "fn_004F960C",
@@ -52946,7 +52962,10 @@
       "slug": "BasicMenu_SEMiss",
       "state": "implemented",
       "source": "src/BasicMenu_SEMiss.cpp",
-      "headers": [],
+      "headers": [
+        "include/BasicMenu.h",
+        "include/Sound.h"
+      ],
       "functions": [
         {
           "label": "fn_004FACB8",
@@ -52965,7 +52984,10 @@
       "slug": "BasicMenu_SECancel",
       "state": "implemented",
       "source": "src/BasicMenu_SECancel.cpp",
-      "headers": [],
+      "headers": [
+        "include/BasicMenu.h",
+        "include/Sound.h"
+      ],
       "functions": [
         {
           "label": "fn_004FB780",
@@ -52984,7 +53006,10 @@
       "slug": "BasicMenu_SECursor",
       "state": "implemented",
       "source": "src/BasicMenu_SECursor.cpp",
-      "headers": [],
+      "headers": [
+        "include/BasicMenu.h",
+        "include/Sound.h"
+      ],
       "functions": [
         {
           "label": "fn_004FB798",
@@ -53003,7 +53028,10 @@
       "slug": "BasicMenu_SEDecide",
       "state": "implemented",
       "source": "src/BasicMenu_SEDecide.cpp",
-      "headers": [],
+      "headers": [
+        "include/BasicMenu.h",
+        "include/Sound.h"
+      ],
       "functions": [
         {
           "label": "fn_004FB7B8",
@@ -53022,7 +53050,10 @@
       "slug": "BasicMenu_SECancel2",
       "state": "implemented",
       "source": "src/BasicMenu_SECancel2.cpp",
-      "headers": [],
+      "headers": [
+        "include/BasicMenu.h",
+        "include/Sound.h"
+      ],
       "functions": [
         {
           "label": "fn_004FB904",
@@ -53041,7 +53072,10 @@
       "slug": "BasicMenu_SEDecide2",
       "state": "implemented",
       "source": "src/BasicMenu_SEDecide2.cpp",
-      "headers": [],
+      "headers": [
+        "include/BasicMenu.h",
+        "include/Sound.h"
+      ],
       "functions": [
         {
           "label": "fn_004FB924",
@@ -53060,7 +53094,11 @@
       "slug": "BasicMenu_Destructor",
       "state": "implemented",
       "source": "src/BasicMenu_Destructor.cpp",
-      "headers": [],
+      "headers": [
+        "include/BasicMenu.h",
+        "include/BasicMenuItem.h",
+        "include/Darkness.h"
+      ],
       "functions": [
         {
           "label": "fn_004FBA8C",
@@ -53224,7 +53262,9 @@
       "slug": "UnitMenu_DrawFrontCursorDirect",
       "state": "implemented",
       "source": "src/UnitMenu_DrawFrontCursorDirect.cpp",
-      "headers": [],
+      "headers": [
+        "include/GameMenu.h"
+      ],
       "functions": [
         {
           "label": "fn_004F59C4",

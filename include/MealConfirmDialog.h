@@ -1,9 +1,16 @@
 #ifndef FATES_MEAL_CONFIRM_DIALOG_H
 #define FATES_MEAL_CONFIRM_DIALOG_H
 
-struct MealConfirmDialog {
-    int BCall(void);
-    void PoseItem(void) __attribute__((noinline));
+#include "GameDialog.h"
+
+struct GameDialogYesNo : GameDialog {
+    virtual ~GameDialogYesNo(void);
+};
+
+struct MealConfirmDialog : GameDialogYesNo {
+    virtual ~MealConfirmDialog(void);
+    virtual void PoseItem(void);
+    virtual int BCall(void);
 };
 
 #endif

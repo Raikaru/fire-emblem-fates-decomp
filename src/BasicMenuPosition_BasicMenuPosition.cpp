@@ -1,5 +1,5 @@
 #include "BasicMenuPosition.h"
 
 BasicMenuPosition::BasicMenuPosition(void) {
-    x = y = w = h = 0;
+    select = scroll = column = row = 0;
 }

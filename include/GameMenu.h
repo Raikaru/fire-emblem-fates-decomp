@@ -1,10 +1,15 @@
 #ifndef FATES_GAME_MENU_H
 #define FATES_GAME_MENU_H
 
-struct GameMenu {
-    int BuildScrollBarW(void);
-    int BuildScrollBarMarginW(void);
-    int BuildFont(void);
+#include "BasicMenu.h"
+
+struct GameMenu : BasicMenu {
+    GameMenu(void);
+    virtual ~GameMenu(void);
+    virtual int BuildFont(void);
+    virtual int BuildScrollBarW(void);
+    virtual int BuildScrollBarMarginW(void);
+    virtual void DrawFrontCursorDirect(int x, int y, int h);
 };
 
 #endif
