@@ -1,17 +1,16 @@
-#include "vps_wave11_unit_accessors.h"
+#include "Unit.h"
 
-// Retail symbol: Unit::GetHasEquipSkillNum(void) const
 int Unit::GetHasEquipSkillNum(void) const {
     int count = 0;
-    if (first != 0)
+    if (equipSkills[0] != 0)
         ++count;
-    if (skills[0] != 0)
+    if (equipSkills[1] != 0)
         ++count;
-    if (skills[1] != 0)
+    if (equipSkills[2] != 0)
         ++count;
-    if (skills[2] != 0)
+    if (equipSkills[3] != 0)
         ++count;
-    if (skills[3] != 0)
+    if (equipSkills[4] != 0)
         ++count;
     return count;
 }

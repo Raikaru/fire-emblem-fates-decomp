@@ -381,7 +381,9 @@
       "slug": "AIThink_GetDeployFreeMoveFlag",
       "state": "implemented",
       "source": "src/AIThink_GetDeployFreeMoveFlag.cpp",
-      "headers": [],
+      "headers": [
+        "include/Unit.h"
+      ],
       "functions": [
         {
           "label": "fn_004D24D4",
@@ -421,7 +423,9 @@
       "slug": "AIThink_IsAttackPermission",
       "state": "implemented",
       "source": "src/AIThink_IsAttackPermission.cpp",
-      "headers": [],
+      "headers": [
+        "include/Unit.h"
+      ],
       "functions": [
         {
           "label": "fn_004CF624",
@@ -461,7 +465,9 @@
       "slug": "AIThink_IsHealRodPermission",
       "state": "implemented",
       "source": "src/AIThink_IsHealRodPermission.cpp",
-      "headers": [],
+      "headers": [
+        "include/Unit.h"
+      ],
       "functions": [
         {
           "label": "fn_004D0ADC",
@@ -4205,7 +4211,9 @@
       "slug": "BattleUnitParams_GetWeaponData",
       "state": "implemented",
       "source": "src/BattleUnitParams_GetWeaponData.cpp",
-      "headers": [],
+      "headers": [
+        "include/unit_Item.h"
+      ],
       "functions": [
         {
           "label": "fn_0050BD38",
@@ -4531,7 +4539,7 @@
       "state": "implemented",
       "source": "src/Belong_GetName.cpp",
       "headers": [
-        "include/BelongNameBand50.h"
+        "include/Belong.h"
       ],
       "functions": [
         {
@@ -11384,7 +11392,7 @@
       "state": "implemented",
       "source": "src/Force_Initialize.cpp",
       "headers": [
-        "include/NextDirectMethods3.h"
+        "include/Force.h"
       ],
       "functions": [
         {
@@ -11779,7 +11787,9 @@
       "slug": "GameChapterRecord_Mvp_GetPerson",
       "state": "implemented",
       "source": "src/GameChapterRecord_Mvp_GetPerson.cpp",
-      "headers": [],
+      "headers": [
+        "include/Person.h"
+      ],
       "functions": [
         {
           "label": "fn_0050CA1C",
@@ -13383,7 +13393,7 @@
       "state": "implemented",
       "source": "src/GameUserGlobalData_Initialize.cpp",
       "headers": [
-        "include/fn_003D43A8.h",
+        "include/std_nothrow.h",
         "include/GameUserGlobalData.h"
       ],
       "functions": [
@@ -13538,7 +13548,7 @@
       "state": "implemented",
       "source": "src/GameUserLinkRating_Initialize.cpp",
       "headers": [
-        "include/fn_003D43A8.h",
+        "include/std_nothrow.h",
         "include/vps_wave49_game_user_link_rating.h"
       ],
       "functions": [
@@ -25038,7 +25048,8 @@
       "state": "implemented",
       "source": "src/SupportNode_GetName.cpp",
       "headers": [
-        "include/SupportNode.h"
+        "include/SupportNode.h",
+        "include/Person.h"
       ],
       "functions": [
         {
@@ -27423,7 +27434,9 @@
       "slug": "UnitPool_Get",
       "state": "implemented",
       "source": "src/UnitPool_Get.cpp",
-      "headers": [],
+      "headers": [
+        "include/UnitPool.h"
+      ],
       "functions": [
         {
           "label": "fn_004F6174",
@@ -27443,7 +27456,9 @@
       "slug": "UnitPool_GetDirect",
       "state": "implemented",
       "source": "src/UnitPool_GetDirect.cpp",
-      "headers": [],
+      "headers": [
+        "include/UnitPool.h"
+      ],
       "functions": [
         {
           "label": "fn_004F6328",
@@ -27463,7 +27478,9 @@
       "slug": "UnitPool_GetForce",
       "state": "implemented",
       "source": "src/UnitPool_GetForce.cpp",
-      "headers": [],
+      "headers": [
+        "include/UnitPool.h"
+      ],
       "functions": [
         {
           "label": "fn_004F6310",
@@ -27749,7 +27766,7 @@
       "state": "implemented",
       "source": "src/Unit_Copy.cpp",
       "headers": [
-        "include/fn_003D77D4.h"
+        "include/Unit.h"
       ],
       "functions": [
         {
@@ -27771,7 +27788,9 @@
       "state": "implemented",
       "source": "src/Unit_CreateActor.cpp",
       "headers": [
-        "include/fn_003D43A8.h"
+        "include/Unit.h",
+        "include/map_Actor.h",
+        "include/std_nothrow.h"
       ],
       "functions": [
         {
@@ -27793,7 +27812,7 @@
       "state": "implemented",
       "source": "src/Unit_DetachClone.cpp",
       "headers": [
-        "include/fn_003D4DDC.h"
+        "include/Unit.h"
       ],
       "functions": [
         {
@@ -27815,6 +27834,7 @@
       "state": "implemented",
       "source": "src/Unit_GetDoubleMovePower.cpp",
       "headers": [
+        "include/Job.h",
         "include/Unit.h"
       ],
       "functions": [
@@ -27836,13 +27856,15 @@
       "slug": "Unit_GetDualExpDamage",
       "state": "implemented",
       "source": "src/Unit_GetDualExpDamage.cpp",
-      "headers": [],
+      "headers": [
+        "include/Unit.h"
+      ],
       "functions": [
         {
           "label": "fn_0052F274",
           "source_name": "Unit::GetDualExpDamage",
           "reference_label": "fn_0052F274",
-          "cxx_symbol": "_ZNK4Unit16GetDualExpDamageENS_7ExpModeEPKS_",
+          "cxx_symbol": "_ZNK4Unit16GetDualExpDamageENS_7ExpMode4TypeEPKS_",
           "retail_name": "Unit::GetDualExpDamage(Unit::ExpMode::Type,const Unit*) const",
           "address": "0x0052F274",
           "size": 20,
@@ -27856,7 +27878,9 @@
       "slug": "Unit_GetFamilyChild",
       "state": "implemented",
       "source": "src/Unit_GetFamilyChild.cpp",
-      "headers": [],
+      "headers": [
+        "include/Unit.h"
+      ],
       "functions": [
         {
           "label": "fn_005306C0",
@@ -27877,7 +27901,7 @@
       "state": "implemented",
       "source": "src/Unit_GetHasEquipSkillNum.cpp",
       "headers": [
-        "include/vps_wave11_unit_accessors.h"
+        "include/Unit.h"
       ],
       "functions": [
         {
@@ -27898,7 +27922,9 @@
       "slug": "Unit_GetHasItemNum",
       "state": "implemented",
       "source": "src/Unit_GetHasItemNum.cpp",
-      "headers": [],
+      "headers": [
+        "include/Unit.h"
+      ],
       "functions": [
         {
           "label": "fn_0052E594",
@@ -27918,7 +27944,10 @@
       "slug": "Unit_GetLimitLevel",
       "state": "implemented",
       "source": "src/Unit_GetLimitLevel.cpp",
-      "headers": [],
+      "headers": [
+        "include/Job.h",
+        "include/Unit.h"
+      ],
       "functions": [
         {
           "label": "fn_0052E5EC",
@@ -27938,7 +27967,10 @@
       "slug": "Unit_GetMarrigePerson",
       "state": "implemented",
       "source": "src/Unit_GetMarrigePerson.cpp",
-      "headers": [],
+      "headers": [
+        "include/Person.h",
+        "include/Unit.h"
+      ],
       "functions": [
         {
           "label": "fn_0052F4FC",
@@ -27980,7 +28012,10 @@
       "slug": "Unit_IsInvisible",
       "state": "implemented",
       "source": "src/Unit_IsInvisible.cpp",
-      "headers": [],
+      "headers": [
+        "include/Belong.h",
+        "include/Unit.h"
+      ],
       "functions": [
         {
           "label": "fn_0052C61C",
@@ -28001,7 +28036,7 @@
       "state": "implemented",
       "source": "src/Unit_ItemPutOffAll.cpp",
       "headers": [
-        "include/fn_003D551C.h"
+        "include/Unit.h"
       ],
       "functions": [
         {
@@ -28023,7 +28058,7 @@
       "state": "implemented",
       "source": "src/Unit_ItemTakeOff.cpp",
       "headers": [
-        "include/fn_003D4F30.h"
+        "include/Unit.h"
       ],
       "functions": [
         {
@@ -28045,7 +28080,7 @@
       "state": "implemented",
       "source": "src/Unit_ReplaceActor.cpp",
       "headers": [
-        "include/fn_003D52F0.h"
+        "include/Unit.h"
       ],
       "functions": [
         {
@@ -28067,7 +28102,7 @@
       "state": "implemented",
       "source": "src/Unit_SetPlayerBelong.cpp",
       "headers": [
-        "include/fn_003D5FD0.h"
+        "include/UnitPool.h"
       ],
       "functions": [
         {
@@ -57070,7 +57105,7 @@
       "state": "implemented",
       "source": "src/unit/Cloth_Clear.cpp",
       "headers": [
-        "include/DirectMethods2.h"
+        "include/unit_Cloth.h"
       ],
       "functions": [
         {
@@ -57114,7 +57149,7 @@
       "state": "implemented",
       "source": "src/unit/Family_BrotherSingle_GetLevel.cpp",
       "headers": [
-        "include/vps_wave13_family_accessors.h"
+        "include/unit_Family.h"
       ],
       "functions": [
         {
@@ -57136,7 +57171,7 @@
       "state": "implemented",
       "source": "src/unit/Family_BrotherSingle_GetLevelPoint.cpp",
       "headers": [
-        "include/vps_wave13_family_accessors.h"
+        "include/unit_Family.h"
       ],
       "functions": [
         {
@@ -57180,7 +57215,7 @@
       "state": "implemented",
       "source": "src/unit/Family_ClearChapterReliance.cpp",
       "headers": [
-        "include/DirectMethods2.h"
+        "include/unit_Family.h"
       ],
       "functions": [
         {
@@ -57202,7 +57237,7 @@
       "state": "implemented",
       "source": "src/unit/Family_GetGrandFather.cpp",
       "headers": [
-        "include/vps_wave13_family_accessors.h"
+        "include/unit_Family.h"
       ],
       "functions": [
         {
@@ -57224,7 +57259,7 @@
       "state": "implemented",
       "source": "src/unit/Family_GetGrandMother.cpp",
       "headers": [
-        "include/vps_wave13_family_accessors.h"
+        "include/unit_Family.h"
       ],
       "functions": [
         {
@@ -57246,7 +57281,8 @@
       "state": "implemented",
       "source": "src/unit/Family_GetParent.cpp",
       "headers": [
-        "include/vps_wave13_family_accessors.h"
+        "include/Unit.h",
+        "include/unit_Family.h"
       ],
       "functions": [
         {
@@ -57268,7 +57304,7 @@
       "state": "implemented",
       "source": "src/unit/Family_ParentSingle_GetLevel.cpp",
       "headers": [
-        "include/vps_wave13_family_accessors.h"
+        "include/unit_Family.h"
       ],
       "functions": [
         {
@@ -57290,7 +57326,7 @@
       "state": "implemented",
       "source": "src/unit/Family_ParentSingle_GetLevelPoint.cpp",
       "headers": [
-        "include/vps_wave13_family_accessors.h"
+        "include/unit_Family.h"
       ],
       "functions": [
         {
@@ -57334,7 +57370,7 @@
       "state": "implemented",
       "source": "src/unit/Identifier_IsValid.cpp",
       "headers": [
-        "include/ProfilePool.h"
+        "include/unit_Identifier.h"
       ],
       "functions": [
         {
@@ -57356,7 +57392,7 @@
       "state": "implemented",
       "source": "src/unit/Item_Clear.cpp",
       "headers": [
-        "include/DirectMethods2.h"
+        "include/unit_Item.h"
       ],
       "functions": [
         {
@@ -57378,7 +57414,7 @@
       "state": "implemented",
       "source": "src/unit/Item_IsIntegrate.cpp",
       "headers": [
-        "include/DirectMethods2.h"
+        "include/unit_Item.h"
       ],
       "functions": [
         {
@@ -57400,7 +57436,7 @@
       "state": "implemented",
       "source": "src/unit/Record_Clear.cpp",
       "headers": [
-        "include/NextDirectMethods3.h"
+        "include/unit_Record.h"
       ],
       "functions": [
         {

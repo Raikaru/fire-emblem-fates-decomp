@@ -1,13 +1,6 @@
 #pragma Otime
-// Unit::GetMarrigePerson(void) const
-struct Person {
-    static Person *Get(const char *pid) __attribute__((noinline));
-};
-
-struct Unit {
-    const char *GetMarrigePid(void) const __attribute__((noinline));
-    Person *GetMarrigePerson(void) const __attribute__((noinline,used));
-};
+#include "Person.h"
+#include "Unit.h"
 
 Person *Unit::GetMarrigePerson(void) const {
     const char *pid = GetMarrigePid();

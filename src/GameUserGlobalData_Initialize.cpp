@@ -1,5 +1,5 @@
 #pragma Otime
-#include "fn_003D43A8.h"
+#include "std_nothrow.h"
 #include "GameUserGlobalData.h"
 
 // GameUserGlobalData::Initialize(void)

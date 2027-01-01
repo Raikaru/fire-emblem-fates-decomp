@@ -225,6 +225,219 @@
         }
       ],
       "note": "Descriptor array elements are 0x14 bytes; first element is pointed to by ProcInst+0x08. Opcode dispatch table at 0x00109B4C covers opcodes 0x00..0x19 (0x1A entries). ProcInst+0x20/0x24 cache args[0]/args[1] copied from ProcDesc+0x08/0x0C at Create; ProcInst+0x08 is the live descriptor cursor advanced by 0x14."
+    },
+    {
+      "name": "Unit",
+      "known_size": "0x140",
+      "fields": [
+        {
+          "name": "prev",
+          "offset": "0x010",
+          "type": "Unit *",
+          "evidence": {
+            "function": "0x00533268",
+            "instruction": "ldr r1, [r0, #16] @ 00533270"
+          }
+        },
+        {
+          "name": "next",
+          "offset": "0x014",
+          "type": "Unit *",
+          "evidence": {
+            "function": "0x00533208",
+            "instruction": "ldr r1, [r0, #20] @ 00533210"
+          }
+        },
+        {
+          "name": "person",
+          "offset": "0x09C",
+          "type": "Person *",
+          "evidence": {
+            "function": "0x005347C4",
+            "instruction": "ldr r1, [r4, #156] @ 00534818"
+          }
+        },
+        {
+          "name": "job",
+          "offset": "0x0A0",
+          "type": "Job *",
+          "evidence": {
+            "function": "0x0052E5EC",
+            "instruction": "ldr r0, [r0, #160] @ 0052E5F4"
+          }
+        },
+        {
+          "name": "force",
+          "offset": "0x0A4",
+          "type": "Force *",
+          "evidence": {
+            "function": "0x00533208",
+            "instruction": "ldr r0, [r0, #164] @ 00533220"
+          }
+        },
+        {
+          "name": "doublePartner",
+          "offset": "0x0A8",
+          "type": "Unit *",
+          "evidence": {
+            "function": "0x003D82C0",
+            "instruction": "str r1, [r0, #168] @ 003D82C0"
+          }
+        },
+        {
+          "name": "clone",
+          "offset": "0x0AC",
+          "type": "Unit *",
+          "evidence": {
+            "function": "0x003D575C",
+            "instruction": "ldr r1, [r0, #172] @ 003D575C"
+          }
+        },
+        {
+          "name": "edit",
+          "offset": "0x0B0",
+          "type": "unit::Edit *",
+          "evidence": {
+            "function": "0x005347C4",
+            "instruction": "ldr r0, [r4, #176] @ 00534B50"
+          }
+        },
+        {
+          "name": "family",
+          "offset": "0x0B4",
+          "type": "unit::Family *",
+          "evidence": {
+            "function": "0x005347C4",
+            "instruction": "ldr r0, [r4, #180] @ 00534B8C"
+          }
+        },
+        {
+          "name": "actor",
+          "offset": "0x0B8",
+          "type": "map::Actor *",
+          "evidence": {
+            "function": "0x003D4FBC",
+            "instruction": "ldr r0, [r0, #184] @ 003D4FBC"
+          }
+        },
+        {
+          "name": "classChangeSeed",
+          "offset": "0x0BC",
+          "type": "unsigned int",
+          "evidence": {
+            "function": "0x005347C4",
+            "instruction": "ldr r1, [r4, #188] @ 00534860"
+          }
+        },
+        {
+          "name": "levelUpSeed",
+          "offset": "0x0C0",
+          "type": "unsigned int",
+          "evidence": {
+            "function": "0x003D8154",
+            "instruction": "ldr r1, [r0, #192] @ 003D8160"
+          }
+        },
+        {
+          "name": "index",
+          "offset": "0x0F0",
+          "type": "unsigned char",
+          "evidence": {
+            "function": "0x00389008",
+            "instruction": "ldrb r1, [r1, #240] @ 00389008"
+          }
+        },
+        {
+          "name": "level",
+          "offset": "0x0F1",
+          "type": "unsigned char",
+          "evidence": {
+            "function": "0x0052DC44",
+            "instruction": "ldrb r0, [r0, #241] @ 0052DC44"
+          }
+        },
+        {
+          "name": "hp",
+          "offset": "0x0F3",
+          "type": "signed char",
+          "evidence": {
+            "function": "0x003D575C",
+            "instruction": "ldrb r2, [r0, #243] @ 003D5768"
+          }
+        },
+        {
+          "name": "dontAttackPerson",
+          "offset": "0x0F8",
+          "type": "Person *",
+          "evidence": {
+            "function": "0x0052DC90",
+            "instruction": "ldr r2, [r0, #248] @ 0052DCBC"
+          }
+        },
+        {
+          "name": "reliance",
+          "offset": "0x11C",
+          "type": "unsigned char *",
+          "evidence": {
+            "function": "0x003D5F10",
+            "instruction": "ldr r0, [r0, #284] @ 003D5F18"
+          }
+        },
+        {
+          "name": "dontAttackForceMask",
+          "offset": "0x12E",
+          "type": "unsigned char",
+          "evidence": {
+            "function": "0x0052DC90",
+            "instruction": "ldrb r0, [r0, #302] @ 0052DCD4"
+          }
+        },
+        {
+          "name": "limitLevelCount",
+          "offset": "0x130",
+          "type": "unsigned char",
+          "evidence": {
+            "function": "0x0052E5EC",
+            "instruction": "ldrb r0, [r4, #304] @ 0052E620"
+          }
+        },
+        {
+          "name": "belong",
+          "offset": "0x131",
+          "type": "unsigned char",
+          "evidence": {
+            "function": "0x0052C61C",
+            "instruction": "ldrb r0, [r0, #305] @ 0052C620"
+          }
+        },
+        {
+          "name": "entrust",
+          "offset": "0x134",
+          "type": "unsigned char",
+          "evidence": {
+            "function": "0x0053068C",
+            "instruction": "ldrbeq r0, [r4, #308] @ 005306A8"
+          }
+        },
+        {
+          "name": "captureNameIndex",
+          "offset": "0x136",
+          "type": "unsigned char",
+          "evidence": {
+            "function": "0x005331C8",
+            "instruction": "ldrb r1, [r0, #310] @ 005331EC"
+          }
+        },
+        {
+          "name": "hairColor",
+          "offset": "0x13C",
+          "type": "unsigned int",
+          "evidence": {
+            "function": "0x003D609C",
+            "instruction": "str r0, [r4, #316] @ 003D60D0"
+          }
+        }
+      ]
     }
   ]
 }

@@ -1,14 +1,14 @@
-#include "vps_wave13_family_accessors.h"
+#include "Unit.h"
+#include "unit_Family.h"
 
 #pragma Otime
 // Retail symbol: unit::Family::GetParent(const Unit*) const
-const unit::Family *unit::Family::GetParent(const Unit *unit) const {
-    if (parent.unit != unit->family) {
-        if (brother.unit == unit->family) {
-            return reinterpret_cast<const Family *>(
-                reinterpret_cast<const unsigned char *>(this) + 0x14);
+const unit::Family::ParentSingle *unit::Family::GetParent(const Unit *unit) const {
+    if (parents[0].person != unit->person) {
+        if (parents[1].person == unit->person) {
+            return &parents[1];
         }
         return 0;
     }
-    return this;
+    return &parents[0];
 }

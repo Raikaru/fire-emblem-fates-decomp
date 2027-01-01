@@ -1,4 +1,4 @@
-#include "DirectMethods2.h"
+#include "unit_Cloth.h"
 
 void unit::Cloth::Clear(void) {
     this->value0 = 0;

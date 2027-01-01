@@ -1,9 +1,5 @@
 #pragma Otime
-namespace unit {
-struct Item {
-    const void *ToData(void) const __attribute__((noinline));
-};
-}
+#include "unit_Item.h"
 struct BattleUnitParams {
     unsigned char pad[4];
     unit::Item *weapon;

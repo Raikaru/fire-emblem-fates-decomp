@@ -1,4 +1,4 @@
-#include "BelongNameBand50.h"
+#include "Belong.h"
 
 const char *Belong::GetName(void) const {
     return Mess::Get(this->name);

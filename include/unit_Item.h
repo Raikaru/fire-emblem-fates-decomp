@@ -1,0 +1,19 @@
+#ifndef FATES_UNIT_ITEM_H
+#define FATES_UNIT_ITEM_H
+
+namespace unit {
+
+struct Item {
+    enum { FLAG_EQUIPPED = 0x4000 };
+
+    unsigned short id;            // 0x00
+    unsigned short flags;         // 0x02: low 7 bits are compared when stacking
+
+    void Clear(void);
+    bool IsIntegrate(const Item *other) const;
+    const void *ToData(void) const;
+};
+
+}
+
+#endif

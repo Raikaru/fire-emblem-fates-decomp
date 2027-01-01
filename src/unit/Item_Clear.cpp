@@ -1,6 +1,6 @@
-#include "DirectMethods2.h"
+#include "unit_Item.h"
 
 void unit::Item::Clear(void) {
-    this->value0 = 0;
-    this->value2 = 0;
+    this->id = 0;
+    this->flags = 0;
 }

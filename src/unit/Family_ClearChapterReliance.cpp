@@ -1,7 +1,7 @@
-#include "DirectMethods2.h"
+#include "unit_Family.h"
 
 void unit::Family::ClearChapterReliance(void) {
-    this->value11 = 0;
-    this->value25 = 0;
-    this->value29 = 0;
+    parents[0].chapterReliance = 0;
+    parents[1].chapterReliance = 0;
+    brother.chapterReliance = 0;
 }

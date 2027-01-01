@@ -1,7 +1,6 @@
-#include "fn_003D4F30.h"
+#include "Unit.h"
 
-__attribute__((used))
 void Unit::ItemTakeOff(int index) {
-    unsigned short* item = (unsigned short*)((char*)this + 0x108 + index * 4);
-    item[1] = (unsigned short)(item[1] & ~0x4000);
+    unit::Item *item = &items[index];
+    item->flags &= ~unit::Item::FLAG_EQUIPPED;
 }

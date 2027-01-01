@@ -1,5 +1,5 @@
 #pragma Otime
-#include "fn_003D43A8.h"
+#include "std_nothrow.h"
 #include "vps_wave49_game_user_link_rating.h"
 
 // GameUserLinkRating::Initialize(void)

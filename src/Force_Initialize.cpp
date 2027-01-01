@@ -1,8 +1,8 @@
-#include "NextDirectMethods3.h"
+#include "Force.h"
 
-void Force::Initialize(Type type) {
-    unsigned int zero = 0;
-    this->value8 = (unsigned char)type;
-    this->value0 = zero;
-    this->value4 = zero;
+void Force::Initialize(Type newType) {
+    Unit *none = 0;
+    type = (unsigned char)newType;
+    first = none;
+    last = none;
 }

@@ -1,0 +1,14 @@
+#ifndef FATES_UNIT_ENHANCE_H
+#define FATES_UNIT_ENHANCE_H
+
+namespace unit {
+
+struct Enhance {
+    unsigned char flags[7];       // 0x00
+    signed char unk07[8];         // 0x07: one per Capability::Type
+    signed char unk0F[8];         // 0x0F: one per Capability::Type
+};
+
+}
+
+#endif

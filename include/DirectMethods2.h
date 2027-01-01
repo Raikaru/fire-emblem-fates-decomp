@@ -40,29 +40,4 @@ void SetupTrade(CastleLowerDrawer::TradeInfo *out, const ProfileNode& in) __attr
 }
 }
 
-namespace unit {
-struct Item {
-    unsigned short value0;
-    unsigned short value2;
-    bool IsIntegrate(const Item*) const __attribute__((noinline,used));
-    void Clear(void) __attribute__((noinline,used));
-};
-
-struct Cloth {
-    unsigned int value0;
-    unsigned int value4;
-    void Clear(void) __attribute__((noinline,used));
-};
-
-struct Family {
-    unsigned char padding[0x11];
-    unsigned char value11;
-    unsigned char padding2[0x13];
-    unsigned char value25;
-    unsigned char padding3[3];
-    unsigned char value29;
-    void ClearChapterReliance(void) __attribute__((noinline,used));
-};
-}
-
 #endif

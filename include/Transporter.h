@@ -1,14 +1,7 @@
 #ifndef FATES_TRANSPORTER_H
 #define FATES_TRANSPORTER_H
 
-namespace unit {
-struct Item {
-    unsigned short id;
-    unsigned short count;
-
-    void Clear(void);
-};
-}
+#include "unit_Item.h"
 
 struct Transporter {
     struct Data : unit::Item {

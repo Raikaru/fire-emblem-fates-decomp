@@ -1,9 +1,6 @@
 #include "SupportNode.h"
 
-struct Person {
-    static Person* TryGet(unsigned short);
-    const wchar_t* GetName(void) const __attribute__((noinline,used));
-};
+#include "Person.h"
 
 #pragma Otime
 const wchar_t* SupportNode::GetName(void) const {

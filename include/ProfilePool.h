@@ -1,17 +1,12 @@
 #ifndef FATES_PROFILE_POOL_H
 #define FATES_PROFILE_POOL_H
 
+#include "unit_Identifier.h"
+
 struct Stream;
 
 namespace unit {
-struct Identifier {
-    unsigned int words[4];
-    bool IsValid(void) const __attribute__((noinline,used));
-    bool IsEqual(const Identifier*) const __attribute__((noinline,used));
-    void Serialize(Stream*) const __attribute__((noinline,used));
-};
 struct Edit;
-
 }
 
 namespace game {

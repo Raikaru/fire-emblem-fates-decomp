@@ -28,25 +28,6 @@ struct Sound3D {
     void ReturnSoundActor3D(SoundActor3D *actor) __attribute__((noinline,used));
 };
 
-namespace unit {
-struct Record {
-    unsigned short value0;
-    unsigned short value2;
-    unsigned short value4;
-    unsigned char value6;
-    unsigned char value7;
-    void Clear(void) __attribute__((noinline,used));
-};
-}
-
-struct Force {
-    enum Type { Type0 };
-    unsigned int value0;
-    unsigned int value4;
-    unsigned char value8;
-    void Initialize(Type type) __attribute__((noinline,used));
-};
-
 struct LightSet {
     unsigned char padding[8];
     unsigned int value8;

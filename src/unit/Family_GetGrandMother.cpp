@@ -1,14 +1,14 @@
-#include "vps_wave13_family_accessors.h"
+#include "unit_Family.h"
 
 #pragma Otime
-const void *unit::Family::GetGrandMother(void) const {
-    switch (parent.unit == 0 || brother.unit == 0) {
+const Person *unit::Family::GetGrandMother(void) const {
+    switch (parents[0].person == 0 || parents[1].person == 0) {
     case 1:
         return 0;
     default:
-        if (parent.grandMother != 0) {
-            return parent.grandMother;
+        if (parents[0].grandMother != 0) {
+            return parents[0].grandMother;
         }
-        return brother.grandMother;
+        return parents[1].grandMother;
     }
 }

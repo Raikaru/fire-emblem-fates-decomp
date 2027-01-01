@@ -1,6 +1,7 @@
-#include "fn_003D43A8.h"
+#include "Unit.h"
+#include "map_Actor.h"
+#include "std_nothrow.h"
 
-__attribute__((used))
 void Unit::CreateActor(void) {
-    this->actor = new (std::nothrow) map::Actor(this);
+    actor = new (std::nothrow) map::Actor(this);
 }

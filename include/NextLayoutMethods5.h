@@ -1,7 +1,7 @@
 #ifndef FATES_NEXT_LAYOUT_METHODS5_H
 #define FATES_NEXT_LAYOUT_METHODS5_H
 
-#include "DirectMethods2.h"
+#include "unit_Item.h"
 
 namespace map {
 struct TargetInfoWindow {

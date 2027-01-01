@@ -1,6 +1,6 @@
 #pragma Otime
 // GameChapterRecord::Mvp::GetPerson
-struct Person { static void *TryGet(unsigned short) __attribute__((noinline)); };
+#include "Person.h"
 struct GameChapterRecord {
     struct Mvp {
         unsigned short person;

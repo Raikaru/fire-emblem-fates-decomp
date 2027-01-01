@@ -1,7 +1,6 @@
-#include "fn_003D5FD0.h"
+#include "UnitPool.h"
 
-__attribute__((used))
 void Unit::SetPlayerBelong(void) {
-    UnitPool* p = UnitPool::GetPlayer();
-    if (p != 0) this->belong = p->belong;
+    Unit *player = UnitPool::GetPlayer();
+    if (player != 0) belong = player->belong;
 }

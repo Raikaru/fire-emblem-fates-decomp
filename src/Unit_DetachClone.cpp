@@ -1,9 +1,8 @@
 #pragma Otime
-#include "fn_003D4DDC.h"
+#include "Unit.h"
 
-__attribute__((used))
 void Unit::DetachClone(void) {
-    if (this->clone == 0) return;
-    this->clone->clone = 0;
-    this->clone = 0;
+    if (clone == 0) return;
+    clone->clone = 0;
+    clone = 0;
 }
