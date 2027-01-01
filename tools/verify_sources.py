@@ -10,6 +10,8 @@ generated reports are internally consistent:
     source name, reference assembly);
   * every implemented source file, header, and reference assembly exists and
     contains the function's declared source name;
+  * source files follow the naming and directory rules in
+    tools/source_layout.py, and no class gains another duplicate definition;
   * committed retail anchors in config/retail_symbols.json stay inside the
     regions described by config/retail_layout.json (layout math only, no
     code.bin required);
@@ -28,6 +30,8 @@ import argparse
 import json
 from pathlib import Path
 from typing import Any
+
+from source_layout import layout_problems
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -337,6 +341,12 @@ def main() -> int:
     parser.add_argument("--layout", type=Path, default=ROOT / "config/retail_layout.json")
     parser.add_argument("--symbols", type=Path, default=ROOT / "config/retail_symbols.json")
     parser.add_argument(
+        "--layout-baseline",
+        type=Path,
+        default=ROOT / "config/layout_baseline.json",
+        help="headers and duplicate types that predate the layout rules",
+    )
+    parser.add_argument(
         "--skip-report",
         action="store_true",
         help="do not require objdiff report/dashboard artifacts",
@@ -345,9 +355,9 @@ def main() -> int:
 
     failures = Failures()
     manifest = load_json(args.manifest)
-    verify_registry_and_manifest(
-        load_json(args.implemented), manifest, failures
-    )
+    registry = load_json(args.implemented)
+    verify_registry_and_manifest(registry, manifest, failures)
+    failures.items += layout_problems(registry, load_json(args.layout_baseline))
     verify_manifest_counts(manifest, failures)
     verify_retail_anchors(load_json(args.layout), load_json(args.symbols), failures)
     if not args.skip_report:

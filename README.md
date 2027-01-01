@@ -454,11 +454,30 @@ Acceptance evidence is a window title containing `Fire Emblem Fates` and
 program ID `0004000000179800`, and service traffic. A forced stop exits with
 code 1; that is expected for this bounded GUI smoke test.
 
+## Source layout
+
+Sources are named after their retail StackTrace symbol. Lower-case namespaces
+become directories and the remaining scopes become the file name:
+`castle::Actor::GetName(void)` lives in `src/castle/Actor_GetName.cpp`, and a
+symbol without a namespace lives directly in `src/`. Destructors use
+`Class_Destructor`. When overloads or anonymous-namespace classes share a
+name, later addresses get `_2`, `_3`, and so on. A file that holds several
+functions may choose a descriptive name but follows the same directory rule.
+
+`tools/verify_sources.py` enforces this. It rejects wave, band, and `fn_`
+address names, sources missing from the registry, and new duplicate class
+definitions: extend the existing header instead of declaring another partial
+copy. Older headers and duplicates are listed in `config/layout_baseline.json`,
+which may only shrink; after fixing some, run
+`python tools/source_layout.py --shrink-baseline`. Unregistered drafts are kept
+in `src/unregistered/` and are not built.
+
 ## Adding a matched function
 
 1. Confirm the exact retail address, size, StackTrace signature, and bytes.
-2. Create a class header under `include/` and a readable source file under
-   `src/`; preserve old-style ARMCC-compatible declarations.
+2. Add the class to its header under `include/`, creating the header only if
+   the class has none, and add a source file under `src/` following the layout
+   above; preserve old-style ARMCC-compatible declarations.
 3. Add the address-named reference assembly under `asm/retail/`.
 4. Probe the source against the retail body with the `armcc_41_713` n3ds
    compiler. Use flattened includes for a reproducible scratch context.

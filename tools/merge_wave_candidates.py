@@ -14,12 +14,12 @@ from __future__ import annotations
 import argparse
 import json
 from pathlib import Path
-import re
 import struct
 from typing import Any
 
+from source_layout import slug_for, source_problem
+
 ROOT = Path(__file__).resolve().parents[1]
-_SAFE_NAME = re.compile(r"[^A-Za-z0-9_.-]+")
 
 
 def resolve(path: Path) -> Path:
@@ -32,10 +32,6 @@ def load_json(path: Path) -> dict[str, Any]:
 
 def number(value: Any) -> int:
     return int(str(value), 0)
-
-
-def slug(name: str) -> str:
-    return _SAFE_NAME.sub("_", name).strip("_.") or "wave_unit"
 
 
 def reference_text(
@@ -153,6 +149,11 @@ def main() -> int:
         source = resolve(Path(str(candidate["source"])))
         if not source.is_file():
             raise ValueError(f"{manifest}: {label} source is missing: {source}")
+        problem = source_problem(
+            source.relative_to(ROOT).as_posix(), [str(retail["name"])]
+        )
+        if problem:
+            raise ValueError(f"{manifest}: {label}: {problem}")
         for header in candidate["headers"]:
             header_path = resolve(Path(str(header)))
             if not header_path.is_file():
@@ -188,14 +189,13 @@ def main() -> int:
                 ),
                 encoding="utf-8",
             )
-        unit_name = str(
-            candidate.get("unit_name")
-            or candidate.get("name")
-            or Path(str(candidate["source"])).stem
+        source = resolve(Path(str(candidate["source"])))
+        unit_name = (
+            source.relative_to(ROOT / "src").with_suffix("").as_posix()
         )
         unit = {
             "name": unit_name,
-            "slug": slug(unit_name),
+            "slug": slug_for(unit_name),
             "state": "implemented",
             "source": str(candidate["source"]),
             "headers": [str(header) for header in candidate["headers"]],
