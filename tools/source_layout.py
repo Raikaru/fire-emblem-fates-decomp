@@ -44,6 +44,12 @@ _OPERATORS = {
 }
 
 
+# ARMCC names the function that initializes a file's globals after the file:
+# ``__sti___10_AIData_cpp`` comes from AIData.cpp.
+INITIALIZER = re.compile(r"__sti___\d+_(\w+)_cpp")
+INITIALIZER_DIRECTORY = "files"
+
+
 def scopes(retail_name: str) -> list[str]:
     """Split a demangled name into scopes, dropping its parameter list."""
     name = re.sub(r"^(?:virtual|static)\s+", "", retail_name.strip())
@@ -86,6 +92,8 @@ def _component(scope: str) -> str:
 
 def directory_for(retail_name: str) -> str:
     """Return the directory below ``src/`` ('' for the global namespace)."""
+    if INITIALIZER.fullmatch(retail_name):
+        return INITIALIZER_DIRECTORY
     result = []
     for scope in scopes(retail_name)[:-1]:
         if scope in ANONYMOUS:
@@ -98,6 +106,9 @@ def directory_for(retail_name: str) -> str:
 
 def unit_name_for(retail_name: str) -> str:
     """Return the canonical TU name, such as ``castle/Actor_GetName``."""
+    initializer = INITIALIZER.fullmatch(retail_name)
+    if initializer:
+        return f"{INITIALIZER_DIRECTORY}/{initializer.group(1)}"
     directory = directory_for(retail_name)
     named = [scope for scope in scopes(retail_name) if scope not in ANONYMOUS]
     used = len(directory.split("/")) if directory else 0
@@ -213,6 +224,10 @@ def current_state(root: Path = ROOT) -> dict[str, Any]:
         if name.startswith("include/") and PROCESS_NAME.search(path.stem):
             headers.append(name)
         for type_name in defined_types(path.read_text(encoding="utf-8")):
+            # Each source file has its own anonymous namespace, so equal names
+            # in two files are different classes.
+            if name.startswith("src/") and ANONYMOUS & set(type_name.split("::")):
+                continue
             owners[type_name].append(name)
     return {
         "process_named_headers": headers,

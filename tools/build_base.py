@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import argparse
+from concurrent.futures import ThreadPoolExecutor
 import json
 import os
 from pathlib import Path
@@ -141,6 +142,8 @@ def main() -> int:
         "building anything; exits non-zero with an actionable message when "
         "ARMCC is absent",
     )
+    parser.add_argument("--jobs", type=int, default=os.cpu_count() or 1)
+    parser.add_argument("--verbose", action="store_true", help="print each command")
     args = parser.parse_args()
 
     project = load_json(resolve(args.project))
@@ -180,16 +183,31 @@ def main() -> int:
     output_dir = resolve(args.output_dir)
     output_dir.mkdir(parents=True, exist_ok=True)
 
-    for unit in units:
+    def build(unit: dict[str, Any]) -> tuple[str, str]:
         source = resolve(Path(str(unit["source"])))
         if not source.is_file():
             raise FileNotFoundError(f"{unit['name']}: source file not found: {source}")
         output = output_dir / f"{unit.get('slug', unit['name'])}.o"
-        command = command_for(compiler, flags, source, output)
-        print(shlex.join(command))
-        if not args.dry_run:
-            subprocess.run(command, check=True, cwd=ROOT)
-            canonicalize_anonymous_symbols(output)
+        command = command_for(
+            compiler, str(unit.get("flags", flags)), source, output
+        )
+        if args.dry_run:
+            return shlex.join(command), ""
+        result = subprocess.run(command, cwd=ROOT, capture_output=True, text=True)
+        if result.returncode:
+            raise RuntimeError(
+                f"{unit['name']} does not compile:\n{shlex.join(command)}\n"
+                f"{result.stdout}{result.stderr}"
+            )
+        canonicalize_anonymous_symbols(output)
+        return shlex.join(command), result.stderr
+
+    with ThreadPoolExecutor(max_workers=args.jobs) as pool:
+        for command, warnings in pool.map(build, units):
+            if args.dry_run or args.verbose:
+                print(command)
+                if warnings:
+                    print(warnings.rstrip())
 
     if not args.dry_run:
         print(f"built {len(units)} source object(s) in {output_dir}")

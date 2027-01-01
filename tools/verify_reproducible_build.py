@@ -162,7 +162,7 @@ def build_units(
         if not source.is_file():
             raise FileNotFoundError(f"{unit['name']}: source file not found: {source}")
         output = output_dir / f"{unit.get('slug', unit['name'])}.o"
-        command = command_for(compiler, flags, source, output)
+        command = command_for(compiler, str(unit.get("flags", flags)), source, output)
         subprocess.run(command, check=True, cwd=ROOT)
         manifest[unit.get("slug", unit["name"])] = section_hashes(objcopy, output)
     return manifest
