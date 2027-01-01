@@ -21,9 +21,9 @@ jobs:
     runs-on: windows-latest
     steps:
       - name: Check out source
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: "3.11"
       - name: Check Python syntax
@@ -50,6 +50,7 @@ jobs:
               throw "build_base --check passed without ARMCC; absence reporting is broken"
             }
             Write-Host "ARMCC absence reported correctly (exit $LASTEXITCODE)."
+            exit 0  # the expected failure must not fail this step
           }
       - name: ROM-free source gate (no ROM-gated artifacts required)
         shell: pwsh

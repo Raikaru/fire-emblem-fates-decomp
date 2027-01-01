@@ -17,7 +17,7 @@ jobs:
     runs-on: [self-hosted, Windows, fates-armcc]
     steps:
       - name: Check out source
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       - name: Check runner prerequisites
         shell: pwsh
         run: |
@@ -142,7 +142,7 @@ jobs:
           }
       - name: Upload reconstruction diagnostics
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: reconstruction-diagnostics
           path: |
@@ -150,7 +150,7 @@ jobs:
             build/relinked/hybrid-link-probe/hybrid-report.json
           if-no-files-found: ignore
       - name: Upload Decomp.dev report
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: Fates_report
           path: |
@@ -161,7 +161,7 @@ jobs:
       # decomp.dev scrapes a <version>_report artifact from the default branch.
       # The USA title uses the stable "us" version slug.
       - name: Upload decomp.dev report
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: us_report
           path: build/verify/Fates_report.json
