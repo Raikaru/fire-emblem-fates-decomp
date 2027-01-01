@@ -7,12 +7,14 @@ import argparse
 import json
 import os
 from pathlib import Path
+import re
 import shlex
 import shutil
 import subprocess
 from typing import Any
 
 ROOT = Path(__file__).resolve().parents[1]
+_ANONYMOUS_HASH = re.compile(rb"(_GLOBAL__N__\d+_\w+?_cpp_)[0-9a-f]{8}")
 
 
 def resolve(path: Path) -> Path:
@@ -95,6 +97,20 @@ def command_for(
     ]
 
 
+def canonicalize_anonymous_symbols(path: Path) -> None:
+    """Zero the build-specific hash in anonymous-namespace symbol names.
+
+    ARMCC mangles an anonymous namespace as ``_GLOBAL__N__<n>_<file>_cpp_<hash>``
+    and derives the hash from the source file's modification time and the
+    working directory, so it changes with every checkout. The replacement has
+    the same length, which leaves the ELF layout and all code bytes unchanged.
+    """
+    data = path.read_bytes()
+    canonical = _ANONYMOUS_HASH.sub(rb"\g<1>00000000", data)
+    if canonical != data:
+        path.write_bytes(canonical)
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
@@ -173,6 +189,7 @@ def main() -> int:
         print(shlex.join(command))
         if not args.dry_run:
             subprocess.run(command, check=True, cwd=ROOT)
+            canonicalize_anonymous_symbols(output)
 
     if not args.dry_run:
         print(f"built {len(units)} source object(s) in {output_dir}")

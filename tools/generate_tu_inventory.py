@@ -62,9 +62,12 @@ def implemented_units(
     manifest_path: Path, registry_path: Path | None = None
 ) -> dict[str, dict[str, Any]]:
     result: dict[str, dict[str, Any]] = {}
-    candidates = old_units(manifest_path)
-    if registry_path is not None:
-        candidates.extend(old_units(registry_path))
+    # The registry is authoritative. The previous manifest is only a fallback:
+    # merging both would keep stale entries for renamed or removed units.
+    if registry_path is not None and registry_path.is_file():
+        candidates = old_units(registry_path)
+    else:
+        candidates = old_units(manifest_path)
     for unit in candidates:
         state = unit.get("state", "implemented" if unit.get("source") else "inventory")
         if state != "implemented" or not unit.get("source"):
