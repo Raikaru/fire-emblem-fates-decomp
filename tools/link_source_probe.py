@@ -97,6 +97,44 @@ def implemented_functions(
     return result
 
 
+def flatten_template_objects(
+    implemented: list[tuple[dict[str, Any], dict[str, Any], Path]],
+    work_dir: Path,
+    objdump: str,
+    objcopy: str,
+) -> list[tuple[dict[str, Any], dict[str, Any], Path]]:
+    """Give template instances a plain .text section.
+
+    ARMCC puts each template instance in its own `t.<symbol>` group section.
+    The probe works on .text, so link a copy with that section renamed.
+    """
+    result = []
+    for unit, function, object_path in implemented:
+        symbol = str(function.get("cxx_symbol", ""))
+        section = f"t.{symbol}"
+        if (
+            b"\0.text\0" not in object_path.read_bytes()
+            and section_size(objdump, object_path, section) is not None
+        ):
+            flat = work_dir / f"{object_path.stem}__flat.o"
+            subprocess.run(
+                [
+                    objcopy,
+                    "--remove-section", symbol,
+                    "--remove-section", ".ARM.exidx",
+                    "--rename-section", f"{section}=.text",
+                    str(object_path),
+                    str(flat),
+                ],
+                check=True,
+                capture_output=True,
+                text=True,
+            )
+            object_path = flat
+        result.append((unit, function, object_path))
+    return result
+
+
 def symbol_offset_for(
     function: dict[str, Any], object_path: Path, text_length: int, objdump: str
 ) -> int | None:
@@ -615,14 +653,53 @@ def undefined_object_symbols(objdump: str, object_path: Path) -> set[str]:
     }
 
 
+ARM_NOP = 0xE1A00000
+ARM_BRANCH_NEXT = 0xEAFFFFFF  # b to the instruction after this one
+
+
+def qualified_name(signature: str) -> str:
+    """Reduce a demangled or StackTrace signature to its qualified name."""
+    name = signature.replace("(anonymous namespace)", "anonymous_namespace")
+    return name.split("(", 1)[0].removeprefix("virtual ").strip()
+
+
+def retail_names(path: Path) -> dict[int, set[str]]:
+    """Map each retail function address to its StackTrace qualified names."""
+    names: dict[int, set[str]] = {}
+    for entry in load_json(path).get("entries", []):
+        names.setdefault(int(entry["address"]), set()).add(
+            qualified_name(str(entry["name"]))
+        )
+    return names
+
+
+def demangled_name(symbol: str) -> str:
+    return qualified_name(
+        subprocess.run(
+            [tool("arm-none-eabi-c++filt"), symbol],
+            check=True,
+            capture_output=True,
+            text=True,
+        ).stdout
+    )
+
+
 def retail_external_symbol_addresses(
     prepared: list[tuple[dict[str, Any], dict[str, Any], Path]],
     code: bytes,
     layout: dict[str, Any],
     objdump: str,
     objcopy: str,
+    names: dict[int, set[str]] | None = None,
+    elided: set[int] | None = None,
 ) -> dict[str, int]:
-    """Recover addresses for undefined calls/data used by source objects."""
+    """Recover addresses for undefined calls/data used by source objects.
+
+    armlink replaces a tail call with a nop when the callee is the very next
+    function in the image. The branch target is then no longer in the retail
+    bytes, so the callee is accepted only if `names` lists it at that address.
+    Such slots are added to `elided`.
+    """
     entries_by_path: dict[Path, list[tuple[dict[str, Any], dict[str, Any]]]] = {}
     for unit, function, object_path in prepared:
         entries_by_path.setdefault(object_path, []).append((unit, function))
@@ -658,6 +735,20 @@ def retail_external_symbol_addresses(
                     code[slot_offset : slot_offset + 4], "little"
                 )
                 if rel_type in {"R_ARM_CALL", "R_ARM_PC24", "R_ARM_JUMP24"}:
+                    source_instruction = int.from_bytes(
+                        text[rel_offset : rel_offset + 4], "little"
+                    )
+                    if (
+                        retail_instruction == ARM_NOP
+                        and source_instruction >> 24 == 0xEA
+                        and rel_offset + 4 == start + retail_size
+                        and demangled_name(rel_symbol)
+                        in (names or {}).get(retail_slot + 4, set())
+                    ):
+                        addresses[rel_symbol] = retail_slot + 4
+                        if elided is not None:
+                            elided.add(retail_slot)
+                        continue
                     if (retail_instruction & 0x0E000000) not in {
                         0x0A000000,
                         0x0B000000,
@@ -1437,6 +1528,10 @@ def main() -> int:
     parser.add_argument(
         "--code", type=Path, default=ROOT / "build/verify/exefs/code.bin"
     )
+    parser.add_argument(
+        "--retail-names", type=Path, default=ROOT / "build/verify/symbols.json",
+        help="StackTrace symbols used to confirm tail calls armlink replaced by a nop",
+    )
     parser.add_argument("--objects", type=Path, default=ROOT / "build/tu-base")
     parser.add_argument(
         "--work-dir", type=Path, default=ROOT / "build/relinked/source-link-probe"
@@ -1495,15 +1590,20 @@ def main() -> int:
     assembler = tool("arm-none-eabi-as")
     linker = armlink_path(project)
     work_dir.mkdir(parents=True, exist_ok=True)
+    implemented = flatten_template_objects(implemented, work_dir, objdump, objcopy)
     prepared = prepare_objects(
         implemented, objects, work_dir, assembler, objcopy, objdump
     )
+    names_path = resolve(args.retail_names)
+    elided: set[int] = set()
     extra_symbols = retail_external_symbol_addresses(
         prepared,
         code,
         layout,
         objdump,
         objcopy,
+        retail_names(names_path) if names_path.is_file() else None,
+        elided,
     )
     prepared, data, data_symbols = source_data_placements(
         prepared,
@@ -1681,6 +1781,9 @@ def main() -> int:
         if offset < 0 or offset + retail_size > len(code):
             raise ValueError(f"{unit['name']}: function range lies outside code.bin")
         expected = code[offset : offset + retail_size]
+        last_slot = address + retail_size - 4
+        if last_slot in elided and actual[-4:] == ARM_BRANCH_NEXT.to_bytes(4, "little"):
+            actual = actual[:-4] + ARM_NOP.to_bytes(4, "little")
         source_size = source_sizes.get(region, len(actual))
         if region in bounded or actual != expected:
             first_diff = next(
@@ -1713,6 +1816,8 @@ def main() -> int:
         print(f"output: {output}")
         return 1
     print(f"canonical linker checked {checked} source-backed function(s)")
+    if elided:
+        print(f"tail calls into the next function (nop in retail): {len(elided)}")
     print(f"byte-identical source sections: yes ({checked}/{checked})")
     print(f"output: {output}")
     return 0
