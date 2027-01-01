@@ -1,5 +1,5 @@
-#include "AIValueJobBand50.h"
+#include "ai_AIValue.h"
 
-unsigned short AIValue::GetJob(void) const {
-    return Job::Get(this->job);
+int ai::AIValue::GetJob(void) const {
+    return JobById(jobId);
 }

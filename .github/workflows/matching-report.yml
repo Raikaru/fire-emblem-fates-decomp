@@ -149,7 +149,7 @@ jobs:
         run: |
           New-Item -ItemType Directory -Force build\verify\diagnostics | Out-Null
           $log = "build\verify\diagnostics\reproducible-build.log"
-          & .\.venv\Scripts\python.exe tools\verify_reproducible_build.py --unit AIOrder_AIOrder --unit AIValue_Predicates --unit ActFuncRange --clean 2>&1 | Tee-Object -FilePath $log
+          & .\.venv\Scripts\python.exe tools\verify_reproducible_build.py --unit AIOrder_AIOrder --unit AIValue_Predicates --unit ActFuncRange_IsOverRange --clean 2>&1 | Tee-Object -FilePath $log
           $code = $LASTEXITCODE
           Write-Host "reproducible build probe exited with code $code (diagnostic; see log)"
           exit $code

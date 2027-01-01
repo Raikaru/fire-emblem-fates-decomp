@@ -1,5 +1,5 @@
-#include "ReliancePersonBand50.h"
+#include "reliance_Reliance.h"
 
-unsigned short Reliance::GetPerson(void) const {
-    return Person::Get(this->person);
+int reliance::Reliance::GetPerson(void) const {
+    return PersonById(personId);
 }

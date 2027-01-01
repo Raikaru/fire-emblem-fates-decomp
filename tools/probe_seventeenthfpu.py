@@ -10,9 +10,9 @@ INCLUDE = str(ROOT / "include")
 
 # (source, retail_text_bytes_little_endian)
 TARGETS = [
-    ("src/live2d_Double_toDouble.cpp", "02 0B 90 ED 1E FF 2F E1"),
+    ("src/live2d/Double_toDouble.cpp", "02 0B 90 ED 1E FF 2F E1"),
     ("src/TalkUtil_MovableObject_GetPositionX.cpp", "03 0A 90 ED 1E FF 2F E1"),
-    ("src/castle_AreaObj_GetColsRadius.cpp", "0A 0A 90 ED 1E FF 2F E1"),
+    ("src/castle/AreaObj_GetColsRadius.cpp", "0A 0A 90 ED 1E FF 2F E1"),
 ]
 
 outdir = ROOT / "build" / "probe_seventeenthfpu"
