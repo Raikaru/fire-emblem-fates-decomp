@@ -1,7 +1,10 @@
-#ifndef FATES_AUTO_CAMERA_H
-#define FATES_AUTO_CAMERA_H
+#ifndef FATES_AUTOCAMERA_H
+#define FATES_AUTOCAMERA_H
 
 struct AutoCamera {
+    unsigned char pad00[0x21];
+    unsigned char cut;  // 0x21
+
     void Leave(void);
     int GetModeType(void) const;
     int CanChangeMode(void) const;
@@ -10,9 +13,7 @@ struct AutoCamera {
     int IsHitArea(void) const;
     int IsHitFovy(void) const;
     void ChangeCut(void);
-
-    unsigned char pad[0x21];    // 0x00 - 0x20
-    unsigned char cut;          // 0x21
+    void ChangeToWinCut(int);
 };
 
 #endif

@@ -1,12 +1,5 @@
-struct FixedCamera {
-    FixedCamera(void);
-    virtual ~FixedCamera(void);
-};
-
-struct SideCamera : FixedCamera {
-    SideCamera(void) __attribute__((noinline,used));
-    virtual ~SideCamera(void);
-};
+#include "SideCamera.h"
+#include "FixedCamera.h"
 
 // Retail symbol: SideCamera::SideCamera(void)
 SideCamera::SideCamera(void) {}

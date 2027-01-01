@@ -1,7 +1,10 @@
 #ifndef FATES_PARTS_DATA_H
 #define FATES_PARTS_DATA_H
 
-#include "map_World_decls.h"
+#include "map_World.h"
+#include "BindManager.h"
+#include "SceneNode.h"
+#include "AABB.h"
 #include "UnitActor.h"
 
 struct PartsData {

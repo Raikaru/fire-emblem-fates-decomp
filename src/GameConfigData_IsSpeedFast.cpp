@@ -1,10 +1,7 @@
 #pragma Otime
+#include "GameConfigData.h"
+
 extern "C" unsigned char g_game_config[];
-struct GameConfigData {
-    unsigned char pad[0x0c];
-    unsigned char speed;
-    int IsSpeedFast(void) const __attribute__((noinline,used));
-};
 int GameConfigData::IsSpeedFast(void) const {
     if (speed == 1) {
         return 1;

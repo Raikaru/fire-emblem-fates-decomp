@@ -1,13 +1,12 @@
 #ifndef FATES_NN_NULL_DESTRUCTORS_2_H
 #define FATES_NN_NULL_DESTRUCTORS_2_H
 
+#include "nn_nex_InetAddress.h"
+
 namespace nn {
 namespace nex {
 struct ZLibPlugin {
     ~ZLibPlugin(void) __attribute__((noinline,used));
-};
-struct InetAddress {
-    ~InetAddress(void) __attribute__((noinline,used));
 };
 }
 namespace ec {

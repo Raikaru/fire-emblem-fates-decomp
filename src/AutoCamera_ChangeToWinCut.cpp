@@ -1,12 +1,8 @@
 #pragma Otime
 
-struct AutoCamera {
-    unsigned char padding[0x24];
-
-    void ChangeToWinCut(int);
-};
-
 // Retail symbol: AutoCamera::ChangeToWinCut(int)
+#include "AutoCamera.h"
+
 void AutoCamera::ChangeToWinCut(int value) {
     unsigned char mode = 2;
     *reinterpret_cast<int *>(

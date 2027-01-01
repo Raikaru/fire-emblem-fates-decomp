@@ -1,6 +1,11 @@
 #ifndef FATES_SYSTEM_ACCESSORS_H
 #define FATES_SYSTEM_ACCESSORS_H
 
+#include "nn_pia_common_InetAddress.h"
+#include "nn_pia_local_LocalNetwork.h"
+#include "nn_nex_InetAddress.h"
+#include "nn_pia_transport_Transport.h"
+
 namespace nn {
 namespace ec {
 namespace CTR {
@@ -25,38 +30,13 @@ struct ContentInfo {
 }
 }
 
-namespace nex {
-
-struct InetAddress {
-    unsigned char padding[6];
-    unsigned short port;
-    unsigned int address;
-    unsigned int GetAddress(void) const __attribute__((noinline,used));
-};
-
-}
-
 namespace pia {
-namespace common {
-
-struct InetAddress {
-    unsigned int value;
-    bool IsValidAddress(void) const __attribute__((noinline,used));
-};
-
-}
 
 namespace local {
 
 struct LocalNetworkState {
     unsigned char padding[0xc58];
     unsigned int session_id;
-};
-
-struct LocalNetwork {
-    unsigned char padding[0x14];
-    const LocalNetworkState *state;
-    unsigned int GetSessionId(void) const __attribute__((noinline,used));
 };
 
 }
@@ -66,12 +46,6 @@ namespace transport {
 struct TransportState {
     unsigned char padding[0x15c];
     int keep_alive_interval;
-};
-
-struct Transport {
-    unsigned char padding[0x2c];
-    const TransportState *state;
-    int GetKeepAliveInterval(void) const __attribute__((noinline,used));
 };
 
 } 

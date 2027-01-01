@@ -1,9 +1,7 @@
 #ifndef FATES_FIELD_OBJECT_H
 #define FATES_FIELD_OBJECT_H
 
-struct Color8 {
-    unsigned char value[4];
-};
+#include "Color8.h"
 
 struct FieldObject {
     unsigned char pad[0x8c];

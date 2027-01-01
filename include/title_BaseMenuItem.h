@@ -1,22 +1,20 @@
-#ifndef FATES_TITLE_BASE_MENU_ITEM_H
-#define FATES_TITLE_BASE_MENU_ITEM_H
+#ifndef FATES_TITLE_BASEMENUITEM_H
+#define FATES_TITLE_BASEMENUITEM_H
+
+#include "title_BaseMenu.h"
 
 namespace title {
-struct BaseMenu {
-    enum ITEM_SIZE {
-        ITEM_OTHER = 0,
-        ITEM_SMALL = 1,
-    };
-};
 
 struct BaseMenuItem {
+    unsigned char pad[0x38];
+    char name[1];
+
+    const char *GetName(void) __attribute__((noinline, used));
     int BuildH(void);
     int GetItemSize(void) const;
-    int GetWidth(BaseMenu::ITEM_SIZE size) const
-        __attribute__((noinline,used));
+    int GetWidth(BaseMenu::ITEM_SIZE size) const __attribute__((noinline, used));
 };
-}
 
+}  // namespace title
 
-extern "C" void _ZN5title12BaseMenuItemD0Ev(void*);
 #endif

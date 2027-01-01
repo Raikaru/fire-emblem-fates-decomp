@@ -1,9 +1,6 @@
 #pragma Otime
+#include "CommonWaitMessage.h"
 #include "Proc.h"
-
-struct CommonWaitMessage {
-    bool IsAlive(void) __attribute__((noinline));
-};
 
 // CommonWaitMessage::IsAlive(void)
 bool CommonWaitMessage::IsAlive(void) {

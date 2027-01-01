@@ -3,11 +3,9 @@
 
 #pragma Otime
 
+#include "FieldWorld.h"
+#include "WeaponLevel.h"
 #include "GameDialog.h"
-
-struct WeaponLevel {
-    static WeaponLevel *Get(void) __attribute__((noinline,used));
-};
 
 struct HomeButton {
     static int GetState(void) __attribute__((noinline,used));
@@ -15,17 +13,6 @@ struct HomeButton {
 
 struct Font {
     static int GetCurrent(void) __attribute__((noinline,used));
-};
-
-struct FieldWorld {
-    unsigned char pad0[0x24];
-    void *heightMap;
-    void *geometry;
-    void *collision;
-
-    static void *GetCollision(void) __attribute__((noinline,used));
-    static void *GetHeightMap(void) __attribute__((noinline,used));
-    static void *GetObjectList(void) __attribute__((noinline,used));
 };
 
 extern unsigned char g_WeaponLevel[];

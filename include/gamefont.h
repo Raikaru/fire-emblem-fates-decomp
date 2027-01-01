@@ -1,25 +1,9 @@
 #ifndef FATES_GAMEFONT_H
 #define FATES_GAMEFONT_H
 
-struct EquipSkill {
-    const wchar_t *GetName(void) const __attribute__((noinline));
-};
-
-namespace castle {
-namespace Food {
-struct Data {
-    const wchar_t *GetName(void) const __attribute__((noinline));
-};
-Data *GetData(int) __attribute__((noinline));
-}
-
-namespace Gemstone {
-struct Data {
-    const wchar_t *GetName(void) const __attribute__((noinline));
-};
-Data *GetData(int) __attribute__((noinline));
-}
-}
+#include "EquipSkill.h"
+#include "castle_Food.h"
+#include "castle_Gemstone.h"
 
 namespace GameFont {
 int GetWidth(const wchar_t *) __attribute__((noinline));

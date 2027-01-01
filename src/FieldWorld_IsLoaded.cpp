@@ -1,12 +1,5 @@
-struct FieldData {
-    bool IsLoaded(const char *) const;
-};
-
-struct FieldWorld {
-    unsigned char pad[8];
-    FieldData *data;
-    static bool IsLoaded(const char *);
-};
+#include "FieldWorld.h"
+#include "FieldData.h"
 
 extern FieldWorld *g_FieldWorld;
 

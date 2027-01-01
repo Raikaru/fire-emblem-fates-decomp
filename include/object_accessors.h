@@ -1,26 +1,9 @@
 #ifndef FATES_OBJECT_ACCESSORS_H
 #define FATES_OBJECT_ACCESSORS_H
 
-namespace nn {
-namespace math {
-struct VEC3 {
-    float x;
-    float y;
-    float z;
-};
-}
-}
+#include "nn_math_VEC3.h"
 
-struct Color8 {
-    unsigned char value[4];
-
-    Color8(const Color8 &other) {
-        value[0] = other.value[0];
-        value[1] = other.value[1];
-        value[2] = other.value[2];
-        value[3] = other.value[3];
-    }
-};
+#include "Color8.h"
 
 struct ObjectBase {
     nn::math::VEC3 GetObjectPos(void) const __attribute__((noinline,used));

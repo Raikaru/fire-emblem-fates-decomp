@@ -1,12 +1,4 @@
-namespace link {
-namespace ec {
-namespace purchase {
-struct ButtonCallback {
-    void OnTouchTrigger(void);
-};
-}
-}
-}
+#include "link_ec_purchase_ButtonCallback.h"
 
 void link::ec::purchase::ButtonCallback::OnTouchTrigger(void) {
 }

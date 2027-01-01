@@ -1,5 +1,5 @@
-#include "tiny_methods_2.h"
+#include "TalkUtil.h"
 
 float *TalkUtil::MovableObject::GetPosition(void) {
-    return this->position;
+    return &this->positionX;
 }

@@ -1,13 +1,9 @@
 #pragma Otime
+#include "IdentHash.h"
+#include "UniqueArchiveObject.h"
 
-struct IdentHash {
-    static const void *GetSurely(const char *name) __attribute__((noinline));
-};
+extern "C" void *_ZN9IdentHash9GetSurelyEPKc(const char *name) __attribute__((noinline));
 
-struct UniqueArchiveObject {
-    const void *GetSurely(const char *name) const __attribute__((noinline, used));
-};
-
-const void *UniqueArchiveObject::GetSurely(const char *name) const {
-    return IdentHash::GetSurely(name);
+void *UniqueArchiveObject::GetSurely(const char *name) const {
+    return _ZN9IdentHash9GetSurelyEPKc(name);
 }

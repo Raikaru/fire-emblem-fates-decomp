@@ -1,10 +1,5 @@
 #pragma Otime
-
-struct FieldWorld {
-    unsigned char padding[0x28];
-    void *geometry;
-    static void *GetGeometry(void);
-};
+#include "FieldWorld.h"
 
 extern FieldWorld *g_FieldWorld;
 

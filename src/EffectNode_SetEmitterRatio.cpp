@@ -1,4 +1,4 @@
-#include "effectnode_setters.h"
+#include "EffectNode.h"
 
 // Retail symbol: EffectNode::SetEmitterRatio(float)
 void EffectNode::SetEmitterRatio(float value) {

@@ -1,12 +1,8 @@
 #pragma Otime
 // nn::pia::transport::ProtocolMessageReader::GetReservedData
-namespace nn { namespace pia { namespace transport {
+#include "nn_pia_transport_ProtocolMessageReader.h"
 
-struct ProtocolMessageReader {
-    unsigned int unused;
-    const unsigned int *buffer;
-    unsigned int GetReservedData(void) const __attribute__((noinline,used));
-};
+namespace nn { namespace pia { namespace transport {
 
 static unsigned int swap16rotate(unsigned int value) {
     unsigned int swapped = ((value << 8) & 0xff00ff00) |

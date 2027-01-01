@@ -1,4 +1,4 @@
-#include "reliance_Reliance_GetLevelPoint.h"
+#include "Reliance.h"
 
 // Retail symbol: Reliance::GetLevelPoint(int) const
 unsigned char Reliance::GetLevelPoint(int index) const {

@@ -1,3 +1,6 @@
 #pragma once
 
-#include "map_World_decls.h"
+#include "map_World.h"
+#include "BindManager.h"
+#include "SceneNode.h"
+#include "AABB.h"

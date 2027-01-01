@@ -1,11 +1,6 @@
 #pragma Otime
+#include "nw_snd_SoundActor.h"
 #include "sound_2.h"
-
-namespace nw { namespace snd {
-struct SoundActor {
-    void StopAllSound(int);
-};
-}}
 
 // SoundActor3D::StopAll(int)
 void SoundActor3D::StopAll(int value) {

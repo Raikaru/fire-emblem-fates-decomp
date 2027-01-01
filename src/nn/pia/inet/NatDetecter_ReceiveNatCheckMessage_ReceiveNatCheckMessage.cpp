@@ -1,4 +1,4 @@
-#include "DirectAccessors.h"
+#include "nn_pia_inet_NatDetecter.h"
 
 nn::pia::inet::NatDetecter::ReceiveNatCheckMessage::ReceiveNatCheckMessage(void) {
     this->value0 = 0;

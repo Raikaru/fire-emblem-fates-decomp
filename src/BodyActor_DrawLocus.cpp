@@ -1,5 +1,5 @@
 #pragma Otime
-struct Color8 {};
+#include "Color8.h"
 struct Locus {
     void Draw(const Color8 &) __attribute__((noinline));
 };

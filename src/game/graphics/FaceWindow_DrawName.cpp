@@ -1,8 +1,7 @@
+#include "game_graphics_NameWindow.h"
+
 namespace game {
 namespace graphics {
-struct NameWindow {
-    void Draw(void) const;
-};
 struct FaceWindow {
     char pad[4];
     NameWindow nameWindow;   // 0x04

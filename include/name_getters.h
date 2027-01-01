@@ -1,9 +1,7 @@
+#include "Mess.h"
 #ifndef FATES_NAME_GETTERS_H
 #define FATES_NAME_GETTERS_H
 
-struct Mess {
-    static const wchar_t *Get(const char *) __attribute__((noinline));
-};
 
 struct MI_LilithMealNo {
     const wchar_t *GetName(void) __attribute__((noinline,used));

@@ -1,6 +1,8 @@
 #ifndef FATES_PACKAGE_FILE_H
 #define FATES_PACKAGE_FILE_H
 
+#include "IdentHash.h"
+
 namespace sut {
 int snprintf(char*, unsigned int, const char*, ...);
 }
@@ -17,10 +19,6 @@ struct PackageInfo {
     unsigned int dataOffset;
 };
 
-struct IdentHash {
-    PackageInfo* GetSurely(const char*) const __attribute__((noinline,used));
-    PackageInfo* GetIdent(const char*) const __attribute__((noinline,used));
-};
 
 struct PackageFileData {
     unsigned char padding[0x80];

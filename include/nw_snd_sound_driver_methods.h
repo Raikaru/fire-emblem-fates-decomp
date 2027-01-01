@@ -1,11 +1,14 @@
 #ifndef FATES_NW_SND_SOUND_DRIVER_METHODS_H
 #define FATES_NW_SND_SOUND_DRIVER_METHODS_H
 
+#include "nw_snd_internal_driver_Channel.h"
+#include "nw_snd_AuxBus.h"
+#include "nw_snd_internal_MemoryFileStream.h"
+#include "nw_snd_internal_SoundArchiveFileReader.h"
+
 namespace nw {
 namespace snd {
-enum AuxBus {
-    AuxBus_0
-};
+
 struct SequenceUserprocCallbackParam;
 struct SoundPlayer {
     char unused0[0x44];
@@ -25,20 +28,6 @@ struct ThreadStack {
     unsigned int stackBegin;
     unsigned int stackEnd;
     void Finalize(void);
-};
-struct MemoryFileStream {
-    char unused0[0x14];
-    unsigned int current;
-    unsigned int begin;
-    unsigned int end;
-    void Close(void);
-};
-struct SoundArchiveFileReader {
-    char unused0[0x38];
-    const void *stringBlock;
-    const void *infoBlock;
-    const void *archiveBlock;
-    SoundArchiveFileReader(void);
 };
 struct StreamSoundFileReader {
     unsigned int file;
@@ -66,29 +55,6 @@ struct MultiVoice {
     int GetFormat(void) const __attribute__((noinline,used));
 };
 
-struct SequenceTrack {
-    char unused0[0x1c];
-    const void *sequenceData;
-    const unsigned char *sequenceEnd;
-    char unused24[0xac];
-    short localVariables[0x18];
-    char unused100[0xc];
-    short trackVariables[0x10];
-    void SetSeqData(const void *, int);
-    short *GetVariablePtr(int);
-    void SetTrackVariable(int, short);
-    void SetLocalVariable(int, short);
-};
-struct SequenceSoundPlayer {
-    char unused0[0xd];
-    unsigned char started;
-    char unused0e[0x7a];
-    void (*sequenceUserprocCallback)(unsigned short, SequenceUserprocCallbackParam *, void *);
-    void *sequenceUserprocArg;
-    char unused90[0x40];
-    void SetSequenceUserprocCallback(void (*)(unsigned short, SequenceUserprocCallbackParam *, void *), void *);
-    void SetLocalVariable(int, short);
-};
 struct BasicSoundPlayer {
     char unused0[0x28];
     float biquadFilterValue;
@@ -98,13 +64,6 @@ struct BasicSoundPlayer {
     void SetBiquadFilter(int, float);
     void SetFxSend(AuxBus, float);
     float GetFxSend(AuxBus) const;
-};
-struct Channel {
-    char unused0[0x13e];
-    unsigned char biquadFilterIndex;
-    char unused13f[0x15];
-    float biquadFilterValue;
-    void SetBiquadFilter(int, float);
 };
 }
 }

@@ -5,7 +5,7 @@
 #include "DirectAccessors.h"
 #include "FileBase.h"
 #include "NextLayoutMethods.h"
-#include "NextLayoutMethods7.h"
+#include "AIValue.h"
 
 // The AICannon data view is intentionally limited to the fields touched by
 // GetTrick.  Its inline values occupy offsets 0x00..0x47 and the optional

@@ -5,14 +5,18 @@ namespace game {
 namespace packet {
 namespace castle {
 namespace msgdata {
+
 struct MsgDataSet {
-    char mPad0[0x28];
-    unsigned int mCount;
+    char mPad0[0x28];  // 0x00
+    unsigned int mCount;  // 0x28
+
     MsgDataSet(void);
+    void Add(MsgDataSet* item);
 };
-}
-}
-}
-}
+
+}  // namespace msgdata
+}  // namespace castle
+}  // namespace packet
+}  // namespace game
 
 #endif

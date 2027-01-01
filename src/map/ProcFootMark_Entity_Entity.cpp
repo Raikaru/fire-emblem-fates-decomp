@@ -1,4 +1,4 @@
-#include "map_ProcFootMark_Entity.h"
+#include "map_ProcFootMark.h"
 
 map::ProcFootMark::Entity::Entity(void) {
     first = 0;

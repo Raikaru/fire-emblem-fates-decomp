@@ -1,5 +1,6 @@
 #pragma Otime
-#include "CastleLowerDrawer_decls.h"
+#include "CastleLowerDrawer.h"
+#include "unit_Edit.h"
 
 struct CastleLowerDrawerStorage {
     unsigned char padding[0x7c];

@@ -1,6 +1,11 @@
 #ifndef FATES_CALLBACK_METHODS_H
 #define FATES_CALLBACK_METHODS_H
 
+#include "nn_pia_transport_PacketHandler.h"
+#include "nn_pia_inet_NexNatRelayInterface.h"
+#include "nn_pia_session_JoinMeshJob.h"
+#include "nn_nex_ServerProtocol.h"
+
 namespace nn {
 namespace nex {
 struct Message;
@@ -9,32 +14,18 @@ struct EndPoint;
 struct CallContext;
 struct UserContext;
 struct NATTraversalResult;
-struct ServerProtocol {
-    void DispatchProtocolMessageWithAttemptCount(unsigned int, Message*, Message*, bool*, int*, EndPoint*) __attribute__((noinline,used));
-};
 }
 namespace pia {
 namespace transport {
 struct StationConnectionInfo;
 struct ProtocolMessageReader;
 struct Station;
-struct PacketHandler {
-    void RelayMessage(const ProtocolMessageReader&) __attribute__((noinline,used));
-};
 struct DisconnectStationJob {
     void ProcessDisconnection(Station*) __attribute__((noinline,used));
 };
 }
 namespace inet {
-struct NexNatRelayInterface {
-    void ReportNATTraversalResultDetail(const unsigned int&, const bool&, const nn::nex::NATTraversalResult&, unsigned int&) __attribute__((noinline,used));
-};
 void ReplaceURLCompletionCallback(nn::nex::CallContext*, const nn::nex::UserContext*) __attribute__((noinline,used));
-}
-namespace session {
-struct JoinMeshJob {
-    void SetHostInfoToMonitoringData(const nn::pia::transport::StationConnectionInfo&) __attribute__((noinline,used));
-};
 }
 }
 }

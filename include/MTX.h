@@ -1,14 +1,10 @@
 #ifndef FATES_MTX_H
 #define FATES_MTX_H
 
+#include "nn_math_VEC3.h"
+
 namespace nn {
 namespace math {
-
-struct VEC3 {
-    float x;
-    float y;
-    float z;
-};
 
 // Row-major 3x4 transformation matrix; the translation vector is the third
 // column (m[0][3], m[1][3], m[2][3]).

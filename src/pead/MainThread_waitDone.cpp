@@ -1,8 +1,4 @@
-namespace pead {
-struct MainThread {
-    void waitDone(void);
-};
-}
+#include "pead_MainThread.h"
 
 __attribute__((used))
 void pead::MainThread::waitDone(void) {

@@ -1,6 +1,8 @@
 #ifndef FATES_NULL_DESTRUCTORS_2_H
 #define FATES_NULL_DESTRUCTORS_2_H
 
+#include "pead_Arena.h"
+
 namespace nn {
 namespace os {
 struct LightEvent;
@@ -23,9 +25,6 @@ namespace pead {
 template <int N>
 struct FixedSafeString {
     ~FixedSafeString(void) __attribute__((noinline,used));
-};
-struct Arena {
-    ~Arena(void) __attribute__((noinline,used));
 };
 struct HeapMgr {
     ~HeapMgr(void) __attribute__((noinline,used));

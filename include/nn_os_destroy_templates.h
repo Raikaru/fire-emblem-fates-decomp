@@ -1,6 +1,8 @@
 #ifndef FATES_NN_OS_DESTROY_TEMPLATES_H
 #define FATES_NN_OS_DESTROY_TEMPLATES_H
 
+#include "nn_os_Thread.h"
+
 namespace is {
 namespace app {
 namespace movie {
@@ -46,17 +48,6 @@ struct NexGameServerImpl;
 namespace castle {
 namespace anonymous_namespace {
 struct ProcDataStoreSendMsgCore;
-}
-}
-
-namespace nn {
-namespace os {
-struct Thread {
-    struct TypeInfo {
-        template <typename T>
-        static void Destroy(void*) __attribute__((noinline,used));
-    };
-};
 }
 }
 

@@ -1,12 +1,9 @@
 // Retail symbol: event::SetUnit2(const Unit*)
+#include "event_Unit2Holder.h"
 
 struct Unit;
 
 namespace event {
-struct Unit2Holder {
-    Unit* unit;
-    Unit* unit2;
-};
 
 extern Unit2Holder g_pUnit2;
 

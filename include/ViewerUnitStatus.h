@@ -9,9 +9,11 @@ extern void ViewerUnitStatusHideHelpImpl(void *) __attribute__((noinline));
 
 struct ViewerUnitStatus {
     struct AbilityWindow {
-        unsigned char state;
-        void ToDetail(bool) __attribute__((noinline));
-        void ToSimple(bool) __attribute__((noinline));
+    unsigned char state;
+
+    void ToDetail(bool) __attribute__((noinline));
+    void ToSimple(bool) __attribute__((noinline));
+    void Free(void) __attribute__((noinline));
     };
 
     void HideHelp(void) __attribute__((noinline));

@@ -1,15 +1,7 @@
+#include "Stream.h"
+#include "unit_Edit.h"
 #include "ProfilePool.h"
 #include "GameProfile.h"
-
-struct Stream {
-    void WriteByte(unsigned char);
-};
-
-namespace unit {
-struct Edit {
-    void Serialize(Stream*) const __attribute__((noinline,used));
-};
-}
 
 #pragma Otime
 void ProfilePool::Serialize(Stream* stream) const {

@@ -1,13 +1,10 @@
 #ifndef FATES_CASTLE_ACCESSORY_DECLS_H
 #define FATES_CASTLE_ACCESSORY_DECLS_H
 
-struct StructList {
-    int GetIndex(const void *) const __attribute__((noinline));
-};
+#include "StructList.h"
+#include "AccessoryData.h"
 
 extern StructList g_AccessoryStructList;
-
-struct AccessoryData {};
 
 namespace castle {
 

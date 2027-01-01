@@ -1,6 +1,8 @@
 #ifndef FATES_SETTER_METHODS_H
 #define FATES_SETTER_METHODS_H
 
+#include "nn_nex_PseudoGlobalVariable.h"
+
 struct SendMultiParameter;
 
 namespace nw {
@@ -36,12 +38,6 @@ struct NintendoProtocolFoundationDDLDeclarations;
 struct DDLDeclarations;
 struct DynamicRunTimeInterface;
 
-template <typename T>
-struct PseudoGlobalVariable {
-    void *unused;
-    PseudoGlobalVariableRoot *next;
-    void SetNext(PseudoGlobalVariableRoot *);
-};
 }
 }
 

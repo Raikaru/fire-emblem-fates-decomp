@@ -1,5 +1,5 @@
-#include "DirectMethodConstructors.h"
+#include "FrameManager.h"
 
 void FrameManager::LayoutItem::SetColor(Color8 value) {
-    color.value = value.value;
+    color = value;
 }

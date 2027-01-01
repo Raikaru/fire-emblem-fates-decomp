@@ -1,5 +1,5 @@
 #pragma Otime
-namespace Mess { const wchar_t *Get(const char *) __attribute__((noinline)); }
+#include "Mess.h"
 struct ASBU_Acce {
     const wchar_t *GetName(void) const __attribute__((noinline,used));
 };

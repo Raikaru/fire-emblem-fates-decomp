@@ -1,18 +1,7 @@
 #pragma Otime
+#include "util_Curve_Type.h"
 #include "MI_FoodMenuNothing.h"
-
-namespace util {
-namespace Curve {
-enum Type { Type0 = 0 };
-}
-}
-
-namespace FrameManager {
-struct Layout {
-    void DeleteTitleItems(void) __attribute__((noinline));
-    void Show(int, util::Curve::Type) __attribute__((noinline));
-};
-}
+#include "FrameManager.h"
 
 extern void *g_FrameManagerState;
 

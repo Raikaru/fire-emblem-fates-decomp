@@ -4,7 +4,7 @@
 struct Unit;
 
 struct Force {
-    enum Type { Type0 };
+    enum Type { Type0 = 0, Type1 = 1, Type2 = 2 };
 
     Unit *first;                  // 0x00: Unit::GetNext
     Unit *last;                   // 0x04: Unit::GetPrev

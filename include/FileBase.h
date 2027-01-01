@@ -1,6 +1,8 @@
 #ifndef FATES_FILE_BASE_H
 #define FATES_FILE_BASE_H
 
+struct FileObject;
+
 struct FileObject {
     unsigned char pad[0x70];
     void *data;          // 0x70
@@ -27,13 +29,14 @@ struct FileBase {
     unsigned char pad[4];
     FileObject *object;  // 0x04
 
-    void *GetFileData(void) __attribute__((noinline,used));
+    void *GetFileData(void) __attribute__((noinline, used));
     const char *GetFilePath(void) const;
-    unsigned int GetFileSize(void) const __attribute__((noinline,used));
+    unsigned int GetFileSize(void) const __attribute__((noinline, used));
     int IsAsyncLoading(void) const;
-    int IsDone(void) const;
-    void SetFileCache(FileCache::Level level) __attribute__((noinline,used));
-    void SetFilePrior(FilePrior::Level level) __attribute__((noinline,used));
+    bool IsDone(void) const;
+    void SetFileCache(FileCache::Level level) __attribute__((noinline, used));
+    void SetFilePrior(FilePrior::Level level) __attribute__((noinline, used));
+    void Free(void);
 };
 
 #endif

@@ -1,15 +1,7 @@
 #ifndef FATES_CASTLE_AREAOBJ_H
 #define FATES_CASTLE_AREAOBJ_H
 
-namespace nn {
-namespace math {
-struct VEC3 {
-    float x;
-    float y;
-    float z;
-};
-}
-}
+#include "nn_math_VEC3.h"
 
 namespace castle {
 struct AreaObj {

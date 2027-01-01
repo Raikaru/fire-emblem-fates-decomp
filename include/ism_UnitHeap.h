@@ -1,7 +1,8 @@
-#ifndef FATES_ISM_UNIT_HEAP_H
-#define FATES_ISM_UNIT_HEAP_H
+#ifndef FATES_ISM_UNITHEAP_H
+#define FATES_ISM_UNITHEAP_H
 
 namespace ism {
+
 struct UnitHeap {
     struct HeapManager {
         unsigned int unused0[2];   // 0x00 .. 0x04
@@ -12,12 +13,16 @@ struct UnitHeap {
         unsigned int startAddress; // 0x18
     };
 
-    void *unused_0;           // 0x00
-    HeapManager *heap;        // 0x04
+    void *unused_0;  // 0x00
+    HeapManager *heap;  // 0x04: 
+
     int GetTotalSize(void) const;
     int GetMemBlockSize(const void *block) const;
     int GetTotalFreeSize(void) const;
     int GetTotalUsableSize(void) const;
+    void *GetStartAddress(void) const __attribute__((noinline, used));
 };
-}
+
+}  // namespace ism
+
 #endif

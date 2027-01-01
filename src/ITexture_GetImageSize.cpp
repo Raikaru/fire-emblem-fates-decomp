@@ -1,13 +1,6 @@
 #pragma Otime
-
-namespace TexFormat {
-enum Type { Value };
-}
-
-struct ITexture {
-    static int GetImageSize(int, int, TexFormat::Type, int);
-    int GetImageSize(void) const;
-};
+#include "ITexture.h"
+#include "TexFormat_Type.h"
 
 int ITexture::GetImageSize(void) const {
     unsigned int address = reinterpret_cast<unsigned int>(this);

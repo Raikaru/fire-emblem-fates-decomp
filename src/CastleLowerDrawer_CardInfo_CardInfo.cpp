@@ -1,5 +1,6 @@
 #pragma Otime
-#include "CastleLowerDrawer_decls.h"
+#include "CastleLowerDrawer.h"
+#include "unit_Edit.h"
 
 // CastleLowerDrawer::CardInfo::CardInfo(void)
 CastleLowerDrawer::CardInfo::CardInfo(void) {

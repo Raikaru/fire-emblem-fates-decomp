@@ -1,21 +1,13 @@
 #ifndef FATES_PROFILE_POOL_H
 #define FATES_PROFILE_POOL_H
 
+#include "game_packet_Castle.h"
 #include "unit_Identifier.h"
 
 struct Stream;
 
 namespace unit {
 struct Edit;
-}
-
-namespace game {
-namespace packet {
-struct Castle {
-    unsigned char padding[0x98];
-    unit::Identifier identifier;
-};
-}
 }
 
 struct ProfilePoolNode {

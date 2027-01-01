@@ -1,9 +1,10 @@
+#include "Mess.h"
 #ifndef FATES_SORTIE_STRINGS_H
 #define FATES_SORTIE_STRINGS_H
 
-namespace Mess {
-const char *Get(const char *) __attribute__((noinline));
-}
+#include "sortie_skill_CommonMenuItem.h"
+#include "sortie_Sequence.h"
+
 
 namespace GameFontHelper {
 namespace EquipSkill {
@@ -15,57 +16,57 @@ namespace sortie {
 namespace {
 
 struct SaveItem {
-    const char *GetHelp(void) __attribute__((noinline, used));
-    const char *GetName(void) __attribute__((noinline, used));
+    const wchar_t *GetHelp(void) __attribute__((noinline, used));
+    const wchar_t *GetName(void) __attribute__((noinline, used));
 };
 
 struct SkillItem {
-    const char *GetHelp(void) __attribute__((noinline, used));
-    const char *GetName(void) __attribute__((noinline, used));
+    const wchar_t *GetHelp(void) __attribute__((noinline, used));
+    const wchar_t *GetName(void) __attribute__((noinline, used));
 };
 
 struct TakeOffItem {
-    const char *GetName(void) __attribute__((noinline, used));
+    const wchar_t *GetName(void) __attribute__((noinline, used));
 };
 
 struct SortItem {
-    const char *GetName(void) __attribute__((noinline, used));
+    const wchar_t *GetName(void) __attribute__((noinline, used));
 };
 
 struct EquipItem {
-    const char *GetName(void) __attribute__((noinline, used));
+    const wchar_t *GetName(void) __attribute__((noinline, used));
 };
 
 struct TradeItem {
-    const char *GetHelp(void) __attribute__((noinline, used));
-    const char *GetName(void) __attribute__((noinline, used));
+    const wchar_t *GetHelp(void) __attribute__((noinline, used));
+    const wchar_t *GetName(void) __attribute__((noinline, used));
 };
 
 struct ReciveItem {
-    const char *GetName(void) __attribute__((noinline, used));
+    const wchar_t *GetName(void) __attribute__((noinline, used));
 };
 
 struct IntegrateItem {
-    const char *GetName(void) __attribute__((noinline, used));
+    const wchar_t *GetName(void) __attribute__((noinline, used));
 };
 
 struct UseItem {
-    const char *GetName(void) __attribute__((noinline, used));
+    const wchar_t *GetName(void) __attribute__((noinline, used));
 };
 
 struct StoreItem {
-    const char *GetHelp(void) __attribute__((noinline, used));
-    const char *GetName(void) __attribute__((noinline, used));
+    const wchar_t *GetHelp(void) __attribute__((noinline, used));
+    const wchar_t *GetName(void) __attribute__((noinline, used));
 };
 
 struct EntrustItem {
-    const char *GetHelp(void) __attribute__((noinline, used));
-    const char *GetName(void) __attribute__((noinline, used));
+    const wchar_t *GetHelp(void) __attribute__((noinline, used));
+    const wchar_t *GetName(void) __attribute__((noinline, used));
 };
 
 struct PropertyItem {
-    const char *GetHelp(void) __attribute__((noinline, used));
-    const char *GetName(void) __attribute__((noinline, used));
+    const wchar_t *GetHelp(void) __attribute__((noinline, used));
+    const wchar_t *GetName(void) __attribute__((noinline, used));
 };
 
 struct SkillSubMenuItem {
@@ -86,17 +87,8 @@ struct UnitSelectWholeMenuItem {
 
 }
 namespace util {
-const char *GetBackDialogMessage(void) __attribute__((noinline, used));
+const wchar_t *GetBackDialogMessage(void) __attribute__((noinline, used));
 }
-namespace skill {
-struct CommonMenuItem {
-    int BuildW(void) __attribute__((noinline, used));
-};
-}
-struct Sequence {
-    static void Decide(void) __attribute__((noinline, used));
-    static int IsDecide(void) __attribute__((noinline, used));
-};
 }
 
 #endif

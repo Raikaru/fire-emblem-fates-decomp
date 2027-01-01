@@ -1,10 +1,8 @@
 #ifndef FATES_MAP_DATA_FILE_H
 #define FATES_MAP_DATA_FILE_H
 
-struct UniqueArchiveObject {
-    void* GetSurely(const char*) const __attribute__((noinline,used));
-    void* TryGet(const char*) const __attribute__((noinline,used));
-};
+#include "UniqueArchiveObject.h"
+
 
 struct MapDataFile {
     unsigned char padding[4];

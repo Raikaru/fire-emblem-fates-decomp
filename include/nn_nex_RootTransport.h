@@ -1,5 +1,5 @@
-#ifndef FATES_NN_NEX_ROOT_TRANSPORT_H
-#define FATES_NN_NEX_ROOT_TRANSPORT_H
+#ifndef FATES_NN_NEX_ROOTTRANSPORT_H
+#define FATES_NN_NEX_ROOTTRANSPORT_H
 
 namespace nn {
 namespace nex {
@@ -7,9 +7,10 @@ namespace nex {
 struct RootTransport {
     void* GetRelay(void);
     void* GetRouter(void);
+    void ClearPacketInPacketBufferPool(void) __attribute__((noinline, used));
 };
 
-}
-}
+}  // namespace nex
+}  // namespace nn
 
 #endif

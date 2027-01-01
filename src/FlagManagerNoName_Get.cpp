@@ -1,6 +1,7 @@
 #pragma Otime
 // FlagManagerNoName::Get
-struct FlagManagerNoName { void *vtable; unsigned char *flags; unsigned int count; int Get(int) const __attribute__((noinline,used)); };
+#include "FlagManagerNoName.h"
+
 int FlagManagerNoName::Get(int id) const {
     unsigned char *value = flags;
     unsigned int one = 1;

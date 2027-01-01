@@ -2,7 +2,7 @@
 #define FATES_MRTM_MARRIAGE_COMMUNITY_H
 
 struct MRTM_MarriageCommunity {
-    const char *GetName(void);
+    const wchar_t *GetName(void);
 };
 
 #endif

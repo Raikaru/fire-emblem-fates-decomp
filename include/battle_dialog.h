@@ -1,5 +1,9 @@
+#include "Mess.h"
 #ifndef FATES_BATTLE_DIALOG_H
 #define FATES_BATTLE_DIALOG_H
+
+#include "GameDialogItemNo.h"
+#include "FoodMenuMultiple.h"
 
 extern void *g_BattleController;
 extern unsigned char g_BattleState[];
@@ -29,17 +33,5 @@ struct CameraButtonProc {
     void Persistent(void) __attribute__((noinline));
 };
 
-struct FoodMenuMultiple {
-    int IsFood1Select(void) __attribute__((noinline));
-};
-
-struct Mess {
-    static const wchar_t *Get(const char *) __attribute__((noinline));
-};
-
-struct GameDialogItemNo {
-    int ACall(void) __attribute__((noinline));
-    const wchar_t *GetName(void) __attribute__((noinline));
-};
 
 #endif

@@ -1,14 +1,8 @@
-struct Stream {
-    void WriteByte(unsigned char value);
-    void WriteLong(unsigned int value);
-    void WriteBlock(const void *data, unsigned int size);
-};
 
 #pragma Otime
+#include "Stream.h"
 
-struct Color8 {
-    unsigned char value[4];
-};
+#include "Color8.h"
 
 template <class T>
 struct VariableSizeDataManager {

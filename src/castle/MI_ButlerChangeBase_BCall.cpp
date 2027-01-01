@@ -1,4 +1,4 @@
-#include "castle_MI_decls_2.h"
+#include "castle_MI_ButlerChangeBase.h"
 
 namespace castle {
 

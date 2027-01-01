@@ -1,8 +1,5 @@
+#include "Stream.h"
 #include "RandomSeed.h"
-
-struct Stream {
-    void WriteLong(unsigned int);
-};
 
 #pragma Otime
 void RandomSeed::Serialize(Stream* stream) const {

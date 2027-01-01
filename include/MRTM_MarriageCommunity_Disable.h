@@ -4,7 +4,7 @@
 struct MRTM_MarriageCommunity_Disable {
     int BuildAttribute(void);
     int ACall(void);
-    const char *GetName(void);
+    const wchar_t *GetName(void);
 };
 
 #endif

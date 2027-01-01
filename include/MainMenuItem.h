@@ -1,17 +1,13 @@
-#ifndef FATES_MAIN_MENU_ITEM_H
-#define FATES_MAIN_MENU_ITEM_H
+#ifndef FATES_MAINMENUITEM_H
+#define FATES_MAINMENUITEM_H
 
-namespace game {
-namespace graphics {
-struct SplitWindow {
-    enum Type {
-        type_0 = 0,
-    };
-};
-}
-}
+#include "game_graphics_SplitWindow.h"
 
 struct MainMenuItem {
+    unsigned char pad[0xc];
+    void *menu;
+
+    void *GetMenu(void) __attribute__((noinline, used));
     int BCall(void);
     int GetOnX(void);
     int GetOnY(void);

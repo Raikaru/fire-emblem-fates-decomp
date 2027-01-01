@@ -1,6 +1,14 @@
 #ifndef FATES_NN_NEX_CALLBACKS_H
 #define FATES_NN_NEX_CALLBACKS_H
 
+#include "nn_nex_Job.h"
+#include "nn_nex_TransportAdapter.h"
+#include "nn_nex_ThreadVariableRoot.h"
+#include "nn_nex_StepSequenceJob.h"
+#include "nn_nex_HttpEventListener.h"
+#include "nn_nex_ConnectionOrientedStream.h"
+#include "nn_nex_ClientProtocolRequestBroker.h"
+
 namespace nn {
 namespace nex {
 struct Credentials;
@@ -9,33 +17,11 @@ struct Protocol;
 struct EndPoint;
 struct StationURL;
 struct HttpConnection;
-struct TransportAdapter {
-    void ReleaseAddress(const StationURL&) __attribute__((noinline,used));
-};
 struct StreamManager {
     void SetCredentials(Credentials*) __attribute__((noinline,used));
 };
-struct StepSequenceJob {
-    void AddActivity(const wchar_t*) __attribute__((noinline,used));
-};
-struct ThreadVariableRoot {
-    void ClearValue(unsigned int) __attribute__((noinline,used));
-};
-struct Job {
-    void AddActivity(const wchar_t*) __attribute__((noinline,used));
-};
 struct EndPoint {
     void SignalFaultEvent(unsigned int, bool) __attribute__((noinline,used));
-};
-struct ClientProtocolRequestBroker {
-    void UnregisterProtocol(Protocol*) __attribute__((noinline,used));
-};
-struct ConnectionOrientedStream {
-    void AddCIDEndPointAssociation(unsigned int, EndPoint*) __attribute__((noinline,used));
-    void AddPIDEndPointAssociation(unsigned int, EndPoint*) __attribute__((noinline,used));
-};
-struct HttpEventListener {
-    void ProcessResponseHeader(HttpConnection*, int) __attribute__((noinline,used));
 };
 }
 }

@@ -1,5 +1,7 @@
 #pragma once
 
+#include "MoLiveReaderCtr.h"
+
 // Retail symbol: MoLiveReaderCtr::GetPosition(void) const /
 // MoLiveReaderCtr::IsEndOfStream(void) const.
 // The call shape is ldr r1,[r0,#8]; ldr r0,[r0,#4]; ldr r1,[r1,#0x14|0x1c];
@@ -17,12 +19,4 @@ struct StreamVtbl {
     void *v6;    // slot 6
     void *v7;    // slot 7 (IsEndOfStream)
     void *v8;    // slot 8
-};
-
-struct MoLiveReaderCtr {
-    void *reader;    // 0x00
-    void *stream;    // 0x04
-    StreamVtbl *vtbl;    // 0x08
-    void *GetPosition(void) const;
-    bool IsEndOfStream(void) const;
 };

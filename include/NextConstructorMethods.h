@@ -1,15 +1,8 @@
 #ifndef FATES_NEXT_CONSTRUCTOR_METHODS_H
 #define FATES_NEXT_CONSTRUCTOR_METHODS_H
 
-
-namespace pead {
-struct Arena {
-    unsigned int value0;
-    unsigned int value4;
-    unsigned char value8;
-    Arena(void) __attribute__((noinline,used));
-};
-}
+#include "InfoHelp.h"
+#include "pead_Arena.h"
 
 namespace castle {
 struct Golem {
@@ -36,13 +29,5 @@ struct Stock {
 }
 }
 }
-
-struct InfoHelp {
-    unsigned char padding[8];
-    unsigned int value8;
-    unsigned int valuec;
-    unsigned int value10;
-    void Reset(void) __attribute__((noinline,used));
-};
 
 #endif

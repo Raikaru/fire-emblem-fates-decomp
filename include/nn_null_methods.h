@@ -1,24 +1,22 @@
 #ifndef FATES_NN_NULL_METHODS_H
 #define FATES_NN_NULL_METHODS_H
 
+#include "nn_pia_transport_Protocol.h"
+#include "nn_pia_session_ProcessHostMigrationJob.h"
+#include "nn_nex_Job.h"
+#include "nn_pia_transport_TransportThreadStream.h"
+#include "nn_pia_transport_ConnectStationJob.h"
+#include "nn_pia_session_JoinMeshJob.h"
+#include "nn_nex_TransportAdapter.h"
+#include "nn_nex_ThreadVariableRoot.h"
+
 namespace nn {
 namespace nex {
-struct TransportAdapter {
-    void Load(void) __attribute__((noinline,used));
-    void Unload(void) __attribute__((noinline,used));
-};
-struct ThreadVariableRoot {
-    void ResetValues(void) __attribute__((noinline,used));
-};
 struct EncryptionAlgorithm {
     void KeyHasChanged(void) __attribute__((noinline,used));
 };
 struct KeyedChecksumAlgorithm {
     void KeyHasChanged(void) __attribute__((noinline,used));
-};
-struct Job {
-    void TestSuspendedJobState(void) __attribute__((noinline,used));
-    void CancelJob(void) __attribute__((noinline,used));
 };
 struct Platform {
     void Breakpoint(void) __attribute__((noinline,used));
@@ -39,25 +37,8 @@ struct StepSequenceJob {
 };
 }
 namespace session {
-struct JoinMeshJob {
-    void CleanupImpl(void) __attribute__((noinline,used));
-};
 struct CreateMeshJob {
     void CleanupImpl(void) __attribute__((noinline,used));
-};
-struct ProcessHostMigrationJob {
-    void CleanupImpl(void) __attribute__((noinline,used));
-};
-}
-namespace transport {
-struct ConnectStationJob {
-    void CleanupImpl(void) __attribute__((noinline,used));
-};
-struct TransportThreadStream {
-    void OnStartup(void) __attribute__((noinline,used));
-};
-struct Protocol {
-    void Cleanup(void) __attribute__((noinline,used));
 };
 }
 }

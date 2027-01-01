@@ -1,4 +1,4 @@
-#include "castle_BuildingDispos_decls_2.h"
+#include "castle_BuildingDispos.h"
 
 namespace castle {
 

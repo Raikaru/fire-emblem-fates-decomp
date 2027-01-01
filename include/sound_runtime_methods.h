@@ -1,11 +1,14 @@
 #ifndef FATES_SOUND_RUNTIME_METHODS_H
 #define FATES_SOUND_RUNTIME_METHODS_H
 
+#include "nw_snd_internal_FsFileStream.h"
+#include "nw_snd_AuxBus.h"
+#include "nw_snd_internal_driver_Channel.h"
+#include "nn_snd_CTR_WaveBuffer.h"
+
 namespace nw {
 namespace snd {
-enum AuxBus {
-    AuxBus_0
-};
+
 namespace internal {
 namespace driver {
 struct StreamBufferPool {
@@ -16,11 +19,6 @@ struct StreamBufferPool {
     void Finalize(void);
 };
 }
-struct BasicSound {
-    char unused0[0xe0];
-    float fxSend[4];
-    void SetFxSend(AuxBus, float);
-};
 struct LoadItemInfo {
     int state;
     unsigned int value;
@@ -41,13 +39,6 @@ struct CachedFileStream {
     void SetCacheBuffer(void *, unsigned int);
 };
 namespace driver {
-struct SequenceTrack {
-    char unused0[0xfe];
-    unsigned char biquadFilterIndex;
-    char unusedff[9];
-    float biquadFilterValue;
-    void SetBiquadFilter(int, float);
-};
 struct ChannelManager {
     unsigned int GetRequiredMemSize(int);
 };
@@ -60,15 +51,6 @@ struct HardwareManager {
 };
 struct MultiVoiceManager {
     unsigned int GetRequiredMemSize(int);
-};
-struct Channel {
-    char unused0[0x13b];
-    unsigned char sweepEnabled;
-    char unused13c[0x2c];
-    float sweepParam;
-    unsigned int sweepValue;
-    unsigned int sweepPeriod;
-    void SetSweepParam(float, int, bool);
 };
 }
 struct PoolImpl {
@@ -83,23 +65,8 @@ struct FrameHeap {
     unsigned char *current;
     FrameHeap(void);
 };
-struct FsFileStream {
-    char unused0[0x3c];
-    unsigned int position;
-    unsigned int base;
-    unsigned int Tell(void) const;
-};
 }
 }
 }
 
-namespace nn {
-namespace snd {
-namespace CTR {
-struct WaveBuffer {
-    WaveBuffer(void);
-};
-}
-}
-}
 #endif

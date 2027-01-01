@@ -5,7 +5,7 @@ struct MI_MagicCardShopBuyNo {
     ~MI_MagicCardShopBuyNo(void);
     int ACall(void);
     int BCall(void);
-    const char *GetName(void);
+    const wchar_t *GetName(void);
 };
 
 #endif

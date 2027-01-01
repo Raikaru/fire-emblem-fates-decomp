@@ -1,14 +1,8 @@
 #pragma Otime
 // nn::pia::transport::TransportThreadStream::GetLastResult
-namespace nn { namespace pia { namespace transport {
+#include "nn_pia_transport_TransportThreadStream.h"
 
-struct TransportThreadStream {
-    unsigned char pad[0x58];
-    unsigned char state;
-    unsigned char pad2[7];
-    unsigned int result;
-    unsigned int GetLastResult(void) const __attribute__((noinline,used));
-};
+namespace nn { namespace pia { namespace transport {
 
 unsigned int TransportThreadStream::GetLastResult(void) const {
     if (state == 1 || state == 3)

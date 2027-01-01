@@ -1,6 +1,8 @@
 #ifndef FATES_NN_NEX_PROTOCOL_CALLBACKS_H
 #define FATES_NN_NEX_PROTOCOL_CALLBACKS_H
 
+#include "nn_nex_NATTraversalRelayProtocol.h"
+
 namespace nn {
 namespace nex {
 struct Message;
@@ -9,12 +11,6 @@ struct StationURL;
 struct DateTime;
 struct String;
 template <typename T> struct qList;
-struct NATTraversalRelayProtocol {
-    void GetRelaySignatureKey(int*, DateTime*, String*, unsigned short*, int*, unsigned int*) __attribute__((noinline,used));
-    void RequestProbeInitiation(const qList<StationURL>&) __attribute__((noinline,used));
-    void RequestProbeInitiationExt(const qList<StationURL>&, const StationURL&) __attribute__((noinline,used));
-    void ReportNATTraversalResultDetail(const unsigned int&, const bool&, const int&, const unsigned int&) __attribute__((noinline,used));
-};
 struct NATTraversalProtocolClient {
     void ProtoReturn_ReportNATProperties(Message*, ProtocolCallContext*) __attribute__((noinline,used));
     void ProtoReturn_ReportNATTraversalResult(Message*, ProtocolCallContext*) __attribute__((noinline,used));

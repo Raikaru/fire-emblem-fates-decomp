@@ -1,8 +1,6 @@
 #pragma Otime
+#include "AIThink.h"
 #include "Unit.h"
-struct AIThink {
-    int IsHealRodPermission(Unit *) __attribute__((noinline, used));
-};
 // Retail symbol: AIThink::IsHealRodPermission(Unit*)
 int AIThink::IsHealRodPermission(Unit *unit) {
     if (unit->status[0] & 4)

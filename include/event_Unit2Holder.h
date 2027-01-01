@@ -16,5 +16,4 @@ extern Unit2Holder g_pUnit2;
 Unit* GetUnit2(void);
 }
 
-
 #endif // FATES_EVENT_UNIT2_HOLDER_H

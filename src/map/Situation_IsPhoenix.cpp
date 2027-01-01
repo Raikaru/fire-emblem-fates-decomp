@@ -1,16 +1,9 @@
 #pragma Otime
 // map::Situation::IsPhoenix(void) const
-struct GameUserData {
-    unsigned char pad[0x28];
-    unsigned int flags;
-    static GameUserData *Get(void) __attribute__((noinline));
-};
+#include "map_Situation.h"
+#include "GameUserData.h"
+
 namespace map {
-struct Situation {
-    bool IsPhoenix(void) const __attribute__((noinline,used));
-    unsigned char values[4];
-    unsigned int flags;
-};
 bool Situation::IsPhoenix(void) const {
     if ((flags & 0x80000u) != 0)
         return false;

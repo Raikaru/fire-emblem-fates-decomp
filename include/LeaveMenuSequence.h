@@ -1,8 +1,9 @@
-#ifndef FATES_LEAVE_MENU_SEQUENCE_H
-#define FATES_LEAVE_MENU_SEQUENCE_H
+#ifndef FATES_LEAVEMENUSEQUENCE_H
+#define FATES_LEAVEMENUSEQUENCE_H
 
 struct LeaveMenuSequence {
     void Exit(void);
+    void CreateMenu(void);
 };
 
 #endif

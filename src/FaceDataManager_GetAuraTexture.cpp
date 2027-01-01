@@ -1,4 +1,6 @@
 #pragma Otime
+#include "FaceDataManager.h"
+
 namespace TextureCoordinate {
 struct File {};
 
@@ -17,10 +19,6 @@ Position *GetPosition(const char *) __attribute__((noinline));
 }
 
 extern unsigned char g_FaceTextureState[];
-
-struct FaceDataManager {
-    void *GetAuraTexture(void) __attribute__((noinline,used));
-};
 
 void *FaceDataManager::GetAuraTexture(void) {
     TextureCoordinate::Position *position =

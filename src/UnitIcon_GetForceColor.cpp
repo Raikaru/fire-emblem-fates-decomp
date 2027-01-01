@@ -1,5 +1,5 @@
 #pragma Otime
-namespace Force { enum Type { TYPE0, TYPE1, TYPE2 }; }
+#include "Force.h"
 struct UnitIcon {
     static int GetForceColor(Force::Type force, bool isPlayer) __attribute__((noinline,used));
 };

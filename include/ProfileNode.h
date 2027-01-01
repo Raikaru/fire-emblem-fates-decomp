@@ -1,10 +1,13 @@
-#ifndef FATES_PROFILE_NODE_H
-#define FATES_PROFILE_NODE_H
+#ifndef FATES_PROFILENODE_H
+#define FATES_PROFILENODE_H
 
 struct ProfileNode {
-    unsigned char padding[0x20];
-    wchar_t name[1];
-    const wchar_t* GetName(void) const __attribute__((noinline,used));
+    unsigned char pad00[0xC];
+    unsigned char valuec;  // 0x0C
+    unsigned char pad0D[0x13];
+    wchar_t name[1];  // 0x20
+
+    const wchar_t* GetName(void) const __attribute__((noinline, used));
 };
 
 #endif

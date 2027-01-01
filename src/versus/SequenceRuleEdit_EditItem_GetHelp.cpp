@@ -1,10 +1,4 @@
-namespace versus {
-struct SequenceRuleEdit {
-    struct EditItem {
-        int GetHelp(void);
-    };
-};
-}
+#include "versus_SequenceRuleEdit.h"
 
 namespace versus {
 __attribute__((used))

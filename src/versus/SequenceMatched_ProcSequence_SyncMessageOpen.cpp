@@ -1,10 +1,7 @@
 #pragma Otime
-struct Mess {
-    static const wchar_t *Get(const char *) __attribute__((noinline));
-};
-struct CommonWaitMessage {
-    static void Open(const wchar_t *) __attribute__((noinline));
-};
+#include "Mess.h"
+#include "CommonWaitMessage.h"
+
 namespace versus {
 namespace SequenceMatched {
 namespace c13 {

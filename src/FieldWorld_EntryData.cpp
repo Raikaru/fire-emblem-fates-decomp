@@ -1,12 +1,5 @@
-struct FieldData {
-    void *EntryData(const char *) const;
-};
-
-struct FieldWorld {
-    unsigned char pad[8];
-    FieldData *data;
-    static void *EntryData(const char *);
-};
+#include "FieldWorld.h"
+#include "FieldData.h"
 
 extern FieldWorld *g_FieldWorld;
 

@@ -1,9 +1,7 @@
+#include "Mess.h"
 #ifndef FATES_CAPABILITY_H
 #define FATES_CAPABILITY_H
 
-namespace Mess {
-const wchar_t* Get(const char* id) __attribute__((noinline,used));
-}
 
 struct Capability {
     enum Type {

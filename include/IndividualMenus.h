@@ -23,7 +23,7 @@ struct IndividualSettingMenu {
 struct IndividualAnimeMenuItem : UnitMenuItem {
     int GetNum(void);
     int GetValue(void);
-    const char* GetSubName(int);
+    const wchar_t* GetSubName(int);
     int GetSubWidth(int);
     ~IndividualAnimeMenuItem(void);
 };

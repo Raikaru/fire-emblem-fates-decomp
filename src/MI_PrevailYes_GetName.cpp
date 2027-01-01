@@ -1,9 +1,7 @@
 #pragma Otime
+#include "Mess.h"
 #include "MI_PrevailYes.h"
 
-struct Mess {
-    static const wchar_t *Get(const char *) __attribute__((noinline));
-};
 
 const wchar_t *MI_PrevailYes::GetName(void) {
     return Mess::Get(

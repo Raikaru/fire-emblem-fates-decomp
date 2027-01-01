@@ -1,12 +1,11 @@
 #pragma Otime
+#include "AIThink.h"
+
 struct AIState {
     unsigned char pad[0x10];
     unsigned char *inner;
 };
 extern AIState *g_ai_state;
-struct AIThink {
-    int IsAllowIdleMutation(void) __attribute__((noinline, used));
-};
 
 // Retail symbol: AIThink::IsAllowIdleMutation(void)
 int AIThink::IsAllowIdleMutation(void) {

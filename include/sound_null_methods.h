@@ -1,6 +1,8 @@
 #ifndef FATES_SOUND_NULL_METHODS_H
 #define FATES_SOUND_NULL_METHODS_H
 
+#include "nn_snd_CTR_VoiceManager.h"
+
 namespace nw {
 namespace snd {
 struct Sound3DEngine {
@@ -32,9 +34,6 @@ struct SoundThread {
 namespace nn {
 namespace snd {
 namespace CTR {
-struct VoiceManager {
-    ~VoiceManager(void) __attribute__((noinline,used));
-};
 struct DspFxManagerImpl {
     void Finalize(void);
 };

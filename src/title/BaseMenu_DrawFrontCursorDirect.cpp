@@ -2,14 +2,9 @@
 //
 // The retail function is an 8-byte tail shim into GameMenu's
 // DrawFrontCursorDirect with y-8: sub r1,r1,#8; b fn_004EB45C.
+#include "title_BaseMenu.h"
 
 struct GameMenu;
-
-namespace title {
-struct BaseMenu {
-    void DrawFrontCursorDirect(int, int, int);
-};
-}
 
 // Retail symbol: title::BaseMenu::DrawFrontCursorDirect(int,int,int)
 //

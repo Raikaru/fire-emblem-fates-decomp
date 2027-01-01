@@ -1,6 +1,10 @@
 #ifndef FATES_SCALAR_ACCESSORS_2_H
 #define FATES_SCALAR_ACCESSORS_2_H
 
+#include "nn_snd_CTR_VoiceImpl.h"
+#include "nw_snd_internal_MemoryFileStream.h"
+#include "nn_nex_ResultRange.h"
+
 struct MI_FoodMenuBase {
     unsigned char pad[0x38];
     void *foodData;
@@ -64,51 +68,5 @@ struct TalkIcon {
     int width;
     int GetWidth(void) __attribute__((noinline,used));
 };
-
-struct FrameManager {
-    struct LayoutItemText {
-        unsigned char pad[0x30];
-        int positionX;
-        int GetPositionX(void) const __attribute__((noinline,used));
-    };
-    struct LayoutItemIconText {
-        unsigned char pad[0x10];
-        int positionX;
-        int GetPositionX(void) const __attribute__((noinline,used));
-    };
-};
-
-namespace nn {
-namespace nex {
-struct ResultRange {
-    unsigned char pad[0x08];
-    int offset;
-    int GetOffset(void) const __attribute__((noinline,used));
-};
-}
-namespace snd {
-namespace CTR {
-struct VoiceImpl {
-    unsigned char pad[0x08];
-    unsigned int playPosition;
-    unsigned int GetPlayPosition(void) const __attribute__((noinline,used));
-};
-}
-}
-}
-
-namespace nw {
-namespace snd {
-namespace internal {
-struct MemoryFileStream {
-    unsigned char pad[0x18];
-    unsigned int size;
-    unsigned int position;
-    unsigned int Tell(void) const __attribute__((noinline,used));
-    unsigned int GetSize(void) const __attribute__((noinline,used));
-};
-}
-}
-}
 
 #endif

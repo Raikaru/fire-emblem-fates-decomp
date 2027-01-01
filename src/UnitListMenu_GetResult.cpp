@@ -1,5 +1,5 @@
 #pragma Otime
-#include "UnitListMenu_decls.h"
+#include "UnitListMenu.h"
 
 extern unsigned char g_UnitListMenuResult[];
 

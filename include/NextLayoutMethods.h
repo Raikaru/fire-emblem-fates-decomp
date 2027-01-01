@@ -1,6 +1,7 @@
 #ifndef FATES_NEXT_LAYOUT_METHODS_H
 #define FATES_NEXT_LAYOUT_METHODS_H
 
+#include "ICamera.h"
 #include "VectorHandle.h"
 
 namespace link {
@@ -33,17 +34,6 @@ struct CastleWorld {
     signed char GetBreakDownPos(int *out0, int *out1) __attribute__((noinline,used));
 };
 }
-
-struct ICamera {
-    unsigned char padding[0x4c];
-    float rotX;   // +0x4c
-    float rotY;   // +0x50
-    float rotZ;   // +0x54
-    float values[4];  // +0x58
-    nn::math::VEC3 GetRotateDeg(void) const __attribute__((noinline,used));
-    void SetRotateDeg(const nn::math::VEC3& src) __attribute__((noinline,used));
-    void SetFrustum(float a, float b, float c, float d) __attribute__((noinline,used));
-};
 
 namespace GameFont {
 struct ScrollText {

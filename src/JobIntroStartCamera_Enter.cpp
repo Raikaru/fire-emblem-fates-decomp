@@ -1,9 +1,6 @@
 #pragma Otime
+#include "Sound.h"
 #include "JobIntroStartCamera.h"
-
-struct Sound {
-    static void SEPlay(const char *) __attribute__((noinline));
-};
 
 // Retail symbol: JobIntroStartCamera::Enter(void)
 void JobIntroStartCamera::Enter(void) {

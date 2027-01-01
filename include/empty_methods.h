@@ -1,6 +1,10 @@
 #ifndef FATES_EMPTY_METHODS_H
 #define FATES_EMPTY_METHODS_H
 
+#include "LightSet.h"
+#include "ICamera.h"
+#include "UnitViewerCamera.h"
+
 struct EffectHeap {
     ~EffectHeap(void);
 };
@@ -19,12 +23,6 @@ struct FaceCallbackOption {
 struct FaceCallbackOptionMonotone {
     ~FaceCallbackOptionMonotone(void);
 };
-struct ICamera {
-    ~ICamera(void);
-};
-struct LightSet {
-    ~LightSet(void);
-};
 struct LogLine {
     ~LogLine(void);
 };
@@ -42,11 +40,6 @@ struct BatchDrawInfo {
     BatchDrawInfo(void);
 };
 }
-struct UnitViewerCamera {
-    struct ZoomParam {
-        ZoomParam(void);
-    };
-};
 namespace util {
 struct CarrierUnit {
     ~CarrierUnit(void);

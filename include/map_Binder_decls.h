@@ -1,10 +1,6 @@
 #pragma once
 
-struct BindManager {
-    unsigned int count;
-    int Bind(void);
-    int Unbind(void);
-};
+#include "BindManager.h"
 
 namespace map {
 struct Binder : BindManager {

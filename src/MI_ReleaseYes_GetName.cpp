@@ -1,9 +1,7 @@
 #pragma Otime
+#include "Mess.h"
 #include "MI_ReleaseYes.h"
 
-struct Mess {
-    static const wchar_t *Get(const char *) __attribute__((noinline));
-};
 
 const wchar_t *MI_ReleaseYes::GetName(void) {
     return Mess::Get(

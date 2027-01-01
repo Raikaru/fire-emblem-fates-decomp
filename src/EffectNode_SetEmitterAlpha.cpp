@@ -1,4 +1,4 @@
-#include "effectnode_setters.h"
+#include "EffectNode.h"
 
 // Retail symbol: EffectNode::SetEmitterAlpha(unsigned char)
 void EffectNode::SetEmitterAlpha(unsigned char value) {

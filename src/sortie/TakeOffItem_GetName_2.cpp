@@ -4,7 +4,7 @@
 namespace sortie {
 namespace {
 // Retail symbol: sortie::anonymous_namespace::TakeOffItem::GetName(void)
-const char *TakeOffItem::GetName(void) {
+const wchar_t *TakeOffItem::GetName(void) {
     return Mess::Get("MID_SORTIE_\x8e\x9d\x82\xbf\x95\xa8\x90\xae\x97\x9d\x5f\x8a\x4f\x82\xb7");
 }
 }

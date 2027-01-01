@@ -1,10 +1,9 @@
 #ifndef FATES_TINY_METHODS_2_H
 #define FATES_TINY_METHODS_2_H
 
-class TcdiEyeAnime {
-public:
-    const wchar_t *Skip(const wchar_t *text) __attribute__((noinline,used));
-};
+#include "title_BaseMenu.h"
+#include "TcdiEyeAnime.h"
+#include "EquipViewerItem.h"
 
 class TcdiTalkType {
 public:
@@ -14,12 +13,6 @@ public:
 class TcdiLog {
 public:
     const wchar_t *Skip(const wchar_t *text) __attribute__((noinline,used));
-};
-
-struct EquipViewerItem {
-    unsigned char pad[0x3c];
-    char name[1];
-    const char *GetName(void) __attribute__((noinline,used));
 };
 
 namespace nn {
@@ -51,13 +44,6 @@ struct JobDataStoreCheckNotification {
 }
 }
 
-namespace TalkUtil {
-struct MovableObject {
-    unsigned char pad[0x0c];
-    float position[3];
-    float *GetPosition(void) __attribute__((noinline,used));
-};
-}
 
 struct MIMassageName {
     unsigned char pad[0x14];
@@ -79,13 +65,6 @@ struct ItemBuyMenuItem {
     Stock *stock;
     void *GetUnitItem(void) const __attribute__((noinline,used));
     int GetStock(void) const __attribute__((noinline,used));
-};
-}
-
-namespace title {
-struct BaseMenu {
-    int CursorOffsetY_Big(void) const __attribute__((noinline,used));
-    int CursorOffsetY_Small(void) const __attribute__((noinline,used));
 };
 }
 

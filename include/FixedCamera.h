@@ -1,7 +1,10 @@
-#ifndef FATES_FIXED_CAMERA_H
-#define FATES_FIXED_CAMERA_H
+#ifndef FATES_FIXEDCAMERA_H
+#define FATES_FIXEDCAMERA_H
 
 struct FixedCamera {
+    virtual ~FixedCamera(void);
+
+    FixedCamera(void);
     void Enter(void);
     void Leave(void);
     int GetModeType(void) const;

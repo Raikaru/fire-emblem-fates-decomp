@@ -1,6 +1,19 @@
 #ifndef FATES_NN_CONSTANT_METHODS_H
 #define FATES_NN_CONSTANT_METHODS_H
 
+#include "nn_pia_transport_PacketHandler.h"
+#include "nn_pia_transport_Protocol.h"
+#include "nn_pia_session_ProcessHostMigrationJob.h"
+#include "nn_nex_RelayMessage.h"
+#include "nn_socket_detail_SessionPool.h"
+#include "nn_nex_Stream.h"
+#include "nn_nex_SecureStream.h"
+#include "nn_nex_PRUDPMessageInterface.h"
+#include "nn_nex_ConnectionOrientedStream.h"
+#include "nn_nex_ClientProtocolRequestBroker.h"
+#include "nn_nex_TransportEventHandler.h"
+#include "nn_pia_StationIndex.h"
+
 typedef int nnResult;
 
 namespace nn {
@@ -23,43 +36,6 @@ struct Protocol;
 struct TransportSignatureGenerator;
 struct SignatureBytes;
 
-struct PRUDPMessageInterface {
-    enum SignatureMethod { SignatureMethod_Default };
-};
-
-struct Stream {
-    enum Type { Type_Default };
-    int IsDuplicateReorderingPacket(Packet *);
-};
-
-struct RelayMessage {
-    int FastUnpack(ByteStream *, PacketIn *, unsigned int *);
-    int CalcSignature(PacketOut *, PRUDPMessageInterface::SignatureMethod,
-                      const Key *, Stream::Type, TransportSignatureGenerator *,
-                      const SignatureBytes *, SignatureBytes &);
-    int CalcExpectedSignature(const Packet *, PRUDPMessageInterface::SignatureMethod,
-                              const Key *, TransportSignatureGenerator *,
-                              const SignatureBytes *, SignatureBytes &);
-    int DecideSignatureMethod(const Packet *, Stream::Type, bool);
-};
-
-struct SecureStream {
-    int ReceiveIncomingPacket(unsigned short, unsigned char, Packet *);
-};
-
-struct TransportEventHandler {
-    int SwitchToRoutingConnection(EndPoint *);
-};
-
-struct ConnectionOrientedStream {
-    int OpenEndPoint(EndPoint *);
-    int RemoveCIDEndPointAssociation(unsigned int, EndPoint *);
-    int RemovePIDEndPointAssociation(unsigned int, EndPoint *);
-};
-
-struct ClientProtocolRequestBroker {
-    int RegisterProtocol(Protocol *);
-};
 }
 
 namespace ngc {
@@ -85,44 +61,19 @@ struct RegexNfaParser {
 }
 
 namespace pia {
-struct StationIndex;
 struct ProtocolEvent;
-namespace session {
-struct ProcessHostMigrationJob {
-    int StartupMultiImpl(bool, unsigned short);
-    int CallUpdateSessionHost(unsigned int);
-};
-}
 namespace common {
 struct Packet;
 }
 namespace transport {
 struct ProtocolId;
 struct ProtocolMessageReader;
-struct PacketHandler {
-    int CheckPacket(const common::Packet &);
-    int CheckMessage(const ProtocolMessageReader &);
-    int CheckReceive(const ProtocolMessageReader &);
-    int AssignByStationIndex(const ProtocolId &, StationIndex, unsigned int, bool);
-};
-struct Protocol {
-    int UpdateProtocolEvent(const ProtocolEvent &);
-    int Startup(StationIndex);
-};
 }
 }
 
 namespace os {
 namespace ipc {
 struct Session;
-}
-}
-
-namespace socket {
-namespace detail {
-struct SessionPool {
-    int InitializingSession(nn::os::ipc::Session &);
-};
 }
 }
 

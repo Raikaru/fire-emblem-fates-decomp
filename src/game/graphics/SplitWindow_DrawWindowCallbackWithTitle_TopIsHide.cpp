@@ -1,12 +1,4 @@
-namespace game {
-namespace graphics {
-struct SplitWindow {
-    struct DrawWindowCallbackWithTitle {
-        int TopIsHide(void) const;
-    };
-};
-}
-}
+#include "game_graphics_SplitWindow.h"
 
 namespace game {
 namespace graphics {

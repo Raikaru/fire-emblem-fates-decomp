@@ -3,7 +3,7 @@
 
 struct AccessoryTradeSequence {
     struct ATCYesItem {
-        const char *GetName(void);
+        const wchar_t *GetName(void);
     };
     struct ATMenu {
         int RCall(void);

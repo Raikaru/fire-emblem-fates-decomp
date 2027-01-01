@@ -1,5 +1,8 @@
+#include "Mess.h"
 #ifndef FATES_MENU_ACCESSORS_H
 #define FATES_MENU_ACCESSORS_H
+
+#include "ProcSoundMonitor.h"
 
 extern unsigned int *g_Live2DHeartGauge;
 extern int GetDiningValue(void) __attribute__((noinline));
@@ -21,9 +24,6 @@ struct MI_LeaveMenuBase {
     int BuildW(void) __attribute__((noinline));
 };
 
-struct Mess {
-    static const wchar_t *Get(const char *) __attribute__((noinline));
-};
 
 struct MI_LilithMealYes {
     int BCall(void) __attribute__((noinline));
@@ -38,10 +38,6 @@ struct NewLoveCheckItem {
 struct OldLoveCheckItem {
     int BCall(void) __attribute__((noinline));
     const wchar_t *GetName(void) __attribute__((noinline));
-};
-
-struct ProcSoundMonitor {
-    static void *GetInstance(void) __attribute__((noinline));
 };
 
 struct ReleaseSceneData {

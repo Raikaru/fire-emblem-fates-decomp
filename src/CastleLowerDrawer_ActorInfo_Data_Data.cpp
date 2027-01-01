@@ -1,11 +1,4 @@
-namespace nn {
-namespace math {
-struct VEC2 {
-    float x;
-    float y;
-};
-}
-}
+#include "nn_math_VEC2.h"
 
 namespace map {
 namespace MiniMap {

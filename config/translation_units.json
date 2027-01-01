@@ -42,7 +42,10 @@
       "state": "implemented",
       "source": "src/AABB_Reset.cpp",
       "headers": [
-        "include/map_World_decls.h"
+        "include/map_World.h",
+        "include/BindManager.h",
+        "include/SceneNode.h",
+        "include/AABB.h"
       ],
       "functions": [
         {
@@ -590,7 +593,7 @@
       "state": "implemented",
       "source": "src/AIValue_Predicates.cpp",
       "headers": [
-        "include/NextLayoutMethods7.h"
+        "include/AIValue.h"
       ],
       "functions": [
         {
@@ -5771,7 +5774,7 @@
       "state": "implemented",
       "source": "src/CastleButton_Destructor.cpp",
       "headers": [
-        "include/CastleButton_Destructor.h"
+        "include/CastleButton.h"
       ],
       "functions": [
         {
@@ -5879,7 +5882,8 @@
       "state": "implemented",
       "source": "src/CastleLowerDrawer_CardInfo_CardInfo.cpp",
       "headers": [
-        "include/CastleLowerDrawer_decls.h"
+        "include/CastleLowerDrawer.h",
+        "include/unit_Edit.h"
       ],
       "functions": [
         {
@@ -5923,7 +5927,8 @@
       "state": "implemented",
       "source": "src/CastleLowerDrawer_SetupTradeInfo.cpp",
       "headers": [
-        "include/CastleLowerDrawer_decls.h"
+        "include/CastleLowerDrawer.h",
+        "include/unit_Edit.h"
       ],
       "functions": [
         {
@@ -7805,7 +7810,7 @@
       "state": "implemented",
       "source": "src/DefaultRecvCallback.cpp",
       "headers": [
-        "include/nn_nex_SocketDriver_InetAddress.h"
+        "include/nn_nex_SocketDriver.h"
       ],
       "functions": [
         {
@@ -8411,7 +8416,7 @@
       "state": "implemented",
       "source": "src/EffectNode_SetEmitterAlpha.cpp",
       "headers": [
-        "include/effectnode_setters.h"
+        "include/EffectNode.h"
       ],
       "functions": [
         {
@@ -8433,7 +8438,7 @@
       "state": "implemented",
       "source": "src/EffectNode_SetEmitterRatio.cpp",
       "headers": [
-        "include/effectnode_setters.h"
+        "include/EffectNode.h"
       ],
       "functions": [
         {
@@ -8455,7 +8460,7 @@
       "state": "implemented",
       "source": "src/EffectNode_SetModelAlpha.cpp",
       "headers": [
-        "include/effectnode_setters.h"
+        "include/EffectNode.h"
       ],
       "functions": [
         {
@@ -8477,7 +8482,7 @@
       "state": "implemented",
       "source": "src/EffectNode_SetStepFrame.cpp",
       "headers": [
-        "include/effectnode_setters.h"
+        "include/EffectNode.h"
       ],
       "functions": [
         {
@@ -8499,7 +8504,7 @@
       "state": "implemented",
       "source": "src/EffectNode_UpdateTransform.cpp",
       "headers": [
-        "include/effectnode_setters.h"
+        "include/EffectNode.h"
       ],
       "functions": [
         {
@@ -13254,7 +13259,7 @@
       "state": "implemented",
       "source": "src/GameUserData_Get.cpp",
       "headers": [
-        "include/GameUserData_decls.h"
+        "include/GameUserData.h"
       ],
       "functions": [
         {
@@ -13296,7 +13301,7 @@
       "state": "implemented",
       "source": "src/GameUserData_SetSequenceForDesc.cpp",
       "headers": [
-        "include/GameUserData_decls.h"
+        "include/GameUserData.h"
       ],
       "functions": [
         {
@@ -20802,7 +20807,8 @@
       "state": "implemented",
       "source": "src/PlantModel_SetCurrent.cpp",
       "headers": [
-        "include/PlantModel_decls.h"
+        "include/PlantModel.h",
+        "include/nn_math_VEC3.h"
       ],
       "functions": [
         {
@@ -20824,7 +20830,8 @@
       "state": "implemented",
       "source": "src/PlantModel_SetTranslate.cpp",
       "headers": [
-        "include/PlantModel_decls.h"
+        "include/PlantModel.h",
+        "include/nn_math_VEC3.h"
       ],
       "functions": [
         {
@@ -23630,7 +23637,7 @@
       "state": "implemented",
       "source": "src/Reliance_GetLevelPoint.cpp",
       "headers": [
-        "include/reliance_Reliance_GetLevelPoint.h"
+        "include/Reliance.h"
       ],
       "functions": [
         {
@@ -23916,7 +23923,10 @@
       "state": "implemented",
       "source": "src/SceneNode_ResetLocalBox.cpp",
       "headers": [
-        "include/map_World_decls.h"
+        "include/map_World.h",
+        "include/BindManager.h",
+        "include/SceneNode.h",
+        "include/AABB.h"
       ],
       "functions": [
         {
@@ -23938,7 +23948,10 @@
       "state": "implemented",
       "source": "src/SceneNode_SetLocalBox.cpp",
       "headers": [
-        "include/map_World_decls.h"
+        "include/map_World.h",
+        "include/BindManager.h",
+        "include/SceneNode.h",
+        "include/AABB.h"
       ],
       "functions": [
         {
@@ -26208,7 +26221,7 @@
       "state": "implemented",
       "source": "src/ToggleButton_BeforeState.cpp",
       "headers": [
-        "include/toggle.h"
+        "include/ToggleButton.h"
       ],
       "functions": [
         {
@@ -26230,7 +26243,7 @@
       "state": "implemented",
       "source": "src/ToggleButton_NextState.cpp",
       "headers": [
-        "include/toggle.h"
+        "include/ToggleButton.h"
       ],
       "functions": [
         {
@@ -26321,7 +26334,7 @@
       "state": "implemented",
       "source": "src/ToggleButton_SetU.cpp",
       "headers": [
-        "include/toggle.h"
+        "include/ToggleButton.h"
       ],
       "functions": [
         {
@@ -27062,7 +27075,7 @@
       "state": "implemented",
       "source": "src/UnitListMenu_GetResult.cpp",
       "headers": [
-        "include/UnitListMenu_decls.h"
+        "include/UnitListMenu.h"
       ],
       "functions": [
         {
@@ -27084,7 +27097,7 @@
       "state": "implemented",
       "source": "src/UnitListMenu_UnitListBaseMenuItem_BCall.cpp",
       "headers": [
-        "include/toggle.h"
+        "include/UnitListMenu.h"
       ],
       "functions": [
         {
@@ -27128,7 +27141,7 @@
       "state": "implemented",
       "source": "src/UnitListMenu_UnitListSortieMenuItem_IsDisableColor.cpp",
       "headers": [
-        "include/UnitListMenu_decls.h"
+        "include/UnitListMenu.h"
       ],
       "functions": [
         {
@@ -28995,7 +29008,7 @@
       "state": "implemented",
       "source": "src/castle/Actor_IsMovePlayer.cpp",
       "headers": [
-        "include/castle_Actor_IsMovePlayer.h"
+        "include/castle_Actor.h"
       ],
       "functions": [
         {
@@ -29385,7 +29398,8 @@
       "state": "implemented",
       "source": "src/castle/BuildingDining_Rebuild.cpp",
       "headers": [
-        "include/castle_BuildingDining_decls.h"
+        "include/castle_BuildingDining.h",
+        "include/castle_BuildingDispos.h"
       ],
       "functions": [
         {
@@ -29407,7 +29421,7 @@
       "state": "implemented",
       "source": "src/castle/BuildingDispos_Data_Build.cpp",
       "headers": [
-        "include/castle_BuildingDispos_decls_2.h"
+        "include/castle_BuildingDispos.h"
       ],
       "functions": [
         {
@@ -29473,7 +29487,7 @@
       "state": "implemented",
       "source": "src/castle/BuildingDispos_Data_GetFieldObject.cpp",
       "headers": [
-        "include/castle_BuildingDispos_decls.h"
+        "include/castle_BuildingDispos.h"
       ],
       "functions": [
         {
@@ -29495,7 +29509,7 @@
       "state": "implemented",
       "source": "src/castle/BuildingDispos_Data_GetFieldObject_2.cpp",
       "headers": [
-        "include/GetFieldObject.h"
+        "include/castle_BuildingDispos.h"
       ],
       "functions": [
         {
@@ -29605,7 +29619,7 @@
       "state": "implemented",
       "source": "src/castle/BuildingJail_Rebuild.cpp",
       "headers": [
-        "include/castle_BuildingDining_decls.h"
+        "include/castle_BuildingDispos.h"
       ],
       "functions": [
         {
@@ -29649,7 +29663,8 @@
       "state": "implemented",
       "source": "src/castle/BuildingOpenSpace_Rebuild.cpp",
       "headers": [
-        "include/castle_BuildingDining_decls.h"
+        "include/castle_BuildingOpenSpace.h",
+        "include/castle_BuildingDispos.h"
       ],
       "functions": [
         {
@@ -31021,7 +31036,7 @@
       "state": "implemented",
       "source": "src/castle/MI_ButlerChangeBase_BCall.cpp",
       "headers": [
-        "include/castle_MI_decls_2.h"
+        "include/castle_MI_ButlerChangeBase.h"
       ],
       "functions": [
         {
@@ -33736,7 +33751,7 @@
       "state": "implemented",
       "source": "src/game/graphics/NameWindow_NameWindow.cpp",
       "headers": [
-        "include/game_graphics_NameWindow_NameWindow.h"
+        "include/game_graphics_NameWindow.h"
       ],
       "functions": [
         {
@@ -37477,7 +37492,7 @@
       "state": "implemented",
       "source": "src/map/Draw_GetInstance.cpp",
       "headers": [
-        "include/map_Draw_decls.h"
+        "include/map_Draw.h"
       ],
       "functions": [
         {
@@ -37934,7 +37949,7 @@
       "state": "implemented",
       "source": "src/map/Mind_Get.cpp",
       "headers": [
-        "include/map_Mind_decls.h"
+        "include/map_Mind.h"
       ],
       "functions": [
         {
@@ -37978,7 +37993,7 @@
       "state": "implemented",
       "source": "src/map/Mind_ResetMind.cpp",
       "headers": [
-        "include/map_Mind_decls_2.h"
+        "include/map_Mind.h"
       ],
       "functions": [
         {
@@ -38124,7 +38139,8 @@
       "state": "implemented",
       "source": "src/map/Panel_Route_RotateMotion.cpp",
       "headers": [
-        "include/map_PanelRoute.h"
+        "include/map_Panel_Route.h",
+        "include/UnitAnim_Type.h"
       ],
       "functions": [
         {
@@ -38146,7 +38162,7 @@
       "state": "implemented",
       "source": "src/map/ProcFootMark_Entity_Entity.cpp",
       "headers": [
-        "include/map_ProcFootMark_Entity.h"
+        "include/map_ProcFootMark.h"
       ],
       "functions": [
         {
@@ -38278,7 +38294,7 @@
       "state": "implemented",
       "source": "src/map/ProcMoveSmoke_Entity_Entity.cpp",
       "headers": [
-        "include/map_ProcMoveSmoke_Entity.h"
+        "include/map_ProcMoveSmoke.h"
       ],
       "functions": [
         {
@@ -38716,7 +38732,7 @@
       "state": "implemented",
       "source": "src/map/Route_Get.cpp",
       "headers": [
-        "include/map_Route_decls.h"
+        "include/map_Route.h"
       ],
       "functions": [
         {
@@ -39332,7 +39348,7 @@
       "state": "implemented",
       "source": "src/map/Target_Get.cpp",
       "headers": [
-        "include/map_Target_decls.h"
+        "include/map_Target.h"
       ],
       "functions": [
         {
@@ -39614,7 +39630,10 @@
       "state": "implemented",
       "source": "src/map/World_Bind.cpp",
       "headers": [
-        "include/map_World_decls.h"
+        "include/map_World.h",
+        "include/BindManager.h",
+        "include/SceneNode.h",
+        "include/AABB.h"
       ],
       "functions": [
         {
@@ -50146,7 +50165,7 @@
       "state": "implemented",
       "source": "src/nw/snd/SoundArchive_IsAvailable.cpp",
       "headers": [
-        "include/nw_snd_SoundArchive_IsAvailable.h"
+        "include/nw_snd_SoundArchive.h"
       ],
       "functions": [
         {
@@ -50342,7 +50361,7 @@
       "state": "implemented",
       "source": "src/nw/snd/internal/BasicSound_IsPause.cpp",
       "headers": [
-        "include/nw_snd_BasicSound_IsPause.h"
+        "include/nw_snd_internal_BasicSound.h"
       ],
       "functions": [
         {
@@ -50364,7 +50383,7 @@
       "state": "implemented",
       "source": "src/nw/snd/internal/BasicSound_OnUpdateParam.cpp",
       "headers": [
-        "include/nw_snd_internal_sound_null_methods.h"
+        "include/nw_snd_internal_BasicSound.h"
       ],
       "functions": [
         {
@@ -50386,7 +50405,7 @@
       "state": "implemented",
       "source": "src/nw/snd/internal/BasicSound_OnUpdatePlayerPriority.cpp",
       "headers": [
-        "include/nw_snd_internal_sound_null_methods.h"
+        "include/nw_snd_internal_BasicSound.h"
       ],
       "functions": [
         {
@@ -50430,7 +50449,7 @@
       "state": "implemented",
       "source": "src/nw/snd/internal/BasicSound_SetPitch.cpp",
       "headers": [
-        "include/nw_snd_internal_audio_setters.h"
+        "include/nw_snd_internal_BasicSound.h"
       ],
       "functions": [
         {
@@ -50998,7 +51017,7 @@
       "state": "implemented",
       "source": "src/nw/snd/internal/SequenceSound_OnUpdateParam.cpp",
       "headers": [
-        "include/nw_snd_internal_sound_null_methods.h"
+        "include/nw_snd_internal_SequenceSound.h"
       ],
       "functions": [
         {
@@ -51610,7 +51629,8 @@
       "state": "implemented",
       "source": "src/nw/snd/internal/WaveFile_ChannelInfo_GetSamplesAddress.cpp",
       "headers": [
-        "include/nw_snd_internal_sound_accessors.h"
+        "include/nw_snd_internal_WaveFile.h",
+        "include/nw_snd_internal_WaveSound.h"
       ],
       "functions": [
         {
@@ -51676,7 +51696,7 @@
       "state": "implemented",
       "source": "src/nw/snd/internal/WaveSound_DetachTempSpecialHandle.cpp",
       "headers": [
-        "include/nw_snd_internal_sound_null_methods.h"
+        "include/nw_snd_internal_WaveSound.h"
       ],
       "functions": [
         {
@@ -51720,7 +51740,8 @@
       "state": "implemented",
       "source": "src/nw/snd/internal/WaveSound_IsPrepared.cpp",
       "headers": [
-        "include/nw_snd_internal_sound_accessors.h"
+        "include/nw_snd_internal_WaveFile.h",
+        "include/nw_snd_internal_WaveSound.h"
       ],
       "functions": [
         {
@@ -51742,7 +51763,7 @@
       "state": "implemented",
       "source": "src/nw/snd/internal/WaveSound_OnUpdateParam.cpp",
       "headers": [
-        "include/nw_snd_internal_sound_null_methods.h"
+        "include/nw_snd_internal_WaveSound.h"
       ],
       "functions": [
         {
@@ -52072,7 +52093,7 @@
       "state": "implemented",
       "source": "src/nw/snd/internal/driver/SequenceTrack_SetBankIndex.cpp",
       "headers": [
-        "include/nw_snd_internal_audio_setters.h"
+        "include/nw_snd_internal_driver_SequenceTrack.h"
       ],
       "functions": [
         {
@@ -52116,7 +52137,7 @@
       "state": "implemented",
       "source": "src/nw/snd/internal/driver/SequenceTrack_SetLpfFreq.cpp",
       "headers": [
-        "include/nw_snd_internal_audio_setters.h"
+        "include/nw_snd_internal_driver_SequenceTrack.h"
       ],
       "functions": [
         {
@@ -52138,7 +52159,7 @@
       "state": "implemented",
       "source": "src/nw/snd/internal/driver/SequenceTrack_SetPan.cpp",
       "headers": [
-        "include/nw_snd_internal_audio_setters.h"
+        "include/nw_snd_internal_driver_SequenceTrack.h"
       ],
       "functions": [
         {
@@ -52160,7 +52181,7 @@
       "state": "implemented",
       "source": "src/nw/snd/internal/driver/SequenceTrack_SetPanRange.cpp",
       "headers": [
-        "include/nw_snd_internal_audio_setters.h"
+        "include/nw_snd_internal_driver_SequenceTrack.h"
       ],
       "functions": [
         {
@@ -52182,7 +52203,7 @@
       "state": "implemented",
       "source": "src/nw/snd/internal/driver/SequenceTrack_SetPitch.cpp",
       "headers": [
-        "include/nw_snd_internal_audio_setters.h"
+        "include/nw_snd_internal_driver_SequenceTrack.h"
       ],
       "functions": [
         {
@@ -52226,7 +52247,7 @@
       "state": "implemented",
       "source": "src/nw/snd/internal/driver/SequenceTrack_SetSurroundPan.cpp",
       "headers": [
-        "include/nw_snd_internal_audio_setters.h"
+        "include/nw_snd_internal_driver_SequenceTrack.h"
       ],
       "functions": [
         {
@@ -52270,7 +52291,7 @@
       "state": "implemented",
       "source": "src/nw/snd/internal/driver/SequenceTrack_SetTranspose.cpp",
       "headers": [
-        "include/nw_snd_internal_audio_setters.h"
+        "include/nw_snd_internal_driver_SequenceTrack.h"
       ],
       "functions": [
         {
@@ -52292,7 +52313,7 @@
       "state": "implemented",
       "source": "src/nw/snd/internal/driver/SequenceTrack_SetVelocityRange.cpp",
       "headers": [
-        "include/nw_snd_internal_audio_setters.h"
+        "include/nw_snd_internal_driver_SequenceTrack.h"
       ],
       "functions": [
         {
@@ -52314,7 +52335,7 @@
       "state": "implemented",
       "source": "src/nw/snd/internal/driver/SequenceTrack_SetVolume.cpp",
       "headers": [
-        "include/nw_snd_internal_audio_setters.h"
+        "include/nw_snd_internal_driver_SequenceTrack.h"
       ],
       "functions": [
         {

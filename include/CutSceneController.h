@@ -11,6 +11,9 @@ struct CutSceneController {
     void* GetProc(void);
     static void MessLoad(const char* message);
     static void CameraEnableLookAround(bool enable);
+    static void DisableFadeOnDisposeTest(void) __attribute__((noinline));
+    static void Hide(void) __attribute__((noinline));
+    static void Show(void) __attribute__((noinline));
 };
 
 #endif

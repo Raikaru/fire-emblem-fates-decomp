@@ -1,7 +1,11 @@
-#ifndef FATES_UNIT_VIEWER_CAMERA_H
-#define FATES_UNIT_VIEWER_CAMERA_H
+#ifndef FATES_UNITVIEWERCAMERA_H
+#define FATES_UNITVIEWERCAMERA_H
 
 struct UnitViewerCamera {
+    struct ZoomParam {
+        ZoomParam(void);
+    };
+
     int GetModeType(void) const;
     void Enter(void);
     void Leave(void);

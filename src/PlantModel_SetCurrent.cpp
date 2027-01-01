@@ -1,4 +1,5 @@
-#include "PlantModel_decls.h"
+#include "PlantModel.h"
+#include "nn_math_VEC3.h"
 
 // Retail symbol: PlantModel::SetCurrent(PlantModel::LOD)
 void PlantModel::SetCurrent(PlantModel::LOD lod) {

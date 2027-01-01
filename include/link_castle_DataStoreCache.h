@@ -3,6 +3,17 @@
 
 namespace link {
 namespace castle {
+
+struct DataStoreCachePrincipalId {
+    static void Initialize(void);
+    static void Finalize(void);
+};
+
+struct DataStoreCacheSearch {
+    static void Initialize(void);
+    static void Finalize(void);
+};
+
 struct DataStoreCache {
     void Initialize(void);
     void Finalize(void);

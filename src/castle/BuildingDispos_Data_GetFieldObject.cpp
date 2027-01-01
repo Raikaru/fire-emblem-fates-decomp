@@ -1,4 +1,4 @@
-#include "castle_BuildingDispos_decls.h"
+#include "castle_BuildingDispos.h"
 
 namespace castle {
 
@@ -6,7 +6,7 @@ namespace castle {
 
 __attribute__((used))
 void* BuildingDispos::Data::GetFieldObject(void) {
-    return ObjectManager::Get(*(GameHandle*)&this->m_fieldObject);
+    return ObjectManager::Get(*(GameHandle*)&this->fieldObject);
 }
 
 } // namespace castle

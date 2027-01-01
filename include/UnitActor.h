@@ -1,13 +1,8 @@
 #ifndef FATES_UNIT_ACTOR_H
 #define FATES_UNIT_ACTOR_H
 
+#include "UnitAnim_Type.h"
 #include "VectorHandle.h"
-
-namespace UnitAnim {
-enum Type {
-    Type_None = 0,
-};
-}
 
 struct UnitActor {
     char gap_00[0x0c];            // 0x00 - 0x0c

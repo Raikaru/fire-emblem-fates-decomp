@@ -1,5 +1,5 @@
 #include "constructors.h"
 
 BindManager::BindManager(void)
-    : value(0) {
+    : count(0) {
 }

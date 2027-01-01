@@ -1,6 +1,9 @@
 #ifndef FATES_MEMORY_ACCESSORS_H
 #define FATES_MEMORY_ACCESSORS_H
 
+#include "nn_nex_PseudoGlobalVariable.h"
+#include "ism_UnitHeap.h"
+
 namespace nw {
 namespace eft {
 struct Config {
@@ -9,14 +12,6 @@ struct Config {
     void *GetEffectHeap(void) const __attribute__((noinline,used));
 };
 }
-}
-
-namespace ism {
-struct UnitHeap {
-    void *unused;
-    void *startAddress;
-    void *GetStartAddress(void) const __attribute__((noinline,used));
-};
 }
 
 struct SendMultiParameter;
@@ -41,12 +36,6 @@ struct NintendoProtocolFoundationDDLDeclarations;
 struct DDLDeclarations;
 struct DynamicRunTimeInterface;
 
-template <typename T>
-struct PseudoGlobalVariable {
-    void *unused;
-    PseudoGlobalVariableRoot *next;
-    PseudoGlobalVariableRoot *GetNext(void) __attribute__((noinline,used));
-};
 }
 }
 

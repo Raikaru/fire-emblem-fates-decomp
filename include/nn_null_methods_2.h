@@ -1,19 +1,13 @@
 #ifndef FATES_NN_NULL_METHODS_2_H
 #define FATES_NN_NULL_METHODS_2_H
 
+#include "nn_os_Thread.h"
+
 enum PicaDataVertexAttrType {};
 enum PicaDataTexEnvSrc {};
 enum PicaDataTexEnvOperand {};
 
 namespace nn {
-namespace os {
-struct Thread {
-    struct TypeInfo {
-        template <typename T>
-        static void Destroy(void*) __attribute__((noinline,used));
-    };
-};
-}
 namespace applet {
 namespace CTR {
 struct AppletDisplayInfo {

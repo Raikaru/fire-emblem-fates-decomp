@@ -1,6 +1,8 @@
 #ifndef FATES_NEXT_DIRECT_METHODS4_H
 #define FATES_NEXT_DIRECT_METHODS4_H
 
+#include "AIOrder.h"
+
 namespace link {
 namespace castle {
 enum CastleTagSlotId {
@@ -28,11 +30,5 @@ struct ScoutRequirement {
     ScoutRequirement(void) __attribute__((noinline,used));
 };
 }
-
-struct AIOrder {
-    unsigned char padding[0x148];
-    int value148;
-    void GaleFixed(void) __attribute__((noinline,used));
-};
 
 #endif

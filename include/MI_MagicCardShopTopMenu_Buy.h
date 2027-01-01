@@ -3,7 +3,7 @@
 
 struct MI_MagicCardShopTopMenu_Buy {
     ~MI_MagicCardShopTopMenu_Buy(void);
-    const char *GetName(void);
+    const wchar_t *GetName(void);
 };
 
 #endif

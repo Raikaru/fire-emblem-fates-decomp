@@ -1,15 +1,23 @@
-#ifndef FATES_MAP_PROC_MOVE_SMOKE_H
-#define FATES_MAP_PROC_MOVE_SMOKE_H
+#ifndef FATES_MAP_PROCMOVESMOKE_H
+#define FATES_MAP_PROCMOVESMOKE_H
 
 namespace map {
 
 struct ProcMoveSmoke {
-    void Stop(void);
+    struct Entity {
+        Entity(void);
+
+        unsigned int first;
+        unsigned int second;
+        unsigned int third;
+    };
 
     unsigned char pad[0x5c];
     bool stop;
+
+    void Stop(void);
 };
 
-}
+}  // namespace map
 
 #endif

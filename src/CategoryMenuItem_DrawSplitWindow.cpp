@@ -1,12 +1,4 @@
-namespace game {
-namespace graphics {
-struct SplitWindow {
-    enum Type {
-        type_0 = 0,
-    };
-};
-}
-}
+#include "game_graphics_SplitWindow.h"
 
 struct CategoryMenuItem {
     void DrawSplitWindow(int, int, int, int, game::graphics::SplitWindow::Type);

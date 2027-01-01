@@ -1,6 +1,9 @@
 #ifndef FATES_FIELD_H
 #define FATES_FIELD_H
 
+#include "PlantModel.h"
+#include "AABB.h"
+
 #ifdef FATES_VPS_WAVE36_FIELD_REMOVE_ONLY
 
 struct PlantModel;
@@ -10,33 +13,17 @@ struct PlantFactory {
     PlantModel **end;
 };
 
-struct PlantModel {
-    unsigned char pad[0x13c];
-    PlantModel *next;
-    PlantFactory *factory;
-};
-
 struct FieldPlantCell {
     void RemoveFromFactory(PlantModel *) __attribute__((noinline,used));
 };
 
 #else
 
-struct AABB {
-    void Reset(void) __attribute__((noinline));
-};
-
 struct PlantModel;
 
 struct PlantFactory {
     unsigned char pad[0x10];
     PlantModel **end;
-};
-
-struct PlantModel {
-    unsigned char pad[0x13c];
-    PlantModel *next;
-    PlantFactory *factory;
 };
 
 struct FieldPlantCell {

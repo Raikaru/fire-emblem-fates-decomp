@@ -1,6 +1,12 @@
 #ifndef FATES_CONSTRUCTORS_H
 #define FATES_CONSTRUCTORS_H
 
+#include "nn_pia_common_InetAddress.h"
+#include "BindManager.h"
+#include "nn_pia_transport_AttendanceTable.h"
+#include "nn_pia_transport_Station.h"
+#include "nn_pia_StationId.h"
+
 namespace nn {
 namespace gr {
 namespace CTR {
@@ -19,33 +25,8 @@ struct Handle {
 };
 
 namespace pia {
-struct StationId {
-    unsigned int first;
-    unsigned int second;
-};
-
-namespace common {
-struct InetAddress {
-    unsigned int address;
-    unsigned short port;
-    InetAddress(void) __attribute__((noinline,used));
-};
-}
 
 namespace transport {
-struct AttendanceTable {
-    unsigned char padding[8];
-    unsigned char cleanupFlag;
-    void Finalize(void) __attribute__((noinline,used));
-};
-
-struct Station {
-    unsigned char padding[0x18];
-    nn::pia::StationId stationId;
-    void SetStationId(nn::pia::StationId id)
-        __attribute__((noinline,used));
-};
-
 struct LatencyEmulator {
     unsigned char padding[8];
     unsigned int field8;
@@ -87,11 +68,6 @@ struct Variant {
 };
 }
 }
-
-struct BindManager {
-    unsigned int value;
-    BindManager(void) __attribute__((noinline,used));
-};
 
 struct HandleEntity {
     unsigned int value;

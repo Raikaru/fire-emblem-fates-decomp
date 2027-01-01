@@ -1,4 +1,4 @@
-#include "castle_Actor_IsMovePlayer.h"
+#include "castle_Actor.h"
 
 int castle::Actor::IsMovePlayer(void) const {
     return (this->flags & 8) != 0;

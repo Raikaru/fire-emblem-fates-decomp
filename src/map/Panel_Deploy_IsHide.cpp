@@ -1,9 +1,8 @@
 #pragma Otime
 // map::Panel::Deploy::IsHide(void) const
+#include "map_Panel_VertexBuffer.h"
+
 namespace map { namespace Panel {
-struct VertexBuffer {
-    int GetSize(void) const __attribute__((noinline));
-};
 struct Deploy {
     VertexBuffer *buffer;
     unsigned char enabled;

@@ -1,5 +1,5 @@
 #include "Belong.h"
 
-const char *Belong::GetName(void) const {
+const wchar_t *Belong::GetName(void) const {
     return Mess::Get(this->name);
 }

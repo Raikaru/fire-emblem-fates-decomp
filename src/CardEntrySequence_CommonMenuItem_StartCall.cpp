@@ -1,5 +1,5 @@
 #pragma Otime
-#include "card_entry_sequence.h"
+#include "CardEntrySequence_CommonMenuItem.h"
 
 // CardEntrySequence::anonymous_namespace::CommonMenuItem::StartCall(void)
 int CardEntrySequence::anonymous_namespace::CommonMenuItem::StartCall(void) {

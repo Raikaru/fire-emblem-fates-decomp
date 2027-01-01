@@ -1,22 +1,27 @@
-#ifndef FATES_NN_NEX_SOCKET_DRIVER_H
-#define FATES_NN_NEX_SOCKET_DRIVER_H
+#ifndef FATES_NN_NEX_SOCKETDRIVER_H
+#define FATES_NN_NEX_SOCKETDRIVER_H
 
 namespace nn {
 namespace nex {
+namespace SocketDriver {
 
-struct SocketDriver {
-    struct _Result {
-    };
-    struct InetAddress {
-    };
+enum _Result {
+    Result_Unknown = 0,
 };
 
-}
-}
+struct InetAddress {
+    unsigned int address;
+};
 
-namespace {
-void DefaultRecvFromCallback(nn::nex::SocketDriver::_Result, const unsigned char*, unsigned int,
-                             const nn::nex::SocketDriver::InetAddress*, const unsigned int*);
-}
+struct PollInfo {
+    unsigned int value0;
+    unsigned char value4;
+    unsigned char value5;
+    PollInfo(void) __attribute__((noinline,used));
+};
+
+}  // namespace SocketDriver
+}  // namespace nex
+}  // namespace nn
 
 #endif

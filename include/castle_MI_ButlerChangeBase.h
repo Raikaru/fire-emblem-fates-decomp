@@ -1,10 +1,13 @@
-#ifndef FATES_CASTLE_MI_BUTLER_CHANGE_BASE_H
-#define FATES_CASTLE_MI_BUTLER_CHANGE_BASE_H
+#ifndef FATES_CASTLE_MI_BUTLERCHANGEBASE_H
+#define FATES_CASTLE_MI_BUTLERCHANGEBASE_H
 
 namespace castle {
+
 struct MI_ButlerChangeBase {
     int BuildW(void);
+    int BCall(void);
 };
-}
+
+}  // namespace castle
 
 #endif

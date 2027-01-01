@@ -1,5 +1,5 @@
 #include "TutorialName.h"
 
-const char *Tutorial::GetName(void) const {
+const wchar_t *Tutorial::GetName(void) const {
     return Mess::Get(this->name);
 }

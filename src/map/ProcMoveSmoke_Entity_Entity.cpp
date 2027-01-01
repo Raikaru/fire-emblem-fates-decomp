@@ -1,4 +1,4 @@
-#include "map_ProcMoveSmoke_Entity.h"
+#include "map_ProcMoveSmoke.h"
 
 map::ProcMoveSmoke::Entity::Entity(void) {
     first = 0;

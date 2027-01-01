@@ -5,7 +5,7 @@ int versus::Config::GetDataChild(void) const {
     return dataParent;
 }
 
-const versus::Rule* versus::Config::GetRuleChild(void) const {
+const versus::Config::Rule* versus::Config::GetRuleChild(void) const {
     if (IsParent()) return &ruleChild;
     return &ruleParent;
 }
@@ -15,7 +15,7 @@ int versus::Config::GetDataParent(void) const {
     return dataChild;
 }
 
-const versus::Rule* versus::Config::GetRuleParent(void) const {
+const versus::Config::Rule* versus::Config::GetRuleParent(void) const {
     if (IsParent()) return &ruleParent;
     return &ruleChild;
 }

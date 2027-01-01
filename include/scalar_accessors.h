@@ -1,6 +1,13 @@
 #ifndef FATES_SCALAR_ACCESSORS_H
 #define FATES_SCALAR_ACCESSORS_H
 
+#include "nw_snd_internal_FsFileStream.h"
+#include "nn_nex_PRUDPEndPoint.h"
+#include "nw_snd_internal_WaveSound.h"
+#include "nn_nex_SystemComponent.h"
+#include "nw_snd_internal_StreamSound.h"
+#include "nw_snd_internal_SequenceSound.h"
+
 namespace nn {
 namespace fs {
 namespace CTR {
@@ -19,32 +26,10 @@ struct FileServerArchive {
 }
 
 namespace nex {
-struct PRUDPEndPoint {
-    char unused0[0xb4];
-    unsigned int maxSilenceTime;
-    unsigned int keepAliveTimeout;
-    unsigned char connectionState;
-    signed char peerConnected;
-    char unusedBe[2];
-    unsigned int signaledFaultError;
-    signed char PeerIsConnected(void);
-    void *GetEncryptionKey(void);
-    unsigned int GetMaxSilenceTime(void);
-    void SetMaxSilenceTime(unsigned int);
-    unsigned int GetKeepAliveTimeout(void);
-    unsigned char GetConnectionState(void) const;
-    unsigned int GetSignaledFaultError(void) const;
-};
 
 struct SocketTransport {
     void *GetRelay(void);
     void *GetRouter(void);
-};
-
-struct SystemComponent {
-    char unused[0x14];
-    unsigned short state;
-    unsigned short TestState(void);
 };
 
 struct ProtectedPacketQueue {
@@ -70,32 +55,6 @@ struct NexNatRelay {
 };
 }
 namespace session {
-struct Mesh {
-    char unused[0x7a];
-    unsigned char hostMigrationStartFlag;
-    void SetHostMigrationStartFlag(bool);
-};
-}
-}
-}
-
-namespace nw {
-namespace snd {
-namespace internal {
-struct StreamSound {
-    void *GetBasicSoundPlayerHandle(void);
-};
-struct SequenceSound {
-    void *GetBasicSoundPlayerHandle(void);
-};
-struct WaveSound {
-    void *GetBasicSoundPlayerHandle(void);
-};
-struct FsFileStream {
-    char unused[0x44];
-    unsigned int size;
-    unsigned int GetSize(void) const;
-};
 }
 }
 }

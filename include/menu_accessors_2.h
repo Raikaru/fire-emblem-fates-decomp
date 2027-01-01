@@ -1,17 +1,16 @@
 #ifndef FATES_MENU_ACCESSORS_2_H
 #define FATES_MENU_ACCESSORS_2_H
 
-struct MainMenuItem {
-    unsigned char pad[0xc];
-    void *menu;
-    void *GetMenu(void) __attribute__((noinline,used));
-};
+#include "CardEntrySequence_CommonMenuItem.h"
+
+#include "nn_nex_ResultRange.h"
+#include "RelianceUnitSelectMenuItem.h"
+#include "RelianceRecallMenuItem.h"
+#include "MainMenuItem.h"
+#include "RelianceRecallRankItem.h"
+#include "CharacterMenuItem.h"
+
 struct PlayMovieItem {
-    unsigned char pad[0xc];
-    void *menu;
-    void *GetMenu(void) __attribute__((noinline,used));
-};
-struct CharacterMenuItem {
     unsigned char pad[0xc];
     void *menu;
     void *GetMenu(void) __attribute__((noinline,used));
@@ -26,31 +25,7 @@ struct UnitIconCharaMenuItem {
     void *menu;
     void *GetMenu(void) __attribute__((noinline,used));
 };
-struct RelianceRecallMenuItem {
-    unsigned char pad[0xc];
-    void *menu;
-    void *GetMenu(void) __attribute__((noinline,used));
-};
-struct RelianceRecallRankItem {
-    unsigned char pad[0xc];
-    void *menu;
-    void *GetMenu(void) __attribute__((noinline,used));
-};
-struct RelianceUnitSelectMenuItem {
-    unsigned char pad[0xc];
-    void *menu;
-    void *GetMenu(void) __attribute__((noinline,used));
-};
 
-namespace CardEntrySequence {
-namespace anonymous_namespace {
-struct CommonMenuItem {
-    unsigned char pad[0xc];
-    void *menu;
-    void *GetMenu(void) __attribute__((noinline,used));
-};
-}
-}
 
 namespace anonymous_namespace {
 struct CategoryMenuItem {
@@ -106,16 +81,6 @@ struct Live2DModel3DS {
     void *drawParam;
     void *getDrawParam(void) __attribute__((noinline,used));
 };
-}
-
-namespace nn {
-namespace nex {
-struct ResultRange {
-    unsigned char pad[0xc];
-    int size;
-    int GetSize(void) const __attribute__((noinline,used));
-};
-}
 }
 
 #endif

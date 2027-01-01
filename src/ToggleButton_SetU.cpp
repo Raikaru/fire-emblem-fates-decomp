@@ -1,5 +1,5 @@
 #pragma Otime
-#include "toggle.h"
+#include "ToggleButton.h"
 
 // ToggleButton::SetU(unsigned short,ToggleButton::STATE)
 void ToggleButton::SetU(unsigned short value, STATE state) {

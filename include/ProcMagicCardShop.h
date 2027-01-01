@@ -1,11 +1,8 @@
 #ifndef FATES_PROC_MAGIC_CARD_SHOP_H
 #define FATES_PROC_MAGIC_CARD_SHOP_H
 
+#include "LeaveMenuSequence.h"
 #include "ExitCounterScene.h"
-
-struct LeaveMenuSequence {
-    void CreateMenu(void);
-};
 
 struct ProcMagicCardShop {
     unsigned char pad[0x614];

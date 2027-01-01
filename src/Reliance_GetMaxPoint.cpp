@@ -1,4 +1,4 @@
-#include "light_reliance_accessors.h"
+#include "Reliance.h"
 
 #pragma Otime
 // Retail symbol: Reliance::GetMaxPoint(void) const

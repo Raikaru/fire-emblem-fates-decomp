@@ -1,8 +1,6 @@
+#include "IdentHash.h"
 #include "MapDataFile.h"
 
-struct IdentHash {
-    void* GetIdent(const char*) const;
-};
 
 #pragma Otime
 void* UniqueArchiveObject::TryGet(const char* name) const {

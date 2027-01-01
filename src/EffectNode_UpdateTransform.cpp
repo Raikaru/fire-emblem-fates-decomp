@@ -1,4 +1,4 @@
-#include "effectnode_setters.h"
+#include "EffectNode.h"
 
 // Retail symbol: EffectNode::UpdateTransform(void)
 void EffectNode::UpdateTransform(void) {

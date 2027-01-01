@@ -1,8 +1,4 @@
-namespace debug {
-struct MenuItem {
-    void OnSelect(void);
-};
-}
+#include "debug_MenuItem.h"
 
 namespace debug {
 

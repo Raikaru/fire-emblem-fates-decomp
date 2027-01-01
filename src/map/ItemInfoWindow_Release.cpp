@@ -1,9 +1,6 @@
-struct Unit;
+#include "FaceInstance.h"
 
-struct FaceInstance {
-    unsigned char pad[0x17c];
-    void Free(void);
-};
+struct Unit;
 
 namespace map {
 

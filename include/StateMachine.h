@@ -1,5 +1,5 @@
-#ifndef FATES_STATE_MACHINE_H
-#define FATES_STATE_MACHINE_H
+#ifndef FATES_STATEMACHINE_H
+#define FATES_STATEMACHINE_H
 
 struct IState;
 
@@ -9,11 +9,12 @@ struct StateMachine {
     virtual void Delete(IState*);
     virtual void Clear();
 
-    void* field_4;
-    IState* field_8;
-    void* field_c;
-    void* field_10;
-    int HasState(void) const __attribute__((noinline,used));
+    void* field_4;  // 0x04
+    IState* field_8;  // 0x08
+    void* field_c;  // 0x0C
+    void* field_10;  // 0x10
+
+    int HasState(void) const __attribute__((noinline, used));
 };
 
 #endif

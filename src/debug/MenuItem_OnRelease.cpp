@@ -1,8 +1,4 @@
-namespace debug {
-struct MenuItem {
-    void OnRelease(void);
-};
-}
+#include "debug_MenuItem.h"
 
 namespace debug {
 

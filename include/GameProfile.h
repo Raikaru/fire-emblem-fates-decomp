@@ -1,13 +1,9 @@
 #ifndef FATES_GAME_PROFILE_H
 #define FATES_GAME_PROFILE_H
 
-struct Stream;
+#include "Route_Type.h"
 
-namespace Route {
-enum Type {
-    Type0,
-};
-}
+struct Stream;
 
  
 struct GameProfile {

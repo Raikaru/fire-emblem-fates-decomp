@@ -1,19 +1,10 @@
 #ifndef FATES_DIRECT_METHOD_CONSTRUCTORS_H
 #define FATES_DIRECT_METHOD_CONSTRUCTORS_H
 
-namespace nn {
-namespace pia {
-namespace session {
-struct SyncClock {
-    unsigned char padding[8];
-    unsigned long long baseTime;
-    unsigned char baseTimeValid;
-    void ClearBaseTime(void) __attribute__((noinline,used));
-};
-}
-}
-}
-
+#include "nn_nex_CallContext.h"
+#include "nn_pia_session_SyncClock.h"
+#include "nn_nex_DateTime.h"
+#include "nn_ec_CTR_MetaDataReader.h"
 
 namespace Live2DTouch {
 struct TouchObserver {
@@ -47,19 +38,6 @@ struct RelianceObj {
     RelianceObj(void) __attribute__((noinline,used));
 };
 
-struct Color8 {
-    unsigned int value;
-    Color8(const Color8&);
-};
-
-struct FrameManager {
-    struct LayoutItem {
-        unsigned char padding[4];
-        Color8 color;
-        void SetColor(Color8 value) __attribute__((noinline,used));
-    };
-};
-
 namespace Live2DHandler {
 struct CommandContair {
     unsigned int value0;
@@ -76,15 +54,6 @@ struct UniqueIconNode {
     UniqueIconNode(void) __attribute__((noinline,used));
 };
 
-namespace CastleLowerDrawer {
-struct TradeInfo {
-    unsigned char enabled;
-    unsigned char padding[3];
-    unsigned int value0;
-    unsigned int value1;
-    TradeInfo(void) __attribute__((noinline,used));
-};
-}
 
 struct FaceAccessoryDataFile {
     unsigned int value0;
@@ -94,19 +63,6 @@ struct FaceAccessoryDataFile {
 };
 
 namespace nn {
-namespace ec {
-namespace CTR {
-struct MetaDataReader {
-    unsigned int value0;
-    unsigned int value1;
-    unsigned char padding[0x40];
-    unsigned short value2;
-    unsigned short value3;
-    MetaDataReader(void) __attribute__((noinline,used));
-};
-}
-}
-
 
 namespace gd {
 namespace CTR {
@@ -133,14 +89,6 @@ struct PathParser {
 }
 
 namespace nex {
-struct CallContext {
-    unsigned char padding[0x48];
-    void *dependentConnection;
-    unsigned int dependentId;
-    void SetDependentConnection(void *connection, unsigned int id)
-        __attribute__((noinline,used));
-};
-
 struct NATCheckMessage {
     unsigned int value0;
     unsigned int value1;
@@ -156,10 +104,6 @@ struct CTRHttpConnection {
         __attribute__((noinline,used));
 };
 
-struct DateTime {
-    unsigned long long value;
-    DateTime(void) __attribute__((noinline,used));
-};
 }
 
 namespace ngc {
@@ -178,11 +122,6 @@ struct ProfanityFilterTemporaryPool {
 
 namespace pia {
 namespace inet {
-struct NatDetecter {
-    unsigned char padding[0x300];
-    unsigned int perceivedPort;
-    unsigned short GetPerceivedPort(void) __attribute__((noinline,used));
-};
 struct SockAddrIn {
     unsigned int address;
     unsigned int port;

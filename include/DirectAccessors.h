@@ -1,20 +1,30 @@
 #ifndef FATES_DIRECT_ACCESSORS_H
 #define FATES_DIRECT_ACCESSORS_H
 
+#include "nn_snd_CTR_VoiceImpl.h"
+#include "nn_pia_session_ProcessHostMigrationJob.h"
+#include "nn_pia_session_SyncClock.h"
+#include "nn_pia_common_CallContext.h"
+#include "DeliveryMessage.h"
+#include "nn_pia_local_LocalAroundNetworkSearchManager.h"
+#include "nn_nex_InetAddress.h"
+#include "nn_snd_CTR_FxDelay.h"
+#include "nn_nex_Protocol.h"
+#include "AnimObj.h"
+#include "nn_snd_CTR_WaveBuffer.h"
+#include "nn_pia_transport_PacketHandler.h"
+#include "nn_pia_transport_Transport.h"
+#include "nn_pia_session_SyncClockProtocol.h"
+#include "nn_pia_session_MeshProtocol.h"
+#include "nn_pia_inet_NexFacade.h"
+#include "nn_pia_inet_NatProbe.h"
+#include "nn_ec_CTR_MetaDataReader.h"
+#include "RandomSeed.h"
+#include "ProcSoundMonitor.h"
+#include "nn_snd_CTR_SampleFormat.h"
+#include "nn_snd_CTR_MonoFilterCoefficients.h"
+
 namespace nn {
-namespace ec {
-namespace CTR {
-struct MetaDataReader {
-    unsigned int value0;
-    unsigned int value1;
-    unsigned char padding[0x40];
-    unsigned short value2;
-    unsigned short value3;
-    unsigned int GetRegionCode(void) __attribute__((noinline,used));
-    unsigned int GetLanguageCode(void) __attribute__((noinline,used));
-};
-}
-}
 
 namespace fnd {
 namespace detail {
@@ -41,23 +51,11 @@ struct ByteStream {
     bool SetLength(unsigned int length) __attribute__((noinline,used));
 };
 
-struct InetAddress {
-    unsigned char padding[8];
-    unsigned int address;
-    void SetAddress(unsigned int address) __attribute__((noinline,used));
-};
-
 struct ProtocolCallContext {
     unsigned char padding[0x60];
     void **returnValues;
     void *GetReturnValuePtr(unsigned int index)
         __attribute__((noinline,used));
-};
-
-struct Protocol {
-    unsigned char padding[0x2c];
-    unsigned int flags;
-    void SetFlag(unsigned int flag) __attribute__((noinline,used));
 };
 
 struct MatchmakeSessionSearchCriteria {
@@ -90,45 +88,6 @@ unsigned int deserializeU32(const unsigned char *data)
     __attribute__((noinline,used));
 }
 
-namespace inet {
-struct NatDetecter {
-    struct ReceiveNatCheckMessage {
-        unsigned int value0;
-        unsigned int value4;
-        unsigned int value8;
-        unsigned int valuec;
-        unsigned int value10;
-        ReceiveNatCheckMessage(void) __attribute__((noinline,used));
-    };
-    struct ReceiveMessage {
-        unsigned char data[20];
-    };
-    unsigned char padding[0x2f8];
-    ReceiveMessage messages[256];
-    ReceiveMessage *GetReceiveMessage(unsigned int index)
-        __attribute__((noinline,used));
-};
-
-struct NatProbe {
-    unsigned char padding0[0x10];
-    unsigned short portSprayStart;
-    unsigned char padding1[0x42];
-    unsigned short portSprayEnd;
-    unsigned short GetPortSprayCount(void) __attribute__((noinline,used));
-};
-}
-namespace local {
-struct LocalAroundNetworkSearchManager {
-    struct AroundNetworkStatus {
-        unsigned int value0;
-        unsigned int value4;
-        unsigned int value8;
-        unsigned int valuec;
-        unsigned int value10;
-        AroundNetworkStatus(void) __attribute__((noinline,used));
-    };
-};
-}
 
 namespace transport {
 struct SequenceIdController {
@@ -151,53 +110,7 @@ struct SequenceIdController {
 
 namespace snd {
 namespace CTR {
-enum SampleFormat {
-    SampleFormat0 = 0,
-};
 
-struct MonoFilterCoefficients {
-    unsigned int value;
-};
-
-struct VoiceImpl {
-    unsigned char padding0[0xd];
-    unsigned char waveBufferListUpdated;
-    unsigned char padding1[2];
-    unsigned int monoFilterCoefficients;
-    unsigned char padding2[0xa];
-    unsigned short sampleFlags;
-    unsigned char padding3[0x48];
-    float volume;
-    unsigned short volumeFlags;
-    void SetSampleFormat(SampleFormat value) __attribute__((noinline,used));
-    void SetVolume(float value) __attribute__((noinline,used));
-    void SetMonoFilterCoefficients(const MonoFilterCoefficients& value) __attribute__((noinline,used));
-};
-
-struct FxDelay {
-    unsigned char padding0[0x3c];
-    unsigned int delayCount;
-    unsigned char padding1[0x15];
-    unsigned char channelCount;
-    unsigned int GetRequiredMemSize(void) __attribute__((noinline,used));
-};
-
-struct WaveBuffer {
-    union {
-        struct {
-            unsigned int word0;
-            unsigned int word4;
-            unsigned int word8;
-            unsigned int wordc;
-            unsigned int word10;
-            unsigned int word14;
-        } words;
-        struct {
-            unsigned char padding[0x11];
-            unsigned char flag11;
-        } bytes;
-    } data;
-};
 void InitializeWaveBuffer(WaveBuffer *buffer);
 }
 }
@@ -249,43 +162,6 @@ struct Session {
     int IsUsingStationIdTable(void) const __attribute__((noinline,used));
 };
 
-struct ProcessHostMigrationJob {
-    unsigned char padding0[0x60];
-    unsigned long long value60;
-    unsigned int value68;
-    unsigned char value6c;
-    unsigned char value6d;
-    unsigned char padding1[0x12];
-    unsigned char state;
-    unsigned char finish;
-    void InitializeMonitoringDataVar(void) __attribute__((noinline,used));
-    void ReceiveFinish(bool finish) __attribute__((noinline,used));
-};
-
-struct MeshProtocol {
-    unsigned char padding[0x14];
-    unsigned int value14;
-    unsigned int value18;
-    unsigned int value1c;
-    unsigned int value20;
-    int Startup(void) __attribute__((noinline,used));
-};
-
-struct SyncClockProtocol {
-    unsigned char padding[0x30];
-    unsigned char state;
-    unsigned char padding1[0x17];
-    unsigned int value48;
-    unsigned int value4c;
-    void Cleanup(void) __attribute__((noinline,used));
-};
-
-struct SyncClock {
-    unsigned char padding[8];
-    unsigned long long value8;
-    unsigned char value10;
-    SyncClock(void) __attribute__((noinline,used));
-};
 }
 }
 
@@ -315,44 +191,17 @@ struct NexCommonSetting {
 };
 }
 
-struct AnimObj {
-    unsigned char padding[0x12];
-    unsigned short flags;
-    struct Frame {
-        unsigned char padding[4];
-        unsigned char loop;
-        unsigned char padding2[3];
-        float endFrame;
-    };
-    Frame *frame;
-    float GetEndFrame(void) const __attribute__((noinline,used));
-    int IsLoop(void) const __attribute__((noinline,used));
-    int IsFinished(void) const __attribute__((noinline,used));
-    int IsRewound(void) const __attribute__((noinline,used));
-};
-
 namespace nn {
 namespace pia {
-namespace common {
-}
 
 namespace inet {
 struct StationLocation {
     unsigned char padding[0x25];
     unsigned char behindNat;
 };
-struct NexFacade {
-    static int IsBehindNat(const StationLocation&)
-        __attribute__((noinline,used));
-};
 }
 
 namespace transport {
-struct PacketHandler {
-    unsigned char padding[0x104];
-    unsigned int payloadSizeLimit;
-    int GetPayloadSizeLimit(void) const __attribute__((noinline,used));
-};
 }
 }
 }
@@ -379,21 +228,11 @@ struct RandomSound {
         __attribute__((noinline,used));
 };
 
-struct DeliveryMessage {
-    unsigned short value;
-    int IsExist(void) const __attribute__((noinline,used));
-};
 struct DelayNode {
     unsigned int value0;
     unsigned int value4;
     unsigned int value8;
     DelayNode(void) __attribute__((noinline,used));
-};
-
-struct ProcSoundMonitor {
-    unsigned char padding[0x30];
-    void *positions[1];
-    void *GetPosition(int index) __attribute__((noinline,used));
 };
 
 struct CardButton {
@@ -416,15 +255,6 @@ struct TeamButton {
     void OnToggle(void) __attribute__((noinline,used));
 };
 
-struct CastleButton {
-    struct Button {
-        unsigned char padding[0x120];
-        unsigned char state;
-    };
-    unsigned char padding[0xd0];
-    Button *button;
-    void OnToggle(void) __attribute__((noinline,used));
-};
 
 namespace HeightConst {
 enum Layer {
@@ -449,26 +279,9 @@ struct PolyVertex {
     PolyVertex(void) __attribute__((noinline,used));
 };
 
-struct RandomSeed {
-    unsigned int values[4];
-    void SetSeed(const RandomSeed *seed) __attribute__((noinline,used));
-};
-
 namespace nn {
 namespace pia {
 namespace common {
-struct CallContext {
-    unsigned char value0;
-    unsigned char padding[3];
-    unsigned int value4;
-    unsigned int value8;
-    unsigned int valuec;
-    unsigned char value10;
-    void Reset(void) __attribute__((noinline,used));
-    int InitiateCall(void) __attribute__((noinline,used));
-    CallContext(void) __attribute__((noinline,used));
-};
-
 
 struct ListBase {
     struct Node {
@@ -508,16 +321,6 @@ struct PacketStream {
         unsigned int value8;
         unsigned int valuec;
         void Push(void) __attribute__((noinline,used));
-    };
-};
-struct Transport {
-    struct Setting {
-        unsigned int value0;
-        unsigned int value4;
-        unsigned int value8;
-        unsigned int valuec;
-        unsigned int value10;
-        Setting(void) __attribute__((noinline,used));
     };
 };
 

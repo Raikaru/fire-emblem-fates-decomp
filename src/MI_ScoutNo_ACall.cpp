@@ -1,10 +1,7 @@
+#include "ProcGameInfo.h"
 #include "MI_ScoutNo.h"
 #include "Proc.h"
 #include "ProcJail.h"
-
-struct ProcGameInfo {
-    static void Resume(void);
-};
 
 extern ProcDesc g_MI_ScoutNo_ProcDesc;
 

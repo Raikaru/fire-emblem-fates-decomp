@@ -4,7 +4,7 @@
 struct MI_DiningCookingNo {
     int ACall(void);
     int BCall(void);
-    const char *GetName(void) __attribute__((noinline));
+    const wchar_t *GetName(void) __attribute__((noinline));
 };
 
 #endif

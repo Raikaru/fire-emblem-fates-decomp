@@ -1,17 +1,8 @@
 #ifndef FATES_MOVIE_H
 #define FATES_MOVIE_H
 
-namespace util {
-namespace Curve {
-enum Type {
-    Type0 = 0,
-};
-}
-
-struct ColorFader {
-    void SetA(unsigned char, int, Curve::Type) __attribute__((noinline));
-};
-}
+#include "util_ColorFader.h"
+#include "util_Curve_Type.h"
 
 struct MovieSubtitle {
     unsigned char pad[0x20];

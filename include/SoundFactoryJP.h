@@ -1,6 +1,9 @@
-#pragma once
+#ifndef FATES_SOUNDFACTORYJP_H
+#define FATES_SOUNDFACTORYJP_H
 
-// Retail symbol: SoundFactoryJP::GetSoundArchivePath(void) const
 struct SoundFactoryJP {
     const char *GetSoundArchivePath(void) const;
+    const char *GetIndirectSoundFilename(void) const __attribute__((noinline, used));
 };
+
+#endif

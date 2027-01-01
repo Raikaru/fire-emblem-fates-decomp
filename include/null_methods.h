@@ -1,6 +1,8 @@
 #ifndef FATES_NULL_METHODS_H
 #define FATES_NULL_METHODS_H
 
+#include "nw_eft_EmitterCalc.h"
+
 namespace nw {
 namespace ut {
 struct HeapBase {
@@ -17,13 +19,6 @@ struct TextureCoord {
 namespace eft {
 struct EmitterInstance;
 struct PtclInstance;
-struct EmitterCalc {
-    void ForceCalcParticle(EmitterInstance*) __attribute__((noinline,used));
-    void ForceCalcChildParticle(EmitterInstance*) __attribute__((noinline,used));
-    void _calcTypeRotColorProcess_None(PtclInstance*, float) __attribute__((noinline,used));
-    void _calcTypeTextureAnimProcess_None(PtclInstance*, float) __attribute__((noinline,used));
-    void _calcTypeGravityAirRegistProcess_None(PtclInstance*, float) __attribute__((noinline,used));
-};
 }
 }
 

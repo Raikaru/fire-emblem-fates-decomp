@@ -1,8 +1,9 @@
-#ifndef FATES_BATTLE_UTIL_H
-#define FATES_BATTLE_UTIL_H
+#ifndef FATES_BATTLEUTIL_H
+#define FATES_BATTLEUTIL_H
 
 struct BattleUtil {
     static void ResetUnitIcon(bool);
+    static void ResetBattleStance(void) __attribute__((noinline));
 };
 
 #endif

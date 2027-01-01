@@ -1,4 +1,4 @@
-#include "menu_accessors_2.h"
+#include "CardEntrySequence_CommonMenuItem.h"
 
 void *CardEntrySequence::anonymous_namespace::CommonMenuItem::GetMenu(void) {
     return this->menu;

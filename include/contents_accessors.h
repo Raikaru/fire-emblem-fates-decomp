@@ -1,17 +1,9 @@
 #ifndef FATES_CONTENTS_ACCESSORS_H
 #define FATES_CONTENTS_ACCESSORS_H
 
-namespace Route {
-enum Type {
-    Type0 = 0,
-};
-}
-
-namespace ContentsConst {
-enum Bought {
-    Bought0 = 0,
-};
-}
+#include "ContentsUtil.h"
+#include "Route_Type.h"
+#include "ContentsConst_Bought.h"
 
 struct CommandAlterState {
     unsigned char padding[0x1c];
@@ -31,17 +23,6 @@ struct ContentsState {
 };
 
 extern ContentsState g_ContentsState;
-
-struct ContentsUtil {
-    static int IsNeedMount(Route::Type) __attribute__((noinline,used));
-    static unsigned short GetContentID(Route::Type)
-        __attribute__((noinline,used));
-    static int IsOwnedRoute(Route::Type) __attribute__((noinline,used));
-    static int IsOnDeviceRoute(Route::Type) __attribute__((noinline,used));
-    static void SetBoughtRouteByContentID(unsigned short, ContentsConst::Bought)
-        __attribute__((noinline,used));
-    static int IsMounted(void) __attribute__((noinline,used));
-};
 
 struct DelayManagerState {
     unsigned char padding[0x10];

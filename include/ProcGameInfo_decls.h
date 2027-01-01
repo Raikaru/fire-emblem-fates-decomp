@@ -1,6 +1,8 @@
 #ifndef FATES_PROC_GAME_INFO_DECLS_H
 #define FATES_PROC_GAME_INFO_DECLS_H
 
+#include "ProcGameInfo.h"
+
 struct Unit;
 
 struct ProcGameInfoState {
@@ -17,23 +19,5 @@ struct ProcGameInfoState {
 };
 
 extern ProcGameInfoState *g_ProcGameInfo;
-
-struct ProcGameInfo {
-    struct Info {
-        enum Type {
-            None = 0,
-            UnitStatus = 1,
-            Situation = 3,
-        };
-    };
-    static void ChangeViewer(Info::Type) __attribute__((noinline));
-    static void DisableChangeViewer(void) __attribute__((noinline));
-    static void SetMapActive(bool) __attribute__((noinline,used));
-    static Unit *GetCurrentUnit(void) __attribute__((noinline,used));
-    static void SetJobIntroEnable(bool) __attribute__((noinline,used));
-    static void ChangeViewerSituation(void) __attribute__((noinline,used));
-    static void ChangeViewerUnitStatus(void) __attribute__((noinline,used));
-    static Unit *GetUnit(void) __attribute__((noinline,used));
-};
 
 #endif

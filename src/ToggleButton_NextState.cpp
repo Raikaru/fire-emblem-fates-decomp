@@ -1,5 +1,5 @@
 #pragma Otime
-#include "toggle.h"
+#include "ToggleButton.h"
 
 // ToggleButton::NextState(ToggleButton::STATE)
 ToggleButton::STATE ToggleButton::NextState(STATE state) {

@@ -1,4 +1,4 @@
-#include "nw_snd_internal_sound_null_methods.h"
+#include "nw_snd_internal_BasicSound.h"
 
 void nw::snd::internal::BasicSound::OnUpdateParam(void) {
 }

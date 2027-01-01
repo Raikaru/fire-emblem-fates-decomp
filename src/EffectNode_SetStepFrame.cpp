@@ -1,4 +1,4 @@
-#include "effectnode_setters.h"
+#include "EffectNode.h"
 
 // Retail symbol: EffectNode::SetStepFrame(float)
 void EffectNode::SetStepFrame(float value) {

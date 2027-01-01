@@ -3,6 +3,8 @@
 
 struct CommonWaitMessage {
     static void Close(bool b);
+    bool IsAlive(void) __attribute__((noinline));
+    static void Open(const wchar_t *) __attribute__((noinline));
 };
 
 namespace map {

@@ -1,11 +1,11 @@
 #ifndef FATES_TCDIEYEANIME_H
 #define FATES_TCDIEYEANIME_H
 
-class ProcTalkManager;
+struct ProcTalkManager;
 
-class TcdiEyeAnime {
-public:
+struct TcdiEyeAnime {
     int Dispose(const wchar_t*, ProcTalkManager*);
+    const wchar_t *Skip(const wchar_t *text) __attribute__((noinline, used));
 };
 
 #endif

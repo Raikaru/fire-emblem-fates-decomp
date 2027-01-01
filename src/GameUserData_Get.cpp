@@ -1,5 +1,5 @@
 #pragma Otime
-#include "GameUserData_decls.h"
+#include "GameUserData.h"
 
 // Retail symbol: GameUserData::Get(void)
 GameUserData *GameUserData::Get(void) {

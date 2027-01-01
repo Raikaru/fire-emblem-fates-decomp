@@ -1,23 +1,17 @@
 #ifndef FATES_CONSTANT_METHODS_H
 #define FATES_CONSTANT_METHODS_H
 
+#include "nn_pia_transport_PacketHandler.h"
+#include "nn_pia_transport_Protocol.h"
+#include "nn_pia_StationIndex.h"
+#include "nn_socket_detail_SessionPool.h"
+
 namespace nn {
 namespace pia {
-struct StationIndex {
-    unsigned int value;
-};
 namespace transport {
 struct ProtocolEvent;
 struct ProtocolId;
 struct ProtocolMessageReader;
-struct PacketHandler {
-    int CheckReceive(const ProtocolMessageReader &);
-    int AssignByStationIndex(const ProtocolId &, StationIndex, unsigned int, bool);
-};
-struct Protocol {
-    int UpdateProtocolEvent(const ProtocolEvent &);
-    int Startup(StationIndex);
-};
 }
 }
 
@@ -27,13 +21,6 @@ struct Session;
 }
 }
 
-namespace socket {
-namespace detail {
-struct SessionPool {
-    int InitializingSession(nn::os::ipc::Session &);
-};
-}
-}
 }
 
 namespace nw {

@@ -1,7 +1,7 @@
 #pragma Otime
+#include "map_World.h"
 #include "BattleSeq.h"
 
-namespace map { struct World { void ShowIcon(void) __attribute__((noinline)); }; }
 extern unsigned char g_battle_seq_state[];
 void BattleSeq::ShowMapIcon(void) {
     map::World *value = *reinterpret_cast<map::World **>(g_battle_seq_state);

@@ -1,10 +1,6 @@
 #pragma Otime
+#include "CameraButtonControllerState.h"
 #include "CameraButtonController.h"
-
-struct CameraButtonControllerState {
-    unsigned char pad[0x34];
-    unsigned char disabled;
-};
 
 extern CameraButtonControllerState *g_camera_button;
 

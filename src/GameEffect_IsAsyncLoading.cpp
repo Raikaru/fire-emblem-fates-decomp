@@ -1,11 +1,9 @@
 #pragma Otime
-struct GameHandle { void *handle; };
+#include "EffectNode.h"
+#include "GameHandle.h"
+#include "GameEffect.h"
+
 namespace ObjectManager { void *Get(const GameHandle &) __attribute__((noinline)); }
-struct EffectNode { bool IsAsyncLoading(void) const __attribute__((noinline)); };
-struct GameEffect {
-    void *handle;
-    bool IsAsyncLoading(void) const __attribute__((noinline, used));
-};
 bool GameEffect::IsAsyncLoading(void) const {
     void *obj = ObjectManager::Get(*reinterpret_cast<const GameHandle *>(&this->handle));
     if (obj == 0) return false;

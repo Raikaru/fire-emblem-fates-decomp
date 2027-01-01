@@ -2,7 +2,7 @@
 
 nn::pia::session::SyncClock::SyncClock(void) {
     unsigned long long zero = 0;
-    unsigned long long *value = &this->value8;
+    unsigned long long *value = &this->baseTime;
     *value = zero;
-    this->value10 = 0;
+    this->baseTimeValid = 0;
 }

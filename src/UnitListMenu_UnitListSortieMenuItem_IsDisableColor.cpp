@@ -1,5 +1,5 @@
 #pragma Otime
-#include "UnitListMenu_decls.h"
+#include "UnitListMenu.h"
 
 int UnitListMenu::UnitListSortieMenuItem::IsDisableColor(void) {
     if (state->flags & 0x600)

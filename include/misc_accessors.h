@@ -1,9 +1,11 @@
+#include "Mess.h"
 #ifndef FATES_MISC_ACCESSORS_H
 #define FATES_MISC_ACCESSORS_H
 
-struct Mess {
-    static const wchar_t *Get(const char *) __attribute__((noinline));
-};
+#include "game_menu_SplitLargeFixedMenuItem.h"
+#include "MI_ReleaseNo.h"
+#include "MI_PrevailNo.h"
+
 
 struct Live2DDefine {
     void *GetLive2DData(void) __attribute__((noinline,used));
@@ -11,22 +13,6 @@ struct Live2DDefine {
 };
 
 extern Live2DDefine *g_Live2DDefine;
-
-struct MI_PrevailNo {
-    const wchar_t *GetName(void) __attribute__((noinline,used));
-};
-
-struct MI_ReleaseNo {
-    const wchar_t *GetName(void) __attribute__((noinline,used));
-};
-
-namespace game {
-namespace menu {
-struct SplitLargeFixedMenuItem {
-    int BuildW(void) __attribute__((noinline));
-};
-}
-}
 
 struct MI_LilithTop : game::menu::SplitLargeFixedMenuItem {
     int BuildW(void) __attribute__((noinline,used));

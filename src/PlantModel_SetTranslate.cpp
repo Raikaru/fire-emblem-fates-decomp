@@ -1,4 +1,5 @@
-#include "PlantModel_decls.h"
+#include "PlantModel.h"
+#include "nn_math_VEC3.h"
 
 // Retail symbol: PlantModel::SetTranslate(const nn::math::VEC3&)
 void PlantModel::SetTranslate(const nn::math::VEC3 &value) {

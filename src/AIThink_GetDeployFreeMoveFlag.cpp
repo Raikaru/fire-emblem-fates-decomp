@@ -1,8 +1,6 @@
 #pragma Otime
+#include "AIThink.h"
 #include "Unit.h"
-struct AIThink {
-    static int GetDeployFreeMoveFlag(Unit const *) __attribute__((noinline, used));
-};
 // Retail symbol: AIThink::GetDeployFreeMoveFlag(const Unit*)
 int AIThink::GetDeployFreeMoveFlag(Unit const *unit) {
     int result = 0;

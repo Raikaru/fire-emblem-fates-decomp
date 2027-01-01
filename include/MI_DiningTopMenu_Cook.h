@@ -2,7 +2,7 @@
 #define FATES_MI_DINING_TOP_MENU_COOK_H
 
 struct MI_DiningTopMenu_Cook {
-    const char *GetName(void);
+    const wchar_t *GetName(void);
 };
 
 #endif

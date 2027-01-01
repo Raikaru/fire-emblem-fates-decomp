@@ -1,15 +1,7 @@
 #ifndef FATES_VECTOR_HANDLE_H
 #define FATES_VECTOR_HANDLE_H
 
-namespace nn {
-namespace math {
-struct VEC3 {
-    float x;
-    float y;
-    float z;
-};
-}
-}
+#include "nn_math_VEC3.h"
 
 struct VectorHandle {
     unsigned char padding[8];

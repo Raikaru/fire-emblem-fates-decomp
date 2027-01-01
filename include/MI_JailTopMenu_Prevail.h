@@ -2,7 +2,7 @@
 #define FATES_MI_JAIL_TOP_MENU_PREVAIL_H
 
 struct MI_JailTopMenu_Prevail {
-    const char *GetName(void);
+    const wchar_t *GetName(void);
 };
 
 #endif

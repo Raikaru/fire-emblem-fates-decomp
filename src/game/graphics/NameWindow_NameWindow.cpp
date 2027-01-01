@@ -1,4 +1,4 @@
-#include "game_graphics_NameWindow_NameWindow.h"
+#include "game_graphics_NameWindow.h"
 
 game::graphics::NameWindow::NameWindow() {
     this->x = 0;

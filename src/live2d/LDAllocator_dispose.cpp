@@ -1,8 +1,4 @@
-namespace live2d {
-struct LDAllocator {
-    void dispose(void);
-};
-}
+#include "live2d_LDAllocator.h"
 
 namespace live2d {
 

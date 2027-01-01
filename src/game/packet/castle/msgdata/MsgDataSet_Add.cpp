@@ -1,16 +1,4 @@
-namespace game {
-namespace packet {
-namespace castle {
-namespace msgdata {
-struct MsgDataSet {
-    char entries[0x28];       // 0x00 - 0x27
-    unsigned int count;       // 0x28
-    void Add(MsgDataSet* item);
-};
-}
-}
-}
-}
+#include "game_packet_castle_msgdata_MsgDataSet.h"
 
 namespace game {
 namespace packet {
@@ -18,8 +6,8 @@ namespace castle {
 namespace msgdata {
 
 void MsgDataSet::Add(MsgDataSet* item) {
-    ((void**)this->entries)[this->count] = item;
-    this->count += 1;
+    ((void**)this->mPad0)[this->mCount] = item;
+    this->mCount += 1;
 }
 
 }

@@ -1,12 +1,4 @@
-namespace link {
-namespace ec {
-namespace purchase {
-struct ButtonCallback {
-    void OnTouchLeave(void);
-};
-}
-}
-}
+#include "link_ec_purchase_ButtonCallback.h"
 
 void link::ec::purchase::ButtonCallback::OnTouchLeave(void) {
 }

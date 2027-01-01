@@ -1,9 +1,5 @@
 #pragma Otime
-
-struct BattleWorld {
-    virtual ~BattleWorld(void) __attribute__((noinline));
-    static void Finalize(void) __attribute__((noinline,used));
-};
+#include "BattleWorld.h"
 
 extern unsigned char g_BattleWorldState[];
 

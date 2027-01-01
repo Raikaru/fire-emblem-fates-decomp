@@ -1,10 +1,7 @@
+#include "Stream.h"
 #include "RandomSeed.h"
 
 #pragma Otime
-
-struct Stream {
-    unsigned int ReadLong(void);
-};
 
 // Retail symbol: RandomSeed::Deserialize(Stream*)
 void RandomSeed::Deserialize(Stream *stream) {

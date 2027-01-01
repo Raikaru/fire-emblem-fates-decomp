@@ -2,5 +2,5 @@
 #include "Unit.h"
 
 void map::Mind::DoubleChange(const Unit *unit) {
-    doubleChange = unit->index;
+    this->unit = unit->index;
 }

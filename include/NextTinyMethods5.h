@@ -1,6 +1,8 @@
 #ifndef FATES_NEXT_TINY_METHODS5_H
 #define FATES_NEXT_TINY_METHODS5_H
 
+#include "MovieBGM.h"
+
 namespace link {
 struct ProfanityStream {
     unsigned char padding[0x600];
@@ -8,7 +10,6 @@ struct ProfanityStream {
     unsigned int value604;
     void Reset(void) __attribute__((noinline,used));
 };
-
 
 namespace ec {
 namespace purchase {
@@ -31,9 +32,5 @@ struct Data {
     Data(void) __attribute__((noinline,used));
 };
 }
-struct MovieBGM {
-    unsigned char value0;
-    MovieBGM(void) __attribute__((noinline,used));
-};
 
 #endif

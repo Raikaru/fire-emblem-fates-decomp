@@ -1,4 +1,4 @@
-#include "NextLayoutMethods4.h"
+#include "castle_CastleBuilding.h"
 
 // Retail symbol: castle::CastleBuilding::Data::IsGolem(void) const
 int castle::CastleBuilding::Data::IsGolem(void) const {

@@ -1,6 +1,4 @@
-struct FileBase {
-    void Free(void);
-};
+#include "FileBase.h"
 
 extern "C" void *_ZTV10StructFile[];
 extern void operator delete(void *);

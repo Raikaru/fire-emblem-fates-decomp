@@ -1,17 +1,10 @@
 #ifndef FATES_ACCE_SHOP_TOP_MENU_ITEM_H
 #define FATES_ACCE_SHOP_TOP_MENU_ITEM_H
 
+#include "game_menu_SplitLargeFixedMenuItem.h"
 #include "ProcInst.h"
 
 extern ProcInst *g_AcceShopTopMenuItemProc;
-
-namespace game {
-namespace menu {
-struct SplitLargeFixedMenuItem {
-    int BuildW(void) __attribute__((noinline));
-};
-}
-}
 
 struct AcceShopTopMenuItem : game::menu::SplitLargeFixedMenuItem {
     int BuildAttribute(void);

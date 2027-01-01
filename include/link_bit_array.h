@@ -1,9 +1,7 @@
 #ifndef FATES_LINK_BIT_ARRAY_H
 #define FATES_LINK_BIT_ARRAY_H
 
-struct Stream {
-    void ReadBlock(void *, unsigned int) __attribute__((noinline));
-};
+#include "Stream.h"
 
 struct LinkBitArray256 {
     void Deserialize(Stream *) __attribute__((noinline,used));

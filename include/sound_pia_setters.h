@@ -1,15 +1,17 @@
 #ifndef FATES_SOUND_PIA_SETTERS_H
 #define FATES_SOUND_PIA_SETTERS_H
 
+#include "nn_pia_transport_AttendanceTable.h"
+#include "nn_pia_inet_NexNatRelayInterface.h"
+#include "nn_pia_common_CallContext.h"
+#include "nw_snd_internal_SoundArchiveFileReader.h"
+#include "nn_snd_CTR_FxReverb.h"
+#include "nn_snd_CTR_FxDelay.h"
+#include "nn_pia_transport_StationProtocolReliable.h"
+#include "nn_pia_inet_NexNatTraversalProtocol.h"
+
 namespace nn {
 namespace pia {
-namespace common {
-struct CallContext {
-    char unused0[0x10];
-    unsigned char canceled;
-    void Cancel(void);
-};
-}
 namespace local {
 struct LocalEventJob {
     char unused0[0x40];
@@ -25,28 +27,6 @@ struct ProcessDestroyMeshJob {
 };
 }
 namespace transport {
-struct AttendanceTable {
-    char unused0[9];
-    unsigned char cleanupFlag;
-    void Cleanup(void);
-};
-struct StationProtocolReliable {
-    char unused0[0x14];
-    unsigned char cleanupFlag;
-    void Cleanup(void);
-};
-}
-namespace inet {
-struct NexNatRelayInterface {
-    char unused0[4];
-    void *relayClient;
-    void UnregisterRelayClient(void);
-};
-struct NexNatTraversalProtocol {
-    char unused0[0x4f4];
-    unsigned char serverKeepAlive;
-    void StopServerKeepAlive(void);
-};
 }
 }
 }
@@ -64,54 +44,17 @@ struct ProcSessionBase {
 }
 }
 
+
 namespace nw {
 namespace snd {
-struct SoundPlayer;
 namespace internal {
-struct BasicSound {
-    char unused0[0x10];
-    SoundPlayer *soundPlayer;
-    char unused14[0x84];
-    unsigned char prepared;
-    void DetachSoundPlayer(SoundPlayer *);
-    void StartPrepared(void);
-};
-struct SoundArchiveFileReader {
-    char unused0[0x38];
-    const void *stringBlock;
-    const void *infoBlock;
-    void SetInfoBlock(const void *);
-    void SetStringBlock(const void *);
-};
 namespace driver {
 struct WaveSoundPlayer {
     char unused0[0xd];
     unsigned char started;
     void Start(void);
 };
-struct SequenceSoundPlayer {
-    char unused0[0xd];
-    unsigned char started;
-    void Start(void);
-};
 }
-}
-}
-}
-
-namespace nn {
-namespace snd {
-namespace CTR {
-struct FxDelay {
-    char unused0[0x14];
-    void *workBuffer;
-    void ReleaseWorkBuffer(void);
-};
-struct FxReverb {
-    char unused0[0x28];
-    void *workBuffer;
-    void ReleaseWorkBuffer(void);
-};
 }
 }
 }

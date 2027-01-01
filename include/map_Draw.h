@@ -4,9 +4,12 @@
 namespace map {
 
 struct Draw {
+    static Draw* s_instance;
+
     void Tick(void);
+    static Draw* GetInstance(void);
 };
 
-}
+}  // namespace map
 
 #endif

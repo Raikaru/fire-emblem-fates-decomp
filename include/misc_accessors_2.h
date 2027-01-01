@@ -1,18 +1,13 @@
 #ifndef FATES_MISC_ACCESSORS_2_H
 #define FATES_MISC_ACCESSORS_2_H
 
+#include "WeaponLevel.h"
+#include "ResObject.h"
+#include "EquipSkill.h"
+
 #pragma Otime
 
-struct EquipSkill {
-    static int GetCommonNum(void) __attribute__((noinline,used));
-    static int GetNum(void) __attribute__((noinline,used));
-};
-
 struct WeaponBonus {
-    static void Initialize(const void *) __attribute__((noinline,used));
-};
-
-struct WeaponLevel {
     static void Initialize(const void *) __attribute__((noinline,used));
 };
 
@@ -22,10 +17,6 @@ struct BattleGlobal {
     static void *GetStealthMaterialDataCollection(void)
         __attribute__((noinline,used));
     static void *GetHUDTex(void) __attribute__((noinline,used));
-};
-
-struct ResObject {
-    void *GetAllocator(void) const __attribute__((noinline,used));
 };
 
 struct Resource {

@@ -1,10 +1,5 @@
 #pragma Otime
-
-struct ItemSubKind {
-    unsigned char pad[4];
-    const void *data;
-    static void Initialize(const void *) __attribute__((noinline,used));
-};
+#include "ItemSubKind.h"
 
 extern ItemSubKind g_ItemSubKind;
 

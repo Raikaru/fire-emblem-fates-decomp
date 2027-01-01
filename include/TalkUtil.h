@@ -10,6 +10,7 @@ struct MovableObject {
     void SetPositionX(float);
     float GetPositionX(void);
     void SetPosition(float, float, float) __attribute__((noinline,used));
+    float *GetPosition(void) __attribute__((noinline,used));
 };
 }
 

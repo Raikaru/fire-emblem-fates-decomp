@@ -26,4 +26,24 @@ struct EmitterComplexCalc {
 }
 }
 
+namespace nn { namespace math { struct VEC3; } }
+namespace nw { namespace eft { struct EmitterInstance; } }
+namespace nw { namespace eft { struct PtclInstance; } }
+
+namespace nw {
+namespace eft {
+
+struct EmitterCalc {
+    void ForceCalcParticle(EmitterInstance*) __attribute__((noinline, used));
+    void ForceCalcChildParticle(EmitterInstance*) __attribute__((noinline, used));
+    void _calcTypeRotColorProcess_None(PtclInstance*, float) __attribute__((noinline, used));
+    void _calcTypeTextureAnimProcess_None(PtclInstance*, float) __attribute__((noinline, used));
+    void _calcTypeGravityAirRegistProcess_None(PtclInstance*, float) __attribute__((noinline, used));
+    static EmitterInstance *CalcParticle(unsigned int *, EmitterInstance *, bool, nn::math::VEC3 *, float);
+    static EmitterInstance *CalcChildParticle(unsigned int *, EmitterInstance *, bool, nn::math::VEC3 *, float);
+};
+
+}  // namespace eft
+}  // namespace nw
+
 #endif

@@ -1,5 +1,5 @@
-#ifndef FATES_NW_SND_SOUND_ACTOR_H
-#define FATES_NW_SND_SOUND_ACTOR_H
+#ifndef FATES_NW_SND_SOUNDACTOR_H
+#define FATES_NW_SND_SOUNDACTOR_H
 
 namespace nw {
 namespace snd {
@@ -15,9 +15,10 @@ struct SoundActor {
     PlayingSound mPlayingSounds[1];  // 16-byte stride
 
     int GetPlayingSoundCount(int index) const;
+    void StopAllSound(int);
 };
 
-}
-}
+}  // namespace snd
+}  // namespace nw
 
 #endif

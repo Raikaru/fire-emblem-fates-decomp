@@ -2,13 +2,25 @@
 #define FATES_VERSUS_CONFIG_H
 
 namespace versus {
-struct Rule {
-    int a;
-    int b;
-    int c;
-};
 
 struct Config {
+    struct Rule {
+        struct TimeLimit {
+            enum Type {
+                Type0 = 0,
+                Type1 = 1,
+                Type2 = 2,
+            };
+
+            static int GetSeconds(Type) __attribute__((noinline,used));
+        };
+
+        unsigned char unk00[4];
+        unsigned char unk04;
+        unsigned char pad05[3];
+        int unk08;
+    };
+
     unsigned int field0;
     int field4;
     int dataParent;    // 0x8
@@ -20,9 +32,11 @@ struct Config {
     const Rule* GetRuleChild(void) const;
     int GetDataParent(void) const;
     const Rule* GetRuleParent(void) const;
+    static Config *Get(void) __attribute__((noinline, used));
 };
 
 bool IsParent(void);
-}
+
+}  // namespace versus
 
 #endif

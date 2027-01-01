@@ -1,10 +1,12 @@
 #ifndef FATES_TEX_FILE_H
 #define FATES_TEX_FILE_H
 
-struct TexFile {
-    unsigned char pad[4];
-    void *textures;  // 0x04
+#include "FileBase.h"
 
+struct ITexture;
+
+struct TexFile : FileBase {
+    ITexture *GetTexture(int) const;
     unsigned int GetTextureCount(void) const __attribute__((noinline,used));
 };
 

@@ -1,7 +1,6 @@
 #pragma Otime
-struct BasicMenuItem {
-    __attribute__((noinline)) void OnSelect(void);
-};
+#include "BasicMenuItem.h"
+
 struct MRUI_Unit : BasicMenuItem {
     __attribute__((noinline, used)) void OnSelect(void);
 };

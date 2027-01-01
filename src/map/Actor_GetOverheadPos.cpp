@@ -1,17 +1,9 @@
 #pragma Otime
 // map::Actor::GetOverheadPos(void) const
-namespace nn { namespace math {
-struct VEC3 { float x; float y; float z; };
-}}
+#include "map_Actor.h"
 
 namespace map {
 extern nn::math::VEC3 g_actor_overhead;
-
-struct Actor {
-    unsigned char pad[0x0c];
-    nn::math::VEC3 pos;
-    nn::math::VEC3 GetOverheadPos(void) const __attribute__((noinline,used));
-};
 
 nn::math::VEC3 Actor::GetOverheadPos(void) const {
     const nn::math::VEC3 *global = &g_actor_overhead;

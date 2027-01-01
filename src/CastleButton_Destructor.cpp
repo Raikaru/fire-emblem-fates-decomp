@@ -1,4 +1,4 @@
-#include "CastleButton_Destructor.h"
+#include "CastleButton.h"
 
 // Retail symbol: CastleButton::~CastleButton(void)
 // Keep the ABI wrapper explicit so this isolated TU emits no synthetic RTTI.

@@ -1,9 +1,7 @@
 #pragma Otime
-extern unsigned char g_TimeControllerState[];
+#include "TimeController.h"
 
-struct TimeController {
-    static float sGetWorldTimeRate(void) __attribute__((noinline,used));
-};
+extern unsigned char g_TimeControllerState[];
 
 float TimeController::sGetWorldTimeRate(void) {
     TimeController *value =

@@ -1,10 +1,7 @@
+#include "StructList.h"
 #include "Museum.h"
 
 // Retail symbol: Museum::Finalize(void)
-
-struct StructList {
-    static void Free(StructList* list, int index);
-};
 
 extern StructList g_museumStructList;
 

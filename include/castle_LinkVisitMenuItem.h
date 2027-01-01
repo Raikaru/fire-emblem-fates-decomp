@@ -1,9 +1,7 @@
 #ifndef FATES_CASTLE_LINK_VISIT_MENU_ITEM_H
 #define FATES_CASTLE_LINK_VISIT_MENU_ITEM_H
 
-struct BasicMenuPosition {
-    void Reset(void);
-};
+#include "BasicMenuPosition.h"
 
 extern BasicMenuPosition g_basicMenuPosition;
 

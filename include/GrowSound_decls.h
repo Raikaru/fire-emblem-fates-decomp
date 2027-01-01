@@ -1,9 +1,8 @@
 #pragma once
 
+#include "Sound.h"
+
 // Retail symbol: Sound::MEPlay(const char*, int)
-struct Sound {
-    static void MEPlay(const char *name, int arg);
-};
 
 namespace GrowSound {
 struct SE {

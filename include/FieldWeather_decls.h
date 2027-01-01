@@ -1,18 +1,10 @@
 #ifndef FATES_FIELD_WEATHER_DECLS_H
 #define FATES_FIELD_WEATHER_DECLS_H
 
+#include "nn_math_VEC3.h"
+
 namespace WeatherConst {
 enum Type { Type0 = 0 };
-}
-
-namespace nn {
-namespace math {
-struct VEC3 {
-    float x;
-    float y;
-    float z;
-};
-}
 }
 
 struct FieldWeatherImpl {

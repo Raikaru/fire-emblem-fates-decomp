@@ -1,22 +1,9 @@
 #pragma Otime
+#include "BattleUnit.h"
+#include "MagicTargetVTable.h"
+#include "MagicTarget.h"
 
 struct MagicTarget;
-
-struct MagicTargetVTable {
-    unsigned char pad[0x18];
-    void (*setMagicMissed)(MagicTarget *);
-};
-
-struct MagicTarget {
-    MagicTargetVTable *vtable;
-};
-
-struct BattleUnit {
-    unsigned char pad[0x78];
-    MagicTarget *magic;
-
-    void SetMagicMissed(void);
-};
 
 // Retail symbol: BattleUnit::SetMagicMissed(void)
 void BattleUnit::SetMagicMissed(void) {

@@ -1,6 +1,6 @@
-#include "DirectAccessors.h"
+#include "nn_pia_inet_NatDetecter.h"
 
 nn::pia::inet::NatDetecter::ReceiveMessage *
 nn::pia::inet::NatDetecter::GetReceiveMessage(unsigned int index) {
-    return &messages[index];
+    return &storage.messages[index];
 }

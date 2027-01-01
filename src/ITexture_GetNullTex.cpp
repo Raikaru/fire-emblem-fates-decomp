@@ -1,8 +1,5 @@
 #pragma Otime
-
-struct ITexture {
-    static ITexture *GetNullTex(void);
-};
+#include "ITexture.h"
 
 extern ITexture *g_null_texture;
 

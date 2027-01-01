@@ -2,5 +2,5 @@
 
 // Retail symbol: nn::pia::common::InetAddress::IsValidAddress(void) const
 bool nn::pia::common::InetAddress::IsValidAddress(void) const {
-    return value != 0;
+    return address != 0;
 }

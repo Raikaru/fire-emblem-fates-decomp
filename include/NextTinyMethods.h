@@ -1,17 +1,9 @@
 #ifndef FATES_NEXT_TINY_METHODS_H
 #define FATES_NEXT_TINY_METHODS_H
 
+#include "nn_nex_SocketDriver.h"
+
 namespace nn {
-namespace nex {
-struct SocketDriver {
-    struct PollInfo {
-        unsigned int value0;
-        unsigned char value4;
-        unsigned char value5;
-        PollInfo(void) __attribute__((noinline,used));
-    };
-};
-}
 
 namespace socket {
 namespace detail {

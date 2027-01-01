@@ -1,4 +1,4 @@
-#include "DirectMethodConstructors.h"
+#include "CastleLowerDrawer.h"
 
 CastleLowerDrawer::TradeInfo::TradeInfo(void) {
     enabled = 0;

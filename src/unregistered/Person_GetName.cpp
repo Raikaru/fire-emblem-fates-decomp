@@ -1,5 +1,5 @@
-#include "PersonName.h"
+#include "Person.h"
 
-const char *Person::GetName(void) const {
+const wchar_t *Person::GetName(void) const {
     return this->GetNameWithCaptureNameIndex(0);
 }

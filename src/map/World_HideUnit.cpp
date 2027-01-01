@@ -1,14 +1,9 @@
 #pragma Otime
 // map::World::HideUnit
-struct SceneNode {
-    __attribute__((noinline)) void SetVisible(int visible, bool enable);
-};
+#include "map_World.h"
+#include "SceneNode.h"
+
 namespace map {
-struct World {
-    unsigned char pad[8];
-    SceneNode *sceneNode;
-    __attribute__((noinline, used)) void HideUnit(void);
-};
 void World::HideUnit(void) {
     sceneNode->SetVisible(3, false);
 }
