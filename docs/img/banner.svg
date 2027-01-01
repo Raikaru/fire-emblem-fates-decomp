@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2560 680" width="2560" height="680">
+<defs><clipPath id="c"><circle cx="2020" cy="392" r="416"/></clipPath></defs>
+<rect width="2560" height="680" fill="#6a2fb5"/>
+<rect y="88" width="2560" height="504" fill="#7d3fce"/>
+<g font-family="Arial Black, Archivo Black, Impact, sans-serif" font-weight="900">
+<text x="116" y="176" font-size="64" fill="#17132b" textLength="724" lengthAdjust="spacingAndGlyphs">FIRE EMBLEM</text>
+<text x="134" y="376" font-size="226" fill="#a778ea" textLength="1330" lengthAdjust="spacingAndGlyphs">FATES</text>
+<text x="108" y="404" font-size="226" fill="#17132b" textLength="1330" lengthAdjust="spacingAndGlyphs">FATES</text>
+<rect y="458" width="1448" height="92" fill="#17132b"/>
+<text x="114" y="521" font-size="46" fill="#fff" textLength="1236" lengthAdjust="spacingAndGlyphs">A MATCHING DECOMPILATION IN C++</text>
+</g>
+<g clip-path="url(#c)">
+<rect x="1600" y="-30" width="840" height="860" fill="#fbeee6"/>
+<path d="M2020 -24 A208 208 0 0 1 2020 392 A208 208 0 0 0 2020 808 L2460 808 L2460 -24 Z" fill="#e5484d"/>
+</g>
+<g fill="#17132b">
+<path d="M2020 44 L2058 118 L2048 470 L1992 470 L1982 118 Z"/>
+<path d="M1860 470 H2180 L2206 438 L2222 452 L2196 520 H1844 L1818 452 L1834 438 Z"/>
+<rect x="1996" y="520" width="48" height="120"/>
+<path d="M2020 626 L2066 672 L2020 718 L1974 672 Z"/>
+</g>
+<path d="M2020 92 L2026 120 L2023 448 L2017 448 L2014 120 Z" fill="#fbeee6"/>
+</svg>

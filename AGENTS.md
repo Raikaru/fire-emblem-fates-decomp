@@ -12,7 +12,7 @@ In Linux-based Codex cloud environments:
 - Do not add ARMCC binaries, retail ROMs, extracted game data, or credentials
   to the repository.
 - Do not hand-edit generated registries. Follow the inventory pipeline in
-  `README.md` when a task explicitly requires regenerating them.
+  `docs/BUILDING.md` when a task explicitly requires regenerating them.
 - Keep changes focused on source reconstruction, headers, Python tooling, and
   documentation that can be validated without proprietary inputs.
 

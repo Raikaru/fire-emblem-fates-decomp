@@ -1,0 +1,57 @@
+name: Checks
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  # Required on every push/PR. Runs on a hosted runner with no retail CCI and
+  # no ARMCC: syntax checks, compiler-command generation, and the ROM-free
+  # source gate. This job must stay green without a ROM and without any
+  # gitignored ROM-gated artifacts (build/verify/Fates_report.json and
+  # build/dashboard are produced only by the self-hosted job), so the source
+  # gate runs with --skip-report here.
+  static:
+    name: Static project checks (ROM-free)
+    runs-on: windows-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Check Python syntax
+        shell: pwsh
+        run: |
+          Get-ChildItem tools/*.py, tools/scripts/*.py | ForEach-Object {
+            python -m py_compile $_.FullName
+          }
+      - name: Check base-build command generation
+        shell: pwsh
+        run: |
+          python tools/build_base.py --dry-run
+      - name: Check ARMCC absence is reported cleanly
+        shell: pwsh
+        run: |
+          # On a hosted runner there is no ARMCC; --check must fail with a
+          # clear, actionable message (exit 2) rather than silently passing.
+          $env:FATES_ARMCC = "$pwd\tools\armcc\4.1\b713\bin\armcc.exe"
+          if (Test-Path $env:FATES_ARMCC) {
+            Write-Host "ARMCC unexpectedly present; skipping absence probe."
+          } else {
+            python tools/build_base.py --check
+            if ($LASTEXITCODE -eq 0) {
+              throw "build_base --check passed without ARMCC; absence reporting is broken"
+            }
+            Write-Host "ARMCC absence reported correctly (exit $LASTEXITCODE)."
+          }
+      - name: ROM-free source gate (no ROM-gated artifacts required)
+        shell: pwsh
+        run: |
+          python tools/verify_sources.py --skip-report

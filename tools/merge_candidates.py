@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Merge source-wave candidate manifests into the implemented TU registry.
+"""Merge candidate manifests into the implemented TU registry.
 
 Agents reconstruct source files without touching the central registry. This
 utility validates their metadata against the extracted StackTrace symbols,
@@ -80,7 +80,7 @@ def discover_candidates(candidate_dir: Path) -> list[dict[str, Any]]:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--candidate-dir", type=Path, default=ROOT / "build/wave-candidates")
+    parser.add_argument("--candidate-dir", type=Path, default=ROOT / "build/candidates")
     parser.add_argument("--implemented", type=Path, default=ROOT / "config/implemented_tus.json")
     parser.add_argument("--symbols", type=Path, default=ROOT / "build/verify/symbols.json")
     parser.add_argument("--code", type=Path, default=ROOT / "build/verify/exefs/code.bin")
@@ -229,5 +229,5 @@ if __name__ == "__main__":
     try:
         raise SystemExit(main())
     except (OSError, ValueError, json.JSONDecodeError) as error:
-        print(f"merge_wave_candidates: {error}")
+        print(f"merge_candidates: {error}")
         raise SystemExit(1)

@@ -1,0 +1,28 @@
+Fire Emblem Fates decompilation
+
+An unofficial project that reconstructs the program code of Fire Emblem Fates:
+Special Edition (USA, CTR-P-BFZE). It is not affiliated with or endorsed by
+Nintendo or Intelligent Systems. Fire Emblem and Nintendo 3DS are trademarks of
+their owners.
+
+Written for this project: MIT
+-----------------------------
+  tools/, docs/, .github/, README.md, CONTRIBUTING.md, AGENTS.md
+Copyright (c) 2026 Raikaru. The text is in LICENSE.
+
+Reconstructed from the game: no licence granted
+-----------------------------------------------
+  src/, include/          C++ reconstructed from the retail executable and the
+                          libraries linked into it (Nintendo's SDK and
+                          middleware)
+  asm/                    disassembly of retail functions
+  config/                 names, addresses and layouts recovered from the game
+
+This code is not the contributors' own, so they grant no licence to it.
+Whatever rights exist in it belong to its original authors. The MIT licence
+does not apply to these files.
+
+Not included
+------------
+The game, its data, and Arm's compiler and linker. Programs that
+tools/setup.ps1 downloads are under their own licences.

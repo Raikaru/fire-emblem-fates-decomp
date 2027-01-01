@@ -12,6 +12,7 @@ generated reports are internally consistent:
     contains the function's declared source name;
   * source files follow the naming and directory rules in
     tools/source_layout.py, and no class gains another duplicate definition;
+  * the progress numbers in README.md match the registries;
   * committed retail anchors in config/retail_symbols.json stay inside the
     regions described by config/retail_layout.json (layout math only, no
     code.bin required);
@@ -31,6 +32,7 @@ import json
 from pathlib import Path
 from typing import Any
 
+from update_progress import updated_readme
 from source_layout import layout_problems
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -360,6 +362,12 @@ def main() -> int:
     failures.items += layout_problems(registry, load_json(args.layout_baseline))
     verify_manifest_counts(manifest, failures)
     verify_retail_anchors(load_json(args.layout), load_json(args.symbols), failures)
+    try:
+        readme, expected = updated_readme()
+        if readme != expected:
+            failures.items.append("README.md: run python tools/update_progress.py")
+    except (OSError, KeyError, ValueError) as error:
+        failures.items.append(f"README.md progress: {error}")
     if not args.skip_report:
         verify_report_artifacts(failures)
 
