@@ -1,4 +1,5 @@
-#include "vps_wave31_talkstring_dtor.h"
+extern void operator delete(void *);
+extern "C" void *_ZN8TalkUtil13MovableObjectD1Ev(void *);
 
 // Retail symbol: TalkString::~TalkString(void)
 extern "C" void _ZN10TalkStringD0Ev(void *self) {

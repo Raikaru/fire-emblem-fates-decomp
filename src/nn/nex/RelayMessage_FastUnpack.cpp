@@ -1,4 +1,4 @@
-#include "Wave32ConstantMethods.h"
+#include "nn_constant_methods.h"
 
 int nn::nex::RelayMessage::FastUnpack(nn::nex::ByteStream *, nn::nex::PacketIn *, unsigned int *) {
     return 0;

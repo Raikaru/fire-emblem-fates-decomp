@@ -1,4 +1,8 @@
-#include "fn_003BA388_AutoCursor_GetMask.h"
+namespace {
+struct AutoCursor {
+    int GetMask(void);
+};
+}
 
 __attribute__((used)) int AutoCursor::GetMask(void) {
     return 8;

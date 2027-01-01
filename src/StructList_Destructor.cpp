@@ -1,4 +1,4 @@
-#include "vps_wave31_structlist_dtor.h"
+extern "C" void *_ZTV10StructList[];
 
 // Retail symbol: StructList::~StructList(void)
 extern "C" void _ZN10StructListD1Ev(void *self) {

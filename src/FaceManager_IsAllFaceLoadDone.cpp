@@ -1,4 +1,4 @@
-#include "vps_wave31_facemanager.h"
+#include "FaceManager.h"
 
 // Retail symbol: FaceManager::IsAllFaceLoadDone(void)
 signed char FaceManager::IsAllFaceLoadDone(void) {

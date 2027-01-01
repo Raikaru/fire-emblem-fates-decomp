@@ -1,4 +1,4 @@
-#include "vps_wave18_object_accessors.h"
+#include "object_accessors.h"
 
 #pragma Otime
 

@@ -1,4 +1,4 @@
-#include "fn_00430B48.h"
+#include "event_Ending.h"
 
 // Retail symbol: event::Ending::Trigger(ProcInst*)
 

@@ -1,4 +1,4 @@
-#include "fn_0050BC88.h"
+#include "MoLiveReaderCtr_decls.h"
 
 // Retail symbol: MoLiveReaderCtr::IsEndOfStream(void) const
 // ldr r1,[r0,#8]; ldr r0,[r0,#4]; ldr r1,[r1,#0x1c]; bx r1

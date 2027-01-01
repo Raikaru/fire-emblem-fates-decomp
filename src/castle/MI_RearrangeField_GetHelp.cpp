@@ -1,4 +1,4 @@
-#include "fn_0045B7D4.h"
+#include "castle_MI_decls.h"
 
 namespace castle {
 

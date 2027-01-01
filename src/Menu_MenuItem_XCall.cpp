@@ -1,4 +1,10 @@
-#include "fn_003C7F60_Menu_MenuItem_XCall.h"
+namespace {
+namespace Menu {
+struct MenuItem {
+    int XCall(void);
+};
+}
+}
 
 __attribute__((used)) int Menu::MenuItem::XCall(void) {
     return 0;

@@ -1,4 +1,4 @@
-#include "fn_003411EC.h"
+#include "CharacterMenuItem_decls.h"
 
 namespace {
 __attribute__((used))

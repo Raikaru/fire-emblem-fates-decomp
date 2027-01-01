@@ -1,4 +1,4 @@
-#include "vps_wave17_accessors.h"
+#include "PartsData.h"
 
 #pragma Otime
 // Retail symbol: PartsData::IsChangeHeight(void) const

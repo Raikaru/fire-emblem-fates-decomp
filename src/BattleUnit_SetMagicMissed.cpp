@@ -1,4 +1,22 @@
-#include "vps_wave28_battleunit_set_magic_missed.h"
+#pragma Otime
+
+struct MagicTarget;
+
+struct MagicTargetVTable {
+    unsigned char pad[0x18];
+    void (*setMagicMissed)(MagicTarget *);
+};
+
+struct MagicTarget {
+    MagicTargetVTable *vtable;
+};
+
+struct BattleUnit {
+    unsigned char pad[0x78];
+    MagicTarget *magic;
+
+    void SetMagicMissed(void);
+};
 
 // Retail symbol: BattleUnit::SetMagicMissed(void)
 void BattleUnit::SetMagicMissed(void) {

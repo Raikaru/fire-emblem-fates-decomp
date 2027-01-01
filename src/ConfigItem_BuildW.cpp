@@ -1,4 +1,4 @@
-#include "fn_003BA6C4.h"
+#include "ConfigItem_decls.h"
 
 namespace {
 __attribute__((used))

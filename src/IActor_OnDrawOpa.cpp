@@ -1,4 +1,16 @@
-#include "fn_0044598C.h"
+// Retail symbol: IActor::OnDrawOpa(RenderState&)
+
+struct RenderState;
+struct ModelState {
+    void DrawOpa(RenderState&);
+};
+
+struct IActor {
+    unsigned char pad[0x80];
+    ModelState modelState;   // 0x80
+
+    void OnDrawOpa(RenderState&);
+};
 
 // Retail symbol: IActor::OnDrawOpa(RenderState&)
 

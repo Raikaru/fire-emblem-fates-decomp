@@ -22,4 +22,3 @@ bool AIValue::IsSignal(void) const {
 bool AIValue::IsDefault(void) const {
     return this->value0 == -1;
 }
-

@@ -1,4 +1,4 @@
-#include "vps_wave16_accessors.h"
+#include "AICannonData.h"
 
 #pragma Otime
 // Retail symbol: AnimObj::GetEndFrame(void) const

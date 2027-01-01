@@ -1,4 +1,4 @@
-#include "vps_wave16_accessors.h"
+#include "AICannonData.h"
 
 // Retail symbol: AICannon::GetTrick(int) const
 unsigned int AICannon::GetTrick(int index) const {

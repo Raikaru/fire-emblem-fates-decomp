@@ -1,3 +1,3 @@
-#include "Wave29EmptyMethods.h"
+#include "empty_methods.h"
 
 nn::ec::CTR::PreparedTitleInfo::PreparedTitleInfo(void) {}

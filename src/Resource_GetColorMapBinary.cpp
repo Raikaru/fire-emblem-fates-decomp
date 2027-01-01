@@ -1,4 +1,4 @@
-#include "vps_wave76_accessors.h"
+#include "misc_accessors_2.h"
 
 void *Resource::GetColorMapBinary(void) {
     void *value = *reinterpret_cast<void **>(g_ResourceColorMap + 4);

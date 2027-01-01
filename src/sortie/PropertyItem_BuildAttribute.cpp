@@ -1,4 +1,10 @@
-#include "fn_004B796C_PropertyItem_BuildAttribute.h"
+namespace sortie {
+namespace {
+struct PropertyItem {
+    int BuildAttribute(void);
+};
+}
+}
 
 namespace sortie {
 namespace {

@@ -1,4 +1,10 @@
-#include "fn_001B6698.h"
+namespace MainSequence {
+namespace {
+struct ProcSequence {
+    void ChapterSaveAfter(void);
+};
+}
+}
 
 namespace MainSequence {
 namespace {

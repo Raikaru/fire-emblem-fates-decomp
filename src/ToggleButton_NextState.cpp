@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave35_toggle.h"
+#include "toggle.h"
 
 // ToggleButton::NextState(ToggleButton::STATE)
 ToggleButton::STATE ToggleButton::NextState(STATE state) {

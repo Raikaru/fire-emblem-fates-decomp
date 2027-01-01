@@ -1,4 +1,4 @@
-#include "vps_wave9_sound_accessors.h"
+#include "nw_snd_internal_sound_accessors_2.h"
 
 // Retail symbol: nw::snd::internal::GroupFileReader::GetGroupItemExCount(void) const
 unsigned int nw::snd::internal::GroupFileReader::GetGroupItemExCount(void) const {

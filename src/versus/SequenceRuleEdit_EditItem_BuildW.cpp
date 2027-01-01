@@ -1,4 +1,12 @@
-#include "fn_004C41C0.h"
+namespace versus {
+namespace SequenceRuleEdit {
+namespace {
+struct EditItem {
+    int BuildW(void);
+};
+}
+}
+}
 
 namespace versus {
 namespace SequenceRuleEdit {

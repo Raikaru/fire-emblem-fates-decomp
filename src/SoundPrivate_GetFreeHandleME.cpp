@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave35_sound.h"
+#include "sound_2.h"
 
 extern unsigned char g_SoundPrivateState[];
 

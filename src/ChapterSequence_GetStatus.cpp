@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave38_chapter_sequence.h"
+#include "chapter_sequence.h"
 
 // ChapterSequence::GetStatus(void)
 extern "C" unsigned char *wave38_ChapterSequenceGetStatus(void) {

@@ -1,4 +1,8 @@
-#include "fn_003BC584_Support_GetMask.h"
+namespace {
+struct Support {
+    int GetMask(void);
+};
+}
 
 __attribute__((used)) int Support::GetMask(void) {
     return 2;

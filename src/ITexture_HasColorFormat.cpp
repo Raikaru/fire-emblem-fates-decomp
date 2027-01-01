@@ -1,4 +1,4 @@
-#include "vps_wave24_texture_color_format.h"
+#include "ITexture.h"
 
 // Retail symbol: ITexture::HasColorFormat(void) const
 bool ITexture::HasColorFormat(void) const {

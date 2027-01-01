@@ -1,4 +1,4 @@
-#include "fn_0039B8FC.h"
+#include "map_Cursor.h"
 
 namespace map {
 Cursor* Cursor::s_instance;

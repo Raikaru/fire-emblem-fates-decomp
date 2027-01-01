@@ -1,6 +1,6 @@
 #pragma Otime
 
-#include "vps_wave34_contents_accessors.h"
+#include "contents_accessors.h"
 
 int DelayManager::IsActive(void) {
     DelayManagerState *value = g_DelayManager;

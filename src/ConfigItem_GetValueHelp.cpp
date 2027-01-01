@@ -1,4 +1,8 @@
-#include "fn_003BA640_ConfigItem_GetValueHelp.h"
+namespace {
+struct ConfigItem {
+    int GetValueHelp(int);
+};
+}
 
 __attribute__((used)) int ConfigItem::GetValueHelp(int) {
     return 0;

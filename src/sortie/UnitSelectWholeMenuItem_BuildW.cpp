@@ -1,4 +1,10 @@
-#include "fn_004B7FA0.h"
+namespace sortie {
+namespace {
+struct UnitSelectWholeMenuItem {
+    int BuildW(void);
+};
+}
+}
 
 namespace sortie {
 namespace {

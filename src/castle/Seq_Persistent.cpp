@@ -1,4 +1,10 @@
-#include "fn_00487DB0.h"
+namespace castle {
+namespace {
+struct Seq {
+    void Persistent(void);
+};
+}
+}
 
 namespace castle {
 namespace {

@@ -6,4 +6,3 @@ struct ASTM_Buy { static int BuildAttribute(void) __attribute__((noinline, used)
 int ASTM_Buy::BuildAttribute(void) {
     return g_astm_buy_state->data->value ? 2 : 1;
 }
-

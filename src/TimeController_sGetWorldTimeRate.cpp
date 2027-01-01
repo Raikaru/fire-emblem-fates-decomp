@@ -1,5 +1,9 @@
 #pragma Otime
-#include "vps_wave38_time_controller.h"
+extern unsigned char g_TimeControllerState[];
+
+struct TimeController {
+    static float sGetWorldTimeRate(void) __attribute__((noinline,used));
+};
 
 float TimeController::sGetWorldTimeRate(void) {
     TimeController *value =

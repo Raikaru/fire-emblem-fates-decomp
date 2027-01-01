@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave38_chapter_sequence.h"
+#include "chapter_sequence.h"
 
 // ChapterSequence::anonymous_namespace::ProcSequence::UnitPoolSortStoreForOpening(void)
 extern "C" void wave38_UnitPoolSortStoreForOpening(void) {

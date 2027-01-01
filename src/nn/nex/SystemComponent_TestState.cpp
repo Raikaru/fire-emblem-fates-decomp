@@ -1,4 +1,4 @@
-#include "Wave35ScalarAccessors.h"
+#include "scalar_accessors.h"
 
 unsigned short nn::nex::SystemComponent::TestState(void) {
     return this->state;

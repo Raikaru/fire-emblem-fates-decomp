@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave45_card_entry_sequence.h"
+#include "card_entry_sequence.h"
 
 // CardEntrySequence::anonymous_namespace::ProcSequence::BeginMenu(void)
 void CardEntrySequence::anonymous_namespace::ProcSequence::BeginMenu(void) {

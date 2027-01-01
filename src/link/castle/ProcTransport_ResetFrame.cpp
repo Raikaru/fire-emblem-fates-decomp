@@ -1,4 +1,14 @@
-#include "fn_0040AE1C.h"
+namespace link {
+namespace castle {
+namespace {
+struct ProcTransport {
+    unsigned char padding[0x50];
+    unsigned int frameData;
+    void ResetFrame(void);
+};
+}
+}
+}
 
 namespace link {
 namespace castle {

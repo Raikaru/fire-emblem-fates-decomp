@@ -1,4 +1,10 @@
-#include "vps_wave27_auto_camera.h"
+#pragma Otime
+
+struct AutoCamera {
+    unsigned char padding[0x24];
+
+    void ChangeToWinCut(int);
+};
 
 // Retail symbol: AutoCamera::ChangeToWinCut(int)
 void AutoCamera::ChangeToWinCut(int value) {

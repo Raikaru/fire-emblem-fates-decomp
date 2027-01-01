@@ -1,4 +1,8 @@
-#include "vps_wave29_battleutil_boss.h"
+#pragma Otime
+
+extern int GetBossUnitSide(void);
+
+bool IsBossBattle(void) __attribute__((noinline,used));
 
 // Retail symbol: BattleUtil::IsBossBattle(void)
 bool IsBossBattle(void) {

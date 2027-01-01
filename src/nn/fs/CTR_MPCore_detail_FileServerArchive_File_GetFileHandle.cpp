@@ -1,4 +1,4 @@
-#include "Wave35ScalarAccessors.h"
+#include "scalar_accessors.h"
 
 void *nn::fs::CTR::MPCore::detail::FileServerArchive::File::GetFileHandle(
     void) {

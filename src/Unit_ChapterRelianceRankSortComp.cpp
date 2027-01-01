@@ -1,4 +1,4 @@
-#include "fn_003D713C.h"
+int ChapterRelianceRankSortComp(unsigned int a, unsigned int b, void*);
 
 __attribute__((used))
 int ChapterRelianceRankSortComp(unsigned int a, unsigned int b, void*) {

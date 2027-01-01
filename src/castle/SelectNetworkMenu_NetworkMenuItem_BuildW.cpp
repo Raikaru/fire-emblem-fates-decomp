@@ -1,4 +1,12 @@
-#include "fn_0046C010.h"
+namespace castle {
+namespace {
+struct SelectNetworkMenu {
+    struct NetworkMenuItem {
+        int BuildW(void);
+    };
+};
+}
+}
 
 namespace castle {
 namespace {

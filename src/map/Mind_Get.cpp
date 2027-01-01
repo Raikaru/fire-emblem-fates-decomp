@@ -1,4 +1,4 @@
-#include "fn_00389014.h"
+#include "map_Mind_decls.h"
 
 namespace map {
 Mind* Mind::s_instance;

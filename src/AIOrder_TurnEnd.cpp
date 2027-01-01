@@ -11,4 +11,3 @@ void TurnEnd(void) {
     g_ai_order_state->value20 = 5;
 }
 }
-

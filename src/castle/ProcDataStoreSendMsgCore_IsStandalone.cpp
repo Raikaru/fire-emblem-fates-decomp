@@ -1,4 +1,10 @@
-#include "fn_0047A088_ProcDataStoreSendMsgCore_IsStandalone.h"
+namespace castle {
+namespace {
+struct ProcDataStoreSendMsgCore {
+    int IsStandalone(void);
+};
+}
+}
 
 namespace castle {
 namespace {

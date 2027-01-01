@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave38_delay_sound.h"
+#include "ProcDelaySound.h"
 
 void ProcDelaySound::DeleteAll(void) {
     Proc::KillByName("ProcDelaySound");

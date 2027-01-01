@@ -1,4 +1,14 @@
-#include "fn_003F8830.h"
+namespace link {
+namespace ec {
+namespace purchase {
+namespace {
+struct ProcDialogWait {
+    void Persistent(void);
+};
+}
+}
+}
+}
 
 namespace link {
 namespace ec {

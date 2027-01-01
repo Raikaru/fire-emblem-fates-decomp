@@ -1,4 +1,4 @@
-#include "vps_wave30_olddocitem.h"
+#include "OldDocItem.h"
 
 // Retail symbol: OldDocItem::BCall(void)
 int OldDocItem::BCall(void) {

@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave37_gamefont.h"
+#include "gamefont.h"
 
 // GameFontHelper::EquipSkill::GetCloseWidth(const EquipSkill*)
 int GameFontHelper::EquipSkill::GetCloseWidth(const ::EquipSkill *value) {

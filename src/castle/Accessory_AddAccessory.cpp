@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave57_castle_accessory.h"
+#include "castle_Accessory_decls.h"
 
 static inline void IncrementAccessory(int index, unsigned char *base) {
     if (base[index] != 0xC8)

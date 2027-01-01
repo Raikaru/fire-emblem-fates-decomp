@@ -1,4 +1,4 @@
-#include "vps_wave30_plantmodel.h"
+#include "PlantModel_decls.h"
 
 // Retail symbol: PlantModel::SetTranslate(const nn::math::VEC3&)
 void PlantModel::SetTranslate(const nn::math::VEC3 &value) {

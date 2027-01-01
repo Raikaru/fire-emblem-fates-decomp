@@ -1,4 +1,10 @@
-#include "fn_004B6634.h"
+namespace sortie {
+namespace {
+struct PropertySubMenuItem {
+    int BuildW(void);
+};
+}
+}
 
 namespace sortie {
 namespace {

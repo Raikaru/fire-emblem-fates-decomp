@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave36_menu_methods.h"
+#include "menu_methods.h"
 
 const wchar_t *MovieListItem::GetName(void) {
     return Mess::Get(

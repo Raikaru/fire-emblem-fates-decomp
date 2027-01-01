@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave47_unit_confirm_no_item.h"
+#include "UnitConfirmNoItem_decls.h"
 
 // UnitConfirmNoItem::ACall(void)
 int UnitConfirmNoItem::ACall(void) {

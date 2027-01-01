@@ -1,5 +1,7 @@
 #pragma Otime
-#include "vps_wave38_encounter_camera.h"
+extern "C" void *_ZN16TransitionCameraD1Ev(void *)
+    __attribute__((noinline));
+extern "C" void _ZN15EncounterCameraD0Ev(void *);
 
 extern void operator delete(void *);
 

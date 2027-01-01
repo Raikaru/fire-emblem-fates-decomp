@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave41_menu_accessors.h"
+#include "menu_accessors.h"
 
 // MI_LilithMealYes::GetName(void)
 const wchar_t *MI_LilithMealYes::GetName(void) {

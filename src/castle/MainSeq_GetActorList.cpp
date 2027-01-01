@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave55_castle_main_seq.h"
+#include "castle_MainSeq.h"
 
 extern unsigned char g_castle_main_seq_state[];
 

@@ -1,4 +1,8 @@
-#include "fn_0049FC70.h"
+namespace live2d {
+struct LDAllocator {
+    void dispose(void);
+};
+}
 
 namespace live2d {
 

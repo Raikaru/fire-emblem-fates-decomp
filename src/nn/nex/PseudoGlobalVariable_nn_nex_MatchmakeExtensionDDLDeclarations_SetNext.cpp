@@ -1,4 +1,4 @@
-#include "Wave34SetterMethods.h"
+#include "setter_methods.h"
 
 template <>
 void nn::nex::PseudoGlobalVariable<nn::nex::MatchmakeExtensionDDLDeclarations>::SetNext(

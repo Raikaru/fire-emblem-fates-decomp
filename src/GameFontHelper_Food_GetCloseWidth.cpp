@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave37_gamefont.h"
+#include "gamefont.h"
 
 // GameFontHelper::Food::GetCloseWidth(int)
 int GameFontHelper::Food::GetCloseWidth(int value) {

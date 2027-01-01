@@ -1,4 +1,8 @@
-#include "fn_003BC8B0.h"
+namespace {
+struct AutoAngle {
+    int GetMask(void);
+};
+}
 
 namespace {
 

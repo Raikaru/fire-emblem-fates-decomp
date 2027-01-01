@@ -1,5 +1,5 @@
 #pragma Otime
-#include "Wave73TinyMethods.h"
+#include "tiny_methods_2.h"
 
 namespace Sound {
 void BGMStop(int) __attribute__((noinline));

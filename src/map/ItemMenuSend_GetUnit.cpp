@@ -1,4 +1,15 @@
-#include "fn_00373FA4_ItemMenuSend_GetUnit.h"
+struct Unit;
+
+namespace map {
+namespace {
+struct ItemMenuSend {
+    unsigned char pad[0x2e4];
+    Unit* unit;
+
+    Unit* GetUnit(void);
+};
+}
+}
 
 namespace map {
 namespace {

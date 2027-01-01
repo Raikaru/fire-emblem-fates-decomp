@@ -1,4 +1,4 @@
-#include "fn_0040A5E8.h"
+#include "link_castle_DataStoreCache.h"
 
 namespace link {
 namespace castle {

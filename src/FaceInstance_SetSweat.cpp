@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave34_faceinstance.h"
+#include "FaceInstance_decls.h"
 
 // Retail symbol: FaceInstance::SetSweat(bool)
 void FaceInstance::SetSweat(bool enabled) {

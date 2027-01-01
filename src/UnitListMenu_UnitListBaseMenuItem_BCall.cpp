@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave35_toggle.h"
+#include "toggle.h"
 
 // UnitListMenu::UnitListBaseMenuItem::BCall(void)
 int UnitListMenu::UnitListBaseMenuItem::BCall(void) {

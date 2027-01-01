@@ -1,4 +1,4 @@
-#include "vps_wave32_voiceidxmgr.h"
+#include "Live2DVoice_VoiceIdxMgr.h"
 
 #pragma Otime
 

@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave37_menu.h"
+#include "menu.h"
 
 int GameDialogItem::BuildW(void) {
     int value = BasicMenuItem::BuildW();

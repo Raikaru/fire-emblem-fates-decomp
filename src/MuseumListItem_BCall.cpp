@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave37_museum.h"
+#include "MuseumListItem.h"
 
 int MuseumListItem::BCall(void) {
     return 0x401;

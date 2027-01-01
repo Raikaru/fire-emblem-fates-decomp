@@ -1,4 +1,4 @@
-#include "fn_00549508.h"
+#include "MagicImpl_decls.h"
 
 namespace {
 __attribute__((used))

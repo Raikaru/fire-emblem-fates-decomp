@@ -6,4 +6,3 @@ extern TerrainState g_terrain_state;
 struct Terrain { static TerrainEntry *Get(int index) __attribute__((noinline, used)); };
 // Terrain::Get(int)
 TerrainEntry *Terrain::Get(int index) { return &g_terrain_state.data->entries[index * 5]; }
-

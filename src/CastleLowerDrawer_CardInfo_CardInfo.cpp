@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave46_castle_lower_drawer.h"
+#include "CastleLowerDrawer_decls.h"
 
 // CastleLowerDrawer::CardInfo::CardInfo(void)
 CastleLowerDrawer::CardInfo::CardInfo(void) {

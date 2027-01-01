@@ -1,4 +1,4 @@
-#include "fn_0039B668.h"
+#include "map_Binder_decls_3.h"
 
 namespace map {
 Binder* Binder::s_instance;

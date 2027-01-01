@@ -1,4 +1,12 @@
-#include "fn_004C0B94.h"
+namespace versus {
+namespace TeamSelectMenu {
+namespace {
+struct SubMenuItem {
+    int BuildW(void);
+};
+}
+}
+}
 
 namespace versus {
 namespace TeamSelectMenu {

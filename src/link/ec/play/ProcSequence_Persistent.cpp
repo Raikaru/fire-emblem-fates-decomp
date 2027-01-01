@@ -1,4 +1,14 @@
-#include "fn_003F3C30.h"
+namespace link {
+namespace ec {
+namespace play {
+namespace {
+struct ProcSequence {
+    void Persistent(void);
+};
+}
+}
+}
+}
 
 namespace link {
 namespace ec {

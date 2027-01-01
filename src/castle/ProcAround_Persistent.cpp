@@ -1,4 +1,10 @@
-#include "fn_0048002C.h"
+namespace castle {
+namespace {
+struct ProcAround {
+    void Persistent(void);
+};
+}
+}
 
 namespace castle {
 namespace {

@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave59_sortie_strings.h"
+#include "sortie_strings.h"
 
 extern unsigned char g_sortie_sequence_state[];
 
@@ -9,4 +9,3 @@ int Sequence::IsDecide(void) {
     return *reinterpret_cast<signed char *>(g_sortie_sequence_state);
 }
 }
-

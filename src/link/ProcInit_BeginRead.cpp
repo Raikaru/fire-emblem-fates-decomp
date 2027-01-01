@@ -1,4 +1,10 @@
-#include "fn_003FED6C.h"
+namespace link {
+namespace {
+struct ProcInit {
+    void BeginRead(void);
+};
+}
+}
 
 namespace link {
 namespace {

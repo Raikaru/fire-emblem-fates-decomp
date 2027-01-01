@@ -1,4 +1,10 @@
-#include "fn_004B4714_TradeItem_IsSplitWindowTypeDisable.h"
+namespace sortie {
+namespace {
+struct TradeItem {
+    int IsSplitWindowTypeDisable(void);
+};
+}
+}
 
 namespace sortie {
 namespace {

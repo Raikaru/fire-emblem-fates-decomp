@@ -1,4 +1,4 @@
-#include "Wave42SoundRuntimeMethods.h"
+#include "sound_runtime_methods.h"
 
 void nw::snd::internal::driver::Channel::SetSweepParam(float value, int period, bool enabled) {
     this->sweepParam = value;

@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave37_gamefont.h"
+#include "gamefont.h"
 
 // GameFontHelper::Gemstone::GetCloseWidth(int)
 int GameFontHelper::Gemstone::GetCloseWidth(int value) {

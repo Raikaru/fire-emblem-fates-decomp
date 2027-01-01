@@ -1,4 +1,12 @@
-#include "fn_0040C7BC.h"
+namespace link {
+namespace castle {
+namespace {
+struct PostParamInitializer {
+    void InitializePeriod(void);
+};
+}
+}
+}
 
 namespace link {
 namespace castle {

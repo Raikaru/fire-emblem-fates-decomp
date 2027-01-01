@@ -1,4 +1,10 @@
-#include "fn_001DA390.h"
+namespace ChapterSequence {
+namespace {
+struct ProcSequence {
+    void JumpRestart(void);
+};
+}
+}
 
 namespace ChapterSequence {
 namespace {

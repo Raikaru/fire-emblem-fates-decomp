@@ -1,4 +1,10 @@
-#include "fn_00487DB8.h"
+namespace castle {
+namespace {
+struct Seq {
+    void PostMainMenu(void);
+};
+}
+}
 
 namespace castle {
 namespace {

@@ -1,4 +1,10 @@
-#include "fn_00486650.h"
+namespace castle {
+namespace {
+struct MI_SpotNone {
+    int ACall(void);
+};
+}
+}
 
 namespace castle {
 namespace {

@@ -1,4 +1,8 @@
-#include "fn_00341434_BlankCategoryMenuItem_BuildH.h"
+namespace {
+struct BlankCategoryMenuItem {
+    int BuildH(void);
+};
+}
 
 namespace {
 __attribute__((used)) int BlankCategoryMenuItem::BuildH(void) {

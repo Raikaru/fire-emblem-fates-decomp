@@ -1,4 +1,10 @@
-#include "fn_001FC9B0_CommonMenuItem_BCall.h"
+namespace CardEntrySequence {
+namespace {
+struct CommonMenuItem {
+    int BCall(void);
+};
+}
+}
 
 namespace CardEntrySequence {
 namespace {

@@ -1,4 +1,8 @@
-#include "fn_003BC600_Distance_GetNum.h"
+namespace {
+struct Distance {
+    int GetNum(void);
+};
+}
 
 __attribute__((used)) int Distance::GetNum(void) {
     return 4;

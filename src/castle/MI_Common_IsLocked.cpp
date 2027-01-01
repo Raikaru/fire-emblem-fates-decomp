@@ -1,4 +1,10 @@
-#include "fn_00541638_MI_Common_IsLocked.h"
+namespace castle {
+namespace {
+struct MI_Common {
+    int IsLocked(void) const;
+};
+}
+}
 
 namespace castle {
 namespace {

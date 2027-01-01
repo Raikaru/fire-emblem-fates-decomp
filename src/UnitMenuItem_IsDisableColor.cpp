@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave36_unit_menu_item.h"
+#include "UnitMenuItem_decls.h"
 
 int UnitMenuItem::IsDisableColor(void) {
     if (flags & 2)

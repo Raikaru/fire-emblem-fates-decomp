@@ -1,4 +1,10 @@
-#include "fn_0046CA28.h"
+namespace castle {
+namespace {
+struct ProcLocal {
+    void WaitMasterConfirmResult(void);
+};
+}
+}
 
 namespace castle {
 namespace {

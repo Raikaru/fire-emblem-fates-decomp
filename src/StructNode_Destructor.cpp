@@ -1,4 +1,9 @@
-#include "vps_wave31_structnode_dtor.h"
+struct FileBase {
+    void Free(void);
+};
+
+extern "C" void *_ZTV10StructNode[];
+extern void operator delete(void *);
 
 // Retail symbol: StructNode::~StructNode(void)
 extern "C" void _ZN10StructNodeD0Ev(void *self) {

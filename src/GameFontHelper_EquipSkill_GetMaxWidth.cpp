@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave37_gamefont.h"
+#include "gamefont.h"
 
 int GameFontHelper::EquipSkill::GetMaxWidth(void) {
     int value = GameFont::GetMaxWidth();

@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave36_unit_list_menu.h"
+#include "UnitListMenu_decls.h"
 
 extern unsigned char g_UnitListMenuResult[];
 

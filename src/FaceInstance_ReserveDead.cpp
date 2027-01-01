@@ -1,4 +1,4 @@
-#include "Wave76DirectMethods.h"
+#include "direct_methods.h"
 
 void FaceInstance::ReserveDead(void) {
     reserveDead = 1;

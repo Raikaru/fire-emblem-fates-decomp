@@ -1,4 +1,10 @@
-#include "fn_00470B7C.h"
+namespace castle {
+namespace {
+struct EditSeq {
+    void PostEditMenu(void);
+};
+}
+}
 
 namespace castle {
 namespace {

@@ -1,4 +1,12 @@
-#include "fn_00477CD8.h"
+namespace castle {
+namespace {
+struct FriendListMenu {
+    struct FriendListMenuItem {
+        int BuildW(void);
+    };
+};
+}
+}
 
 namespace castle {
 namespace {

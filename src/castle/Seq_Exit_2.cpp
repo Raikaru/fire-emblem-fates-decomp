@@ -1,4 +1,10 @@
-#include "fn_00487DBC.h"
+namespace castle {
+namespace {
+struct Seq {
+    void Exit(void);
+};
+}
+}
 
 namespace castle {
 namespace {

@@ -1,4 +1,16 @@
-#include "fn_003F2EBC.h"
+namespace link {
+namespace ec {
+namespace management {
+namespace {
+struct Menu {
+    struct MenuItem {
+        int BuildW(void);
+    };
+};
+}
+}
+}
+}
 
 namespace link {
 namespace ec {

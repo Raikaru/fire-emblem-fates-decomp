@@ -1,4 +1,8 @@
-#include "fn_003BB3C8.h"
+namespace {
+struct TurnEndConfirm {
+    int GetMask(void);
+};
+}
 
 namespace {
 

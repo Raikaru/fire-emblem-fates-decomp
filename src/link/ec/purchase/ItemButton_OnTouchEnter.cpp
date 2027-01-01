@@ -1,4 +1,14 @@
-#include "fn_003F9608.h"
+namespace link {
+namespace ec {
+namespace purchase {
+namespace {
+struct ItemButton {
+    void OnTouchEnter(void);
+};
+}
+}
+}
+}
 
 namespace link {
 namespace ec {

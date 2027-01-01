@@ -1,4 +1,15 @@
-#include "fn_00474E1C_AccessoryMenu_MenuItem_GetName.h"
+namespace castle {
+namespace {
+struct AccessoryMenu {
+    struct MenuItem {
+        unsigned char pad[0x78];
+        const char *name;
+
+        const char **GetName(void);
+    };
+};
+}
+}
 
 namespace castle {
 namespace {

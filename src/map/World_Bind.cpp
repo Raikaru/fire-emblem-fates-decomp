@@ -1,4 +1,4 @@
-#include "fn_00396C70.h"
+#include "map_World_decls.h"
 
 namespace map {
 // Retail symbol: map::World::Bind(void)

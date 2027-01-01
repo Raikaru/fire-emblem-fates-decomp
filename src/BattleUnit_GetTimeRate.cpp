@@ -1,4 +1,4 @@
-#include "vps_wave18_battle_accessors.h"
+#include "battle_accessors.h"
 
 #pragma Otime
 

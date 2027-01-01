@@ -1,4 +1,4 @@
-#include "vps_wave34_contents_accessors.h"
+#include "contents_accessors.h"
 
 #pragma Otime
 

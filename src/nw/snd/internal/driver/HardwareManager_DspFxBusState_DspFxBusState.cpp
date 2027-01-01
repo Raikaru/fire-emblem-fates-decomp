@@ -1,4 +1,4 @@
-#include "Wave42SoundRuntimeMethods.h"
+#include "sound_runtime_methods.h"
 
 nw::snd::internal::driver::HardwareManager::DspFxBusState::DspFxBusState(void) {
     this->state = 0;

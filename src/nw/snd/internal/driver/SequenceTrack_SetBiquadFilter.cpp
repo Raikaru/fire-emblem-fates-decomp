@@ -1,4 +1,4 @@
-#include "Wave42SoundRuntimeMethods.h"
+#include "sound_runtime_methods.h"
 
 void nw::snd::internal::driver::SequenceTrack::SetBiquadFilter(int index, float value) {
     this->biquadFilterValue = value;

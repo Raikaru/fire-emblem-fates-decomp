@@ -1,4 +1,10 @@
-#include "fn_0046FF20.h"
+namespace castle {
+namespace {
+struct MI_BuildingList {
+    void OnSelect(void);
+};
+}
+}
 
 namespace castle {
 namespace {

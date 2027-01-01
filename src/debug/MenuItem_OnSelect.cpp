@@ -1,4 +1,8 @@
-#include "fn_004218D8.h"
+namespace debug {
+struct MenuItem {
+    void OnSelect(void);
+};
+}
 
 namespace debug {
 

@@ -1,4 +1,4 @@
-#include "fn_0044C034.h"
+#include "Stream.h"
 
 // Retail symbol: Stream::Skip(unsigned int)
 

@@ -1,4 +1,10 @@
-#include "fn_00484758_MI_None_BuildAttribute.h"
+namespace castle {
+namespace {
+struct MI_None {
+    int BuildAttribute(void);
+};
+}
+}
 
 namespace castle {
 namespace {

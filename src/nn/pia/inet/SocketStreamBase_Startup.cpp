@@ -1,4 +1,4 @@
-#include "Wave76DirectMethods.h"
+#include "direct_methods.h"
 
 int nn::pia::inet::SocketStreamBase::Startup(void) {
     started = 1;

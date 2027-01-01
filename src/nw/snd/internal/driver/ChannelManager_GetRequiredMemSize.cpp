@@ -1,4 +1,4 @@
-#include "Wave42SoundRuntimeMethods.h"
+#include "sound_runtime_methods.h"
 #pragma O3
 
 unsigned int nw::snd::internal::driver::ChannelManager::GetRequiredMemSize(int count) {

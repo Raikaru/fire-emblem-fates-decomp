@@ -1,4 +1,10 @@
-#include "fn_0046BCEC.h"
+namespace castle {
+namespace {
+struct MI_Bgm {
+    int BuildW(void);
+};
+}
+}
 
 namespace castle {
 namespace {

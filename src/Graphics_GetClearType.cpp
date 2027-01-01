@@ -14,5 +14,3 @@ ClearType GetClearType(DispType::Type type) {
     return static_cast<ClearType>(g_graphics_clear_state[static_cast<int>(type)]);
 }
 }
-
-

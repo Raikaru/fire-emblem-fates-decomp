@@ -1,4 +1,4 @@
-#include "fn_0050937C.h"
+#include "CHeadTracker_decls.h"
 
 // Retail symbol: CHeadTracker::GetHeadPos(void) const
 

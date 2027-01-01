@@ -1,4 +1,10 @@
-#include "fn_00479538_ProcDataStoreSendMsg_IsMsgDataSetSameDestination.h"
+namespace castle {
+namespace {
+struct ProcDataStoreSendMsg {
+    int IsMsgDataSetSameDestination(void);
+};
+}
+}
 
 namespace castle {
 namespace {

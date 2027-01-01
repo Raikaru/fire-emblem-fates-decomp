@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave38_face_data.h"
+#include "face_data.h"
 
 // FaceDataManager::GetMyUnitHairStyleNum(unit::Edit::Gender::Type,unsigned char)
 int FaceDataManager::GetMyUnitHairStyleNum(unit::Edit::Gender::Type gender,

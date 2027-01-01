@@ -1,4 +1,11 @@
-#include "vps_wave31_battleworld_finalize.h"
+#pragma Otime
+
+struct BattleWorld {
+    virtual ~BattleWorld(void) __attribute__((noinline));
+    static void Finalize(void) __attribute__((noinline,used));
+};
+
+extern unsigned char g_BattleWorldState[];
 
 // Retail symbol: BattleWorld::Finalize(void)
 void BattleWorld::Finalize(void) {

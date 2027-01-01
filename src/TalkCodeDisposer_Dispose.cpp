@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave42_talk_viewer.h"
+#include "talk_viewer.h"
 
 // TalkCodeDisposer::Dispose(const wchar_t*,ProcTalkManager*)
 void TalkCodeDisposer::Dispose(const wchar_t *code, void *manager) {

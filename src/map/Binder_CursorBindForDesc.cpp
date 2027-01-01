@@ -1,4 +1,4 @@
-#include "fn_0039B648.h"
+#include "map_Binder_decls.h"
 
 namespace map {
 // Retail symbol: map::Binder::CursorBindForDesc(void)

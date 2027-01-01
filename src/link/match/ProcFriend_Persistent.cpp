@@ -1,4 +1,12 @@
-#include "fn_00403498.h"
+namespace link {
+namespace match {
+namespace {
+struct ProcFriend {
+    void Persistent(void);
+};
+}
+}
+}
 
 namespace link {
 namespace match {

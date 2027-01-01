@@ -1,4 +1,8 @@
-#include "fn_003BC748.h"
+namespace {
+struct Tutorial {
+    int GetMask(void);
+};
+}
 
 namespace {
 

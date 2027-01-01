@@ -1,4 +1,4 @@
-#include "Wave32ConstantMethods.h"
+#include "nn_constant_methods.h"
 
 int nn::pia::transport::PacketHandler::CheckPacket(const nn::pia::common::Packet &) {
     return 0;

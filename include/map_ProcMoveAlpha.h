@@ -18,4 +18,3 @@ struct ProcMoveAlpha {
 }
 
 #endif
-

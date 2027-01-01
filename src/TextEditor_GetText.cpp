@@ -1,4 +1,4 @@
-#include "vps_wave31_texteditor.h"
+#include "TextEditor.h"
 
 // Retail symbol: TextEditor::GetText(void)
 const wchar_t *TextEditor::GetText(void) {

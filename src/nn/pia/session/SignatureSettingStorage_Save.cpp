@@ -1,4 +1,4 @@
-#include "Wave76DirectMethods.h"
+#include "direct_methods.h"
 
 void nn::pia::session::SignatureSettingStorage::Save(
     const nn::pia::common::SignatureSetting &) {

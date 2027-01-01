@@ -11,4 +11,3 @@ void ResetFrameStep(unsigned int value) {
     *reinterpret_cast<unsigned int *>(g_gametime_state + 0x14) = value;
 }
 }
-

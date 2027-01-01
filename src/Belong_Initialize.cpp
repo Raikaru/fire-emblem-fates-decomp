@@ -1,4 +1,8 @@
-#include "fn_00445278.h"
+// Retail symbol: Belong::Initialize(const void*,int)
+
+namespace Belong {
+void Initialize(const void*, int);
+}
 
 // Retail symbol: Belong::Initialize(const void*,int)
 

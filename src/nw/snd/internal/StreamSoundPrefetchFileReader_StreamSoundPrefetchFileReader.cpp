@@ -1,4 +1,4 @@
-#include "Wave41SoundDriverMethods.h"
+#include "nw_snd_sound_driver_methods.h"
 
 nw::snd::internal::StreamSoundPrefetchFileReader::StreamSoundPrefetchFileReader(void) {
     this->file = 0;

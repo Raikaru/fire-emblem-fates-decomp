@@ -1,4 +1,4 @@
-#include "vps_wave15_sortie_accessors.h"
+#include "sortie_accessors.h"
 
 // Retail symbol: sortie::SequenceProperty::anonymous_namespace::ProcSequence::SetLabelUnitSelect(void)
 namespace sortie {

@@ -1,4 +1,4 @@
-#include "fn_0050B0C4.h"
+#include "MuseumListItem_decls.h"
 
 namespace {
 __attribute__((used))

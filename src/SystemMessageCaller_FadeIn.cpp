@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave51_system_message_caller.h"
+#include "SystemMessageCaller.h"
 
 // Retail symbol: SystemMessageCaller::FadeIn(void)
 void SystemMessageCaller::FadeIn(void) {

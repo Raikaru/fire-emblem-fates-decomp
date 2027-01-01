@@ -1,4 +1,4 @@
-#include "vps_wave12_castle_misc_accessors.h"
+#include "castle_misc_accessors.h"
 
 // Retail symbol: MoLive::StreamData::GetFrameInfo(void) const
 const void *MoLive::StreamData::GetFrameInfo(void) const {

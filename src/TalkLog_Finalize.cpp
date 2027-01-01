@@ -11,4 +11,3 @@ void TalkLog::Finalize(void) {
         g_talklog_state = 0;
     }
 }
-

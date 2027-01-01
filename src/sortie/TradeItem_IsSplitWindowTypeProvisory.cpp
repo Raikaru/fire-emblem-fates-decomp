@@ -1,4 +1,4 @@
-#include "vps_wave15_sortie_accessors.h"
+#include "sortie_accessors.h"
 
 // Retail symbol: sortie::anonymous_namespace::TradeItem::IsSplitWindowTypeProvisory(void)
 namespace sortie {

@@ -1,4 +1,8 @@
-#include "fn_004218DC.h"
+namespace debug {
+struct MenuItem {
+    void OnRelease(void);
+};
+}
 
 namespace debug {
 

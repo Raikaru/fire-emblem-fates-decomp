@@ -15,4 +15,3 @@ int IsMoveOver(void) {
     return g_ai_state->inner->value14c != 0;
 }
 }
-

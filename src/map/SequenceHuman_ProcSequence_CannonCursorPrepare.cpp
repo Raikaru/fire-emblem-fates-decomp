@@ -1,4 +1,12 @@
-#include "fn_00353AE8.h"
+namespace map {
+namespace SequenceHuman {
+namespace {
+struct ProcSequence {
+    void CannonCursorPrepare(void);
+};
+}
+}
+}
 
 namespace map {
 namespace SequenceHuman {

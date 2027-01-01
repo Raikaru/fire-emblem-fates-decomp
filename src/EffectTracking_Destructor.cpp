@@ -1,5 +1,6 @@
 #pragma Otime
-#include "vps_wave36_effect_tracking.h"
+struct EffectTracking;
+extern "C" void _ZN14EffectTrackingD0Ev(void *);
 
 extern void operator delete(void *);
 

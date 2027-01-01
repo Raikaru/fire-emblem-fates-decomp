@@ -1,4 +1,10 @@
-#include "fn_00473954.h"
+namespace castle {
+namespace {
+struct MenuSeq {
+    void Init(void);
+};
+}
+}
 
 namespace castle {
 namespace {

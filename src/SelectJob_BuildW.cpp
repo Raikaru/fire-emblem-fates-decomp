@@ -1,4 +1,8 @@
-#include "fn_003C60D4.h"
+namespace {
+struct SelectJob {
+    int BuildW(void);
+};
+}
 
 namespace {
 

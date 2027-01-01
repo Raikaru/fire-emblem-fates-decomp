@@ -1,4 +1,4 @@
-#include "fn_0050A654.h"
+#include "ContentsGlobal.h"
 
 // Retail symbol: ContentsGlobal::GetTurn(unsigned short) const
 

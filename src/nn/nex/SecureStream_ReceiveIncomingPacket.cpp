@@ -1,4 +1,4 @@
-#include "Wave32ConstantMethods.h"
+#include "nn_constant_methods.h"
 
 int nn::nex::SecureStream::ReceiveIncomingPacket(unsigned short, unsigned char,
                                                   nn::nex::Packet *) {

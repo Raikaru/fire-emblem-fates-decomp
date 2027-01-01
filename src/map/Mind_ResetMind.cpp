@@ -1,4 +1,4 @@
-#include "map_MindBand38.h"
+#include "map_Mind_decls_2.h"
 
 void map::Mind::ResetMind(void) {
     int minusOne = -1;

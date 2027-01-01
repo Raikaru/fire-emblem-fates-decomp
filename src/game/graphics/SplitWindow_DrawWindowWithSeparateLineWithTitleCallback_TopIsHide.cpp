@@ -1,4 +1,12 @@
-#include "fn_00538450_DrawWindowWithSeparateLineWithTitleCallback_TopIsHide.h"
+namespace game {
+namespace graphics {
+struct SplitWindow {
+    struct DrawWindowWithSeparateLineWithTitleCallback {
+        int TopIsHide(void) const;
+    };
+};
+}
+}
 
 namespace game {
 namespace graphics {

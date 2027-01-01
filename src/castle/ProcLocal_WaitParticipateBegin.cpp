@@ -1,4 +1,10 @@
-#include "fn_0046C9E8.h"
+namespace castle {
+namespace {
+struct ProcLocal {
+    void WaitParticipateBegin(void);
+};
+}
+}
 
 namespace castle {
 namespace {

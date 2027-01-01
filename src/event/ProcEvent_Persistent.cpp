@@ -1,4 +1,10 @@
-#include "fn_0042F9A8.h"
+namespace event {
+namespace {
+struct ProcEvent {
+    void Persistent(void);
+};
+}
+}
 
 namespace event {
 namespace {

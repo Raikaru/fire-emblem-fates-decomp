@@ -1,4 +1,8 @@
-#include "fn_0033A1EC_NfpImpl_CmdNone.h"
+namespace {
+struct NfpImpl {
+    int CmdNone(void);
+};
+}
 
 namespace {
 __attribute__((used)) int NfpImpl::CmdNone(void) {

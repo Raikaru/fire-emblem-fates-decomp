@@ -1,4 +1,12 @@
-#include "fn_0040AE30_ProcTransport_ReceivingCompleted.h"
+namespace link {
+namespace castle {
+namespace {
+struct ProcTransport {
+    int ReceivingCompleted(void);
+};
+}
+}
+}
 
 namespace link {
 namespace castle {

@@ -1,4 +1,6 @@
-#include "fn_003C759C.h"
+namespace {
+void sDefaultTransportCallback(void*);
+}
 
 namespace {
 __attribute__((used))

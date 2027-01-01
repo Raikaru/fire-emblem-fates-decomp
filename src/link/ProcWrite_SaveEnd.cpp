@@ -1,4 +1,4 @@
-#include "fn_00412A60.h"
+#include "link_ProcWrite.h"
 
 namespace link {
 

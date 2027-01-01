@@ -1,4 +1,12 @@
-#include "fn_0040C9C8.h"
+namespace link {
+namespace castle {
+namespace {
+struct PostParamInitializer {
+    void InitializeDataFlag(void);
+};
+}
+}
+}
 
 namespace link {
 namespace castle {

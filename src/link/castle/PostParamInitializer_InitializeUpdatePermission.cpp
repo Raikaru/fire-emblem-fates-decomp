@@ -1,4 +1,12 @@
-#include "fn_0040CAC0.h"
+namespace link {
+namespace castle {
+namespace {
+struct PostParamInitializer {
+    void InitializeUpdatePermission(void);
+};
+}
+}
+}
 
 namespace link {
 namespace castle {

@@ -1,4 +1,17 @@
-#include "vps_wave30_procmuseum_exitcounter.h"
+#pragma Otime
+
+struct ExitCounterScene {
+    virtual void Mount(void);
+    virtual void Tick(void);
+    virtual void Render(void);
+    virtual void Setup(void);
+};
+
+struct ProcMuseum {
+    unsigned char pad[0x64];
+    ExitCounterScene *exitCounterScene;
+    void ExitCounterScene(void);
+};
 
 // Retail symbol: ProcMuseum::ExitCounterScene(void)
 void ProcMuseum::ExitCounterScene(void) {

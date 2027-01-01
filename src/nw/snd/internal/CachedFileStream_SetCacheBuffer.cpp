@@ -1,4 +1,4 @@
-#include "Wave42SoundRuntimeMethods.h"
+#include "sound_runtime_methods.h"
 
 void nw::snd::internal::CachedFileStream::SetCacheBuffer(void *buffer, unsigned int size) {
     struct Values {

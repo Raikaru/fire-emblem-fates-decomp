@@ -1,4 +1,12 @@
-#include "fn_00477BB0.h"
+namespace castle {
+namespace {
+struct CardListMenu {
+    struct CardListMenuItem {
+        int BuildW(void);
+    };
+};
+}
+}
 
 namespace castle {
 namespace {

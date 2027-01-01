@@ -1,4 +1,12 @@
-#include "fn_004060CC.h"
+namespace link {
+namespace match {
+namespace {
+struct ProcLocal {
+    void Persistent(void);
+};
+}
+}
+}
 
 namespace link {
 namespace match {

@@ -1,4 +1,12 @@
-#include "fn_0011BC88.h"
+namespace link {
+namespace match {
+namespace {
+struct ProcDispatchHiImpl {
+    void DummyFrameProcessCallback(void*);
+};
+}
+}
+}
 
 namespace link {
 namespace match {

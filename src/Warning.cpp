@@ -1,4 +1,8 @@
-#include "fn_003B06C4.h"
+#include "cmvm.h"
+
+namespace {
+void Warning(cmvm::CmContext*, const char*);
+}
 
 namespace {
 __attribute__((used))

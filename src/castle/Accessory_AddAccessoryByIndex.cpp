@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave57_castle_accessory.h"
+#include "castle_Accessory_decls.h"
 
 // Retail symbol: castle::Accessory::AddAccessoryByIndex(int)
 void castle::Accessory::AddAccessoryByIndex(int index) {

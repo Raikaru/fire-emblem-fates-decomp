@@ -1,4 +1,11 @@
-#include "fn_003BACFC_EncountBGM_GetNum.h"
+namespace {
+struct EncountBGM {
+    unsigned char pad[0x4c];
+    int num;
+
+    int GetNum(void);
+};
+}
 
 namespace {
 

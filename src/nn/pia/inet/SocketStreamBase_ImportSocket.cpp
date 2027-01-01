@@ -1,4 +1,4 @@
-#include "Wave76DirectMethods.h"
+#include "direct_methods.h"
 
 int nn::pia::inet::SocketStreamBase::ImportSocket(
     nn::pia::inet::Socket *socketValue) {

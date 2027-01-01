@@ -1,4 +1,4 @@
-#include "vps_wave10_sound_accessors.h"
+#include "nw_snd_internal_sound_accessors.h"
 
 // Retail symbol: nw::snd::internal::WaveSound::IsPrepared(void) const
 int nw::snd::internal::WaveSound::IsPrepared(void) const {

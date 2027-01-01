@@ -1,4 +1,4 @@
-#include "fn_00388B88.h"
+#include "map_Draw_decls.h"
 
 namespace map {
 Draw* Draw::s_instance;

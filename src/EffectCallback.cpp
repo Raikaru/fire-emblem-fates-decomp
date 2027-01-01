@@ -1,4 +1,4 @@
-#include "vps_wave20_effect_callback.h"
+#include "nw_eft_EmitterMaterialCacheUpdateArg.h"
 
 // Retail symbol: EffectCallback(nw::eft::EmitterMaterialCacheUpdateArg&)
 void EffectCallback(nw::eft::EmitterMaterialCacheUpdateArg &arg) {

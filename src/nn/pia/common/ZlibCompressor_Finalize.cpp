@@ -1,4 +1,4 @@
-#include "Wave76DirectMethods.h"
+#include "direct_methods.h"
 
 void nn::pia::common::ZlibCompressor::Finalize(void) {
     stream = 0;

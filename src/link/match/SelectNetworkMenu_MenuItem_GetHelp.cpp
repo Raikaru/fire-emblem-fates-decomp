@@ -1,4 +1,14 @@
-#include "fn_00405E14_SelectNetworkMenu_MenuItem_GetHelp.h"
+namespace link {
+namespace match {
+namespace {
+struct SelectNetworkMenu {
+    struct MenuItem {
+        int GetHelp(void);
+    };
+};
+}
+}
+}
 
 namespace link {
 namespace match {

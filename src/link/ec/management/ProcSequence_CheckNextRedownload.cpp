@@ -1,4 +1,14 @@
-#include "fn_003F369C.h"
+namespace link {
+namespace ec {
+namespace management {
+namespace {
+struct ProcSequence {
+    void CheckNextRedownload(void);
+};
+}
+}
+}
+}
 
 namespace link {
 namespace ec {

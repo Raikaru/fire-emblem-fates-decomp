@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave50_proc_tutorial_viewer.h"
+#include "ProcTutorialViewer.h"
 
 // Retail symbol: ProcTutorialViewer::Suspend(void)
 void ProcTutorialViewer::Suspend(void) {

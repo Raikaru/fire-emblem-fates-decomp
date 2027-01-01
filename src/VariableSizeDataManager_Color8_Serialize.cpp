@@ -1,4 +1,24 @@
-#include "vps_wave19_stream_accessors.h"
+struct Stream {
+    void WriteByte(unsigned char value);
+    void WriteLong(unsigned int value);
+    void WriteBlock(const void *data, unsigned int size);
+};
+
+#pragma Otime
+
+struct Color8 {
+    unsigned char value[4];
+};
+
+template <class T>
+struct VariableSizeDataManager {
+    unsigned char pad0[4];
+    unsigned int value;
+    int count;
+    T *data;
+
+    void Serialize(Stream *stream) const __attribute__((noinline,used));
+};
 
 template <class T>
 void VariableSizeDataManager<T>::Serialize(Stream *stream) const {

@@ -1,5 +1,11 @@
 #pragma Otime
-#include "vps_wave51_mrtm_other_community.h"
+struct Mess {
+    static const char *Get(const char *) __attribute__((noinline));
+};
+
+struct MRTM_OtherCommunity {
+    const char *GetName(void) __attribute__((noinline));
+};
 
 // Retail symbol: MRTM_OtherCommunity::GetName(void)
 const char *MRTM_OtherCommunity::GetName(void) {

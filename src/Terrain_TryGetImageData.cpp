@@ -8,4 +8,3 @@ const void *Terrain::TryGetImageData(void) {
     if (value) return value->imageData;
     return 0;
 }
-

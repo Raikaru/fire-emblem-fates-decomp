@@ -1,3 +1,3 @@
-#include "Wave44SoundNullMethods.h"
+#include "sound_null_methods.h"
 
 nn::snd::CTR::VoiceManager::~VoiceManager(void) {}

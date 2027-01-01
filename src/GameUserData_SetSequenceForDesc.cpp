@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave34_gameuserdata.h"
+#include "GameUserData_decls.h"
 
 // Retail symbol: GameUserData::SetSequenceForDesc(int)
 void GameUserData::SetSequenceForDesc(int value) {

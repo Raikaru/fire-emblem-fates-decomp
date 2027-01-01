@@ -20,5 +20,3 @@ float FlyingSword::GetRotYDeg(void) const {
 float FlyingSword::GetSpeed(void) const {
     return 140.0f;
 }
-
-

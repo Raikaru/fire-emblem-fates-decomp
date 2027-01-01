@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave35_procgameinfo.h"
+#include "ProcGameInfo_decls.h"
 
 // ProcGameInfo::SetMapActive(bool)
 void ProcGameInfo::SetMapActive(bool value) {

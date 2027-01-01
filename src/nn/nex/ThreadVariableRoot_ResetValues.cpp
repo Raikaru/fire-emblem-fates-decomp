@@ -1,3 +1,3 @@
-#include "Wave56NullMethods.h"
+#include "nn_null_methods.h"
 
 void nn::nex::ThreadVariableRoot::ResetValues(void) {}

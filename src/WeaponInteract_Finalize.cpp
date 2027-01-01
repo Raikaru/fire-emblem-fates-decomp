@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave38_weapon_interact.h"
+#include "WeaponInteract.h"
 
 void WeaponInteract::Finalize(void) {
     if (*reinterpret_cast<const void **>(g_WeaponInteractState + 8))

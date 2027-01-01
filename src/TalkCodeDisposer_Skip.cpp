@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave42_talk_viewer.h"
+#include "talk_viewer.h"
 
 // TalkCodeDisposer::Skip(const wchar_t*)
 void TalkCodeDisposer::Skip(const wchar_t *code) {

@@ -1,4 +1,4 @@
-#include "Wave42SoundRuntimeMethods.h"
+#include "sound_runtime_methods.h"
 
 nw::snd::internal::BankFileReader::BankFileReader(void) {
     this->file = 0;

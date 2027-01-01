@@ -1,4 +1,8 @@
-#include "vps_wave26_stereo_camera.h"
+#pragma Otime
+
+extern void *g_stereo_camera;
+
+void *GetStereoCamera(void) __attribute__((noinline,used));
 
 // Retail symbol: GetStereoCamera(void)
 void *GetStereoCamera(void) {

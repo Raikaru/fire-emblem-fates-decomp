@@ -1,8 +1,0 @@
-#ifndef FATES_VPS_WAVE15_SORTIE_ACCESSORS_H
-#define FATES_VPS_WAVE15_SORTIE_ACCESSORS_H
-
-namespace sortie {
-
-}
-
-#endif

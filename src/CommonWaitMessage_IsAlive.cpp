@@ -1,5 +1,9 @@
 #pragma Otime
-#include "vps_wave46_common_wait_message.h"
+#include "Proc.h"
+
+struct CommonWaitMessage {
+    bool IsAlive(void) __attribute__((noinline));
+};
 
 // CommonWaitMessage::IsAlive(void)
 bool CommonWaitMessage::IsAlive(void) {

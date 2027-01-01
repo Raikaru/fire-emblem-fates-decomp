@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave59_sortie_strings.h"
+#include "sortie_strings.h"
 
 namespace sortie {
 namespace {
@@ -9,4 +9,3 @@ const char *StoreItem::GetHelp(void) {
 }
 }
 }
-

@@ -1,4 +1,12 @@
-#include "vps_wave25_graphics_stereo.h"
+#pragma Otime
+
+namespace Graphics {
+
+extern signed char g_data[2];
+
+int IsStereoMode(void) __attribute__((noinline,used));
+
+}
 
 // Retail symbol: Graphics::IsStereoMode(void)
 int Graphics::IsStereoMode(void) {

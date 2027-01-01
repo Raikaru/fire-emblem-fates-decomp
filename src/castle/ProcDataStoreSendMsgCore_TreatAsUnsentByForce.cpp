@@ -1,4 +1,10 @@
-#include "fn_0047A4DC.h"
+namespace castle {
+namespace {
+struct ProcDataStoreSendMsgCore {
+    void TreatAsUnsentByForce(void);
+};
+}
+}
 
 namespace castle {
 namespace {

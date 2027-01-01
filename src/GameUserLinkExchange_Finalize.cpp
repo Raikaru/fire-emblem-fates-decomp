@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave51_game_user_link_exchange.h"
+#include "GameUserLinkExchange.h"
 
 // Retail symbol: GameUserLinkExchange::Finalize(void)
 void GameUserLinkExchange::Finalize(void) {

@@ -1,4 +1,13 @@
-#include "fn_003C247C_NameEditMenuItem_GetMenu.h"
+struct Menu;
+
+namespace {
+struct NameEditMenuItem {
+    unsigned char pad[0xc];
+    Menu* menu;
+
+    Menu* GetMenu(void);
+};
+}
 
 namespace {
 

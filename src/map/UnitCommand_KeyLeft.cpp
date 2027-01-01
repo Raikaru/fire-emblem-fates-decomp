@@ -1,4 +1,10 @@
-#include "fn_0037A9DC.h"
+namespace map {
+namespace {
+struct UnitCommand {
+    void KeyLeft(bool);
+};
+}
+}
 
 namespace map {
 namespace {

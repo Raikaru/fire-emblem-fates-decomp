@@ -1,4 +1,8 @@
-#include "fn_003BC928_GameSpeed_GetNum.h"
+namespace {
+struct GameSpeed {
+    int GetNum(void);
+};
+}
 
 __attribute__((used)) int GameSpeed::GetNum(void) {
     return 3;

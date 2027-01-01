@@ -1,4 +1,12 @@
-#include "fn_00473FD0_MsgDataMenu_MenuItemBase_IsSplitWindowTypeDisable.h"
+namespace castle {
+namespace {
+struct MsgDataMenu {
+    struct MenuItemBase {
+        int IsSplitWindowTypeDisable(void);
+    };
+};
+}
+}
 
 namespace castle {
 namespace {

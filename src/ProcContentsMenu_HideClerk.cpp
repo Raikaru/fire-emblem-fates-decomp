@@ -1,4 +1,4 @@
-#include "fn_003C7E14.h"
+#include "ProcContentsMenu_decls.h"
 
 namespace {
 __attribute__((used)) void ProcContentsMenu::HideClerk(void) {

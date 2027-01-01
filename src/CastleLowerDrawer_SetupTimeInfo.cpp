@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave45_castle_lower_drawer.h"
+#include "CastleLowerDrawer.h"
 
 // CastleLowerDrawer::SetupTimeInfo(castle::TimeType)
 void CastleLowerDrawer::SetupTimeInfo(castle::TimeType value) {

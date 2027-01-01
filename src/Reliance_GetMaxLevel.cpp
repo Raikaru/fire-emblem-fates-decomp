@@ -1,4 +1,4 @@
-#include "vps_wave14_light_reliance_accessors.h"
+#include "light_reliance_accessors.h"
 
 #pragma Otime
 // Retail symbol: Reliance::GetMaxLevel(void) const

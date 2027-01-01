@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave55_sequence_human.h"
+#include "map_SequenceHuman.h"
 
 extern unsigned char g_map_sequence_human_state[];
 

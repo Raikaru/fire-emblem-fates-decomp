@@ -1,4 +1,4 @@
-#include "vps_wave7_system_accessors.h"
+#include "system_accessors.h"
 
 // Retail symbol: nn::nex::InetAddress::GetAddress(void) const
 unsigned int nn::nex::InetAddress::GetAddress(void) const {

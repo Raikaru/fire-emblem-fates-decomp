@@ -1,4 +1,14 @@
-#include "fn_00404030.h"
+namespace link {
+namespace match {
+namespace {
+struct FriendListMenu {
+    struct MenuItem {
+        int BuildW(void);
+    };
+};
+}
+}
+}
 
 namespace link {
 namespace match {

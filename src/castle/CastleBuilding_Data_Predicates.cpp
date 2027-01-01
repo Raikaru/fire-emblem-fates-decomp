@@ -10,4 +10,3 @@ bool castle::CastleBuilding::Data::IsGemStone(void) const {
 bool castle::CastleBuilding::Data::HasACallEvent(void) const {
     return this->value0 <= 0x1f4 ? this->value3u != 0xd : false;
 }
-

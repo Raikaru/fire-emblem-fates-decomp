@@ -1,4 +1,10 @@
-#include "fn_004C41D0_EditItem_GetHelp.h"
+namespace versus {
+struct SequenceRuleEdit {
+    struct EditItem {
+        int GetHelp(void);
+    };
+};
+}
 
 namespace versus {
 __attribute__((used))

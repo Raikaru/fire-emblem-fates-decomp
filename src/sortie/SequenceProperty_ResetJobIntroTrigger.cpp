@@ -1,4 +1,4 @@
-#include "vps_wave18_sortie_accessors.h"
+#include "sortie_SequenceProperty_State.h"
 
 // Retail symbol: sortie::SequenceProperty::ResetJobIntroTrigger(void)
 namespace sortie {

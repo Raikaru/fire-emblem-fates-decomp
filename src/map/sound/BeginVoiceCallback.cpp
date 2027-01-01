@@ -1,4 +1,4 @@
-#include "fn_00397F04.h"
+#include "map_sound_BeginVoiceCallback_decls.h"
 
 namespace map {
 namespace sound {

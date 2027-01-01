@@ -1,4 +1,4 @@
-#include "fn_0040F510.h"
+#include "link_castle_Local.h"
 
 namespace link {
 namespace castle {

@@ -1,4 +1,10 @@
-#include "fn_00430C60.h"
+// Retail symbol: event::GetUnit(void)
+
+struct Unit;
+
+namespace event {
+Unit* GetUnit(void);
+}
 
 // Retail symbol: event::GetUnit(void)
 

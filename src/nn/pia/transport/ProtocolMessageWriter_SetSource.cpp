@@ -1,4 +1,4 @@
-#include "Wave76DirectMethods.h"
+#include "direct_methods.h"
 
 void nn::pia::transport::ProtocolMessageWriter::SetSource(
     nn::pia::StationIndex station, unsigned int sourceValue) {

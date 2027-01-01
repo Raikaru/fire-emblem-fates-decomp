@@ -1,4 +1,14 @@
-#include "fn_003FD6F0.h"
+namespace link {
+namespace ec {
+namespace purchase {
+namespace {
+struct Button {
+    void OnKeyRelease(void);
+};
+}
+}
+}
+}
 
 namespace link {
 namespace ec {

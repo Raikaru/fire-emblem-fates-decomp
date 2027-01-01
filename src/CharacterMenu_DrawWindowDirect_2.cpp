@@ -1,3 +1,3 @@
-#include "Wave65CallbackMethods.h"
+#include "callback_methods.h"
 
 void anonymous_namespace::CharacterMenu::DrawWindowDirect(int, int, int, int) {}

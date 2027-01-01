@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave54_castle_defend_setting_sequence.h"
+#include "CastleDefendSettingSequence.h"
 
 extern CastleDefendSettingSequence *g_castle_defend_setting_sequence;
 

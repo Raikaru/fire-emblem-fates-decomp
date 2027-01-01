@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave48_cut_scene_controller.h"
+#include "CutSceneController_decls.h"
 
 // CutSceneController::Show(void)
 void CutSceneController::Show(void) {

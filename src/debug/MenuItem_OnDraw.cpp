@@ -1,4 +1,8 @@
-#include "fn_0042189C.h"
+namespace debug {
+struct MenuItem {
+    void OnDraw(void);
+};
+}
 
 namespace debug {
 

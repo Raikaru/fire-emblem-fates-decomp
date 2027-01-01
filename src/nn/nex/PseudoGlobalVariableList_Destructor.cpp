@@ -1,3 +1,3 @@
-#include "Wave49NullDestructors.h"
+#include "null_destructors.h"
 
 nn::nex::PseudoGlobalVariableList::~PseudoGlobalVariableList(void) {}

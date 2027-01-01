@@ -1,4 +1,12 @@
-#include "fn_0047422C_MsgDataMenu_MenuItemBase_BCall.h"
+namespace castle {
+namespace {
+struct MsgDataMenu {
+    struct MenuItemBase {
+        int BCall(void);
+    };
+};
+}
+}
 
 namespace castle {
 namespace {

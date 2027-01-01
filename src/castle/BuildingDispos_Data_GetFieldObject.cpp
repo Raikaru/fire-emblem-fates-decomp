@@ -1,4 +1,4 @@
-#include "fn_00454B08.h"
+#include "castle_BuildingDispos_decls.h"
 
 namespace castle {
 

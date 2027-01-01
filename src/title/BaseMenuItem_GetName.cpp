@@ -1,4 +1,4 @@
-#include "Wave70PointerAccessors.h"
+#include "pointer_accessors.h"
 
 const char *title::BaseMenuItem::GetName(void) {
     return this->name;

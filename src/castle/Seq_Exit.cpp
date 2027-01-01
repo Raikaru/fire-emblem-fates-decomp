@@ -1,4 +1,10 @@
-#include "fn_0046CC7C.h"
+namespace castle {
+namespace {
+struct Seq {
+    void Exit(void);
+};
+}
+}
 
 namespace castle {
 namespace {

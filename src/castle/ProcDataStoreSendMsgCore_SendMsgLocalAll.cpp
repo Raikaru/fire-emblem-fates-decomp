@@ -1,4 +1,10 @@
-#include "fn_0047A1D0.h"
+namespace castle {
+namespace {
+struct ProcDataStoreSendMsgCore {
+    void SendMsgLocalAll(void);
+};
+}
+}
 
 namespace castle {
 namespace {

@@ -1,4 +1,10 @@
-#include "fn_001DB1F4.h"
+namespace ChapterSequence {
+namespace {
+struct ProcSequence {
+    void ContentsSoundFree(void);
+};
+}
+}
 
 namespace ChapterSequence {
 namespace {

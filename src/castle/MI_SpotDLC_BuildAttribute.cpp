@@ -1,4 +1,10 @@
-#include "fn_004865E4_MI_SpotDLC_BuildAttribute.h"
+namespace castle {
+namespace {
+struct MI_SpotDLC {
+    int BuildAttribute(void);
+};
+}
+}
 
 namespace castle {
 namespace {

@@ -1,4 +1,10 @@
-#include "fn_004B50AC.h"
+namespace sortie {
+namespace {
+struct SkillSubMenuItem {
+    int BuildW(void);
+};
+}
+}
 
 namespace sortie {
 namespace {

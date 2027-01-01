@@ -1,4 +1,10 @@
-#include "fn_00488D10.h"
+namespace castle {
+namespace {
+struct Seq {
+    void Persistent(void);
+};
+}
+}
 
 namespace castle {
 namespace {

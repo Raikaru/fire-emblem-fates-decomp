@@ -1,4 +1,4 @@
-#include "fn_004514D4.h"
+#include "castle_BuildingDining_decls.h"
 
 namespace castle {
 

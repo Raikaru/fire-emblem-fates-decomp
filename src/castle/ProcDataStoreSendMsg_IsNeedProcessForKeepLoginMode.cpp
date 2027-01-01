@@ -1,4 +1,10 @@
-#include "fn_00479554_ProcDataStoreSendMsg_IsNeedProcessForKeepLoginMode.h"
+namespace castle {
+namespace {
+struct ProcDataStoreSendMsg {
+    int IsNeedProcessForKeepLoginMode(void);
+};
+}
+}
 
 namespace castle {
 namespace {

@@ -1,4 +1,4 @@
-#include "vps_wave30_olddocitem.h"
+#include "OldDocItem.h"
 
 // Retail symbol: OldDocItem::GetName(void)
 const char *OldDocItem::GetName(void) {

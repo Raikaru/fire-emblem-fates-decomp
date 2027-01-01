@@ -18,4 +18,3 @@ void c13::ProcSequence::SyncMessageOpen(void) {
 }
 }
 }
-

@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave43_viewer_unit_status.h"
+#include "ViewerUnitStatus.h"
 
 // ViewerUnitStatus::AbilityWindow::ToSimple(bool)
 void ViewerUnitStatus::AbilityWindow::ToSimple(bool finish) {

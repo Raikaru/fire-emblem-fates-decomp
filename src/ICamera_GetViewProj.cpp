@@ -1,4 +1,4 @@
-#include "vps_wave23_camera_viewproj.h"
+#include "ICamera.h"
 
 // Retail symbol: ICamera::GetViewProj(int) const
 const void *ICamera::GetViewProj(int index) const {

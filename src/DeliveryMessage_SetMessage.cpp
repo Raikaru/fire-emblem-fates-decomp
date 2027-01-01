@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave38_delivery.h"
+#include "DeliveryMessage.h"
 
 // DeliveryMessage::SetMessage(const wchar_t*)
 void DeliveryMessage::SetMessage(const wchar_t *message) {

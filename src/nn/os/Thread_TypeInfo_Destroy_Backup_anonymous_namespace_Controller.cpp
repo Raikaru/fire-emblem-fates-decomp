@@ -1,4 +1,4 @@
-#include "Wave61DestroyTemplates.h"
+#include "nn_os_Thread.h"
 
 template <>
 void nn::os::Thread::TypeInfo::Destroy<Backup::anonymous_namespace::Controller*>(void*) {}

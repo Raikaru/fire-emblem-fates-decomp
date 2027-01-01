@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave37_menu.h"
+#include "menu.h"
 
 int MI_JailTopMenu::BuildW(void) {
     int value = SplitLargeFixedMenuItem::BuildW();

@@ -1,4 +1,10 @@
-#include "fn_00430CA0.h"
+// Retail symbol: event::SetUnit(const Unit*)
+
+struct Unit;
+
+namespace event {
+void SetUnit(const Unit*);
+}
 
 // Retail symbol: event::SetUnit(const Unit*)
 

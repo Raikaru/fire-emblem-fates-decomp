@@ -1,4 +1,12 @@
-#include "fn_004C41D8_EditItem_IsValid.h"
+namespace versus {
+namespace SequenceRuleEdit {
+namespace {
+struct EditItem {
+    bool IsValid(int);
+};
+}
+}
+}
 
 namespace versus {
 namespace SequenceRuleEdit {

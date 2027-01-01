@@ -1,4 +1,8 @@
-#include "fn_003BA9BC.h"
+namespace {
+struct ConfigMenu {
+    void KeyLeft(bool);
+};
+}
 
 namespace {
 __attribute__((used))

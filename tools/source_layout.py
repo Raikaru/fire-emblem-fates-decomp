@@ -31,7 +31,7 @@ ANONYMOUS = {"anonymous_namespace", "anonymous namespace"}
 PROCESS_NAME = re.compile(
     r"(?<![A-Za-z])fn_[0-9A-Fa-f]{6,8}(?![0-9A-Fa-f])"
     r"|[Ww]ave_?\d"
-    r"|(?<![a-z])[Bb]and_?\d"
+    r"|(?:(?<![a-z])b|B)and_?\d"
     r"|(?<![A-Za-z])vps(?![a-z])"
 )
 _OPERATORS = {

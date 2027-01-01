@@ -1,4 +1,8 @@
-#include "fn_003BC9D0.h"
+namespace {
+struct VoicePlay {
+    int GetMask(void);
+};
+}
 
 namespace {
 

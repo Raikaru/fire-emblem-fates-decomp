@@ -1,4 +1,4 @@
-#include "fn_003401D4.h"
+#include "CancelMenuItem_decls.h"
 
 namespace {
 __attribute__((used))

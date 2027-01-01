@@ -1,4 +1,16 @@
-#include "fn_003F47F4.h"
+namespace link {
+namespace ec {
+namespace play {
+namespace {
+struct Menu {
+    struct MenuItem {
+        int BuildW(void);
+    };
+};
+}
+}
+}
+}
 
 namespace link {
 namespace ec {

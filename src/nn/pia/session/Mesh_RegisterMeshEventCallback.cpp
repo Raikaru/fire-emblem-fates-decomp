@@ -1,4 +1,4 @@
-#include "Wave37TinyMethods.h"
+#include "tiny_methods.h"
 
 void nn::pia::session::Mesh::RegisterMeshEventCallback(void (*callback)(EventType, nn::pia::StationId)) {
     this->meshEventCallback = callback;

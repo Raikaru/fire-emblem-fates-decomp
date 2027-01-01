@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave53_mrtm_marriage_community.h"
+#include "MRTM_MarriageCommunity.h"
 
 struct Mess {
     static const char *Get(const char *) __attribute__((noinline));

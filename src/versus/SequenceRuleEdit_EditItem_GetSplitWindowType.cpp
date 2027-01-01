@@ -1,4 +1,10 @@
-#include "fn_004C3C48_EditItem_GetSplitWindowType.h"
+namespace versus {
+struct SequenceRuleEdit {
+    struct EditItem {
+        int GetSplitWindowType(void);
+    };
+};
+}
 
 namespace versus {
 __attribute__((used))

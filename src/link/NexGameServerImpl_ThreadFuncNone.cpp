@@ -1,4 +1,10 @@
-#include "fn_00400778.h"
+namespace link {
+namespace {
+struct NexGameServerImpl {
+    void ThreadFuncNone(void);
+};
+}
+}
 
 namespace link {
 namespace {

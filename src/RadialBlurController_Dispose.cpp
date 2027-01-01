@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave52_radial_blur_controller.h"
+#include "RadialBlurController.h"
 
 // Retail symbol: RadialBlurController::Dispose(void)
 void RadialBlurController::Dispose(void) {

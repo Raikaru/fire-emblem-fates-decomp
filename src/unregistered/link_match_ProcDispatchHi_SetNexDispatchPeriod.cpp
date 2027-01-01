@@ -1,4 +1,18 @@
-#include "fn_00400F18.h"
+namespace link {
+namespace match {
+struct ProcDispatchHi {
+    unsigned int value0;
+    unsigned char padding[0x2c];
+    int nexDispatchPeriod;
+};
+
+struct NexDispatch {
+    ProcDispatchHi *dispatchHi;
+};
+
+extern NexDispatch g_NexDispatch;
+}
+}
 
 namespace link {
 namespace match {

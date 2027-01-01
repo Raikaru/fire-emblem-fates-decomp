@@ -1,4 +1,4 @@
-#include "fn_00396384.h"
+#include "map_Trick.h"
 
 namespace map {
 Trick* Trick::s_instance;

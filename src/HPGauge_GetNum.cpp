@@ -1,4 +1,8 @@
-#include "fn_003BC4E0_HPGauge_GetNum.h"
+namespace {
+struct HPGauge {
+    int GetNum(void);
+};
+}
 
 __attribute__((used)) int HPGauge::GetNum(void) {
     return 2;

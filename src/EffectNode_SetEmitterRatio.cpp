@@ -1,4 +1,4 @@
-#include "vps_wave29_effectnode_setters.h"
+#include "effectnode_setters.h"
 
 // Retail symbol: EffectNode::SetEmitterRatio(float)
 void EffectNode::SetEmitterRatio(float value) {

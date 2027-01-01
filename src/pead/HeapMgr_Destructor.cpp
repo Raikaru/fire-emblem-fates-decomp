@@ -1,3 +1,3 @@
-#include "Wave50NullDestructors.h"
+#include "null_destructors_2.h"
 
 pead::HeapMgr::~HeapMgr(void) {}

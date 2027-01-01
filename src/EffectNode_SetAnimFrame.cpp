@@ -1,4 +1,4 @@
-#include "vps_wave29_effectnode_anim.h"
+#include "EffectNode.h"
 
 // Retail symbol: EffectNode::SetAnimFrame(float)
 void EffectNode::SetAnimFrame(float value) {

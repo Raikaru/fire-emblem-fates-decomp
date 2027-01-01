@@ -1,3 +1,3 @@
-#include "Wave57NullMethods.h"
+#include "null_methods.h"
 
 void nw::ut::HeapBase::UnlockHeap(void) {}

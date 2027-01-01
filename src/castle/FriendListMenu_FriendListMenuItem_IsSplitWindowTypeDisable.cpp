@@ -1,4 +1,12 @@
-#include "fn_00477C4C_FriendListMenu_FriendListMenuItem_IsSplitWindowTypeDisable.h"
+namespace castle {
+namespace {
+struct FriendListMenu {
+    struct FriendListMenuItem {
+        int IsSplitWindowTypeDisable(void);
+    };
+};
+}
+}
 
 namespace castle {
 namespace {

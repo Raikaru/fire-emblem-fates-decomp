@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave53_mi_jail_top_menu_release.h"
+#include "MI_JailTopMenu_Release.h"
 
 struct Mess {
     static const char *Get(const char *) __attribute__((noinline));

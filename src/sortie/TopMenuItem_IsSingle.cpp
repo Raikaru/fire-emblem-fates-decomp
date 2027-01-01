@@ -1,4 +1,10 @@
-#include "fn_004B3488_TopMenuItem_IsSingle.h"
+namespace sortie {
+namespace {
+struct TopMenuItem {
+    int IsSingle(void);
+};
+}
+}
 
 namespace sortie {
 namespace {

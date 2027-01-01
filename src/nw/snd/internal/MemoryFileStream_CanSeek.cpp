@@ -1,4 +1,12 @@
-#include "fn_0051F91C_MemoryFileStream_CanSeek.h"
+namespace nw {
+namespace snd {
+namespace internal {
+struct MemoryFileStream {
+    int CanSeek(void) const;
+};
+}
+}
+}
 
 int nw::snd::internal::MemoryFileStream::CanSeek(void) const {
     return 1;

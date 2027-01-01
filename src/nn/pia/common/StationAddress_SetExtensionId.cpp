@@ -1,4 +1,4 @@
-#include "Wave76DirectMethods.h"
+#include "direct_methods.h"
 
 int nn::pia::common::StationAddress::SetExtensionId(unsigned short value) {
     reserved = value;

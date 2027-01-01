@@ -1,4 +1,10 @@
-#include "fn_00373C5C_ItemMenuItem_IsSplitWindowTypeDisable.h"
+namespace map {
+namespace {
+struct ItemMenuItem {
+    int IsSplitWindowTypeDisable(void);
+};
+}
+}
 
 namespace map {
 namespace {

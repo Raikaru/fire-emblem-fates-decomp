@@ -1,4 +1,4 @@
-#include "fn_0050B4A0.h"
+#include "SoundFactoryJP.h"
 
 // Retail symbol: SoundFactoryJP::GetSoundArchivePath(void) const
 // add r0, pc, #0 points at the "err" literal pooled immediately after the

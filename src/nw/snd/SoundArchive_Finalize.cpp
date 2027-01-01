@@ -1,4 +1,4 @@
-#include "fn_001250E8.h"
+#include "nw_snd_SoundArchive.h"
 
 void nw::snd::SoundArchive::Finalize(void) {
     this->mFlags = 0;

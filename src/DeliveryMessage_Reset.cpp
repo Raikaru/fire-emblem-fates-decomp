@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave38_delivery.h"
+#include "DeliveryMessage.h"
 
 void DeliveryMessage::Reset(void) {
     CastleLinkBattleInfoClear(this, 0x1e4);

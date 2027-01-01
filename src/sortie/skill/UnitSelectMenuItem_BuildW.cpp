@@ -1,4 +1,12 @@
-#include "fn_004B96B8.h"
+namespace sortie {
+namespace skill {
+namespace {
+struct UnitSelectMenuItem {
+    int BuildW(void);
+};
+}
+}
+}
 
 namespace sortie {
 namespace skill {

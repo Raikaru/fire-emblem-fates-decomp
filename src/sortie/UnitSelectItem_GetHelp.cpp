@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave58_sortie_menu_strings.h"
+#include "sortie_menu_strings.h"
 
 namespace sortie {
 namespace {

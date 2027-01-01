@@ -1,4 +1,10 @@
-#include "fn_001DA0D8.h"
+namespace ChapterSequence {
+namespace {
+
+void *GetInstance(void);
+
+}
+}
 
 // Retail: fn_001DA0D8 ChapterSequence::GetInstance(void)
 // The chapter-sequence singleton lives in .bss at retail 0x006D86C0;

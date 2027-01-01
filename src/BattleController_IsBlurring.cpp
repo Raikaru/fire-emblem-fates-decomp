@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave40_battle_dialog.h"
+#include "battle_dialog.h"
 
 // BattleController::IsBlurring(void)
 int BattleController::IsBlurring(void) {

@@ -1,4 +1,4 @@
-#include "fn_00361A48.h"
+#include "map_UnitRender_Data.h"
 
 namespace map {
 __attribute__((used))

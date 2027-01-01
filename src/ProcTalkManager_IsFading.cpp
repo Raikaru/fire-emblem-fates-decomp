@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave39_proc_talk_manager.h"
+#include "ProcTalkManager.h"
 
 // ProcTalkManager::IsFading(void)
 int ProcTalkManager::IsFading(void) {

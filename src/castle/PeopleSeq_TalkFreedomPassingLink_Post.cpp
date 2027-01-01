@@ -1,4 +1,10 @@
-#include "fn_0047FEEC.h"
+namespace castle {
+namespace {
+struct PeopleSeq {
+    void TalkFreedomPassingLink_Post(void);
+};
+}
+}
 
 namespace castle {
 namespace {

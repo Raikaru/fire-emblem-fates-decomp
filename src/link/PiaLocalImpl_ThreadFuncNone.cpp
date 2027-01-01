@@ -1,4 +1,10 @@
-#include "fn_004000BC.h"
+namespace link {
+namespace {
+struct PiaLocalImpl {
+    void ThreadFuncNone(void);
+};
+}
+}
 
 namespace link {
 namespace {

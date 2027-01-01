@@ -1,4 +1,4 @@
-#include "fn_00449C28.h"
+#include "Museum.h"
 
 // Retail symbol: Museum::Finalize(void)
 

@@ -1,4 +1,10 @@
-#include "fn_0048B854.h"
+namespace castle {
+namespace {
+struct LinkAccessorySeq {
+    void Persistent(void);
+};
+}
+}
 
 namespace castle {
 namespace {

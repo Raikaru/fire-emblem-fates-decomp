@@ -1,4 +1,8 @@
-#include "fn_003BB3F8.h"
+namespace {
+struct VolumeItemBase {
+    int GetMax(void);
+};
+}
 
 namespace {
 

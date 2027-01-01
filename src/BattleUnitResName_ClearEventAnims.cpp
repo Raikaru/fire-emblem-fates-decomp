@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave44_battle_unit_res_name.h"
+#include "BattleUnitResName.h"
 
 // BattleUnitResName::ClearEventAnims(void)
 void BattleUnitResName::ClearEventAnims(void) {

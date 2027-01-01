@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave36_movie.h"
+#include "movie.h"
 
 // MovieSubtitle::FadeOut(int)
 void MovieSubtitle::FadeOut(int frame) {

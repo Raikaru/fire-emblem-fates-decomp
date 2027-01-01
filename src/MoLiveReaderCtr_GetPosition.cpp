@@ -1,4 +1,4 @@
-#include "fn_0050BC88.h"
+#include "MoLiveReaderCtr_decls.h"
 
 // Retail symbol: MoLiveReaderCtr::GetPosition(void) const
 // ldr r1,[r0,#8]; ldr r0,[r0,#4]; ldr r1,[r1,#0x14]; bx r1

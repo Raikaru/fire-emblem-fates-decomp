@@ -1,4 +1,4 @@
-#include "fn_0039B794.h"
+#include "map_Camera.h"
 
 namespace map {
 Camera* Camera::s_instance;

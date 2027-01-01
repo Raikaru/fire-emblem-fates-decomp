@@ -1,4 +1,11 @@
-#include "fn_003B173C_Forget_GetSkill.h"
+namespace {
+struct Forget {
+    unsigned char pad[0x38];
+    signed short skill;
+
+    signed short GetSkill(void);
+};
+}
 
 namespace {
 

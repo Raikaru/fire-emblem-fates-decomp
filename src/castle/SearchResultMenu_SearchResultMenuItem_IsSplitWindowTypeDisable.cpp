@@ -1,4 +1,12 @@
-#include "fn_00477F3C_SearchResultMenu_SearchResultMenuItem_IsSplitWindowTypeDisable.h"
+namespace castle {
+namespace {
+struct SearchResultMenu {
+    struct SearchResultMenuItem {
+        int IsSplitWindowTypeDisable(void);
+    };
+};
+}
+}
 
 namespace castle {
 namespace {

@@ -14,6 +14,7 @@ source, data, ABI, and section layout.
 from __future__ import annotations
 
 import argparse
+from functools import lru_cache
 import json
 import os
 from pathlib import Path
@@ -39,6 +40,31 @@ def tool(name: str) -> str:
     if not found:
         raise RuntimeError(f"{name} is required for the canonical link probe")
     return found
+
+
+@lru_cache(maxsize=None)
+def _objdump_text(objdump: str, option: str, path: str, modified: int) -> str:
+    return subprocess.run(
+        [objdump, option, path], check=True, capture_output=True, text=True
+    ).stdout
+
+
+def objdump_text(objdump: str, option: str, object_path: Path) -> str:
+    """Run objdump once per object and option; the probe asks repeatedly."""
+    return _objdump_text(
+        objdump, option, str(object_path), object_path.stat().st_mtime_ns
+    )
+
+
+def defined_functions(objdump: str, object_path: Path) -> list[int]:
+    """Return the .text offsets of every function the object defines."""
+    return sorted(
+        int(match.group(1), 16)
+        for match in re.finditer(
+            r"(?m)^([0-9A-Fa-f]+)\s+[gl]\s+F\s+\.text\s",
+            objdump_text(objdump, "-t", object_path),
+        )
+    )
 
 
 def armlink_path(project: dict[str, Any]) -> Path:
@@ -150,12 +176,7 @@ def symbol_offset_for(
     symbol = str(function.get("cxx_symbol", "")).strip()
     if not symbol:
         return None
-    output = subprocess.run(
-        [objdump, "-t", str(object_path)],
-        check=True,
-        capture_output=True,
-        text=True,
-    ).stdout
+    output = objdump_text(objdump, "-t", object_path)
     for line in output.splitlines():
         match = re.match(
             r"\s*([0-9A-Fa-f]+)\s+[gl]\s+F\s+\.text\s+([0-9A-Fa-f]+)\s+"
@@ -188,12 +209,7 @@ def symbol_size_for(
     symbol = str(function.get("cxx_symbol", "")).strip()
     if not symbol:
         return None
-    output = subprocess.run(
-        [objdump, "-t", str(object_path)],
-        check=True,
-        capture_output=True,
-        text=True,
-    ).stdout
+    output = objdump_text(objdump, "-t", object_path)
     for line in output.splitlines():
         match = re.match(
             r"\s*([0-9A-Fa-f]+)\s+[gl]\s+F\s+\.text\s+([0-9A-Fa-f]+)\s+"
@@ -212,12 +228,7 @@ def text_and_relocations(
     objdump: str, objcopy: str, object_path: Path
 ) -> tuple[bytes, list[tuple[int, str, str]]]:
     """Return the object .text bytes and its .text relocation records."""
-    output = subprocess.run(
-        [objdump, "-r", str(object_path)],
-        check=True,
-        capture_output=True,
-        text=True,
-    ).stdout
+    output = objdump_text(objdump, "-r", object_path)
     relocations: list[tuple[int, str, str]] = []
     in_text = False
     for line in output.splitlines():
@@ -247,12 +258,7 @@ def text_and_relocations(
 def relocations_for_section(
     objdump: str, object_path: Path, section: str
 ) -> list[tuple[int, str, str]]:
-    output = subprocess.run(
-        [objdump, "-r", str(object_path)],
-        check=True,
-        capture_output=True,
-        text=True,
-    ).stdout
+    output = objdump_text(objdump, "-r", object_path)
     relocations: list[tuple[int, str, str]] = []
     in_section = False
     heading = f"RELOCATION RECORDS FOR [{section}]:"
@@ -418,7 +424,10 @@ def prepare_objects(
     data_reloc_cache: dict[Path, list[tuple[int, str, str]]] = {}
     constdata_reloc_cache: dict[Path, list[tuple[int, str, str]]] = {}
     for unit, function, object_path in implemented:
-        if len(list(unit.get("functions", []))) == 1:
+        offsets = defined_functions(objdump, object_path)
+        # A source can also emit functions that are not registered, such as the
+        # second destructor. Slice those too, so only the registered one links.
+        if len(list(unit.get("functions", []))) == 1 and len(set(offsets)) <= 1:
             prepared.append((unit, function, object_path))
             continue
         if object_path not in text_cache:
@@ -452,6 +461,11 @@ def prepare_objects(
                 f"{unit['name']}: no symbol size for "
                 f"{function.get('source_name', function.get('cxx_symbol', 'function'))} "
                 f"in multi-function TU"
+            )
+        if start == max(offsets, default=start):
+            # The literal pool follows the last function and is not in its size.
+            symbol_size = max(
+                symbol_size, min(len(text) - start, int(function.get("size", 0)))
             )
         slice_relocations = [
             relocation
@@ -596,12 +610,7 @@ def section_bytes(
     objdump: str, objcopy: str, object_path: Path, section: str
 ) -> bytes | None:
     """Extract one object section, returning None when the section is absent."""
-    headers = subprocess.run(
-        [objdump, "-h", str(object_path)],
-        check=True,
-        capture_output=True,
-        text=True,
-    ).stdout
+    headers = objdump_text(objdump, "-h", object_path)
     if not re.search(rf"\s{re.escape(section)}\s+[0-9A-Fa-f]+", headers):
         return None
     with tempfile.TemporaryDirectory(prefix="fates-section-") as directory:
@@ -614,12 +623,7 @@ def section_bytes(
         )
         return binary.read_bytes()
 def section_size(objdump: str, object_path: Path, section: str) -> int | None:
-    headers = subprocess.run(
-        [objdump, "-h", str(object_path)],
-        check=True,
-        capture_output=True,
-        text=True,
-    ).stdout
+    headers = objdump_text(objdump, "-h", object_path)
     match = re.search(
         rf"^\s*\d+\s+{re.escape(section)}\s+([0-9A-Fa-f]+)\b",
         headers,
@@ -629,12 +633,7 @@ def section_size(objdump: str, object_path: Path, section: str) -> int | None:
 
 
 def undefined_symbol_kinds(objdump: str, object_path: Path) -> dict[str, str]:
-    output = subprocess.run(
-        [objdump, "-t", str(object_path)],
-        check=True,
-        capture_output=True,
-        text=True,
-    ).stdout
+    output = objdump_text(objdump, "-t", object_path)
     result = {}
     for line in output.splitlines():
         fields = line.split()

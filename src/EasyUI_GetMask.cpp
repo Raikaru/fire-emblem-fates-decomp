@@ -1,4 +1,8 @@
-#include "fn_003BC3D4.h"
+namespace {
+struct EasyUI {
+    int GetMask(void);
+};
+}
 
 namespace {
 

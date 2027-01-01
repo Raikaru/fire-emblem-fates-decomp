@@ -1,4 +1,12 @@
-#include "fn_00406720.h"
+namespace link {
+namespace match {
+namespace {
+struct ProcLocal {
+    void WaitMasterConfirmResult(void);
+};
+}
+}
+}
 
 namespace link {
 namespace match {

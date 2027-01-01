@@ -1,4 +1,4 @@
-#include "Wave37TinyMethods.h"
+#include "tiny_methods.h"
 
 void nn::pia::session::Mesh::UnregisterMeshEventCallback(void) {
     this->meshEventCallback = 0;

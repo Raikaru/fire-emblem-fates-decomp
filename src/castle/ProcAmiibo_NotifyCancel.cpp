@@ -1,4 +1,10 @@
-#include "fn_0046E294.h"
+namespace castle {
+namespace {
+struct ProcAmiibo {
+    void NotifyCancel(void);
+};
+}
+}
 
 namespace castle {
 namespace {

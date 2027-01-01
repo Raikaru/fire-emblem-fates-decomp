@@ -1,4 +1,4 @@
-#include "Wave32ConstantMethods.h"
+#include "nn_constant_methods.h"
 
 int nn::nex::ConnectionOrientedStream::RemoveCIDEndPointAssociation(unsigned int,
                                                                      nn::nex::EndPoint *) {

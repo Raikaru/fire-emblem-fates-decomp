@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave40_battle_dialog.h"
+#include "battle_dialog.h"
 
 // BattleController::IsRunning(void)
 int BattleController::IsRunning(void) {

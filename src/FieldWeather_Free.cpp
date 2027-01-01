@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave34_fieldweather.h"
+#include "FieldWeather_decls.h"
 
 // Retail symbol: FieldWeather::Free(void)
 void FieldWeather::Free(void) {

@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave41_menu_accessors.h"
+#include "menu_accessors.h"
 
 // NewLoveCheckItem::BCall(void)
 int NewLoveCheckItem::BCall(void) {

@@ -1,4 +1,4 @@
-#include "fn_003BAF94.h"
+#include "SpeakerMode_decls.h"
 
 namespace {
 __attribute__((used))

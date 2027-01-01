@@ -1,4 +1,4 @@
-#include "Wave42SoundRuntimeMethods.h"
+#include "sound_runtime_methods.h"
 
 void nw::snd::internal::driver::StreamBufferPool::Finalize(void) {
     this->buffer0 = 0;

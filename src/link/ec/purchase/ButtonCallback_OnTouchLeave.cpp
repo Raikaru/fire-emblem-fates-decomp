@@ -1,4 +1,12 @@
-#include "fn_003F7B14.h"
+namespace link {
+namespace ec {
+namespace purchase {
+struct ButtonCallback {
+    void OnTouchLeave(void);
+};
+}
+}
+}
 
 void link::ec::purchase::ButtonCallback::OnTouchLeave(void) {
 }

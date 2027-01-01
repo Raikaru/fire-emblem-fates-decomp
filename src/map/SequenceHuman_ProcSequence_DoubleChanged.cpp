@@ -1,4 +1,12 @@
-#include "fn_00351898.h"
+namespace map {
+namespace SequenceHuman {
+namespace {
+struct ProcSequence {
+    void DoubleChanged(void);
+};
+}
+}
+}
 
 namespace map {
 namespace SequenceHuman {

@@ -1,4 +1,4 @@
-#include "fn_003BB34C.h"
+#include "EntrustConfirm_decls.h"
 
 namespace {
 __attribute__((used))

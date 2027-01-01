@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave47_c_emotion_controller.h"
+#include "CEmotionController.h"
 
 // CEmotionController::SetEmotion(Emotion::Type)
 void CEmotionController::SetEmotion(Emotion::Type value) {

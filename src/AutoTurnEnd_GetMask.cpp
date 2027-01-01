@@ -1,4 +1,4 @@
-#include "fn_003BAE44.h"
+#include "AutoTurnEnd_decls.h"
 
 namespace {
 __attribute__((used))

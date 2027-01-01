@@ -1,4 +1,4 @@
-#include "Wave42SoundRuntimeMethods.h"
+#include "sound_runtime_methods.h"
 
 void *nw::snd::internal::PoolImpl::AllocImpl(void) {
     void *entry = this->head;

@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave42_talk_viewer.h"
+#include "talk_viewer.h"
 
 // TalkWindowDrawer::DrawWindowShopBuyD(void)
 void TalkWindowDrawer::DrawWindowShopBuyD(void) {

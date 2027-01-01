@@ -1,4 +1,4 @@
-#include "vps_wave30_plantmodel.h"
+#include "PlantModel_decls.h"
 
 // Retail symbol: PlantModel::SetCurrent(PlantModel::LOD)
 void PlantModel::SetCurrent(PlantModel::LOD lod) {

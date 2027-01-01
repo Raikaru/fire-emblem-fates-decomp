@@ -1,4 +1,14 @@
-#include "fn_003F682C.h"
+namespace link {
+namespace ec {
+namespace pcsroute {
+namespace {
+struct DummyFrameControl {
+    void HideButtons(void);
+};
+}
+}
+}
+}
 
 namespace link {
 namespace ec {

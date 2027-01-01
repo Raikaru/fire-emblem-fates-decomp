@@ -1,4 +1,4 @@
-#include "fn_00500114.h"
+#include "GrowSound_decls.h"
 
 namespace GrowSound {
 

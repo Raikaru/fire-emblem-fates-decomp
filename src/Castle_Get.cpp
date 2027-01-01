@@ -1,4 +1,10 @@
-#include "fn_0044544C.h"
+// Retail symbol: Castle::Get(void)
+
+struct CastleObject;
+
+namespace Castle {
+CastleObject* Get(void);
+}
 
 // Retail symbol: Castle::Get(void)
 

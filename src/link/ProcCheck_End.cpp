@@ -1,4 +1,10 @@
-#include "fn_003FFE60.h"
+namespace link {
+namespace {
+struct ProcCheck {
+    void End(void);
+};
+}
+}
 
 namespace link {
 namespace {

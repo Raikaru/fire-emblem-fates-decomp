@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave39_proc_talk_manager.h"
+#include "ProcTalkManager.h"
 
 // ProcTalkManager::StartSkip(void)
 void ProcTalkManager::StartSkip(void) {

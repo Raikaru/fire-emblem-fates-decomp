@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave50_unit_confirm_yes_item.h"
+#include "UnitConfirmYesItem_decls.h"
 
 // Retail symbol: UnitConfirmYesItem::GetName(void)
 const char *UnitConfirmYesItem::GetName(void) {

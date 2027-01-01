@@ -1,4 +1,10 @@
-#include "fn_0047B534_ProcDataStoreSendUnsentMsg_GetDestPrincipalId.h"
+namespace castle {
+namespace {
+struct ProcDataStoreSendUnsentMsg {
+    int GetDestPrincipalId(void);
+};
+}
+}
 
 namespace castle {
 namespace {

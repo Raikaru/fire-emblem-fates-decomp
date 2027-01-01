@@ -1,4 +1,14 @@
-#include "fn_003F36A0.h"
+namespace link {
+namespace ec {
+namespace management {
+namespace {
+struct ProcSequence {
+    void RedownloadTwiceMessage(void);
+};
+}
+}
+}
+}
 
 namespace link {
 namespace ec {

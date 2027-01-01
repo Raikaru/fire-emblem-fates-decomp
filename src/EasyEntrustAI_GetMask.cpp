@@ -1,4 +1,4 @@
-#include "fn_003BB254.h"
+#include "EasyEntrustAI_decls.h"
 
 namespace {
 __attribute__((used))

@@ -1,4 +1,10 @@
-#include "fn_00372DA4.h"
+namespace map {
+namespace {
+struct DrawImpl {
+    void Tick(void);
+};
+}
+}
 
 namespace map {
 namespace {

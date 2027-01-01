@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave55_sortie_sequences.h"
+#include "sortie_sequences.h"
 
 extern unsigned char g_sortie_sequence_state[];
 

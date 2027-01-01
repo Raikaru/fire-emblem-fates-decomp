@@ -1,4 +1,18 @@
-#include "fn_0040E72C.h"
+namespace link {
+namespace castle {
+namespace {
+struct DataIdData {
+    unsigned int value0;
+    unsigned int value4;
+    struct Values {
+        unsigned int value8;
+        unsigned int valuec;
+    } value;
+    DataIdData &operator=(const DataIdData &other);
+};
+}
+}
+}
 
 namespace link {
 namespace castle {

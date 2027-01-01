@@ -1,4 +1,4 @@
-#include "vps_wave7_system_accessors.h"
+#include "system_accessors.h"
 
 // Retail symbol: nn::ec::CTR::ContentInfo::IsOnDevice(void) const
 bool nn::ec::CTR::ContentInfo::IsOnDevice(void) const {

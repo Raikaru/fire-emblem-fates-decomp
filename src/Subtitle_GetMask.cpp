@@ -1,4 +1,8 @@
-#include "fn_003BC67C.h"
+namespace {
+struct Subtitle {
+    int GetMask(void);
+};
+}
 
 namespace {
 

@@ -4,4 +4,3 @@ struct TerrainState { unsigned int pad; TerrainData *data; };
 extern TerrainState g_terrain_state;
 struct Terrain { static const void *GetImageData(void) __attribute__((noinline, used)); };
 const void *Terrain::GetImageData(void) { return g_terrain_state.data->imageData; }
-

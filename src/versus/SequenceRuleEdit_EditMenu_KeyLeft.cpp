@@ -1,4 +1,10 @@
-#include "fn_004C47FC_EditMenu_KeyLeft.h"
+namespace versus {
+struct SequenceRuleEdit {
+    struct EditMenu {
+        void KeyLeft(bool);
+    };
+};
+}
 
 namespace versus {
 __attribute__((used))

@@ -1,4 +1,12 @@
-#include "fn_00476174_AngelMenu_MenuItem_GetName.h"
+namespace castle {
+namespace {
+struct AngelMenu {
+    struct MenuItem {
+        const char* GetName(void);
+    };
+};
+}
+}
 
 namespace castle {
 namespace {

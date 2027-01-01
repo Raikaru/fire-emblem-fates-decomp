@@ -1,4 +1,8 @@
-#include "fn_003B60F0.h"
+namespace {
+struct ProcArenaSequence {
+    void LoseJingle(void);
+};
+}
 
 namespace {
 __attribute__((used)) void ProcArenaSequence::LoseJingle(void) {

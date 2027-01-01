@@ -1,4 +1,4 @@
-#include "fn_003A566C.h"
+#include "CommonWaitMessage.h"
 
 namespace map {
 namespace Sequence {

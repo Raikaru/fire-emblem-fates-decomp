@@ -1,4 +1,8 @@
-#include "fn_003BC110_AISkip_GetNum.h"
+namespace {
+struct AISkip {
+    int GetNum(void);
+};
+}
 
 __attribute__((used)) int AISkip::GetNum(void) {
     return 3;

@@ -1,4 +1,4 @@
-#include "Wave41SoundDriverMethods.h"
+#include "nw_snd_sound_driver_methods.h"
 
 void nw::snd::internal::MemoryFileStream::Close(void) {
     this->current = 0;

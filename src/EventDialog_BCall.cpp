@@ -1,4 +1,8 @@
-#include "fn_003A79E4_EventDialog_BCall.h"
+namespace {
+struct EventDialog {
+    int BCall(void);
+};
+}
 
 __attribute__((used)) int EventDialog::BCall(void) {
     return 0;

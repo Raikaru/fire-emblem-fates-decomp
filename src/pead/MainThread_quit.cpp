@@ -1,4 +1,4 @@
-#include "fn_00412EC0.h"
+#include "pead_MainThread.h"
 
 __attribute__((used))
 void pead::MainThread::quit(bool) {

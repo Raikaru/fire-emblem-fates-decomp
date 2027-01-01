@@ -1,4 +1,4 @@
-#include "fn_00125698.h"
+#include "nw_snd_internal_SoundArchiveFileReader.h"
 
 void nw::snd::internal::SoundArchiveFileReader::Finalize(void) {
     this->m38 = 0;

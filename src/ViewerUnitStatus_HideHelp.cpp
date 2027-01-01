@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave43_viewer_unit_status.h"
+#include "ViewerUnitStatus.h"
 
 // ViewerUnitStatus::HideHelp(void)
 void ViewerUnitStatus::HideHelp(void) {

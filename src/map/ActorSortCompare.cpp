@@ -1,4 +1,12 @@
-#include "fn_00361A64.h"
+namespace map {
+
+struct Actor {
+    unsigned char pad[0x14];
+    float position[2];
+};
+
+int ActorSortCompare(Actor *a, Actor *b, void *);
+}
 
 namespace map {
 __attribute__((used))

@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave48_game_link_global_data.h"
+#include "GameLinkGlobalData.h"
 
 // GameLinkGlobalData::Finalize(void)
 void GameLinkGlobalData::Finalize(void) {

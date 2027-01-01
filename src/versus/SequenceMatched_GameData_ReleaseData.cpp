@@ -1,4 +1,4 @@
-#include "fn_004C2D28_GameData_ReleaseData.h"
+#include "versus_SequenceMatched.h"
 
 namespace versus {
 __attribute__((used))

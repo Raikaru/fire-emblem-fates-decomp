@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave38_weapon_interact.h"
+#include "WeaponInteract.h"
 
 // WeaponInteract::Initialize(const void*)
 void WeaponInteract::Initialize(const void *value) {

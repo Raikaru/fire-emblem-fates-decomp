@@ -1,4 +1,4 @@
-#include "fn_00399158.h"
+#include "map_sound_Bgm_decls.h"
 
 namespace map {
 namespace sound {

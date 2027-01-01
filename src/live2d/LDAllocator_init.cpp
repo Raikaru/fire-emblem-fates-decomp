@@ -1,4 +1,4 @@
-#include "fn_0049FC6C.h"
+#include "live2d_LDAllocator.h"
 
 namespace live2d {
 

@@ -1,4 +1,4 @@
-#include "Wave33ConstantMethods.h"
+#include "constant_methods.h"
 
 int nn::pia::transport::Protocol::UpdateProtocolEvent(
     const nn::pia::transport::ProtocolEvent &) {

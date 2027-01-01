@@ -1,4 +1,10 @@
-#include "fn_0048955C_MI_Lock_BuildAttribute.h"
+namespace castle {
+namespace {
+struct MI_Lock {
+    int BuildAttribute(void);
+};
+}
+}
 
 namespace castle {
 namespace {

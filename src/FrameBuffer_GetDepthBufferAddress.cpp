@@ -1,4 +1,4 @@
-#include "vps_wave31_framebuffer.h"
+#include "FrameBuffer.h"
 
 // Retail symbol: FrameBuffer::GetDepthBufferAddress(void)
 void *FrameBuffer::GetDepthBufferAddress(void) {

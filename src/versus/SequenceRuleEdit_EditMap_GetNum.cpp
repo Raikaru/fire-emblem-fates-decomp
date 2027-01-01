@@ -1,4 +1,10 @@
-#include "fn_004C3B4C_EditMap_GetNum.h"
+namespace versus {
+struct SequenceRuleEdit {
+    struct EditMap {
+        int GetNum(void);
+    };
+};
+}
 
 namespace versus {
 __attribute__((used))

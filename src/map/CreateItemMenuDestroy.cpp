@@ -1,4 +1,4 @@
-#include "fn_0036C1B0.h"
+#include "map_CreateItemMenuAttack_decls.h"
 
 namespace map {
 __attribute__((used))

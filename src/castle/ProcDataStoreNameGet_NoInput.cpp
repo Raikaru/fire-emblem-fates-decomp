@@ -1,4 +1,10 @@
-#include "fn_004790C8.h"
+namespace castle {
+namespace {
+struct ProcDataStoreNameGet {
+    void NoInput(void);
+};
+}
+}
 
 namespace castle {
 namespace {

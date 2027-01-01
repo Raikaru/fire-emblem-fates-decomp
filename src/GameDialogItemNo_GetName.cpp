@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave40_battle_dialog.h"
+#include "battle_dialog.h"
 
 // GameDialogItemNo::GetName(void)
 const wchar_t *GameDialogItemNo::GetName(void) {

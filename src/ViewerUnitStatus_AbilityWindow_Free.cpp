@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave42_talk_viewer.h"
+#include "talk_viewer.h"
 
 // ViewerUnitStatus::AbilityWindow::Free(void)
 void ViewerUnitStatus::AbilityWindow::Free(void) {

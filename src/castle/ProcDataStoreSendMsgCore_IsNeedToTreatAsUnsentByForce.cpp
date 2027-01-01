@@ -1,4 +1,10 @@
-#include "fn_0047A778_ProcDataStoreSendMsgCore_IsNeedToTreatAsUnsentByForce.h"
+namespace castle {
+namespace {
+struct ProcDataStoreSendMsgCore {
+    int IsNeedToTreatAsUnsentByForce(void);
+};
+}
+}
 
 namespace castle {
 namespace {

@@ -1,4 +1,4 @@
-#include "fn_004C395C_EditTimeLimit_GetNum.h"
+#include "versus_SequenceRuleEdit.h"
 
 namespace versus {
 __attribute__((used))

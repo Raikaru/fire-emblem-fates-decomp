@@ -1,4 +1,12 @@
-#include "fn_0044A6F0.h"
+// Retail symbol: AIValue::GetPerson(void) const
+
+namespace ai {
+struct AIValue {
+    unsigned short personId;
+
+    unsigned short GetPerson(void) const;
+};
+}
 
 // Retail symbol: AIValue::GetPerson(void) const
 

@@ -1,6 +1,6 @@
 #pragma Otime
 #include "std_nothrow.h"
-#include "vps_wave49_game_user_link_rating.h"
+#include "GameUserLinkRating.h"
 
 // GameUserLinkRating::Initialize(void)
 void GameUserLinkRating::Initialize(void) {

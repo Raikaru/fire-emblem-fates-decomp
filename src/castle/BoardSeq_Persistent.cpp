@@ -1,4 +1,10 @@
-#include "fn_0047F740.h"
+namespace castle {
+namespace {
+struct BoardSeq {
+    void Persistent(void);
+};
+}
+}
 
 namespace castle {
 namespace {

@@ -1,4 +1,4 @@
-#include "Wave76DirectMethods.h"
+#include "direct_methods.h"
 
 template <>
 void nn::os::detail::BlockingQueueBase<nn::os::CriticalSection>::Finalize(void) {

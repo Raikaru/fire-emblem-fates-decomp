@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave35_toggle.h"
+#include "toggle.h"
 
 // ToggleButton::SetU(unsigned short,ToggleButton::STATE)
 void ToggleButton::SetU(unsigned short value, STATE state) {

@@ -1,4 +1,14 @@
-#include "fn_0040F51C.h"
+namespace link {
+namespace castle {
+namespace {
+struct PrincipalIdData {
+    unsigned int value0;
+    unsigned char value4;
+    PrincipalIdData &operator=(const PrincipalIdData &other);
+};
+}
+}
+}
 
 namespace link {
 namespace castle {
