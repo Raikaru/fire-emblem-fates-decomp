@@ -55271,6 +55271,300 @@
           "reference_assembly": "asm/retail/fn_003CF9A4.s"
         }
       ]
+    },
+    {
+      "name": "vps_wave76_EquipSkill_GetCommonNum",
+      "slug": "vps_wave76_EquipSkill_GetCommonNum",
+      "state": "implemented",
+      "source": "src/vps_wave76_EquipSkill_GetCommonNum.cpp",
+      "headers": [
+        "include/vps_wave76_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001758B4",
+          "source_name": "EquipSkill::GetCommonNum",
+          "reference_label": "fn_001758B4",
+          "cxx_symbol": "_ZN10EquipSkill13GetCommonNumEv",
+          "retail_name": "EquipSkill::GetCommonNum(void)",
+          "address": "0x001758B4",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_001758B4.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave76_EquipSkill_GetNum",
+      "slug": "vps_wave76_EquipSkill_GetNum",
+      "state": "implemented",
+      "source": "src/vps_wave76_EquipSkill_GetNum.cpp",
+      "headers": [
+        "include/vps_wave76_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001758F8",
+          "source_name": "EquipSkill::GetNum",
+          "reference_label": "fn_001758F8",
+          "cxx_symbol": "_ZN10EquipSkill6GetNumEv",
+          "retail_name": "EquipSkill::GetNum(void)",
+          "address": "0x001758F8",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_001758F8.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave76_WeaponBonus_Initialize",
+      "slug": "vps_wave76_WeaponBonus_Initialize",
+      "state": "implemented",
+      "source": "src/vps_wave76_WeaponBonus_Initialize.cpp",
+      "headers": [
+        "include/vps_wave76_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001A8080",
+          "source_name": "WeaponBonus::Initialize",
+          "reference_label": "fn_001A8080",
+          "cxx_symbol": "_ZN11WeaponBonus10InitializeEPKv",
+          "retail_name": "WeaponBonus::Initialize(const void*)",
+          "address": "0x001A8080",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_001A8080.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave76_WeaponLevel_Initialize",
+      "slug": "vps_wave76_WeaponLevel_Initialize",
+      "state": "implemented",
+      "source": "src/vps_wave76_WeaponLevel_Initialize.cpp",
+      "headers": [
+        "include/vps_wave76_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001A80C4",
+          "source_name": "WeaponLevel::Initialize",
+          "reference_label": "fn_001A80C4",
+          "cxx_symbol": "_ZN11WeaponLevel10InitializeEPKv",
+          "retail_name": "WeaponLevel::Initialize(const void*)",
+          "address": "0x001A80C4",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_001A80C4.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave76_BattleGlobal_GetLocusTex",
+      "slug": "vps_wave76_BattleGlobal_GetLocusTex",
+      "state": "implemented",
+      "source": "src/vps_wave76_BattleGlobal_GetLocusTex.cpp",
+      "headers": [
+        "include/vps_wave76_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001A9CC0",
+          "source_name": "BattleGlobal::GetLocusTex",
+          "reference_label": "fn_001A9CC0",
+          "cxx_symbol": "_ZN11BattleGlobal11GetLocusTexEv",
+          "retail_name": "BattleGlobal::GetLocusTex(void)",
+          "address": "0x001A9CC0",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_001A9CC0.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave76_BattleGlobal_GetButtonTex",
+      "slug": "vps_wave76_BattleGlobal_GetButtonTex",
+      "state": "implemented",
+      "source": "src/vps_wave76_BattleGlobal_GetButtonTex.cpp",
+      "headers": [
+        "include/vps_wave76_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001A9CCC",
+          "source_name": "BattleGlobal::GetButtonTex",
+          "reference_label": "fn_001A9CCC",
+          "cxx_symbol": "_ZN11BattleGlobal13GetButtonTexEv",
+          "retail_name": "BattleGlobal::GetButtonTex(void)",
+          "address": "0x001A9CCC",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_001A9CCC.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave76_BattleGlobal_GetStealthMaterialDataCollection",
+      "slug": "vps_wave76_BattleGlobal_GetStealthMaterialDataCollection",
+      "state": "implemented",
+      "source": "src/vps_wave76_BattleGlobal_GetStealthMaterialDataCollection.cpp",
+      "headers": [
+        "include/vps_wave76_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001A9CDC",
+          "source_name": "BattleGlobal::GetStealthMaterialDataCollection",
+          "reference_label": "fn_001A9CDC",
+          "cxx_symbol": "_ZN11BattleGlobal31GetStealthMaterialDataCollectionEv",
+          "retail_name": "BattleGlobal::GetStealthMaterialDataCollection(void)",
+          "address": "0x001A9CDC",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_001A9CDC.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave76_BattleGlobal_GetHUDTex",
+      "slug": "vps_wave76_BattleGlobal_GetHUDTex",
+      "state": "implemented",
+      "source": "src/vps_wave76_BattleGlobal_GetHUDTex.cpp",
+      "headers": [
+        "include/vps_wave76_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001AA048",
+          "source_name": "BattleGlobal::GetHUDTex",
+          "reference_label": "fn_001AA048",
+          "cxx_symbol": "_ZN11BattleGlobal10GetHUDTexEv",
+          "retail_name": "BattleGlobal::GetHUDTex(void)",
+          "address": "0x001AA048",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_001AA048.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave76_TalkBg_GetPosition",
+      "slug": "vps_wave76_TalkBg_GetPosition",
+      "state": "implemented",
+      "source": "src/vps_wave76_TalkBg_GetPosition.cpp",
+      "headers": [
+        "include/vps_wave76_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0044C56C",
+          "source_name": "TalkBg::GetPosition",
+          "reference_label": "fn_0044C56C",
+          "cxx_symbol": "_ZN6TalkBg11GetPositionEv",
+          "retail_name": "TalkBg::GetPosition(void)",
+          "address": "0x0044C56C",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_0044C56C.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave76_TalkBg_GetPositionX",
+      "slug": "vps_wave76_TalkBg_GetPositionX",
+      "state": "implemented",
+      "source": "src/vps_wave76_TalkBg_GetPositionX.cpp",
+      "headers": [
+        "include/vps_wave76_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0044C5B8",
+          "source_name": "TalkBg::GetPositionX",
+          "reference_label": "fn_0044C5B8",
+          "cxx_symbol": "_ZN6TalkBg12GetPositionXEv",
+          "retail_name": "TalkBg::GetPositionX(void)",
+          "address": "0x0044C5B8",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_0044C5B8.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave76_Resource_GetShadowBinary",
+      "slug": "vps_wave76_Resource_GetShadowBinary",
+      "state": "implemented",
+      "source": "src/vps_wave76_Resource_GetShadowBinary.cpp",
+      "headers": [
+        "include/vps_wave76_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004F134C",
+          "source_name": "Resource::GetShadowBinary",
+          "reference_label": "fn_004F134C",
+          "cxx_symbol": "_ZN8Resource15GetShadowBinaryEv",
+          "retail_name": "Resource::GetShadowBinary(void)",
+          "address": "0x004F134C",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_004F134C.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave76_Resource_GetColorMapBinary",
+      "slug": "vps_wave76_Resource_GetColorMapBinary",
+      "state": "implemented",
+      "source": "src/vps_wave76_Resource_GetColorMapBinary.cpp",
+      "headers": [
+        "include/vps_wave76_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004F1364",
+          "source_name": "Resource::GetColorMapBinary",
+          "reference_label": "fn_004F1364",
+          "cxx_symbol": "_ZN8Resource17GetColorMapBinaryEv",
+          "retail_name": "Resource::GetColorMapBinary(void)",
+          "address": "0x004F1364",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_004F1364.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave76_Resource_GetStealthShaderBinary",
+      "slug": "vps_wave76_Resource_GetStealthShaderBinary",
+      "state": "implemented",
+      "source": "src/vps_wave76_Resource_GetStealthShaderBinary.cpp",
+      "headers": [
+        "include/vps_wave76_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004F137C",
+          "source_name": "Resource::GetStealthShaderBinary",
+          "reference_label": "fn_004F137C",
+          "cxx_symbol": "_ZN8Resource22GetStealthShaderBinaryEv",
+          "retail_name": "Resource::GetStealthShaderBinary(void)",
+          "address": "0x004F137C",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_004F137C.s"
+        }
+      ]
+    },
+    {
+      "name": "vps_wave76_ResObject_GetAllocator",
+      "slug": "vps_wave76_ResObject_GetAllocator",
+      "state": "implemented",
+      "source": "src/vps_wave76_ResObject_GetAllocator.cpp",
+      "headers": [
+        "include/vps_wave76_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00549700",
+          "source_name": "ResObject::GetAllocator",
+          "reference_label": "fn_00549700",
+          "cxx_symbol": "_ZNK9ResObject12GetAllocatorEv",
+          "retail_name": "ResObject::GetAllocator(void) const",
+          "address": "0x00549700",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_00549700.s"
+        }
+      ]
     }
   ]
 }

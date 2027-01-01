@@ -23607,6 +23607,132 @@
       "base_path": "build/tu-base/vps_wave75_WeaponLevel_Get.o"
     },
     {
+      "name": "vps_wave76_BattleGlobal_GetButtonTex",
+      "target_path": "build/tu-targets/vps_wave76_BattleGlobal_GetButtonTex.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave76_BattleGlobal_GetButtonTex.o"
+    },
+    {
+      "name": "vps_wave76_BattleGlobal_GetHUDTex",
+      "target_path": "build/tu-targets/vps_wave76_BattleGlobal_GetHUDTex.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave76_BattleGlobal_GetHUDTex.o"
+    },
+    {
+      "name": "vps_wave76_BattleGlobal_GetLocusTex",
+      "target_path": "build/tu-targets/vps_wave76_BattleGlobal_GetLocusTex.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave76_BattleGlobal_GetLocusTex.o"
+    },
+    {
+      "name": "vps_wave76_BattleGlobal_GetStealthMaterialDataCollection",
+      "target_path": "build/tu-targets/vps_wave76_BattleGlobal_GetStealthMaterialDataCollection.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave76_BattleGlobal_GetStealthMaterialDataCollection.o"
+    },
+    {
+      "name": "vps_wave76_EquipSkill_GetCommonNum",
+      "target_path": "build/tu-targets/vps_wave76_EquipSkill_GetCommonNum.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave76_EquipSkill_GetCommonNum.o"
+    },
+    {
+      "name": "vps_wave76_EquipSkill_GetNum",
+      "target_path": "build/tu-targets/vps_wave76_EquipSkill_GetNum.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave76_EquipSkill_GetNum.o"
+    },
+    {
+      "name": "vps_wave76_ResObject_GetAllocator",
+      "target_path": "build/tu-targets/vps_wave76_ResObject_GetAllocator.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave76_ResObject_GetAllocator.o"
+    },
+    {
+      "name": "vps_wave76_Resource_GetColorMapBinary",
+      "target_path": "build/tu-targets/vps_wave76_Resource_GetColorMapBinary.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave76_Resource_GetColorMapBinary.o"
+    },
+    {
+      "name": "vps_wave76_Resource_GetShadowBinary",
+      "target_path": "build/tu-targets/vps_wave76_Resource_GetShadowBinary.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave76_Resource_GetShadowBinary.o"
+    },
+    {
+      "name": "vps_wave76_Resource_GetStealthShaderBinary",
+      "target_path": "build/tu-targets/vps_wave76_Resource_GetStealthShaderBinary.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave76_Resource_GetStealthShaderBinary.o"
+    },
+    {
+      "name": "vps_wave76_TalkBg_GetPosition",
+      "target_path": "build/tu-targets/vps_wave76_TalkBg_GetPosition.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave76_TalkBg_GetPosition.o"
+    },
+    {
+      "name": "vps_wave76_TalkBg_GetPositionX",
+      "target_path": "build/tu-targets/vps_wave76_TalkBg_GetPositionX.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave76_TalkBg_GetPositionX.o"
+    },
+    {
+      "name": "vps_wave76_WeaponBonus_Initialize",
+      "target_path": "build/tu-targets/vps_wave76_WeaponBonus_Initialize.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave76_WeaponBonus_Initialize.o"
+    },
+    {
+      "name": "vps_wave76_WeaponLevel_Initialize",
+      "target_path": "build/tu-targets/vps_wave76_WeaponLevel_Initialize.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/vps_wave76_WeaponLevel_Initialize.o"
+    },
+    {
       "name": "vps_wave7_CameraBase_IsBlending",
       "target_path": "build/tu-targets/vps_wave7_CameraBase_IsBlending.o",
       "metadata": {

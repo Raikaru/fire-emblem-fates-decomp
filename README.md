@@ -19,9 +19,9 @@ reconstructed.
   reconstruction, and a Nintendo-signed repacked CCI are not yet complete.
 
 The numbers below are the values observed from the current registries and
-`config/implemented_tus.json`: 2,624 implemented TUs and 2,660 implemented
-functions; the regenerated manifest holds 3,556 logical TUs (932 inventory +
-2,624 implemented). Keep both registries synchronized by running the
+`config/implemented_tus.json`: 2,645 implemented TUs and 2,681 implemented
+functions; the regenerated manifest holds 3,577 logical TUs (932 inventory +
+2,645 implemented). Keep both registries synchronized by running the
 documented inventory pipeline; do not hand-edit generated files.
 
 ## Toolchain
