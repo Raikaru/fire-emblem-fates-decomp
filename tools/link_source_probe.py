@@ -514,6 +514,156 @@ def relative_to_root(path: Path) -> str:
         return str(path.resolve())
 
 
+def export_unwritten_locals(
+    implemented: list[tuple[dict[str, Any], dict[str, Any], Path]],
+    work_dir: Path,
+    objdump: str,
+    objcopy: str,
+) -> list[tuple[dict[str, Any], dict[str, Any], Path]]:
+    """Let functions of an anonymous namespace be resolved from outside.
+
+    Such a function is local to its file, so armlink rejects a reference to one
+    that the file does not define yet. Link a copy in which the undefined local
+    symbols are global; they then get their retail addresses like other
+    unwritten functions.
+    """
+    copies: dict[Path, Path] = {}
+    for _, _, object_path in implemented:
+        if object_path in copies:
+            continue
+        symbols = []
+        for line in objdump_text(objdump, "-t", object_path).splitlines():
+            fields = line.split()
+            if "*UND*" in fields and len(fields) > 3 and fields[1] == "l":
+                symbols.append(fields[-1])
+        # The linker collects .init_array into one table for the whole program,
+        # which a probe of single functions does not build.
+        initializer = section_size(objdump, object_path, ".init_array") is not None
+        if not symbols and not initializer:
+            copies[object_path] = object_path
+            continue
+        exported = work_dir / f"{object_path.stem}__exported.o"
+        listing = exported.with_suffix(".symbols")
+        listing.write_text("\n".join(symbols) + "\n", encoding="utf-8")
+        subprocess.run(
+            [
+                objcopy,
+                f"--globalize-symbols={listing}",
+                "--remove-section", ".init_array",
+                "--remove-section", ".rel.init_array",
+                str(object_path),
+                str(exported),
+            ],
+            check=True,
+            capture_output=True,
+            text=True,
+        )
+        copies[object_path] = exported
+    return [
+        (unit, function, copies[object_path])
+        for unit, function, object_path in implemented
+    ]
+
+
+def template_data_placements(
+    prepared: list[tuple[dict[str, Any], dict[str, Any], Path]],
+    code: bytes,
+    layout: dict[str, Any],
+    objdump: str,
+    objcopy: str,
+) -> list[tuple[str, int, str, str, int]]:
+    """Place static members of templates at their retail addresses.
+
+    ARMCC gives each one its own .data__<symbol> or .bss__<symbol> section and
+    the linker keeps one copy, so every file has to agree on the address.
+    """
+    found: dict[str, tuple[int, int]] = {}
+    for unit, function, object_path in prepared:
+        if b"\0.data__" not in object_path.read_bytes():
+            continue
+        text, relocations = text_and_relocations(objdump, objcopy, object_path)
+        start = symbol_offset_for(function, object_path, len(text), objdump) or 0
+        members: dict[str, tuple[str, int]] = {}
+        for line in objdump_text(objdump, "-t", object_path).splitlines():
+            placed = re.search(r"\s(\.(?:data|bss)__\S+)\s", line)
+            if placed:
+                fields = line.split()
+                members[fields[-1]] = (placed.group(1), int(fields[0], 16))
+        for offset, kind, symbol in relocations:
+            if kind != "R_ARM_ABS32" or symbol not in members:
+                continue
+            section, value = members[symbol]
+            at = image_file_offset(
+                layout, int(function["address"], 0) + offset - start, 4
+            )
+            word = int.from_bytes(code[at : at + 4], "little")
+            addend = int.from_bytes(text[offset : offset + 4], "little")
+            address = (word - addend - value) & 0xFFFFFFFF
+            size = section_size(objdump, object_path, section) or 0
+            if found.setdefault(section, (address, size)) != (address, size):
+                raise ValueError(f"{unit['name']}: conflicting address for {section}")
+    return [
+        (f"ER_TEMPLATE_{index}", address, "*", section, size)
+        for index, (section, (address, size)) in enumerate(sorted(found.items()))
+    ]
+
+
+def constdata_symbol_addresses(
+    prepared: list[tuple[dict[str, Any], dict[str, Any], Path]],
+    code: bytes,
+    layout: dict[str, Any],
+    objdump: str,
+    objcopy: str,
+    names: dict[int, set[str]] | None,
+) -> dict[str, int]:
+    """Recover addresses of functions that only .constdata refers to.
+
+    ARMCC keeps pointers to members there. The retail constant gives the
+    address, which has to belong to a function of the same name.
+    """
+    addresses: dict[str, int] = {}
+    for unit, function, object_path in prepared:
+        slots = [
+            entry
+            for entry in relocations_for_section(objdump, object_path, ".constdata")
+            if entry[1] == "R_ARM_ABS32"
+        ]
+        undefined = undefined_symbol_kinds(objdump, object_path) if slots else {}
+        slots = [entry for entry in slots if entry[2] in undefined]
+        if not slots:
+            continue
+        constdata = section_bytes(objdump, objcopy, object_path, ".constdata") or b""
+        text, relocations = text_and_relocations(objdump, objcopy, object_path)
+        start = symbol_offset_for(function, object_path, len(text), objdump) or 0
+        base = None
+        for offset, kind, symbol in relocations:
+            if kind != "R_ARM_ABS32" or symbol not in {".constdata", "constdata"}:
+                continue
+            slot = int(function["address"], 0) + offset - start
+            at = image_file_offset(layout, slot, 4)
+            word = int.from_bytes(code[at : at + 4], "little")
+            addend = int.from_bytes(text[offset : offset + 4], "little")
+            base = (word - addend) & 0xFFFFFFFF
+            break
+        if base is None:
+            continue
+        for offset, _, symbol in slots:
+            at = image_file_offset(layout, base + offset, 4)
+            word = int.from_bytes(code[at : at + 4], "little")
+            addend = int.from_bytes(constdata[offset : offset + 4], "little")
+            address = (word - addend) & 0xFFFFFFFF
+            if names is not None and demangled_name(symbol) not in names.get(
+                address & ~1, set()
+            ):
+                raise ValueError(
+                    f"{unit['name']}: retail has another function at "
+                    f"0x{address:08X} than {demangled_name(symbol)}"
+                )
+            if addresses.setdefault(symbol, address) != address:
+                raise ValueError(f"conflicting retail address for {symbol}")
+    return addresses
+
+
 def write_symbol_stub(
     symbols: dict[str, Any],
     implemented: list[tuple[dict[str, Any], dict[str, Any], Path]],
@@ -560,7 +710,7 @@ def write_symbol_stub(
         lines.extend(
             [
                 f".global {name}",
-                f".type {name}, %object",
+                f".type {name}, {'%function' if address & 1 else '%object'}",
                 f".equ {name}, 0x{address:08X}",
                 "",
             ]
@@ -653,6 +803,7 @@ def undefined_object_symbols(objdump: str, object_path: Path) -> set[str]:
 
 
 ARM_NOP = 0xE1A00000
+ARM_RETURN = 0xE12FFF1E  # bx lr
 ARM_BRANCH_NEXT = 0xEAFFFFFF  # b to the instruction after this one
 
 
@@ -691,6 +842,7 @@ def retail_external_symbol_addresses(
     objcopy: str,
     names: dict[int, set[str]] | None = None,
     elided: set[int] | None = None,
+    inlined: dict[int, tuple[int, int]] | None = None,
 ) -> dict[str, int]:
     """Recover addresses for undefined calls/data used by source objects.
 
@@ -698,7 +850,30 @@ def retail_external_symbol_addresses(
     function in the image. The branch target is then no longer in the retail
     bytes, so the callee is accepted only if `names` lists it at that address.
     Such slots are added to `elided`.
+
+    armlink also inlines tiny callees: a call to an empty function becomes a
+    nop and a call to one instruction and a return becomes that instruction.
+    `inlined` maps such slots to the callee's address and the instruction.
     """
+    by_name: dict[str, set[int]] = {}
+    for address, known in (names or {}).items():
+        for name in known:
+            by_name.setdefault(name, set()).add(address)
+
+    def retail_word_at(address: int) -> int:
+        offset = image_file_offset(layout, address, 4)
+        return int.from_bytes(code[offset : offset + 4], "little")
+
+    def inlined_callee(symbol: str, instruction: int) -> int | None:
+        """Address of the function called `symbol` that became `instruction`."""
+        for address in sorted(by_name.get(demangled_name(symbol), set())):
+            first = retail_word_at(address)
+            if first == ARM_RETURN and instruction == ARM_NOP:
+                return address
+            if first == instruction and retail_word_at(address + 4) == ARM_RETURN:
+                return address
+        return None
+
     entries_by_path: dict[Path, list[tuple[dict[str, Any], dict[str, Any]]]] = {}
     for unit, function, object_path in prepared:
         entries_by_path.setdefault(object_path, []).append((unit, function))
@@ -752,6 +927,11 @@ def retail_external_symbol_addresses(
                         0x0A000000,
                         0x0B000000,
                     }:
+                        if inlined is not None and source_instruction >> 24 == 0xEB:
+                            callee = inlined_callee(rel_symbol, retail_instruction)
+                            if callee is not None:
+                                inlined[retail_slot] = (callee, retail_instruction)
+                                addresses.setdefault(rel_symbol, callee)
                         continue
                     displacement = retail_instruction & 0x00FFFFFF
                     if displacement & 0x00800000:
@@ -759,6 +939,9 @@ def retail_external_symbol_addresses(
                     address = (
                         retail_slot + 8 + (displacement << 2)
                     ) & 0xFFFFFFFF
+                    if retail_instruction >> 25 == 0x7D:
+                        # blx: the callee is Thumb code; bit 24 adds a halfword
+                        address += (retail_instruction >> 23 & 2) | 1
                 elif rel_type == "R_ARM_ABS32":
                     source_addend = int.from_bytes(
                         text[rel_offset : rel_offset + 4], "little"
@@ -1275,6 +1458,14 @@ def constdata_placements(
                     f"{unit['name']}: .constdata differs at retail "
                     f"0x{retail_address:08X} outside relocation slots"
                 )
+            old = placements.get(object_path)
+            if old is not None:
+                if old[1] != retail_address:
+                    raise ValueError(
+                        f"{unit['name']}: conflicting retail .constdata addresses "
+                        f"0x{old[1]:08X} and 0x{retail_address:08X}"
+                    )
+                continue
             region = f"ER_CONSTDATA_{len(placements)}"
             placements[object_path] = (
                 region,
@@ -1407,46 +1598,26 @@ def write_scatter(
     load_regions: list[
         tuple[str, int, int, list[tuple[str, int, str, list[str]]]]
     ] = [("LR_0", text_address, text_max_size, text_regions)]
+    # Data and constants can lie in the same page, which one load region holds.
     data_loads: dict[int, tuple[int, list[tuple[str, int, str, list[str]]]]] = {}
-    for region, address, object_name, section, size in data:
+    entries = [
+        (region, address, object_name, [section], size)
+        for region, address, object_name, section, size in data
+    ] + [
+        (region, address, object_name, [".constdata"], size)
+        for region, address, object_name, size in constdata
+    ]
+    for region, address, object_name, sections, size in entries:
         load_address = address & ~0xFFF
         load_end = (address + size + 0xFFF) & ~0xFFF
-        existing = data_loads.get(load_address)
-        entry = (region, address, object_name, [section])
-        if existing is None:
-            data_loads[load_address] = (load_end, [entry])
-        else:
-            old_end, regions = existing
-            regions.append(entry)
-            data_loads[load_address] = (max(old_end, load_end), regions)
+        old_end, regions = data_loads.get(load_address, (load_end, []))
+        regions.append((region, address, object_name, sections))
+        data_loads[load_address] = (max(old_end, load_end), regions)
     for load_address, (load_end, regions) in data_loads.items():
         regions.sort(key=lambda item: item[1])
         load_regions.append(
             (
                 f"LR_DATA_{load_address:08X}",
-                load_address,
-                load_end - load_address,
-                regions,
-            )
-        )
-
-    constdata_loads: dict[int, tuple[int, list[tuple[str, int, str, list[str]]]]] = {}
-    for region, address, object_name, size in constdata:
-        load_address = address & ~0xFFF
-        load_end = (address + size + 0xFFF) & ~0xFFF
-        existing = constdata_loads.get(load_address)
-        entry = (region, address, object_name, [".constdata"])
-        if existing is None:
-            constdata_loads[load_address] = (load_end, [entry])
-        else:
-            old_end, regions = existing
-            regions.append(entry)
-            constdata_loads[load_address] = (max(old_end, load_end), regions)
-    for load_address, (load_end, regions) in constdata_loads.items():
-        regions.sort(key=lambda item: item[1])
-        load_regions.append(
-            (
-                f"LR_CONSTDATA_{load_address:08X}",
                 load_address,
                 load_end - load_address,
                 regions,
@@ -1590,20 +1761,30 @@ def main() -> int:
     linker = armlink_path(project)
     work_dir.mkdir(parents=True, exist_ok=True)
     implemented = flatten_template_objects(implemented, work_dir, objdump, objcopy)
+    implemented = export_unwritten_locals(implemented, work_dir, objdump, objcopy)
     prepared = prepare_objects(
         implemented, objects, work_dir, assembler, objcopy, objdump
     )
     names_path = resolve(args.retail_names)
     elided: set[int] = set()
+    inlined: dict[int, tuple[int, int]] = {}
+    names = retail_names(names_path) if names_path.is_file() else None
     extra_symbols = retail_external_symbol_addresses(
         prepared,
         code,
         layout,
         objdump,
         objcopy,
-        retail_names(names_path) if names_path.is_file() else None,
+        names,
         elided,
+        inlined,
     )
+    for name, address in constdata_symbol_addresses(
+        prepared, code, layout, objdump, objcopy, names
+    ).items():
+        if extra_symbols.setdefault(name, address) != address:
+            raise ValueError(f"conflicting retail address for {name}")
+    template_data = template_data_placements(prepared, code, layout, objdump, objcopy)
     prepared, data, data_symbols = source_data_placements(
         prepared,
         code,
@@ -1671,6 +1852,7 @@ def main() -> int:
         )
         for region, address, object_name, section, size in data
     ]
+    data.extend(template_data)
     scatter = write_scatter(
         work_dir / "source-link.scat",
         text_address,
@@ -1783,6 +1965,16 @@ def main() -> int:
         last_slot = address + retail_size - 4
         if last_slot in elided and actual[-4:] == ARM_BRANCH_NEXT.to_bytes(4, "little"):
             actual = actual[:-4] + ARM_NOP.to_bytes(4, "little")
+        for slot in range(address, address + min(len(actual), retail_size), 4):
+            if slot not in inlined:
+                continue
+            callee, instruction = inlined[slot]
+            call = 0xEB000000 | ((callee - slot - 8) >> 2 & 0xFFFFFF)
+            at = slot - address
+            if actual[at : at + 4] == call.to_bytes(4, "little"):
+                actual = (
+                    actual[:at] + instruction.to_bytes(4, "little") + actual[at + 4 :]
+                )
         source_size = source_sizes.get(region, len(actual))
         if region in bounded or actual != expected:
             first_diff = next(
@@ -1817,6 +2009,8 @@ def main() -> int:
     print(f"canonical linker checked {checked} source-backed function(s)")
     if elided:
         print(f"tail calls into the next function (nop in retail): {len(elided)}")
+    if inlined:
+        print(f"calls armlink inlined in retail: {len(inlined)}")
     print(f"byte-identical source sections: yes ({checked}/{checked})")
     print(f"output: {output}")
     return 0

@@ -212,6 +212,8 @@ def main() -> int:
                 }
             ],
         }
+        if candidate.get("flags"):
+            unit["flags"] = str(candidate["flags"])
         additions.append(unit)
 
     if args.dry_run:

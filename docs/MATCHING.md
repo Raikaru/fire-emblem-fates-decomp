@@ -19,6 +19,18 @@ Without `--unit` it checks everything and lists each function that differs. Func
 
 When a function ends by calling the function right behind it, the linker replaces the jump with a `nop` and lets the code run on. The probe links functions one by one, so it can't see this happen. It accepts the `nop` only when the game's table of names confirms that the next function is the one being called, and reports how many it accepted.
 
+The linker also swaps a call to an empty function for a `nop`, and a call to a one-instruction function for that instruction. The probe accepts this only when the function with that name in the game is really that short.
+
+## Start-up code of each source file
+
+`src/files/` holds the global data of the game's own source files. For every file with globals, the compiler makes a function that builds them when the game starts, and names it after the file: `__sti___10_AIData_cpp` comes from `AIData.cpp`. That makes these files the best evidence we have of how the original source was split up. The functions of each file still live in their own folders for now.
+
+Nearly all of them start with the same twelve colours from `GameColors.h`. Many also hold process scripts: lists of steps that a menu or scene runs through, written with the `PROC_` macros in `ProcInst.h`. The step names are ours, based on what `ProcInst::RecursiveTick` does with each number.
+
+These files only match with `-O3 -Otime`, while the rest of the project matches best with `-O2`. An entry in `implemented_tus.json` can therefore set its own `flags`.
+
+Some refer to functions in an anonymous namespace that aren't written yet. The compiler normally rejects that, so those files switch off error 1549, and the link probe gives the missing functions their original addresses.
+
 ## Updating the progress numbers
 
 After a build and an objdiff report:

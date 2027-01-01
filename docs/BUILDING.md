@@ -40,7 +40,7 @@ Check that the compiler is found:
 
 Then open `build\dashboard\index.html` for an overview, or this folder in `tools\objdiff\objdiff.exe` to compare functions side by side.
 
-Everything is compiled with `-O2 --cpp --arm --cpu MPCore -I include`.
+Everything is compiled with `-O2 --cpp --arm --cpu MPCore -I include`, except for entries in `config/implemented_tus.json` that set their own `flags`.
 
 ## Checks
 
