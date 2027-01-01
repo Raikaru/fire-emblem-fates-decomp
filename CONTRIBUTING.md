@@ -35,8 +35,8 @@ Files are named after the game's own symbol:
 
 | Symbol | File |
 |---|---|
-| `castle::Actor::GetName(void)` | `src/castle/Actor_GetName.cpp` |
-| `Unit::GetHasItemNum(void)` | `src/Unit_GetHasItemNum.cpp` |
+| `map::Situation::CanDual(Force::Type) const` | `src/map/Situation_CanDual.cpp` |
+| `Unit::GetHasItemNum(void) const` | `src/Unit_GetHasItemNum.cpp` |
 | `FieldActor::~FieldActor(void)` | `src/FieldActor_Destructor.cpp` |
 | A second overload of `GetName` | `..._GetName_2.cpp`, in order of address |
 

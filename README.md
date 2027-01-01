@@ -87,7 +87,7 @@ To compile it and compare it with the game you also need:
 
 | Folder | Contents |
 |---|---|
-| [`src`](src) | The C++ source. `castle::Actor::GetName` is in `src/castle/Actor_GetName.cpp` |
+| [`src`](src) | The C++ source. `map::Situation::CanDual` is in `src/map/Situation_CanDual.cpp` |
 | [`include`](include) | Classes and their layouts in memory |
 | [`asm/retail`](asm/retail) | The original assembly of each function that has been written, for comparison |
 | [`config`](config) | The list of all functions, addresses and known layouts |
