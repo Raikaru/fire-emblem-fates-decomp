@@ -36,10 +36,4 @@ struct MovieBGM {
     MovieBGM(void) __attribute__((noinline,used));
 };
 
-struct BattleSeq {
-    unsigned char padding[0x35];
-    unsigned char value35;
-    void Sleep(void) __attribute__((noinline,used));
-};
-
 #endif

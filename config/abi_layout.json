@@ -4,7 +4,7 @@
   "structures": [
     {
       "name": "ProcInst",
-      "known_size": null,
+      "known_size": "0x030",
       "fields": [
         {
           "name": "vtable",
@@ -16,7 +16,7 @@
           }
         },
         {
-          "name": "proc_desc",
+          "name": "desc",
           "offset": "0x004",
           "type": "const ProcDesc *",
           "evidence": {
@@ -25,7 +25,7 @@
           }
         },
         {
-          "name": "proc_desc_cursor",
+          "name": "cursor",
           "offset": "0x008",
           "type": "const ProcDesc *",
           "evidence": {
@@ -52,7 +52,7 @@
           }
         },
         {
-          "name": "first_child",
+          "name": "child",
           "offset": "0x014",
           "type": "ProcInst *",
           "evidence": {
@@ -61,7 +61,7 @@
           }
         },
         {
-          "name": "prev_sibling",
+          "name": "prev",
           "offset": "0x018",
           "type": "ProcInst *",
           "evidence": {
@@ -70,7 +70,7 @@
           }
         },
         {
-          "name": "next_sibling",
+          "name": "next",
           "offset": "0x01C",
           "type": "ProcInst *",
           "evidence": {
@@ -79,7 +79,7 @@
           }
         },
         {
-          "name": "cached_args",
+          "name": "unk20",
           "offset": "0x020",
           "type": "unsigned int[2]",
           "evidence": {
@@ -97,7 +97,7 @@
           }
         },
         {
-          "name": "child_count",
+          "name": "blockCount",
           "offset": "0x029",
           "type": "unsigned char",
           "evidence": {
@@ -106,7 +106,7 @@
           }
         },
         {
-          "name": "tick_countdown",
+          "name": "waitFrame",
           "offset": "0x02A",
           "type": "short",
           "evidence": {
@@ -115,25 +115,37 @@
           }
         },
         {
-          "name": "name_hash",
+          "name": "nameHash",
           "offset": "0x02C",
           "type": "int",
           "evidence": {
             "function": "0x003D27D0",
             "instruction": "ldr r1, [r0, #0x2c]"
           }
-        },
+        }
+      ]
+    },
+    {
+      "name": "BasicMenu",
+      "known_size": null,
+      "fields": [
         {
-          "name": "callback_flags",
+          "name": "menuFlags",
           "offset": "0x050",
           "type": "unsigned int",
           "evidence": {
             "function": "0x0011D2EC",
             "instruction": "ldr r1, [r1, #0x50]"
           }
-        },
+        }
+      ]
+    },
+    {
+      "name": "ProcJail",
+      "known_size": null,
+      "fields": [
         {
-          "name": "state",
+          "name": "scoutMenuState",
           "offset": "0x854",
           "type": "unsigned char",
           "evidence": {

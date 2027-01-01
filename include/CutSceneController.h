@@ -1,13 +1,11 @@
 #ifndef FATES_CUT_SCENE_CONTROLLER_H
 #define FATES_CUT_SCENE_CONTROLLER_H
 
+#include "Proc.h"
+
 // Shared "CutSceneMain" message-name string used by GetProc and MessLoad
 // (retail ro literal at 0x611488).
 extern const char g_CutSceneMain[];
-
-struct Proc {
-    static void* FindByName(const char* name);
-};
 
 struct CutSceneController {
     void* GetProc(void);

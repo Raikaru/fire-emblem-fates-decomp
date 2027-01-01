@@ -1,7 +1,6 @@
 #pragma Otime
-struct ProcInst {
-    void Jump(int) __attribute__((noinline));
-};
+#include "ProcInst.h"
+
 extern ProcInst *g_proc_inst;
 struct ASWMenu {
     int RCall(void) __attribute__((noinline, used));

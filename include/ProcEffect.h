@@ -1,18 +1,18 @@
 #ifndef FATES_PROC_EFFECT_H
 #define FATES_PROC_EFFECT_H
 
-struct GameHandle;
+#include "GameHandle.h"
+#include "ProcInst.h"
 
 namespace ObjectManager {
-void* Get(const GameHandle& handle);
+void *Get(const GameHandle &handle);
 }
 
-struct ProcInst {
-    void NextImm(void);
-};
+struct ProcEffect : ProcInst {
+    GameHandle handle;           // 0x30
 
-struct ProcEffect {
-    void Tick(void);
+    virtual ~ProcEffect(void);
+    virtual void Tick(void);
 };
 
 #endif

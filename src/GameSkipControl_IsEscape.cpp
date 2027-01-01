@@ -1,11 +1,9 @@
 #pragma Otime
-struct GameSkipControl {
-    unsigned char *state;
-    int IsEscape(void) const __attribute__((noinline,used));
-};
+#include "GameSkipControl.h"
+
 int GameSkipControl::IsEscape(void) const {
-    if (state == 0) {
+    if (data == 0) {
         return 0;
     }
-    return (*reinterpret_cast<unsigned int *>(state + 4) & 4) >> 2;
+    return (data->flags & 4) >> 2;
 }

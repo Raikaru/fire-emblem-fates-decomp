@@ -2,12 +2,29 @@
 #define FATES_PROC_MY_ROOM_H
 
 #include "ExitCounterScene.h"
+#include "ProcInst.h"
+#include "Singleton.h"
 
-struct ProcMyRoom {
-    unsigned char pad[0x49];
-    unsigned char helpVisible;
-    unsigned char pad2[0x7F6];
-    ExitCounterScene* exitCounterScene;
+struct Unit;
+
+struct ProcMyRoom : ProcInst, Singleton<ProcMyRoom> {
+    struct InviteUnit {
+        unsigned int unit;       // 0x00
+        int status;              // 0x04: sort key in SortCompare
+
+        InviteUnit(void);
+    };
+
+    unsigned char pad30[0x49 - 0x30];
+    unsigned char helpVisible;           // 0x049
+    unsigned char pad4A[0x50 - 0x4a];
+    Unit *unit;                          // 0x050: passed to CounterScene
+    unsigned char pad54[0x840 - 0x54];
+    ExitCounterScene *exitCounterScene;  // 0x840
+
+    virtual ~ProcMyRoom(void);
+    virtual void CorePersistent(void);
+    virtual void UnitPersistent(void);
 
     void ExitUnitMenu(void);
     void ResumeVolume(void);
@@ -17,6 +34,10 @@ struct ProcMyRoom {
     void CastleSoundResume(void);
     void HideHelp(void);
     void SetupExitCounterScene(void);
+    void SleepScene(void);
+    void DamageScene(void);
+
+    static int SortCompare(InviteUnit a, InviteUnit b, void *);
 };
 
 #endif

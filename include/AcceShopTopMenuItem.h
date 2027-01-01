@@ -1,9 +1,7 @@
 #ifndef FATES_ACCE_SHOP_TOP_MENU_ITEM_H
 #define FATES_ACCE_SHOP_TOP_MENU_ITEM_H
 
-struct ProcInst {
-    void Jump(int) __attribute__((noinline));
-};
+#include "ProcInst.h"
 
 extern ProcInst *g_AcceShopTopMenuItemProc;
 

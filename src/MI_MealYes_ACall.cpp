@@ -1,25 +1,6 @@
 #include "MI_MealYes.h"
-
-struct ProcDesc;
-
-#if defined(__ARMCC_VERSION)
-#define FATES_NOTAILCALL __attribute__((notailcall))
-#else
-#define FATES_NOTAILCALL
-#endif
-
-
-struct ProcInst {
-    void Delete(void);
-    void Jump(int) FATES_NOTAILCALL;
-};
-
-#undef FATES_NOTAILCALL
-
-struct Proc {
-    static ProcInst *FindByName(const char *name);
-    static ProcInst *FindByDesc(const ProcDesc *desc);
-};
+#include "Proc.h"
+#include "ProcInst.h"
 
 extern const char g_DishWindow[];
 extern ProcDesc g_MI_MealYes_ProcDesc;

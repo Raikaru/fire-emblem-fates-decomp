@@ -1,5 +1,5 @@
 #pragma Otime
-#include "vps_wave35_procgameinfo.h"
+#include "ProcAcceShop.h"
 
 // ProcAcceShop::PresentBranch(void)
 void ProcAcceShop::PresentBranch(void) {

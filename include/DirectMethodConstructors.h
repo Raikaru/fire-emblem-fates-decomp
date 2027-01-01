@@ -15,14 +15,6 @@ struct SyncClock {
 }
 
 
-namespace ProcMyRoom {
-struct InviteUnit {
-    unsigned int unit;
-    unsigned int status;
-    InviteUnit(void) __attribute__((noinline,used));
-};
-}
-
 namespace Live2DTouch {
 struct TouchObserver {
     unsigned int value0;

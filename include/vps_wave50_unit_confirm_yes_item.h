@@ -1,9 +1,7 @@
 #ifndef FATES_VPS_WAVE50_UNIT_CONFIRM_YES_ITEM_H
 #define FATES_VPS_WAVE50_UNIT_CONFIRM_YES_ITEM_H
 
-struct ProcInst {
-    void Jump(int) __attribute__((noinline));
-};
+#include "ProcInst.h"
 
 extern ProcInst *g_UnitConfirmYesItemProc;
 

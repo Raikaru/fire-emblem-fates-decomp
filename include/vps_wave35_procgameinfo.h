@@ -36,14 +36,4 @@ struct ProcGameInfo {
     static Unit *GetUnit(void) __attribute__((noinline,used));
 };
 
-struct ProcInst {
-    void Jump(int) __attribute__((noinline));
-};
-
-struct ProcAcceShop : ProcInst {
-    unsigned char pad[0x8da];
-    unsigned char present;
-    void PresentBranch(void) __attribute__((noinline,used));
-};
-
 #endif

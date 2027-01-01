@@ -1,7 +1,6 @@
 #pragma Otime
-struct Proc {
-    static void *FindByName(const char *) __attribute__((noinline));
-};
+#include "Proc.h"
+
 struct FaceCutIn {
     void *GetProc(void) __attribute__((noinline,used));
 };

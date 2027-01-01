@@ -1,5 +1,6 @@
 #pragma Otime
-struct ProcInst { void Jump(int) __attribute__((noinline)); };
+#include "ProcInst.h"
+
 extern ProcInst *g_proc;
 struct ASTM_Buy { unsigned char pad[0x34]; int flags; int ACall(void) __attribute__((noinline, used)); };
 int ASTM_Buy::ACall(void) {

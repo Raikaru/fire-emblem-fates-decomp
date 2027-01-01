@@ -1,9 +1,6 @@
 #pragma Otime
 #include "MyRoomTopMenuItem.h"
-
-struct ProcInst {
-    void Jump(int) __attribute__((noinline));
-};
+#include "ProcInst.h"
 
 extern ProcInst *g_MyRoomTopMenuItemProc;
 

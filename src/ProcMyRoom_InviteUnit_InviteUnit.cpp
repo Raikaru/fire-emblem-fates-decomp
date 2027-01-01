@@ -1,4 +1,4 @@
-#include "DirectMethodConstructors.h"
+#include "ProcMyRoom.h"
 
 ProcMyRoom::InviteUnit::InviteUnit(void) {
     unit = 0;

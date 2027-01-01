@@ -1,5 +1,5 @@
-#include "NextTinyMethods5.h"
+#include "BattleSeq.h"
 
 void BattleSeq::Sleep(void) {
-    this->value35 = 0;
+    this->unk35 = 0;
 }

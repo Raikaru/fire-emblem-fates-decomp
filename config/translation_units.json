@@ -13,7 +13,7 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 2681,
+  "implemented_function_count": 2682,
   "translation_unit_count": 3577,
   "translation_units": [
     {
@@ -743,7 +743,9 @@
       "slug": "ASBMenu_RCall",
       "state": "implemented",
       "source": "src/ASBMenu_RCall.cpp",
-      "headers": [],
+      "headers": [
+        "include/ProcInst.h"
+      ],
       "functions": [
         {
           "label": "fn_004D6EBC",
@@ -805,7 +807,9 @@
       "slug": "ASTM_Buy_ACall",
       "state": "implemented",
       "source": "src/ASTM_Buy_ACall.cpp",
-      "headers": [],
+      "headers": [
+        "include/ProcInst.h"
+      ],
       "functions": [
         {
           "label": "fn_004E2884",
@@ -1041,7 +1045,9 @@
       "slug": "ASWMenu_RCall",
       "state": "implemented",
       "source": "src/ASWMenu_RCall.cpp",
-      "headers": [],
+      "headers": [
+        "include/ProcInst.h"
+      ],
       "functions": [
         {
           "label": "fn_004D718C",
@@ -3967,7 +3973,9 @@
       "slug": "BattleSeq_BeginBranch",
       "state": "implemented",
       "source": "src/BattleSeq_BeginBranch.cpp",
-      "headers": [],
+      "headers": [
+        "include/BattleSeq.h"
+      ],
       "functions": [
         {
           "label": "fn_004FBC30",
@@ -3987,7 +3995,9 @@
       "slug": "BattleSeq_BeginFadeBattleSound",
       "state": "implemented",
       "source": "src/BattleSeq_BeginFadeBattleSound.cpp",
-      "headers": [],
+      "headers": [
+        "include/BattleSeq.h"
+      ],
       "functions": [
         {
           "label": "fn_004FC118",
@@ -4007,7 +4017,9 @@
       "slug": "BattleSeq_CreateBattleUnits",
       "state": "implemented",
       "source": "src/BattleSeq_CreateBattleUnits.cpp",
-      "headers": [],
+      "headers": [
+        "include/BattleSeq.h"
+      ],
       "functions": [
         {
           "label": "fn_004FC048",
@@ -4027,7 +4039,9 @@
       "slug": "BattleSeq_EndFadeBattleSound",
       "state": "implemented",
       "source": "src/BattleSeq_EndFadeBattleSound.cpp",
-      "headers": [],
+      "headers": [
+        "include/BattleSeq.h"
+      ],
       "functions": [
         {
           "label": "fn_004FC058",
@@ -4047,7 +4061,9 @@
       "slug": "BattleSeq_EndFadeMapSound",
       "state": "implemented",
       "source": "src/BattleSeq_EndFadeMapSound.cpp",
-      "headers": [],
+      "headers": [
+        "include/BattleSeq.h"
+      ],
       "functions": [
         {
           "label": "fn_004FBEA4",
@@ -4067,7 +4083,9 @@
       "slug": "BattleSeq_HideMapIcon",
       "state": "implemented",
       "source": "src/BattleSeq_HideMapIcon.cpp",
-      "headers": [],
+      "headers": [
+        "include/BattleSeq.h"
+      ],
       "functions": [
         {
           "label": "fn_004FBC68",
@@ -4087,7 +4105,9 @@
       "slug": "BattleSeq_HideMapUnit",
       "state": "implemented",
       "source": "src/BattleSeq_HideMapUnit.cpp",
-      "headers": [],
+      "headers": [
+        "include/BattleSeq.h"
+      ],
       "functions": [
         {
           "label": "fn_004FBC84",
@@ -4107,7 +4127,9 @@
       "slug": "BattleSeq_ResetInitialLocation",
       "state": "implemented",
       "source": "src/BattleSeq_ResetInitialLocation.cpp",
-      "headers": [],
+      "headers": [
+        "include/BattleSeq.h"
+      ],
       "functions": [
         {
           "label": "fn_004FC134",
@@ -4127,7 +4149,9 @@
       "slug": "BattleSeq_ShowMapIcon",
       "state": "implemented",
       "source": "src/BattleSeq_ShowMapIcon.cpp",
-      "headers": [],
+      "headers": [
+        "include/BattleSeq.h"
+      ],
       "functions": [
         {
           "label": "fn_004FBD74",
@@ -4147,7 +4171,9 @@
       "slug": "BattleSeq_ShowMapUnit",
       "state": "implemented",
       "source": "src/BattleSeq_ShowMapUnit.cpp",
-      "headers": [],
+      "headers": [
+        "include/BattleSeq.h"
+      ],
       "functions": [
         {
           "label": "fn_004FBD90",
@@ -4168,7 +4194,7 @@
       "state": "implemented",
       "source": "src/BattleSeq_Sleep.cpp",
       "headers": [
-        "include/NextTinyMethods5.h"
+        "include/BattleSeq.h"
       ],
       "functions": [
         {
@@ -9583,7 +9609,9 @@
       "slug": "FaceCutIn_GetProc",
       "state": "implemented",
       "source": "src/FaceCutIn_GetProc.cpp",
-      "headers": [],
+      "headers": [
+        "include/Proc.h"
+      ],
       "functions": [
         {
           "label": "fn_004FD6B8",
@@ -12989,7 +13017,7 @@
       "state": "implemented",
       "source": "src/GameSkipControl_Enable.cpp",
       "headers": [
-        "include/vps_wave38_game_skip.h"
+        "include/GameSkipControl.h"
       ],
       "functions": [
         {
@@ -13010,7 +13038,9 @@
       "slug": "GameSkipControl_IsEscape",
       "state": "implemented",
       "source": "src/GameSkipControl_IsEscape.cpp",
-      "headers": [],
+      "headers": [
+        "include/GameSkipControl.h"
+      ],
       "functions": [
         {
           "label": "fn_0050BAFC",
@@ -13030,7 +13060,9 @@
       "slug": "GameSkipControl_IsSkip",
       "state": "implemented",
       "source": "src/GameSkipControl_IsSkip.cpp",
-      "headers": [],
+      "headers": [
+        "include/GameSkipControl.h"
+      ],
       "functions": [
         {
           "label": "fn_0050BA9C",
@@ -13051,7 +13083,7 @@
       "state": "implemented",
       "source": "src/GameSkipControl_Record.cpp",
       "headers": [
-        "include/vps_wave38_game_skip.h"
+        "include/GameSkipControl.h"
       ],
       "functions": [
         {
@@ -13073,7 +13105,7 @@
       "state": "implemented",
       "source": "src/GameSkipControl_Rollback.cpp",
       "headers": [
-        "include/vps_wave38_game_skip.h"
+        "include/GameSkipControl.h"
       ],
       "functions": [
         {
@@ -18071,7 +18103,9 @@
       "state": "implemented",
       "source": "src/MI_MealYes_ACall.cpp",
       "headers": [
-        "include/MI_MealYes.h"
+        "include/MI_MealYes.h",
+        "include/Proc.h",
+        "include/ProcInst.h"
       ],
       "functions": [
         {
@@ -18315,7 +18349,9 @@
       "state": "implemented",
       "source": "src/MI_ScoutNo_ACall.cpp",
       "headers": [
-        "include/MI_ScoutNo.h"
+        "include/MI_ScoutNo.h",
+        "include/Proc.h",
+        "include/ProcJail.h"
       ],
       "functions": [
         {
@@ -20080,7 +20116,8 @@
       "state": "implemented",
       "source": "src/MyRoomTopMenuItem_BCall.cpp",
       "headers": [
-        "include/MyRoomTopMenuItem.h"
+        "include/MyRoomTopMenuItem.h",
+        "include/ProcInst.h"
       ],
       "functions": [
         {
@@ -21136,7 +21173,7 @@
       "state": "implemented",
       "source": "src/ProcAcceShop_PresentBranch.cpp",
       "headers": [
-        "include/vps_wave35_procgameinfo.h"
+        "include/ProcAcceShop.h"
       ],
       "functions": [
         {
@@ -21681,9 +21718,19 @@
           "address": "0x004EE318",
           "size": 4,
           "reference_assembly": "asm/retail/fn_004EE318.s"
+        },
+        {
+          "label": "fn_004EE310",
+          "source_name": "ProcInst::~ProcInst",
+          "reference_label": "ProcInst_DeletingDestructor",
+          "cxx_symbol": "_ZN8ProcInstD0Ev",
+          "retail_name": "ProcInst::~ProcInst(void)",
+          "address": "0x004EE310",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_004EE310.s"
         }
       ],
-      "function_count": 1
+      "function_count": 2
     },
     {
       "name": "ProcInst_Dispose",
@@ -21712,7 +21759,9 @@
       "slug": "ProcInst_Next",
       "state": "implemented",
       "source": "src/ProcInst_Next.cpp",
-      "headers": [],
+      "headers": [
+        "include/ProcInst.h"
+      ],
       "functions": [
         {
           "label": "fn_004EE098",
@@ -21798,7 +21847,9 @@
       "slug": "ProcInst_WaitMSec",
       "state": "implemented",
       "source": "src/ProcInst_WaitMSec.cpp",
-      "headers": [],
+      "headers": [
+        "include/ProcInst.h"
+      ],
       "functions": [
         {
           "label": "fn_004EE2DC",
@@ -21818,7 +21869,9 @@
       "slug": "ProcJail_InitLeaveMenuSeq",
       "state": "implemented",
       "source": "src/ProcJail_InitLeaveMenuSeq.cpp",
-      "headers": [],
+      "headers": [
+        "include/ProcJail.h"
+      ],
       "functions": [
         {
           "label": "fn_004EEA48",
@@ -21930,7 +21983,7 @@
       "state": "implemented",
       "source": "src/ProcLive2D_AfterFinishVoiceWait.cpp",
       "headers": [
-        "include/vps_wave30_proclive2d_wait.h"
+        "include/ProcLive2D.h"
       ],
       "functions": [
         {
@@ -22177,7 +22230,9 @@
       "state": "implemented",
       "source": "src/ProcMyRoom_DamageScene.cpp",
       "headers": [
-        "include/vps_wave30_procmyroom.h"
+        "include/Live2DHandler.h",
+        "include/ProcMyRoom.h",
+        "include/Unit.h"
       ],
       "functions": [
         {
@@ -22267,7 +22322,7 @@
       "state": "implemented",
       "source": "src/ProcMyRoom_InviteUnit_InviteUnit.cpp",
       "headers": [
-        "include/DirectMethodConstructors.h"
+        "include/ProcMyRoom.h"
       ],
       "functions": [
         {
@@ -22335,7 +22390,9 @@
       "state": "implemented",
       "source": "src/ProcMyRoom_SleepScene.cpp",
       "headers": [
-        "include/vps_wave30_procmyroom.h"
+        "include/Live2DHandler.h",
+        "include/ProcMyRoom.h",
+        "include/Unit.h"
       ],
       "functions": [
         {
@@ -22357,7 +22414,7 @@
       "state": "implemented",
       "source": "src/ProcMyRoom_SortCompare.cpp",
       "headers": [
-        "include/vps_wave30_procmyroom_sort.h"
+        "include/ProcMyRoom.h"
       ],
       "functions": [
         {
@@ -22444,7 +22501,9 @@
       "slug": "ProcSpa_AddTogetherClerk1stTalk",
       "state": "implemented",
       "source": "src/ProcSpa_AddTogetherClerk1stTalk.cpp",
-      "headers": [],
+      "headers": [
+        "include/ProcSpa.h"
+      ],
       "functions": [
         {
           "label": "fn_004DF05C",
@@ -22464,7 +22523,9 @@
       "slug": "ProcSpa_AddTogetherClerk2ndTalk",
       "state": "implemented",
       "source": "src/ProcSpa_AddTogetherClerk2ndTalk.cpp",
-      "headers": [],
+      "headers": [
+        "include/ProcSpa.h"
+      ],
       "functions": [
         {
           "label": "fn_004DF064",
@@ -22484,7 +22545,9 @@
       "slug": "ProcSpa_AddTogetherClerk3rdTalk",
       "state": "implemented",
       "source": "src/ProcSpa_AddTogetherClerk3rdTalk.cpp",
-      "headers": [],
+      "headers": [
+        "include/ProcSpa.h"
+      ],
       "functions": [
         {
           "label": "fn_004DF06C",
@@ -22504,7 +22567,9 @@
       "slug": "ProcSpa_DisableSkip",
       "state": "implemented",
       "source": "src/ProcSpa_DisableSkip.cpp",
-      "headers": [],
+      "headers": [
+        "include/ProcSpa.h"
+      ],
       "functions": [
         {
           "label": "fn_004DC968",
@@ -22524,7 +22589,9 @@
       "slug": "ProcSpa_DisableSkipIfNotSkip",
       "state": "implemented",
       "source": "src/ProcSpa_DisableSkipIfNotSkip.cpp",
-      "headers": [],
+      "headers": [
+        "include/ProcSpa.h"
+      ],
       "functions": [
         {
           "label": "fn_004DE9A0",
@@ -22566,7 +22633,9 @@
       "slug": "ProcSpa_SetupCounterToBathScene",
       "state": "implemented",
       "source": "src/ProcSpa_SetupCounterToBathScene.cpp",
-      "headers": [],
+      "headers": [
+        "include/ProcSpa.h"
+      ],
       "functions": [
         {
           "label": "fn_004DF098",
@@ -22609,7 +22678,9 @@
       "slug": "ProcSpa_SurpriseClerk1stUnit",
       "state": "implemented",
       "source": "src/ProcSpa_SurpriseClerk1stUnit.cpp",
-      "headers": [],
+      "headers": [
+        "include/ProcSpa.h"
+      ],
       "functions": [
         {
           "label": "fn_004DEAC0",
@@ -22629,7 +22700,9 @@
       "slug": "ProcSpa_SurpriseClerk2ndUnit",
       "state": "implemented",
       "source": "src/ProcSpa_SurpriseClerk2ndUnit.cpp",
-      "headers": [],
+      "headers": [
+        "include/ProcSpa.h"
+      ],
       "functions": [
         {
           "label": "fn_004DEAC8",
@@ -22649,7 +22722,9 @@
       "slug": "ProcSpa_SurpriseClerk3rdUnit",
       "state": "implemented",
       "source": "src/ProcSpa_SurpriseClerk3rdUnit.cpp",
-      "headers": [],
+      "headers": [
+        "include/ProcSpa.h"
+      ],
       "functions": [
         {
           "label": "fn_004DEAD0",
@@ -22669,7 +22744,9 @@
       "slug": "ProcSpa_WaitBathing",
       "state": "implemented",
       "source": "src/ProcSpa_WaitBathing.cpp",
-      "headers": [],
+      "headers": [
+        "include/ProcSpa.h"
+      ],
       "functions": [
         {
           "label": "fn_004DCAAC",
@@ -22689,7 +22766,9 @@
       "slug": "ProcSpa_WaitSkipEnd",
       "state": "implemented",
       "source": "src/ProcSpa_WaitSkipEnd.cpp",
-      "headers": [],
+      "headers": [
+        "include/ProcSpa.h"
+      ],
       "functions": [
         {
           "label": "fn_004DCAB8",
@@ -67062,7 +67141,7 @@
       "name": "ProcInst",
       "slug": "ProcInst",
       "state": "inventory",
-      "function_count": 13,
+      "function_count": 12,
       "function_labels": [
         "fn_00109AC4",
         "fn_0010A0F4",
@@ -67075,8 +67154,7 @@
         "fn_004EDFCC",
         "fn_004EE0BC",
         "fn_004EE200",
-        "fn_004EE290",
-        "fn_004EE310"
+        "fn_004EE290"
       ]
     },
     {

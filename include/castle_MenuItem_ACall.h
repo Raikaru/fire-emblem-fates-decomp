@@ -1,9 +1,7 @@
 #ifndef FATES_CASTLE_MENU_ITEM_ACALL_H
 #define FATES_CASTLE_MENU_ITEM_ACALL_H
 
-struct ProcInst {
-    unsigned char padding[4];
-};
+#include "ProcInst.h"
 
 namespace link {
 struct BossSeq {

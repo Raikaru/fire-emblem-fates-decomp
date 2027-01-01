@@ -1,9 +1,7 @@
 #ifndef FATES_VPS_WAVE48_CUT_SCENE_CONTROLLER_H
 #define FATES_VPS_WAVE48_CUT_SCENE_CONTROLLER_H
 
-struct Proc {
-    static void *FindByName(const char *) __attribute__((noinline));
-};
+#include "Proc.h"
 
 extern const char g_CutSceneMain[];
 
