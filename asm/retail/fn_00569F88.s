@@ -1,0 +1,94 @@
+.syntax unified
+.text
+.global fn_00569F88
+.type fn_00569F88, %function
+fn_00569F88:
+    @ StackTrace: __sti___15_MovieThread_cpp
+    @ files_MovieThread
+    .inst 0xE59F0140    @ 00569F88
+    .inst 0xE3A010FF    @ 00569F8C
+    .inst 0xE92D4010    @ 00569F90
+    .inst 0xE3A020FF    @ 00569F94
+    .inst 0xE5C01000    @ 00569F98
+    .inst 0xE5C01001    @ 00569F9C
+    .inst 0xE5C01002    @ 00569FA0
+    .inst 0xE5C01003    @ 00569FA4
+    .inst 0xE2800004    @ 00569FA8
+    .inst 0xE3A01000    @ 00569FAC
+    .inst 0xE5C01000    @ 00569FB0
+    .inst 0xE5C01001    @ 00569FB4
+    .inst 0xE5C01002    @ 00569FB8
+    .inst 0xE5C01003    @ 00569FBC
+    .inst 0xE2800004    @ 00569FC0
+    .inst 0xE3A010FF    @ 00569FC4
+    .inst 0xE5C02000    @ 00569FC8
+    .inst 0xE5C02001    @ 00569FCC
+    .inst 0xE5C02002    @ 00569FD0
+    .inst 0xE5C02003    @ 00569FD4
+    .inst 0xE2800004    @ 00569FD8
+    .inst 0xE3A02000    @ 00569FDC
+    .inst 0xE5C02000    @ 00569FE0
+    .inst 0xE5C02001    @ 00569FE4
+    .inst 0xE5C02002    @ 00569FE8
+    .inst 0xE5C01003    @ 00569FEC
+    .inst 0xE2800004    @ 00569FF0
+    .inst 0xE3A03000    @ 00569FF4
+    .inst 0xE5C01000    @ 00569FF8
+    .inst 0xE5C02001    @ 00569FFC
+    .inst 0xE5C02002    @ 0056A000
+    .inst 0xE5C01003    @ 0056A004
+    .inst 0xE2800004    @ 0056A008
+    .inst 0xE1A01002    @ 0056A00C
+    .inst 0xE3A020FF    @ 0056A010
+    .inst 0xE5C01000    @ 0056A014
+    .inst 0xE5C02001    @ 0056A018
+    .inst 0xE5C03002    @ 0056A01C
+    .inst 0xE5C02003    @ 0056A020
+    .inst 0xE2800004    @ 0056A024
+    .inst 0xE3A010FF    @ 0056A028
+    .inst 0xE5C03000    @ 0056A02C
+    .inst 0xE5C03001    @ 0056A030
+    .inst 0xE5C01002    @ 0056A034
+    .inst 0xE5C01003    @ 0056A038
+    .inst 0xE2800004    @ 0056A03C
+    .inst 0xE3A0C0FF    @ 0056A040
+    .inst 0xE5C01000    @ 0056A044
+    .inst 0xE5C02001    @ 0056A048
+    .inst 0xE5C03002    @ 0056A04C
+    .inst 0xE5C01003    @ 0056A050
+    .inst 0xE2800004    @ 0056A054
+    .inst 0xE1A03001    @ 0056A058
+    .inst 0xE3A01000    @ 0056A05C
+    .inst 0xE5C03000    @ 0056A060
+    .inst 0xE5C01001    @ 0056A064
+    .inst 0xE5C02002    @ 0056A068
+    .inst 0xE5C02003    @ 0056A06C
+    .inst 0xE2800004    @ 0056A070
+    .inst 0xE5C01000    @ 0056A074
+    .inst 0xE5C02001    @ 0056A078
+    .inst 0xE5C02002    @ 0056A07C
+    .inst 0xE5C02003    @ 0056A080
+    .inst 0xE2800004    @ 0056A084
+    .inst 0xE3A01080    @ 0056A088
+    .inst 0xE5C01000    @ 0056A08C
+    .inst 0xE5C01001    @ 0056A090
+    .inst 0xE5C01002    @ 0056A094
+    .inst 0xE5C0C003    @ 0056A098
+    .inst 0xE2800004    @ 0056A09C
+    .inst 0xE3A02040    @ 0056A0A0
+    .inst 0xE5C02000    @ 0056A0A4
+    .inst 0xE5C02001    @ 0056A0A8
+    .inst 0xE3A010FF    @ 0056A0AC
+    .inst 0xE5C02002    @ 0056A0B0
+    .inst 0xE5C01003    @ 0056A0B4
+    .inst 0xE59F0014    @ 0056A0B8
+    .inst 0xEBF6EC12    @ 0056A0BC
+    .inst 0xE59F2010    @ 0056A0C0
+    .inst 0xE59F1010    @ 0056A0C4
+    .inst 0xE8BD4010    @ 0056A0C8
+    .inst 0xEAF662EB    @ 0056A0CC
+    .inst 0x006DC184    @ 0056A0D0
+    .inst 0x0074F790    @ 0056A0D4
+    .inst 0x00100000    @ 0056A0D8
+    .inst 0x00325128    @ 0056A0DC
+.size fn_00569F88, .-fn_00569F88

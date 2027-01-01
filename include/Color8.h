@@ -7,6 +7,14 @@ struct Color8 {
     Color8(void) {
     }
 
+    Color8(unsigned char red, unsigned char green, unsigned char blue,
+           unsigned char alpha) {
+        value[0] = red;
+        value[1] = green;
+        value[2] = blue;
+        value[3] = alpha;
+    }
+
     Color8(unsigned char shade, unsigned char alpha) {
         value[0] = shade;
         value[1] = shade;

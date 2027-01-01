@@ -21,6 +21,10 @@ struct ProcGameInfo {
     static void ChangeViewerUnitStatus(void) __attribute__((noinline, used));
     static Unit *GetUnit(void) __attribute__((noinline, used));
     static void Resume(void);
+
+    static void HideHelp(void);
+    static void Suspend(void);
+    static void ChangeViewerNone(void);
 };
 
 #endif

@@ -9,6 +9,9 @@
 
 struct HomeButton {
     static int GetState(void) __attribute__((noinline,used));
+
+    static void SleepBind(void);
+    static void SleepUnbind(void);
 };
 
 struct Font {

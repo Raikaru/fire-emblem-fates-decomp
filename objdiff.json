@@ -13761,6 +13761,6378 @@
       "base_path": "build/tu-base/event_SetUnit2.o"
     },
     {
+      "name": "files/AI",
+      "target_path": "build/tu-targets/files_AI.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_AI.o"
+    },
+    {
+      "name": "files/AIBattleSimulator",
+      "target_path": "build/tu-targets/files_AIBattleSimulator.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_AIBattleSimulator.o"
+    },
+    {
+      "name": "files/AICannon",
+      "target_path": "build/tu-targets/files_AICannon.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_AICannon.o"
+    },
+    {
+      "name": "files/AICause",
+      "target_path": "build/tu-targets/files_AICause.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_AICause.o"
+    },
+    {
+      "name": "files/AICheer",
+      "target_path": "build/tu-targets/files_AICheer.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_AICheer.o"
+    },
+    {
+      "name": "files/AICommon",
+      "target_path": "build/tu-targets/files_AICommon.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_AICommon.o"
+    },
+    {
+      "name": "files/AICrossfire",
+      "target_path": "build/tu-targets/files_AICrossfire.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_AICrossfire.o"
+    },
+    {
+      "name": "files/AIData",
+      "target_path": "build/tu-targets/files_AIData.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_AIData.o"
+    },
+    {
+      "name": "files/AIDual",
+      "target_path": "build/tu-targets/files_AIDual.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_AIDual.o"
+    },
+    {
+      "name": "files/AIEntrust",
+      "target_path": "build/tu-targets/files_AIEntrust.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_AIEntrust.o"
+    },
+    {
+      "name": "files/AIInterferenceSimulator",
+      "target_path": "build/tu-targets/files_AIInterferenceSimulator.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_AIInterferenceSimulator.o"
+    },
+    {
+      "name": "files/AIMind",
+      "target_path": "build/tu-targets/files_AIMind.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_AIMind.o"
+    },
+    {
+      "name": "files/AIMove",
+      "target_path": "build/tu-targets/files_AIMove.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_AIMove.o"
+    },
+    {
+      "name": "files/AIOrder",
+      "target_path": "build/tu-targets/files_AIOrder.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_AIOrder.o"
+    },
+    {
+      "name": "files/AIThink",
+      "target_path": "build/tu-targets/files_AIThink.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_AIThink.o"
+    },
+    {
+      "name": "files/AIValue",
+      "target_path": "build/tu-targets/files_AIValue.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_AIValue.o"
+    },
+    {
+      "name": "files/AccActor",
+      "target_path": "build/tu-targets/files_AccActor.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_AccActor.o"
+    },
+    {
+      "name": "files/Accessory",
+      "target_path": "build/tu-targets/files_Accessory.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Accessory.o"
+    },
+    {
+      "name": "files/AccessoryEnhanceCalculator",
+      "target_path": "build/tu-targets/files_AccessoryEnhanceCalculator.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_AccessoryEnhanceCalculator.o"
+    },
+    {
+      "name": "files/AchieveBonus",
+      "target_path": "build/tu-targets/files_AchieveBonus.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_AchieveBonus.o"
+    },
+    {
+      "name": "files/ActionAttack",
+      "target_path": "build/tu-targets/files_ActionAttack.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_ActionAttack.o"
+    },
+    {
+      "name": "files/ActionCutScene",
+      "target_path": "build/tu-targets/files_ActionCutScene.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_ActionCutScene.o"
+    },
+    {
+      "name": "files/ActionDual",
+      "target_path": "build/tu-targets/files_ActionDual.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_ActionDual.o"
+    },
+    {
+      "name": "files/ActionFunction",
+      "target_path": "build/tu-targets/files_ActionFunction.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_ActionFunction.o"
+    },
+    {
+      "name": "files/ActionState",
+      "target_path": "build/tu-targets/files_ActionState.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_ActionState.o"
+    },
+    {
+      "name": "files/Actions",
+      "target_path": "build/tu-targets/files_Actions.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Actions.o"
+    },
+    {
+      "name": "files/Actor",
+      "target_path": "build/tu-targets/files_Actor.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Actor.o"
+    },
+    {
+      "name": "files/AfterBattleSequence",
+      "target_path": "build/tu-targets/files_AfterBattleSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_AfterBattleSequence.o"
+    },
+    {
+      "name": "files/AmiiboSequence",
+      "target_path": "build/tu-targets/files_AmiiboSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_AmiiboSequence.o"
+    },
+    {
+      "name": "files/AmiiboTalkSequence",
+      "target_path": "build/tu-targets/files_AmiiboTalkSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_AmiiboTalkSequence.o"
+    },
+    {
+      "name": "files/AmiiboUnit",
+      "target_path": "build/tu-targets/files_AmiiboUnit.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_AmiiboUnit.o"
+    },
+    {
+      "name": "files/AngelSequence",
+      "target_path": "build/tu-targets/files_AngelSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_AngelSequence.o"
+    },
+    {
+      "name": "files/Anim",
+      "target_path": "build/tu-targets/files_Anim.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Anim.o"
+    },
+    {
+      "name": "files/AnimClip",
+      "target_path": "build/tu-targets/files_AnimClip.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_AnimClip.o"
+    },
+    {
+      "name": "files/AnimSet",
+      "target_path": "build/tu-targets/files_AnimSet.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_AnimSet.o"
+    },
+    {
+      "name": "files/AnimSignal",
+      "target_path": "build/tu-targets/files_AnimSignal.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_AnimSignal.o"
+    },
+    {
+      "name": "files/AnnaTalkSequence",
+      "target_path": "build/tu-targets/files_AnnaTalkSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_AnnaTalkSequence.o"
+    },
+    {
+      "name": "files/Arena",
+      "target_path": "build/tu-targets/files_Arena.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Arena.o"
+    },
+    {
+      "name": "files/Article",
+      "target_path": "build/tu-targets/files_Article.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Article.o"
+    },
+    {
+      "name": "files/AssetTable",
+      "target_path": "build/tu-targets/files_AssetTable.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_AssetTable.o"
+    },
+    {
+      "name": "files/AssetTallType",
+      "target_path": "build/tu-targets/files_AssetTallType.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_AssetTallType.o"
+    },
+    {
+      "name": "files/AutoCamera",
+      "target_path": "build/tu-targets/files_AutoCamera.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_AutoCamera.o"
+    },
+    {
+      "name": "files/AutoInputDebugSequence",
+      "target_path": "build/tu-targets/files_AutoInputDebugSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_AutoInputDebugSequence.o"
+    },
+    {
+      "name": "files/AutoTalker",
+      "target_path": "build/tu-targets/files_AutoTalker.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_AutoTalker.o"
+    },
+    {
+      "name": "files/BMPWriter",
+      "target_path": "build/tu-targets/files_BMPWriter.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_BMPWriter.o"
+    },
+    {
+      "name": "files/BattleArgs",
+      "target_path": "build/tu-targets/files_BattleArgs.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_BattleArgs.o"
+    },
+    {
+      "name": "files/BattleCamera",
+      "target_path": "build/tu-targets/files_BattleCamera.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_BattleCamera.o"
+    },
+    {
+      "name": "files/BattleDebug",
+      "target_path": "build/tu-targets/files_BattleDebug.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_BattleDebug.o"
+    },
+    {
+      "name": "files/BattleEffect",
+      "target_path": "build/tu-targets/files_BattleEffect.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_BattleEffect.o"
+    },
+    {
+      "name": "files/BattleInfo",
+      "target_path": "build/tu-targets/files_BattleInfo.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_BattleInfo.o"
+    },
+    {
+      "name": "files/BattleMagic",
+      "target_path": "build/tu-targets/files_BattleMagic.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_BattleMagic.o"
+    },
+    {
+      "name": "files/BattlePhase",
+      "target_path": "build/tu-targets/files_BattlePhase.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_BattlePhase.o"
+    },
+    {
+      "name": "files/BattleRadar",
+      "target_path": "build/tu-targets/files_BattleRadar.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_BattleRadar.o"
+    },
+    {
+      "name": "files/BattleSound",
+      "target_path": "build/tu-targets/files_BattleSound.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_BattleSound.o"
+    },
+    {
+      "name": "files/BattleUnit",
+      "target_path": "build/tu-targets/files_BattleUnit.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_BattleUnit.o"
+    },
+    {
+      "name": "files/BattleUnitParams",
+      "target_path": "build/tu-targets/files_BattleUnitParams.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_BattleUnitParams.o"
+    },
+    {
+      "name": "files/BattleUnitSetup",
+      "target_path": "build/tu-targets/files_BattleUnitSetup.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_BattleUnitSetup.o"
+    },
+    {
+      "name": "files/BattleUnitSignal",
+      "target_path": "build/tu-targets/files_BattleUnitSignal.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_BattleUnitSignal.o"
+    },
+    {
+      "name": "files/BattleUnitSound",
+      "target_path": "build/tu-targets/files_BattleUnitSound.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_BattleUnitSound.o"
+    },
+    {
+      "name": "files/BattleUtil",
+      "target_path": "build/tu-targets/files_BattleUtil.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_BattleUtil.o"
+    },
+    {
+      "name": "files/BattleWorld",
+      "target_path": "build/tu-targets/files_BattleWorld.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_BattleWorld.o"
+    },
+    {
+      "name": "files/Belong",
+      "target_path": "build/tu-targets/files_Belong.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Belong.o"
+    },
+    {
+      "name": "files/Birthday",
+      "target_path": "build/tu-targets/files_Birthday.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Birthday.o"
+    },
+    {
+      "name": "files/BirthdaySequence",
+      "target_path": "build/tu-targets/files_BirthdaySequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_BirthdaySequence.o"
+    },
+    {
+      "name": "files/BloodController",
+      "target_path": "build/tu-targets/files_BloodController.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_BloodController.o"
+    },
+    {
+      "name": "files/BloodNode",
+      "target_path": "build/tu-targets/files_BloodNode.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_BloodNode.o"
+    },
+    {
+      "name": "files/Bloom",
+      "target_path": "build/tu-targets/files_Bloom.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Bloom.o"
+    },
+    {
+      "name": "files/BodyActor",
+      "target_path": "build/tu-targets/files_BodyActor.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_BodyActor.o"
+    },
+    {
+      "name": "files/BodyCollider",
+      "target_path": "build/tu-targets/files_BodyCollider.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_BodyCollider.o"
+    },
+    {
+      "name": "files/BuildingAcceShop",
+      "target_path": "build/tu-targets/files_BuildingAcceShop.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_BuildingAcceShop.o"
+    },
+    {
+      "name": "files/BuildingArena",
+      "target_path": "build/tu-targets/files_BuildingArena.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_BuildingArena.o"
+    },
+    {
+      "name": "files/BuildingDining",
+      "target_path": "build/tu-targets/files_BuildingDining.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_BuildingDining.o"
+    },
+    {
+      "name": "files/BuildingFoodGemstone",
+      "target_path": "build/tu-targets/files_BuildingFoodGemstone.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_BuildingFoodGemstone.o"
+    },
+    {
+      "name": "files/BuildingJail",
+      "target_path": "build/tu-targets/files_BuildingJail.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_BuildingJail.o"
+    },
+    {
+      "name": "files/BuildingLilith",
+      "target_path": "build/tu-targets/files_BuildingLilith.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_BuildingLilith.o"
+    },
+    {
+      "name": "files/BuildingLottery",
+      "target_path": "build/tu-targets/files_BuildingLottery.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_BuildingLottery.o"
+    },
+    {
+      "name": "files/BuildingMagicCardShop",
+      "target_path": "build/tu-targets/files_BuildingMagicCardShop.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_BuildingMagicCardShop.o"
+    },
+    {
+      "name": "files/BuildingMuseum",
+      "target_path": "build/tu-targets/files_BuildingMuseum.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_BuildingMuseum.o"
+    },
+    {
+      "name": "files/BuildingObject",
+      "target_path": "build/tu-targets/files_BuildingObject.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_BuildingObject.o"
+    },
+    {
+      "name": "files/BuildingOpenSpace",
+      "target_path": "build/tu-targets/files_BuildingOpenSpace.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_BuildingOpenSpace.o"
+    },
+    {
+      "name": "files/BuildingRefineShop",
+      "target_path": "build/tu-targets/files_BuildingRefineShop.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_BuildingRefineShop.o"
+    },
+    {
+      "name": "files/BuildingSpa",
+      "target_path": "build/tu-targets/files_BuildingSpa.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_BuildingSpa.o"
+    },
+    {
+      "name": "files/BuildingStatue",
+      "target_path": "build/tu-targets/files_BuildingStatue.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_BuildingStatue.o"
+    },
+    {
+      "name": "files/BuildingToolShop",
+      "target_path": "build/tu-targets/files_BuildingToolShop.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_BuildingToolShop.o"
+    },
+    {
+      "name": "files/BuildingWeaponShop",
+      "target_path": "build/tu-targets/files_BuildingWeaponShop.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_BuildingWeaponShop.o"
+    },
+    {
+      "name": "files/Butler",
+      "target_path": "build/tu-targets/files_Butler.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Butler.o"
+    },
+    {
+      "name": "files/Button",
+      "target_path": "build/tu-targets/files_Button.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Button.o"
+    },
+    {
+      "name": "files/ButtonGroup",
+      "target_path": "build/tu-targets/files_ButtonGroup.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_ButtonGroup.o"
+    },
+    {
+      "name": "files/CBossCamera",
+      "target_path": "build/tu-targets/files_CBossCamera.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CBossCamera.o"
+    },
+    {
+      "name": "files/CSSubtitle",
+      "target_path": "build/tu-targets/files_CSSubtitle.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CSSubtitle.o"
+    },
+    {
+      "name": "files/CallTextEditor",
+      "target_path": "build/tu-targets/files_CallTextEditor.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CallTextEditor.o"
+    },
+    {
+      "name": "files/Camera",
+      "target_path": "build/tu-targets/files_Camera.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Camera.o"
+    },
+    {
+      "name": "files/CameraData",
+      "target_path": "build/tu-targets/files_CameraData.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CameraData.o"
+    },
+    {
+      "name": "files/CameraInput",
+      "target_path": "build/tu-targets/files_CameraInput.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CameraInput.o"
+    },
+    {
+      "name": "files/CameraProduct",
+      "target_path": "build/tu-targets/files_CameraProduct.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CameraProduct.o"
+    },
+    {
+      "name": "files/CameraState",
+      "target_path": "build/tu-targets/files_CameraState.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CameraState.o"
+    },
+    {
+      "name": "files/CannonCalculator",
+      "target_path": "build/tu-targets/files_CannonCalculator.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CannonCalculator.o"
+    },
+    {
+      "name": "files/Capability",
+      "target_path": "build/tu-targets/files_Capability.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Capability.o"
+    },
+    {
+      "name": "files/Carrier",
+      "target_path": "build/tu-targets/files_Carrier.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Carrier.o"
+    },
+    {
+      "name": "files/CastManager",
+      "target_path": "build/tu-targets/files_CastManager.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CastManager.o"
+    },
+    {
+      "name": "files/Castle",
+      "target_path": "build/tu-targets/files_Castle.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Castle.o"
+    },
+    {
+      "name": "files/CastleAchieveBonus",
+      "target_path": "build/tu-targets/files_CastleAchieveBonus.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CastleAchieveBonus.o"
+    },
+    {
+      "name": "files/CastleAmiibo",
+      "target_path": "build/tu-targets/files_CastleAmiibo.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CastleAmiibo.o"
+    },
+    {
+      "name": "files/CastleBuilding",
+      "target_path": "build/tu-targets/files_CastleBuilding.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CastleBuilding.o"
+    },
+    {
+      "name": "files/CastleBuildingDispos",
+      "target_path": "build/tu-targets/files_CastleBuildingDispos.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CastleBuildingDispos.o"
+    },
+    {
+      "name": "files/CastleButlerMenu",
+      "target_path": "build/tu-targets/files_CastleButlerMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CastleButlerMenu.o"
+    },
+    {
+      "name": "files/CastleCamera",
+      "target_path": "build/tu-targets/files_CastleCamera.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CastleCamera.o"
+    },
+    {
+      "name": "files/CastleCols",
+      "target_path": "build/tu-targets/files_CastleCols.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CastleCols.o"
+    },
+    {
+      "name": "files/CastleConst",
+      "target_path": "build/tu-targets/files_CastleConst.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CastleConst.o"
+    },
+    {
+      "name": "files/CastleCursor",
+      "target_path": "build/tu-targets/files_CastleCursor.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CastleCursor.o"
+    },
+    {
+      "name": "files/CastleData",
+      "target_path": "build/tu-targets/files_CastleData.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CastleData.o"
+    },
+    {
+      "name": "files/CastleDebugMenuPacket",
+      "target_path": "build/tu-targets/files_CastleDebugMenuPacket.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CastleDebugMenuPacket.o"
+    },
+    {
+      "name": "files/CastleDefendSettingSequence",
+      "target_path": "build/tu-targets/files_CastleDefendSettingSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CastleDefendSettingSequence.o"
+    },
+    {
+      "name": "files/CastleEditMenu",
+      "target_path": "build/tu-targets/files_CastleEditMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CastleEditMenu.o"
+    },
+    {
+      "name": "files/CastleEvent",
+      "target_path": "build/tu-targets/files_CastleEvent.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CastleEvent.o"
+    },
+    {
+      "name": "files/CastleIcon",
+      "target_path": "build/tu-targets/files_CastleIcon.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CastleIcon.o"
+    },
+    {
+      "name": "files/CastleInformal",
+      "target_path": "build/tu-targets/files_CastleInformal.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CastleInformal.o"
+    },
+    {
+      "name": "files/CastleLinkButlerMenu",
+      "target_path": "build/tu-targets/files_CastleLinkButlerMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CastleLinkButlerMenu.o"
+    },
+    {
+      "name": "files/CastleLinkConfigMenu",
+      "target_path": "build/tu-targets/files_CastleLinkConfigMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CastleLinkConfigMenu.o"
+    },
+    {
+      "name": "files/CastleLowerDrawer",
+      "target_path": "build/tu-targets/files_CastleLowerDrawer.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CastleLowerDrawer.o"
+    },
+    {
+      "name": "files/CastleMainSeqDrawer",
+      "target_path": "build/tu-targets/files_CastleMainSeqDrawer.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CastleMainSeqDrawer.o"
+    },
+    {
+      "name": "files/CastleMsgData",
+      "target_path": "build/tu-targets/files_CastleMsgData.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CastleMsgData.o"
+    },
+    {
+      "name": "files/CastleMyRoomData",
+      "target_path": "build/tu-targets/files_CastleMyRoomData.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CastleMyRoomData.o"
+    },
+    {
+      "name": "files/CastlePerson",
+      "target_path": "build/tu-targets/files_CastlePerson.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CastlePerson.o"
+    },
+    {
+      "name": "files/CastleRearrangeMenu",
+      "target_path": "build/tu-targets/files_CastleRearrangeMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CastleRearrangeMenu.o"
+    },
+    {
+      "name": "files/CastleResources",
+      "target_path": "build/tu-targets/files_CastleResources.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CastleResources.o"
+    },
+    {
+      "name": "files/CastleSeqUtil",
+      "target_path": "build/tu-targets/files_CastleSeqUtil.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CastleSeqUtil.o"
+    },
+    {
+      "name": "files/CastleSpotSelectMenu",
+      "target_path": "build/tu-targets/files_CastleSpotSelectMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CastleSpotSelectMenu.o"
+    },
+    {
+      "name": "files/CastleState",
+      "target_path": "build/tu-targets/files_CastleState.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CastleState.o"
+    },
+    {
+      "name": "files/CastleSubjectView",
+      "target_path": "build/tu-targets/files_CastleSubjectView.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CastleSubjectView.o"
+    },
+    {
+      "name": "files/CastleTravelerMenu",
+      "target_path": "build/tu-targets/files_CastleTravelerMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CastleTravelerMenu.o"
+    },
+    {
+      "name": "files/CastleUserData",
+      "target_path": "build/tu-targets/files_CastleUserData.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CastleUserData.o"
+    },
+    {
+      "name": "files/CastleUtil",
+      "target_path": "build/tu-targets/files_CastleUtil.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CastleUtil.o"
+    },
+    {
+      "name": "files/CastleUtilButler",
+      "target_path": "build/tu-targets/files_CastleUtilButler.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CastleUtilButler.o"
+    },
+    {
+      "name": "files/CastleUtilClerk",
+      "target_path": "build/tu-targets/files_CastleUtilClerk.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CastleUtilClerk.o"
+    },
+    {
+      "name": "files/CastleUtilDiffDateTime",
+      "target_path": "build/tu-targets/files_CastleUtilDiffDateTime.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CastleUtilDiffDateTime.o"
+    },
+    {
+      "name": "files/CastleUtilEvent",
+      "target_path": "build/tu-targets/files_CastleUtilEvent.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CastleUtilEvent.o"
+    },
+    {
+      "name": "files/CastleUtilLower",
+      "target_path": "build/tu-targets/files_CastleUtilLower.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CastleUtilLower.o"
+    },
+    {
+      "name": "files/CastleUtilProfile",
+      "target_path": "build/tu-targets/files_CastleUtilProfile.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CastleUtilProfile.o"
+    },
+    {
+      "name": "files/CastleUtilShop",
+      "target_path": "build/tu-targets/files_CastleUtilShop.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CastleUtilShop.o"
+    },
+    {
+      "name": "files/CastleUtilStatue",
+      "target_path": "build/tu-targets/files_CastleUtilStatue.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CastleUtilStatue.o"
+    },
+    {
+      "name": "files/ChangeCastleName",
+      "target_path": "build/tu-targets/files_ChangeCastleName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_ChangeCastleName.o"
+    },
+    {
+      "name": "files/ChangeDifficultyMenu",
+      "target_path": "build/tu-targets/files_ChangeDifficultyMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_ChangeDifficultyMenu.o"
+    },
+    {
+      "name": "files/Chapter",
+      "target_path": "build/tu-targets/files_Chapter.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Chapter.o"
+    },
+    {
+      "name": "files/ChapterTitleSequence",
+      "target_path": "build/tu-targets/files_ChapterTitleSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_ChapterTitleSequence.o"
+    },
+    {
+      "name": "files/Clone",
+      "target_path": "build/tu-targets/files_Clone.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Clone.o"
+    },
+    {
+      "name": "files/CmArchive",
+      "target_path": "build/tu-targets/files_CmArchive.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CmArchive.o"
+    },
+    {
+      "name": "files/CmContext",
+      "target_path": "build/tu-targets/files_CmContext.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CmContext.o"
+    },
+    {
+      "name": "files/CmCoroutine",
+      "target_path": "build/tu-targets/files_CmCoroutine.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CmCoroutine.o"
+    },
+    {
+      "name": "files/CmDebug",
+      "target_path": "build/tu-targets/files_CmDebug.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CmDebug.o"
+    },
+    {
+      "name": "files/CmFunction",
+      "target_path": "build/tu-targets/files_CmFunction.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CmFunction.o"
+    },
+    {
+      "name": "files/Color",
+      "target_path": "build/tu-targets/files_Color.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Color.o"
+    },
+    {
+      "name": "files/ColorCurve",
+      "target_path": "build/tu-targets/files_ColorCurve.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_ColorCurve.o"
+    },
+    {
+      "name": "files/ColorFader",
+      "target_path": "build/tu-targets/files_ColorFader.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_ColorFader.o"
+    },
+    {
+      "name": "files/CommandAlter",
+      "target_path": "build/tu-targets/files_CommandAlter.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CommandAlter.o"
+    },
+    {
+      "name": "files/CommandBuffer",
+      "target_path": "build/tu-targets/files_CommandBuffer.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CommandBuffer.o"
+    },
+    {
+      "name": "files/Commands",
+      "target_path": "build/tu-targets/files_Commands.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Commands.o"
+    },
+    {
+      "name": "files/CommonMenu",
+      "target_path": "build/tu-targets/files_CommonMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CommonMenu.o"
+    },
+    {
+      "name": "files/CompactMessage",
+      "target_path": "build/tu-targets/files_CompactMessage.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CompactMessage.o"
+    },
+    {
+      "name": "files/Const",
+      "target_path": "build/tu-targets/files_Const.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Const.o"
+    },
+    {
+      "name": "files/ContentsReader",
+      "target_path": "build/tu-targets/files_ContentsReader.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_ContentsReader.o"
+    },
+    {
+      "name": "files/CounterScene",
+      "target_path": "build/tu-targets/files_CounterScene.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CounterScene.o"
+    },
+    {
+      "name": "files/CriticalDrawer",
+      "target_path": "build/tu-targets/files_CriticalDrawer.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CriticalDrawer.o"
+    },
+    {
+      "name": "files/CustomTextEditor",
+      "target_path": "build/tu-targets/files_CustomTextEditor.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CustomTextEditor.o"
+    },
+    {
+      "name": "files/CutInState",
+      "target_path": "build/tu-targets/files_CutInState.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CutInState.o"
+    },
+    {
+      "name": "files/CutScene",
+      "target_path": "build/tu-targets/files_CutScene.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CutScene.o"
+    },
+    {
+      "name": "files/DamageDrawer",
+      "target_path": "build/tu-targets/files_DamageDrawer.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_DamageDrawer.o"
+    },
+    {
+      "name": "files/DebugDraw",
+      "target_path": "build/tu-targets/files_DebugDraw.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_DebugDraw.o"
+    },
+    {
+      "name": "files/DebugMenu",
+      "target_path": "build/tu-targets/files_DebugMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_DebugMenu.o"
+    },
+    {
+      "name": "files/DebugMonitor",
+      "target_path": "build/tu-targets/files_DebugMonitor.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_DebugMonitor.o"
+    },
+    {
+      "name": "files/DebugParamMenu",
+      "target_path": "build/tu-targets/files_DebugParamMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_DebugParamMenu.o"
+    },
+    {
+      "name": "files/DebugSequence",
+      "target_path": "build/tu-targets/files_DebugSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_DebugSequence.o"
+    },
+    {
+      "name": "files/DebugTitle",
+      "target_path": "build/tu-targets/files_DebugTitle.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_DebugTitle.o"
+    },
+    {
+      "name": "files/DecorationText",
+      "target_path": "build/tu-targets/files_DecorationText.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_DecorationText.o"
+    },
+    {
+      "name": "files/Display",
+      "target_path": "build/tu-targets/files_Display.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Display.o"
+    },
+    {
+      "name": "files/DisplayBuffer",
+      "target_path": "build/tu-targets/files_DisplayBuffer.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_DisplayBuffer.o"
+    },
+    {
+      "name": "files/Dispos",
+      "target_path": "build/tu-targets/files_Dispos.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Dispos.o"
+    },
+    {
+      "name": "files/DragonVeinSequence",
+      "target_path": "build/tu-targets/files_DragonVeinSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_DragonVeinSequence.o"
+    },
+    {
+      "name": "files/DressActor",
+      "target_path": "build/tu-targets/files_DressActor.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_DressActor.o"
+    },
+    {
+      "name": "files/DualGuardGauge",
+      "target_path": "build/tu-targets/files_DualGuardGauge.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_DualGuardGauge.o"
+    },
+    {
+      "name": "files/DualSupDrawer",
+      "target_path": "build/tu-targets/files_DualSupDrawer.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_DualSupDrawer.o"
+    },
+    {
+      "name": "files/DualSupportCalculator",
+      "target_path": "build/tu-targets/files_DualSupportCalculator.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_DualSupportCalculator.o"
+    },
+    {
+      "name": "files/EditMenu",
+      "target_path": "build/tu-targets/files_EditMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_EditMenu.o"
+    },
+    {
+      "name": "files/EditingGrid",
+      "target_path": "build/tu-targets/files_EditingGrid.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_EditingGrid.o"
+    },
+    {
+      "name": "files/EffectData",
+      "target_path": "build/tu-targets/files_EffectData.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_EffectData.o"
+    },
+    {
+      "name": "files/EffectNode",
+      "target_path": "build/tu-targets/files_EffectNode.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_EffectNode.o"
+    },
+    {
+      "name": "files/EmotionController",
+      "target_path": "build/tu-targets/files_EmotionController.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_EmotionController.o"
+    },
+    {
+      "name": "files/Epilogue",
+      "target_path": "build/tu-targets/files_Epilogue.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Epilogue.o"
+    },
+    {
+      "name": "files/EquipSkillCalculator",
+      "target_path": "build/tu-targets/files_EquipSkillCalculator.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_EquipSkillCalculator.o"
+    },
+    {
+      "name": "files/Event",
+      "target_path": "build/tu-targets/files_Event.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Event.o"
+    },
+    {
+      "name": "files/EventAction",
+      "target_path": "build/tu-targets/files_EventAction.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_EventAction.o"
+    },
+    {
+      "name": "files/EventCamera",
+      "target_path": "build/tu-targets/files_EventCamera.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_EventCamera.o"
+    },
+    {
+      "name": "files/EventCommand",
+      "target_path": "build/tu-targets/files_EventCommand.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_EventCommand.o"
+    },
+    {
+      "name": "files/EventInformal",
+      "target_path": "build/tu-targets/files_EventInformal.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_EventInformal.o"
+    },
+    {
+      "name": "files/EventJoinUniqueGuest",
+      "target_path": "build/tu-targets/files_EventJoinUniqueGuest.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_EventJoinUniqueGuest.o"
+    },
+    {
+      "name": "files/Exception",
+      "target_path": "build/tu-targets/files_Exception.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Exception.o"
+    },
+    {
+      "name": "files/ExpFactorCalculator",
+      "target_path": "build/tu-targets/files_ExpFactorCalculator.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_ExpFactorCalculator.o"
+    },
+    {
+      "name": "files/ExpSequence",
+      "target_path": "build/tu-targets/files_ExpSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_ExpSequence.o"
+    },
+    {
+      "name": "files/ExpTable",
+      "target_path": "build/tu-targets/files_ExpTable.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_ExpTable.o"
+    },
+    {
+      "name": "files/ExpWindow",
+      "target_path": "build/tu-targets/files_ExpWindow.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_ExpWindow.o"
+    },
+    {
+      "name": "files/ExtSave",
+      "target_path": "build/tu-targets/files_ExtSave.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_ExtSave.o"
+    },
+    {
+      "name": "files/FSM",
+      "target_path": "build/tu-targets/files_FSM.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_FSM.o"
+    },
+    {
+      "name": "files/FVAnimSelectMenu",
+      "target_path": "build/tu-targets/files_FVAnimSelectMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_FVAnimSelectMenu.o"
+    },
+    {
+      "name": "files/FVAnimTimeline",
+      "target_path": "build/tu-targets/files_FVAnimTimeline.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_FVAnimTimeline.o"
+    },
+    {
+      "name": "files/FVMain",
+      "target_path": "build/tu-targets/files_FVMain.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_FVMain.o"
+    },
+    {
+      "name": "files/FVSeqEditItem",
+      "target_path": "build/tu-targets/files_FVSeqEditItem.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_FVSeqEditItem.o"
+    },
+    {
+      "name": "files/FVSeqEditMenu",
+      "target_path": "build/tu-targets/files_FVSeqEditMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_FVSeqEditMenu.o"
+    },
+    {
+      "name": "files/FVUnitAccMenu",
+      "target_path": "build/tu-targets/files_FVUnitAccMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_FVUnitAccMenu.o"
+    },
+    {
+      "name": "files/FVUnitCloth",
+      "target_path": "build/tu-targets/files_FVUnitCloth.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_FVUnitCloth.o"
+    },
+    {
+      "name": "files/FVUnitColorMenu",
+      "target_path": "build/tu-targets/files_FVUnitColorMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_FVUnitColorMenu.o"
+    },
+    {
+      "name": "files/FVUnitMagicMenu",
+      "target_path": "build/tu-targets/files_FVUnitMagicMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_FVUnitMagicMenu.o"
+    },
+    {
+      "name": "files/FVUnitParticleMan",
+      "target_path": "build/tu-targets/files_FVUnitParticleMan.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_FVUnitParticleMan.o"
+    },
+    {
+      "name": "files/FVUnitPresetMenu",
+      "target_path": "build/tu-targets/files_FVUnitPresetMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_FVUnitPresetMenu.o"
+    },
+    {
+      "name": "files/FVWeaponMenu",
+      "target_path": "build/tu-targets/files_FVWeaponMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_FVWeaponMenu.o"
+    },
+    {
+      "name": "files/FaceCutIn",
+      "target_path": "build/tu-targets/files_FaceCutIn.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_FaceCutIn.o"
+    },
+    {
+      "name": "files/FaceCutInTexFile",
+      "target_path": "build/tu-targets/files_FaceCutInTexFile.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_FaceCutInTexFile.o"
+    },
+    {
+      "name": "files/FaceManager",
+      "target_path": "build/tu-targets/files_FaceManager.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_FaceManager.o"
+    },
+    {
+      "name": "files/FacePrimCallback",
+      "target_path": "build/tu-targets/files_FacePrimCallback.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_FacePrimCallback.o"
+    },
+    {
+      "name": "files/FaceWindow",
+      "target_path": "build/tu-targets/files_FaceWindow.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_FaceWindow.o"
+    },
+    {
+      "name": "files/Fade",
+      "target_path": "build/tu-targets/files_Fade.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Fade.o"
+    },
+    {
+      "name": "files/FieldActor",
+      "target_path": "build/tu-targets/files_FieldActor.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_FieldActor.o"
+    },
+    {
+      "name": "files/FieldConst",
+      "target_path": "build/tu-targets/files_FieldConst.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_FieldConst.o"
+    },
+    {
+      "name": "files/FieldEffect",
+      "target_path": "build/tu-targets/files_FieldEffect.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_FieldEffect.o"
+    },
+    {
+      "name": "files/FieldObject",
+      "target_path": "build/tu-targets/files_FieldObject.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_FieldObject.o"
+    },
+    {
+      "name": "files/FieldParam",
+      "target_path": "build/tu-targets/files_FieldParam.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_FieldParam.o"
+    },
+    {
+      "name": "files/FieldPlant",
+      "target_path": "build/tu-targets/files_FieldPlant.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_FieldPlant.o"
+    },
+    {
+      "name": "files/FieldRender",
+      "target_path": "build/tu-targets/files_FieldRender.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_FieldRender.o"
+    },
+    {
+      "name": "files/FieldScene",
+      "target_path": "build/tu-targets/files_FieldScene.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_FieldScene.o"
+    },
+    {
+      "name": "files/FieldShadow",
+      "target_path": "build/tu-targets/files_FieldShadow.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_FieldShadow.o"
+    },
+    {
+      "name": "files/FieldSky",
+      "target_path": "build/tu-targets/files_FieldSky.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_FieldSky.o"
+    },
+    {
+      "name": "files/FieldSound",
+      "target_path": "build/tu-targets/files_FieldSound.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_FieldSound.o"
+    },
+    {
+      "name": "files/FieldStack",
+      "target_path": "build/tu-targets/files_FieldStack.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_FieldStack.o"
+    },
+    {
+      "name": "files/FieldTrick",
+      "target_path": "build/tu-targets/files_FieldTrick.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_FieldTrick.o"
+    },
+    {
+      "name": "files/FieldVertex",
+      "target_path": "build/tu-targets/files_FieldVertex.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_FieldVertex.o"
+    },
+    {
+      "name": "files/FieldWeather",
+      "target_path": "build/tu-targets/files_FieldWeather.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_FieldWeather.o"
+    },
+    {
+      "name": "files/FieldWorld",
+      "target_path": "build/tu-targets/files_FieldWorld.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_FieldWorld.o"
+    },
+    {
+      "name": "files/FileDirectory",
+      "target_path": "build/tu-targets/files_FileDirectory.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_FileDirectory.o"
+    },
+    {
+      "name": "files/FileMenu",
+      "target_path": "build/tu-targets/files_FileMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_FileMenu.o"
+    },
+    {
+      "name": "files/FileMount",
+      "target_path": "build/tu-targets/files_FileMount.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_FileMount.o"
+    },
+    {
+      "name": "files/FileReader",
+      "target_path": "build/tu-targets/files_FileReader.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_FileReader.o"
+    },
+    {
+      "name": "files/Fin",
+      "target_path": "build/tu-targets/files_Fin.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Fin.o"
+    },
+    {
+      "name": "files/FirstEnterSequence",
+      "target_path": "build/tu-targets/files_FirstEnterSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_FirstEnterSequence.o"
+    },
+    {
+      "name": "files/FixedCamera",
+      "target_path": "build/tu-targets/files_FixedCamera.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_FixedCamera.o"
+    },
+    {
+      "name": "files/FlagManager",
+      "target_path": "build/tu-targets/files_FlagManager.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_FlagManager.o"
+    },
+    {
+      "name": "files/FlyingObject",
+      "target_path": "build/tu-targets/files_FlyingObject.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_FlyingObject.o"
+    },
+    {
+      "name": "files/Food",
+      "target_path": "build/tu-targets/files_Food.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Food.o"
+    },
+    {
+      "name": "files/FoodGemstoneSequence",
+      "target_path": "build/tu-targets/files_FoodGemstoneSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_FoodGemstoneSequence.o"
+    },
+    {
+      "name": "files/FoodSequence",
+      "target_path": "build/tu-targets/files_FoodSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_FoodSequence.o"
+    },
+    {
+      "name": "files/Force",
+      "target_path": "build/tu-targets/files_Force.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Force.o"
+    },
+    {
+      "name": "files/FortuneData",
+      "target_path": "build/tu-targets/files_FortuneData.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_FortuneData.o"
+    },
+    {
+      "name": "files/FrameManager",
+      "target_path": "build/tu-targets/files_FrameManager.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_FrameManager.o"
+    },
+    {
+      "name": "files/FreeMoveSequence",
+      "target_path": "build/tu-targets/files_FreeMoveSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_FreeMoveSequence.o"
+    },
+    {
+      "name": "files/GDForLive2D",
+      "target_path": "build/tu-targets/files_GDForLive2D.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GDForLive2D.o"
+    },
+    {
+      "name": "files/GameAlarm",
+      "target_path": "build/tu-targets/files_GameAlarm.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameAlarm.o"
+    },
+    {
+      "name": "files/GameBackupHeader",
+      "target_path": "build/tu-targets/files_GameBackupHeader.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameBackupHeader.o"
+    },
+    {
+      "name": "files/GameBackupHeaderManager",
+      "target_path": "build/tu-targets/files_GameBackupHeaderManager.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameBackupHeaderManager.o"
+    },
+    {
+      "name": "files/GameCamera",
+      "target_path": "build/tu-targets/files_GameCamera.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameCamera.o"
+    },
+    {
+      "name": "files/GameConfig",
+      "target_path": "build/tu-targets/files_GameConfig.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameConfig.o"
+    },
+    {
+      "name": "files/GameConfigMenu",
+      "target_path": "build/tu-targets/files_GameConfigMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameConfigMenu.o"
+    },
+    {
+      "name": "files/GameCursor",
+      "target_path": "build/tu-targets/files_GameCursor.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameCursor.o"
+    },
+    {
+      "name": "files/GameData",
+      "target_path": "build/tu-targets/files_GameData.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameData.o"
+    },
+    {
+      "name": "files/GameDebugFileMenu",
+      "target_path": "build/tu-targets/files_GameDebugFileMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameDebugFileMenu.o"
+    },
+    {
+      "name": "files/GameDebugFlagsMenu",
+      "target_path": "build/tu-targets/files_GameDebugFlagsMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameDebugFlagsMenu.o"
+    },
+    {
+      "name": "files/GameDebugGameSettingMenu",
+      "target_path": "build/tu-targets/files_GameDebugGameSettingMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameDebugGameSettingMenu.o"
+    },
+    {
+      "name": "files/GameDebugLinkExchangeMenu",
+      "target_path": "build/tu-targets/files_GameDebugLinkExchangeMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameDebugLinkExchangeMenu.o"
+    },
+    {
+      "name": "files/GameDebugMenu",
+      "target_path": "build/tu-targets/files_GameDebugMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameDebugMenu.o"
+    },
+    {
+      "name": "files/GameDebugRecordMenu",
+      "target_path": "build/tu-targets/files_GameDebugRecordMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameDebugRecordMenu.o"
+    },
+    {
+      "name": "files/GameDebugRefineMenu",
+      "target_path": "build/tu-targets/files_GameDebugRefineMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameDebugRefineMenu.o"
+    },
+    {
+      "name": "files/GameDebugShopStockMenu",
+      "target_path": "build/tu-targets/files_GameDebugShopStockMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameDebugShopStockMenu.o"
+    },
+    {
+      "name": "files/GameDebugStructMenu",
+      "target_path": "build/tu-targets/files_GameDebugStructMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameDebugStructMenu.o"
+    },
+    {
+      "name": "files/GameDebugTransporterItemMenu",
+      "target_path": "build/tu-targets/files_GameDebugTransporterItemMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameDebugTransporterItemMenu.o"
+    },
+    {
+      "name": "files/GameDebugTransporterMenu",
+      "target_path": "build/tu-targets/files_GameDebugTransporterMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameDebugTransporterMenu.o"
+    },
+    {
+      "name": "files/GameDebugUnitAiMenu",
+      "target_path": "build/tu-targets/files_GameDebugUnitAiMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameDebugUnitAiMenu.o"
+    },
+    {
+      "name": "files/GameDebugUnitChapterRelianceMenu",
+      "target_path": "build/tu-targets/files_GameDebugUnitChapterRelianceMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameDebugUnitChapterRelianceMenu.o"
+    },
+    {
+      "name": "files/GameDebugUnitCreateMenu",
+      "target_path": "build/tu-targets/files_GameDebugUnitCreateMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameDebugUnitCreateMenu.o"
+    },
+    {
+      "name": "files/GameDebugUnitEditMenu",
+      "target_path": "build/tu-targets/files_GameDebugUnitEditMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameDebugUnitEditMenu.o"
+    },
+    {
+      "name": "files/GameDebugUnitEnhanceMenu",
+      "target_path": "build/tu-targets/files_GameDebugUnitEnhanceMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameDebugUnitEnhanceMenu.o"
+    },
+    {
+      "name": "files/GameDebugUnitFamilyMenu",
+      "target_path": "build/tu-targets/files_GameDebugUnitFamilyMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameDebugUnitFamilyMenu.o"
+    },
+    {
+      "name": "files/GameDebugUnitItemMenu",
+      "target_path": "build/tu-targets/files_GameDebugUnitItemMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameDebugUnitItemMenu.o"
+    },
+    {
+      "name": "files/GameDebugUnitRelianceMenu",
+      "target_path": "build/tu-targets/files_GameDebugUnitRelianceMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameDebugUnitRelianceMenu.o"
+    },
+    {
+      "name": "files/GameDebugUnitSkillPoolMenu",
+      "target_path": "build/tu-targets/files_GameDebugUnitSkillPoolMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameDebugUnitSkillPoolMenu.o"
+    },
+    {
+      "name": "files/GameDebugVariablesMenu",
+      "target_path": "build/tu-targets/files_GameDebugVariablesMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameDebugVariablesMenu.o"
+    },
+    {
+      "name": "files/GameDialog",
+      "target_path": "build/tu-targets/files_GameDialog.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameDialog.o"
+    },
+    {
+      "name": "files/GameEffect",
+      "target_path": "build/tu-targets/files_GameEffect.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameEffect.o"
+    },
+    {
+      "name": "files/GameElapse",
+      "target_path": "build/tu-targets/files_GameElapse.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameElapse.o"
+    },
+    {
+      "name": "files/GameFileMenu",
+      "target_path": "build/tu-targets/files_GameFileMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameFileMenu.o"
+    },
+    {
+      "name": "files/GameFont",
+      "target_path": "build/tu-targets/files_GameFont.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameFont.o"
+    },
+    {
+      "name": "files/GameFontHelper",
+      "target_path": "build/tu-targets/files_GameFontHelper.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameFontHelper.o"
+    },
+    {
+      "name": "files/GameGraphicsUtil",
+      "target_path": "build/tu-targets/files_GameGraphicsUtil.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameGraphicsUtil.o"
+    },
+    {
+      "name": "files/GameHelp",
+      "target_path": "build/tu-targets/files_GameHelp.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameHelp.o"
+    },
+    {
+      "name": "files/GameInfoViewer",
+      "target_path": "build/tu-targets/files_GameInfoViewer.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameInfoViewer.o"
+    },
+    {
+      "name": "files/GameLinkData",
+      "target_path": "build/tu-targets/files_GameLinkData.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameLinkData.o"
+    },
+    {
+      "name": "files/GameListData",
+      "target_path": "build/tu-targets/files_GameListData.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameListData.o"
+    },
+    {
+      "name": "files/GameMenu",
+      "target_path": "build/tu-targets/files_GameMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameMenu.o"
+    },
+    {
+      "name": "files/GameMessage",
+      "target_path": "build/tu-targets/files_GameMessage.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameMessage.o"
+    },
+    {
+      "name": "files/GameOver",
+      "target_path": "build/tu-targets/files_GameOver.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameOver.o"
+    },
+    {
+      "name": "files/GamePacket",
+      "target_path": "build/tu-targets/files_GamePacket.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GamePacket.o"
+    },
+    {
+      "name": "files/GamePacketCastle",
+      "target_path": "build/tu-targets/files_GamePacketCastle.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GamePacketCastle.o"
+    },
+    {
+      "name": "files/GamePacketCastleMsg",
+      "target_path": "build/tu-targets/files_GamePacketCastleMsg.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GamePacketCastleMsg.o"
+    },
+    {
+      "name": "files/GameProfile",
+      "target_path": "build/tu-targets/files_GameProfile.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameProfile.o"
+    },
+    {
+      "name": "files/GameRealElapse",
+      "target_path": "build/tu-targets/files_GameRealElapse.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameRealElapse.o"
+    },
+    {
+      "name": "files/GameSharedTexture",
+      "target_path": "build/tu-targets/files_GameSharedTexture.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameSharedTexture.o"
+    },
+    {
+      "name": "files/GameSkip",
+      "target_path": "build/tu-targets/files_GameSkip.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameSkip.o"
+    },
+    {
+      "name": "files/GameSplitLargeFixedMenu",
+      "target_path": "build/tu-targets/files_GameSplitLargeFixedMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameSplitLargeFixedMenu.o"
+    },
+    {
+      "name": "files/GameSplitLargeMenu",
+      "target_path": "build/tu-targets/files_GameSplitLargeMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameSplitLargeMenu.o"
+    },
+    {
+      "name": "files/GameSplitMenu",
+      "target_path": "build/tu-targets/files_GameSplitMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameSplitMenu.o"
+    },
+    {
+      "name": "files/GameSplitWindow",
+      "target_path": "build/tu-targets/files_GameSplitWindow.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameSplitWindow.o"
+    },
+    {
+      "name": "files/GameTime",
+      "target_path": "build/tu-targets/files_GameTime.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameTime.o"
+    },
+    {
+      "name": "files/GameUserData",
+      "target_path": "build/tu-targets/files_GameUserData.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameUserData.o"
+    },
+    {
+      "name": "files/GameUserGlobalData",
+      "target_path": "build/tu-targets/files_GameUserGlobalData.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameUserGlobalData.o"
+    },
+    {
+      "name": "files/GameUserLinkExchange",
+      "target_path": "build/tu-targets/files_GameUserLinkExchange.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameUserLinkExchange.o"
+    },
+    {
+      "name": "files/GameUserLinkRating",
+      "target_path": "build/tu-targets/files_GameUserLinkRating.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameUserLinkRating.o"
+    },
+    {
+      "name": "files/GameWindow",
+      "target_path": "build/tu-targets/files_GameWindow.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameWindow.o"
+    },
+    {
+      "name": "files/Gemstone",
+      "target_path": "build/tu-targets/files_Gemstone.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Gemstone.o"
+    },
+    {
+      "name": "files/GemstoneSequence",
+      "target_path": "build/tu-targets/files_GemstoneSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GemstoneSequence.o"
+    },
+    {
+      "name": "files/GeoAttr",
+      "target_path": "build/tu-targets/files_GeoAttr.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GeoAttr.o"
+    },
+    {
+      "name": "files/GlobalFile",
+      "target_path": "build/tu-targets/files_GlobalFile.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GlobalFile.o"
+    },
+    {
+      "name": "files/Golem",
+      "target_path": "build/tu-targets/files_Golem.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Golem.o"
+    },
+    {
+      "name": "files/GraphicsException",
+      "target_path": "build/tu-targets/files_GraphicsException.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GraphicsException.o"
+    },
+    {
+      "name": "files/GraphicsMemory",
+      "target_path": "build/tu-targets/files_GraphicsMemory.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GraphicsMemory.o"
+    },
+    {
+      "name": "files/GridMap",
+      "target_path": "build/tu-targets/files_GridMap.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GridMap.o"
+    },
+    {
+      "name": "files/GroupMenu",
+      "target_path": "build/tu-targets/files_GroupMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GroupMenu.o"
+    },
+    {
+      "name": "files/GrowWindow",
+      "target_path": "build/tu-targets/files_GrowWindow.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GrowWindow.o"
+    },
+    {
+      "name": "files/HUDSprite",
+      "target_path": "build/tu-targets/files_HUDSprite.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_HUDSprite.o"
+    },
+    {
+      "name": "files/Handicap",
+      "target_path": "build/tu-targets/files_Handicap.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Handicap.o"
+    },
+    {
+      "name": "files/HeadActor",
+      "target_path": "build/tu-targets/files_HeadActor.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_HeadActor.o"
+    },
+    {
+      "name": "files/HeadTracker",
+      "target_path": "build/tu-targets/files_HeadTracker.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_HeadTracker.o"
+    },
+    {
+      "name": "files/HelpFrame",
+      "target_path": "build/tu-targets/files_HelpFrame.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_HelpFrame.o"
+    },
+    {
+      "name": "files/HitEffect",
+      "target_path": "build/tu-targets/files_HitEffect.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_HitEffect.o"
+    },
+    {
+      "name": "files/HpWindow",
+      "target_path": "build/tu-targets/files_HpWindow.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_HpWindow.o"
+    },
+    {
+      "name": "files/Icon",
+      "target_path": "build/tu-targets/files_Icon.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Icon.o"
+    },
+    {
+      "name": "files/IdentHolder",
+      "target_path": "build/tu-targets/files_IdentHolder.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_IdentHolder.o"
+    },
+    {
+      "name": "files/IndirectSound",
+      "target_path": "build/tu-targets/files_IndirectSound.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_IndirectSound.o"
+    },
+    {
+      "name": "files/IndividualSettingMenu",
+      "target_path": "build/tu-targets/files_IndividualSettingMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_IndividualSettingMenu.o"
+    },
+    {
+      "name": "files/InfoHelp",
+      "target_path": "build/tu-targets/files_InfoHelp.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_InfoHelp.o"
+    },
+    {
+      "name": "files/InfoUtil",
+      "target_path": "build/tu-targets/files_InfoUtil.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_InfoUtil.o"
+    },
+    {
+      "name": "files/Input",
+      "target_path": "build/tu-targets/files_Input.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Input.o"
+    },
+    {
+      "name": "files/Item",
+      "target_path": "build/tu-targets/files_Item.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Item.o"
+    },
+    {
+      "name": "files/ItemKind",
+      "target_path": "build/tu-targets/files_ItemKind.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_ItemKind.o"
+    },
+    {
+      "name": "files/Jail",
+      "target_path": "build/tu-targets/files_Jail.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Jail.o"
+    },
+    {
+      "name": "files/JailSequence",
+      "target_path": "build/tu-targets/files_JailSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_JailSequence.o"
+    },
+    {
+      "name": "files/Job",
+      "target_path": "build/tu-targets/files_Job.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Job.o"
+    },
+    {
+      "name": "files/JobIntroCamera",
+      "target_path": "build/tu-targets/files_JobIntroCamera.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_JobIntroCamera.o"
+    },
+    {
+      "name": "files/JobIntroSequence",
+      "target_path": "build/tu-targets/files_JobIntroSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_JobIntroSequence.o"
+    },
+    {
+      "name": "files/JoinSequence",
+      "target_path": "build/tu-targets/files_JoinSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_JoinSequence.o"
+    },
+    {
+      "name": "files/Kaneko",
+      "target_path": "build/tu-targets/files_Kaneko.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Kaneko.o"
+    },
+    {
+      "name": "files/LAppExpressionMotion",
+      "target_path": "build/tu-targets/files_LAppExpressionMotion.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LAppExpressionMotion.o"
+    },
+    {
+      "name": "files/Lang",
+      "target_path": "build/tu-targets/files_Lang.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Lang.o"
+    },
+    {
+      "name": "files/Layout",
+      "target_path": "build/tu-targets/files_Layout.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Layout.o"
+    },
+    {
+      "name": "files/LevelUpSequence",
+      "target_path": "build/tu-targets/files_LevelUpSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LevelUpSequence.o"
+    },
+    {
+      "name": "files/Lilith",
+      "target_path": "build/tu-targets/files_Lilith.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Lilith.o"
+    },
+    {
+      "name": "files/LilithFood",
+      "target_path": "build/tu-targets/files_LilithFood.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LilithFood.o"
+    },
+    {
+      "name": "files/LilithParam",
+      "target_path": "build/tu-targets/files_LilithParam.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LilithParam.o"
+    },
+    {
+      "name": "files/LilithSequence",
+      "target_path": "build/tu-targets/files_LilithSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LilithSequence.o"
+    },
+    {
+      "name": "files/LinkAccessorySequence",
+      "target_path": "build/tu-targets/files_LinkAccessorySequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkAccessorySequence.o"
+    },
+    {
+      "name": "files/LinkAutoConnect",
+      "target_path": "build/tu-targets/files_LinkAutoConnect.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkAutoConnect.o"
+    },
+    {
+      "name": "files/LinkBossSeq",
+      "target_path": "build/tu-targets/files_LinkBossSeq.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkBossSeq.o"
+    },
+    {
+      "name": "files/LinkCastleConstants",
+      "target_path": "build/tu-targets/files_LinkCastleConstants.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkCastleConstants.o"
+    },
+    {
+      "name": "files/LinkCastleDataHolder",
+      "target_path": "build/tu-targets/files_LinkCastleDataHolder.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkCastleDataHolder.o"
+    },
+    {
+      "name": "files/LinkCastleDataStoreCache",
+      "target_path": "build/tu-targets/files_LinkCastleDataStoreCache.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkCastleDataStoreCache.o"
+    },
+    {
+      "name": "files/LinkCastleDataStoreCacheDataId",
+      "target_path": "build/tu-targets/files_LinkCastleDataStoreCacheDataId.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkCastleDataStoreCacheDataId.o"
+    },
+    {
+      "name": "files/LinkCastleDataStoreCachePrincipalId",
+      "target_path": "build/tu-targets/files_LinkCastleDataStoreCachePrincipalId.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkCastleDataStoreCachePrincipalId.o"
+    },
+    {
+      "name": "files/LinkCastleDataStoreCacheSearch",
+      "target_path": "build/tu-targets/files_LinkCastleDataStoreCacheSearch.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkCastleDataStoreCacheSearch.o"
+    },
+    {
+      "name": "files/LinkCastleDataStoreDispatch",
+      "target_path": "build/tu-targets/files_LinkCastleDataStoreDispatch.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkCastleDataStoreDispatch.o"
+    },
+    {
+      "name": "files/LinkCastleDataStoreMetaInfo",
+      "target_path": "build/tu-targets/files_LinkCastleDataStoreMetaInfo.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkCastleDataStoreMetaInfo.o"
+    },
+    {
+      "name": "files/LinkCastleDataStoreMsg",
+      "target_path": "build/tu-targets/files_LinkCastleDataStoreMsg.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkCastleDataStoreMsg.o"
+    },
+    {
+      "name": "files/LinkCastleDataStorePost",
+      "target_path": "build/tu-targets/files_LinkCastleDataStorePost.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkCastleDataStorePost.o"
+    },
+    {
+      "name": "files/LinkCastleDataStoreRate",
+      "target_path": "build/tu-targets/files_LinkCastleDataStoreRate.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkCastleDataStoreRate.o"
+    },
+    {
+      "name": "files/LinkCastleDataStoreSearch",
+      "target_path": "build/tu-targets/files_LinkCastleDataStoreSearch.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkCastleDataStoreSearch.o"
+    },
+    {
+      "name": "files/LinkCastleDataStoreTags",
+      "target_path": "build/tu-targets/files_LinkCastleDataStoreTags.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkCastleDataStoreTags.o"
+    },
+    {
+      "name": "files/LinkCastleMsgHolder",
+      "target_path": "build/tu-targets/files_LinkCastleMsgHolder.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkCastleMsgHolder.o"
+    },
+    {
+      "name": "files/LinkCastleStream",
+      "target_path": "build/tu-targets/files_LinkCastleStream.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkCastleStream.o"
+    },
+    {
+      "name": "files/LinkCecData",
+      "target_path": "build/tu-targets/files_LinkCecData.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkCecData.o"
+    },
+    {
+      "name": "files/LinkCecHelper",
+      "target_path": "build/tu-targets/files_LinkCecHelper.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkCecHelper.o"
+    },
+    {
+      "name": "files/LinkCecSeq",
+      "target_path": "build/tu-targets/files_LinkCecSeq.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkCecSeq.o"
+    },
+    {
+      "name": "files/LinkEcManagementAppData",
+      "target_path": "build/tu-targets/files_LinkEcManagementAppData.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkEcManagementAppData.o"
+    },
+    {
+      "name": "files/LinkEcManagementContentsMenu",
+      "target_path": "build/tu-targets/files_LinkEcManagementContentsMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkEcManagementContentsMenu.o"
+    },
+    {
+      "name": "files/LinkEcManagementDeleteSequence",
+      "target_path": "build/tu-targets/files_LinkEcManagementDeleteSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkEcManagementDeleteSequence.o"
+    },
+    {
+      "name": "files/LinkEcManagementRedownloadAllSequence",
+      "target_path": "build/tu-targets/files_LinkEcManagementRedownloadAllSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkEcManagementRedownloadAllSequence.o"
+    },
+    {
+      "name": "files/LinkEcManagementRedownloadSequence",
+      "target_path": "build/tu-targets/files_LinkEcManagementRedownloadSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkEcManagementRedownloadSequence.o"
+    },
+    {
+      "name": "files/LinkEcPlayContentsMenu",
+      "target_path": "build/tu-targets/files_LinkEcPlayContentsMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkEcPlayContentsMenu.o"
+    },
+    {
+      "name": "files/LinkEcPlaySequence",
+      "target_path": "build/tu-targets/files_LinkEcPlaySequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkEcPlaySequence.o"
+    },
+    {
+      "name": "files/LinkEcPurchaseAppData",
+      "target_path": "build/tu-targets/files_LinkEcPurchaseAppData.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkEcPurchaseAppData.o"
+    },
+    {
+      "name": "files/LinkEcPurchaseAttribute",
+      "target_path": "build/tu-targets/files_LinkEcPurchaseAttribute.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkEcPurchaseAttribute.o"
+    },
+    {
+      "name": "files/LinkEcPurchaseBalance",
+      "target_path": "build/tu-targets/files_LinkEcPurchaseBalance.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkEcPurchaseBalance.o"
+    },
+    {
+      "name": "files/LinkEcPurchaseBalanceSequence",
+      "target_path": "build/tu-targets/files_LinkEcPurchaseBalanceSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkEcPurchaseBalanceSequence.o"
+    },
+    {
+      "name": "files/LinkEcPurchaseButton",
+      "target_path": "build/tu-targets/files_LinkEcPurchaseButton.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkEcPurchaseButton.o"
+    },
+    {
+      "name": "files/LinkEcPurchaseCondition",
+      "target_path": "build/tu-targets/files_LinkEcPurchaseCondition.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkEcPurchaseCondition.o"
+    },
+    {
+      "name": "files/LinkEcPurchaseContentInfoLister",
+      "target_path": "build/tu-targets/files_LinkEcPurchaseContentInfoLister.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkEcPurchaseContentInfoLister.o"
+    },
+    {
+      "name": "files/LinkEcPurchaseDialog",
+      "target_path": "build/tu-targets/files_LinkEcPurchaseDialog.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkEcPurchaseDialog.o"
+    },
+    {
+      "name": "files/LinkEcPurchaseItemInfo",
+      "target_path": "build/tu-targets/files_LinkEcPurchaseItemInfo.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkEcPurchaseItemInfo.o"
+    },
+    {
+      "name": "files/LinkEcPurchaseListContentSetsSequence",
+      "target_path": "build/tu-targets/files_LinkEcPurchaseListContentSetsSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkEcPurchaseListContentSetsSequence.o"
+    },
+    {
+      "name": "files/LinkEcPurchasePreparationSequence",
+      "target_path": "build/tu-targets/files_LinkEcPurchasePreparationSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkEcPurchasePreparationSequence.o"
+    },
+    {
+      "name": "files/LinkEcPurchasePurchaseContentSetSequence",
+      "target_path": "build/tu-targets/files_LinkEcPurchasePurchaseContentSetSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkEcPurchasePurchaseContentSetSequence.o"
+    },
+    {
+      "name": "files/LinkEcPurchaseRedeemSequence",
+      "target_path": "build/tu-targets/files_LinkEcPurchaseRedeemSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkEcPurchaseRedeemSequence.o"
+    },
+    {
+      "name": "files/LinkEcPurchaseRedownloadContentSequence",
+      "target_path": "build/tu-targets/files_LinkEcPurchaseRedownloadContentSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkEcPurchaseRedownloadContentSequence.o"
+    },
+    {
+      "name": "files/LinkEcPurchaseSdEjectedSequence",
+      "target_path": "build/tu-targets/files_LinkEcPurchaseSdEjectedSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkEcPurchaseSdEjectedSequence.o"
+    },
+    {
+      "name": "files/LinkEcPurchaseSelectItemSequence",
+      "target_path": "build/tu-targets/files_LinkEcPurchaseSelectItemSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkEcPurchaseSelectItemSequence.o"
+    },
+    {
+      "name": "files/LinkEcPurchaseSelectModeSequence",
+      "target_path": "build/tu-targets/files_LinkEcPurchaseSelectModeSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkEcPurchaseSelectModeSequence.o"
+    },
+    {
+      "name": "files/LinkEcPurchaseSequence",
+      "target_path": "build/tu-targets/files_LinkEcPurchaseSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkEcPurchaseSequence.o"
+    },
+    {
+      "name": "files/LinkEcPurchaseStartupSequence",
+      "target_path": "build/tu-targets/files_LinkEcPurchaseStartupSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkEcPurchaseStartupSequence.o"
+    },
+    {
+      "name": "files/LinkEcSescmnErrorHandling",
+      "target_path": "build/tu-targets/files_LinkEcSescmnErrorHandling.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkEcSescmnErrorHandling.o"
+    },
+    {
+      "name": "files/LinkEcSescmnFunctions",
+      "target_path": "build/tu-targets/files_LinkEcSescmnFunctions.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkEcSescmnFunctions.o"
+    },
+    {
+      "name": "files/LinkEcSescmnProcBase",
+      "target_path": "build/tu-targets/files_LinkEcSescmnProcBase.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkEcSescmnProcBase.o"
+    },
+    {
+      "name": "files/LinkEcSescmnSdHandling",
+      "target_path": "build/tu-targets/files_LinkEcSescmnSdHandling.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkEcSescmnSdHandling.o"
+    },
+    {
+      "name": "files/LinkEcSescmnSequence",
+      "target_path": "build/tu-targets/files_LinkEcSescmnSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkEcSescmnSequence.o"
+    },
+    {
+      "name": "files/LinkEcUtil",
+      "target_path": "build/tu-targets/files_LinkEcUtil.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkEcUtil.o"
+    },
+    {
+      "name": "files/LinkErrorReport",
+      "target_path": "build/tu-targets/files_LinkErrorReport.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkErrorReport.o"
+    },
+    {
+      "name": "files/LinkFriends",
+      "target_path": "build/tu-targets/files_LinkFriends.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkFriends.o"
+    },
+    {
+      "name": "files/LinkHttp",
+      "target_path": "build/tu-targets/files_LinkHttp.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkHttp.o"
+    },
+    {
+      "name": "files/LinkMatchCommon",
+      "target_path": "build/tu-targets/files_LinkMatchCommon.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkMatchCommon.o"
+    },
+    {
+      "name": "files/LinkMatchWiFiSequence",
+      "target_path": "build/tu-targets/files_LinkMatchWiFiSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkMatchWiFiSequence.o"
+    },
+    {
+      "name": "files/LinkNexCommon",
+      "target_path": "build/tu-targets/files_LinkNexCommon.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkNexCommon.o"
+    },
+    {
+      "name": "files/LinkNexDataStore",
+      "target_path": "build/tu-targets/files_LinkNexDataStore.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkNexDataStore.o"
+    },
+    {
+      "name": "files/LinkNexExpHeap",
+      "target_path": "build/tu-targets/files_LinkNexExpHeap.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkNexExpHeap.o"
+    },
+    {
+      "name": "files/LinkNexMatchmake",
+      "target_path": "build/tu-targets/files_LinkNexMatchmake.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkNexMatchmake.o"
+    },
+    {
+      "name": "files/LinkNexMemory",
+      "target_path": "build/tu-targets/files_LinkNexMemory.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkNexMemory.o"
+    },
+    {
+      "name": "files/LinkPlayReport",
+      "target_path": "build/tu-targets/files_LinkPlayReport.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkPlayReport.o"
+    },
+    {
+      "name": "files/LinkPresent",
+      "target_path": "build/tu-targets/files_LinkPresent.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkPresent.o"
+    },
+    {
+      "name": "files/LinkSeqUtil",
+      "target_path": "build/tu-targets/files_LinkSeqUtil.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkSeqUtil.o"
+    },
+    {
+      "name": "files/LinkSocket",
+      "target_path": "build/tu-targets/files_LinkSocket.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkSocket.o"
+    },
+    {
+      "name": "files/LinkThreadStack",
+      "target_path": "build/tu-targets/files_LinkThreadStack.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkThreadStack.o"
+    },
+    {
+      "name": "files/Live2DData",
+      "target_path": "build/tu-targets/files_Live2DData.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Live2DData.o"
+    },
+    {
+      "name": "files/Live2DDefine",
+      "target_path": "build/tu-targets/files_Live2DDefine.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Live2DDefine.o"
+    },
+    {
+      "name": "files/Live2DFaceCoodinater",
+      "target_path": "build/tu-targets/files_Live2DFaceCoodinater.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Live2DFaceCoodinater.o"
+    },
+    {
+      "name": "files/Live2DHairPhysics",
+      "target_path": "build/tu-targets/files_Live2DHairPhysics.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Live2DHairPhysics.o"
+    },
+    {
+      "name": "files/Live2DHeart",
+      "target_path": "build/tu-targets/files_Live2DHeart.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Live2DHeart.o"
+    },
+    {
+      "name": "files/Live2DModelManager",
+      "target_path": "build/tu-targets/files_Live2DModelManager.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Live2DModelManager.o"
+    },
+    {
+      "name": "files/Live2DTouch",
+      "target_path": "build/tu-targets/files_Live2DTouch.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Live2DTouch.o"
+    },
+    {
+      "name": "files/Live2DVoice",
+      "target_path": "build/tu-targets/files_Live2DVoice.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Live2DVoice.o"
+    },
+    {
+      "name": "files/Log",
+      "target_path": "build/tu-targets/files_Log.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Log.o"
+    },
+    {
+      "name": "files/Lottery",
+      "target_path": "build/tu-targets/files_Lottery.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Lottery.o"
+    },
+    {
+      "name": "files/Main",
+      "target_path": "build/tu-targets/files_Main.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Main.o"
+    },
+    {
+      "name": "files/Map",
+      "target_path": "build/tu-targets/files_Map.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Map.o"
+    },
+    {
+      "name": "files/MapBattleCalculator",
+      "target_path": "build/tu-targets/files_MapBattleCalculator.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapBattleCalculator.o"
+    },
+    {
+      "name": "files/MapBattleInfo",
+      "target_path": "build/tu-targets/files_MapBattleInfo.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapBattleInfo.o"
+    },
+    {
+      "name": "files/MapBattleInfoWindow",
+      "target_path": "build/tu-targets/files_MapBattleInfoWindow.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapBattleInfoWindow.o"
+    },
+    {
+      "name": "files/MapBinder",
+      "target_path": "build/tu-targets/files_MapBinder.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapBinder.o"
+    },
+    {
+      "name": "files/MapCamera",
+      "target_path": "build/tu-targets/files_MapCamera.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapCamera.o"
+    },
+    {
+      "name": "files/MapConfig",
+      "target_path": "build/tu-targets/files_MapConfig.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapConfig.o"
+    },
+    {
+      "name": "files/MapCursor",
+      "target_path": "build/tu-targets/files_MapCursor.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapCursor.o"
+    },
+    {
+      "name": "files/MapDebug",
+      "target_path": "build/tu-targets/files_MapDebug.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapDebug.o"
+    },
+    {
+      "name": "files/MapDebugAutoInputMenu",
+      "target_path": "build/tu-targets/files_MapDebugAutoInputMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapDebugAutoInputMenu.o"
+    },
+    {
+      "name": "files/MapDebugConfigMenu",
+      "target_path": "build/tu-targets/files_MapDebugConfigMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapDebugConfigMenu.o"
+    },
+    {
+      "name": "files/MapDebugDisposMenu",
+      "target_path": "build/tu-targets/files_MapDebugDisposMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapDebugDisposMenu.o"
+    },
+    {
+      "name": "files/MapDebugForceMenu",
+      "target_path": "build/tu-targets/files_MapDebugForceMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapDebugForceMenu.o"
+    },
+    {
+      "name": "files/MapDebugForceUnitMenu",
+      "target_path": "build/tu-targets/files_MapDebugForceUnitMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapDebugForceUnitMenu.o"
+    },
+    {
+      "name": "files/MapDebugSequence",
+      "target_path": "build/tu-targets/files_MapDebugSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapDebugSequence.o"
+    },
+    {
+      "name": "files/MapDebugSequenceFreeCamera",
+      "target_path": "build/tu-targets/files_MapDebugSequenceFreeCamera.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapDebugSequenceFreeCamera.o"
+    },
+    {
+      "name": "files/MapDebugTerrain",
+      "target_path": "build/tu-targets/files_MapDebugTerrain.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapDebugTerrain.o"
+    },
+    {
+      "name": "files/MapDebugTrickMenu",
+      "target_path": "build/tu-targets/files_MapDebugTrickMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapDebugTrickMenu.o"
+    },
+    {
+      "name": "files/MapDebugUnitCreateMenu",
+      "target_path": "build/tu-targets/files_MapDebugUnitCreateMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapDebugUnitCreateMenu.o"
+    },
+    {
+      "name": "files/MapDeploy",
+      "target_path": "build/tu-targets/files_MapDeploy.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapDeploy.o"
+    },
+    {
+      "name": "files/MapDialog",
+      "target_path": "build/tu-targets/files_MapDialog.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapDialog.o"
+    },
+    {
+      "name": "files/MapDoubleInfoWindow",
+      "target_path": "build/tu-targets/files_MapDoubleInfoWindow.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapDoubleInfoWindow.o"
+    },
+    {
+      "name": "files/MapDraw",
+      "target_path": "build/tu-targets/files_MapDraw.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapDraw.o"
+    },
+    {
+      "name": "files/MapEffect",
+      "target_path": "build/tu-targets/files_MapEffect.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapEffect.o"
+    },
+    {
+      "name": "files/MapEntrustCancelInfo",
+      "target_path": "build/tu-targets/files_MapEntrustCancelInfo.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapEntrustCancelInfo.o"
+    },
+    {
+      "name": "files/MapGradation",
+      "target_path": "build/tu-targets/files_MapGradation.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapGradation.o"
+    },
+    {
+      "name": "files/MapHpWindow",
+      "target_path": "build/tu-targets/files_MapHpWindow.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapHpWindow.o"
+    },
+    {
+      "name": "files/MapImage",
+      "target_path": "build/tu-targets/files_MapImage.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapImage.o"
+    },
+    {
+      "name": "files/MapIntermediate",
+      "target_path": "build/tu-targets/files_MapIntermediate.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapIntermediate.o"
+    },
+    {
+      "name": "files/MapItemHelper",
+      "target_path": "build/tu-targets/files_MapItemHelper.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapItemHelper.o"
+    },
+    {
+      "name": "files/MapItemInfoWindow",
+      "target_path": "build/tu-targets/files_MapItemInfoWindow.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapItemInfoWindow.o"
+    },
+    {
+      "name": "files/MapItemMenu",
+      "target_path": "build/tu-targets/files_MapItemMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapItemMenu.o"
+    },
+    {
+      "name": "files/MapLinkExchange",
+      "target_path": "build/tu-targets/files_MapLinkExchange.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapLinkExchange.o"
+    },
+    {
+      "name": "files/MapMind",
+      "target_path": "build/tu-targets/files_MapMind.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapMind.o"
+    },
+    {
+      "name": "files/MapNoticeWindow",
+      "target_path": "build/tu-targets/files_MapNoticeWindow.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapNoticeWindow.o"
+    },
+    {
+      "name": "files/MapPacket",
+      "target_path": "build/tu-targets/files_MapPacket.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapPacket.o"
+    },
+    {
+      "name": "files/MapRender",
+      "target_path": "build/tu-targets/files_MapRender.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapRender.o"
+    },
+    {
+      "name": "files/MapRoute",
+      "target_path": "build/tu-targets/files_MapRoute.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapRoute.o"
+    },
+    {
+      "name": "files/MapSender",
+      "target_path": "build/tu-targets/files_MapSender.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapSender.o"
+    },
+    {
+      "name": "files/MapSequenceBattleCommon",
+      "target_path": "build/tu-targets/files_MapSequenceBattleCommon.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapSequenceBattleCommon.o"
+    },
+    {
+      "name": "files/MapSequenceCannon",
+      "target_path": "build/tu-targets/files_MapSequenceCannon.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapSequenceCannon.o"
+    },
+    {
+      "name": "files/MapSequenceCompleteEffect",
+      "target_path": "build/tu-targets/files_MapSequenceCompleteEffect.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapSequenceCompleteEffect.o"
+    },
+    {
+      "name": "files/MapSequenceDance",
+      "target_path": "build/tu-targets/files_MapSequenceDance.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapSequenceDance.o"
+    },
+    {
+      "name": "files/MapSequenceFixed",
+      "target_path": "build/tu-targets/files_MapSequenceFixed.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapSequenceFixed.o"
+    },
+    {
+      "name": "files/MapSequenceInformal",
+      "target_path": "build/tu-targets/files_MapSequenceInformal.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapSequenceInformal.o"
+    },
+    {
+      "name": "files/MapSequenceItem",
+      "target_path": "build/tu-targets/files_MapSequenceItem.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapSequenceItem.o"
+    },
+    {
+      "name": "files/MapSequenceMindHelper",
+      "target_path": "build/tu-targets/files_MapSequenceMindHelper.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapSequenceMindHelper.o"
+    },
+    {
+      "name": "files/MapSequencePhoenix",
+      "target_path": "build/tu-targets/files_MapSequencePhoenix.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapSequencePhoenix.o"
+    },
+    {
+      "name": "files/MapSequenceTargetSelect",
+      "target_path": "build/tu-targets/files_MapSequenceTargetSelect.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapSequenceTargetSelect.o"
+    },
+    {
+      "name": "files/MapSequenceTemporarySave",
+      "target_path": "build/tu-targets/files_MapSequenceTemporarySave.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapSequenceTemporarySave.o"
+    },
+    {
+      "name": "files/MapSequenceWinRule",
+      "target_path": "build/tu-targets/files_MapSequenceWinRule.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapSequenceWinRule.o"
+    },
+    {
+      "name": "files/MapSharedTexture",
+      "target_path": "build/tu-targets/files_MapSharedTexture.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapSharedTexture.o"
+    },
+    {
+      "name": "files/MapSortieCommand",
+      "target_path": "build/tu-targets/files_MapSortieCommand.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapSortieCommand.o"
+    },
+    {
+      "name": "files/MapSortieEndDialog",
+      "target_path": "build/tu-targets/files_MapSortieEndDialog.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapSortieEndDialog.o"
+    },
+    {
+      "name": "files/MapSoundMonitor",
+      "target_path": "build/tu-targets/files_MapSoundMonitor.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapSoundMonitor.o"
+    },
+    {
+      "name": "files/MapSoundUtil",
+      "target_path": "build/tu-targets/files_MapSoundUtil.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapSoundUtil.o"
+    },
+    {
+      "name": "files/MapSystemMenu",
+      "target_path": "build/tu-targets/files_MapSystemMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapSystemMenu.o"
+    },
+    {
+      "name": "files/MapTarget",
+      "target_path": "build/tu-targets/files_MapTarget.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapTarget.o"
+    },
+    {
+      "name": "files/MapTargetInfoWindow",
+      "target_path": "build/tu-targets/files_MapTargetInfoWindow.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapTargetInfoWindow.o"
+    },
+    {
+      "name": "files/MapTerrainInfo",
+      "target_path": "build/tu-targets/files_MapTerrainInfo.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapTerrainInfo.o"
+    },
+    {
+      "name": "files/MapTrick",
+      "target_path": "build/tu-targets/files_MapTrick.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapTrick.o"
+    },
+    {
+      "name": "files/MapTrickConst",
+      "target_path": "build/tu-targets/files_MapTrickConst.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapTrickConst.o"
+    },
+    {
+      "name": "files/MapTrickData",
+      "target_path": "build/tu-targets/files_MapTrickData.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapTrickData.o"
+    },
+    {
+      "name": "files/MapTrickEnumerator",
+      "target_path": "build/tu-targets/files_MapTrickEnumerator.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapTrickEnumerator.o"
+    },
+    {
+      "name": "files/MapUnitCommand",
+      "target_path": "build/tu-targets/files_MapUnitCommand.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapUnitCommand.o"
+    },
+    {
+      "name": "files/MapVersusEnemyPhase",
+      "target_path": "build/tu-targets/files_MapVersusEnemyPhase.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapVersusEnemyPhase.o"
+    },
+    {
+      "name": "files/MapWorld",
+      "target_path": "build/tu-targets/files_MapWorld.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapWorld.o"
+    },
+    {
+      "name": "files/MemModMenu",
+      "target_path": "build/tu-targets/files_MemModMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MemModMenu.o"
+    },
+    {
+      "name": "files/Memory",
+      "target_path": "build/tu-targets/files_Memory.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Memory.o"
+    },
+    {
+      "name": "files/Mess",
+      "target_path": "build/tu-targets/files_Mess.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Mess.o"
+    },
+    {
+      "name": "files/MessageCardListMenu",
+      "target_path": "build/tu-targets/files_MessageCardListMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MessageCardListMenu.o"
+    },
+    {
+      "name": "files/MessageContainer",
+      "target_path": "build/tu-targets/files_MessageContainer.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MessageContainer.o"
+    },
+    {
+      "name": "files/MiniMap",
+      "target_path": "build/tu-targets/files_MiniMap.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MiniMap.o"
+    },
+    {
+      "name": "files/MiniMapInfo",
+      "target_path": "build/tu-targets/files_MiniMapInfo.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MiniMapInfo.o"
+    },
+    {
+      "name": "files/ModParamsMenu",
+      "target_path": "build/tu-targets/files_ModParamsMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_ModParamsMenu.o"
+    },
+    {
+      "name": "files/ModelState",
+      "target_path": "build/tu-targets/files_ModelState.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_ModelState.o"
+    },
+    {
+      "name": "files/MoneyWindow",
+      "target_path": "build/tu-targets/files_MoneyWindow.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MoneyWindow.o"
+    },
+    {
+      "name": "files/Move",
+      "target_path": "build/tu-targets/files_Move.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Move.o"
+    },
+    {
+      "name": "files/MovieBGM",
+      "target_path": "build/tu-targets/files_MovieBGM.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MovieBGM.o"
+    },
+    {
+      "name": "files/MovieLogoData",
+      "target_path": "build/tu-targets/files_MovieLogoData.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MovieLogoData.o"
+    },
+    {
+      "name": "files/MovieSubtitle",
+      "target_path": "build/tu-targets/files_MovieSubtitle.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MovieSubtitle.o"
+    },
+    {
+      "name": "files/MovieThread",
+      "target_path": "build/tu-targets/files_MovieThread.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MovieThread.o"
+    },
+    {
+      "name": "files/MovieViewer",
+      "target_path": "build/tu-targets/files_MovieViewer.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MovieViewer.o"
+    },
+    {
+      "name": "files/Murakami",
+      "target_path": "build/tu-targets/files_Murakami.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Murakami.o"
+    },
+    {
+      "name": "files/Museum",
+      "target_path": "build/tu-targets/files_Museum.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Museum.o"
+    },
+    {
+      "name": "files/MyUnitEditData",
+      "target_path": "build/tu-targets/files_MyUnitEditData.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MyUnitEditData.o"
+    },
+    {
+      "name": "files/NameWindow",
+      "target_path": "build/tu-targets/files_NameWindow.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_NameWindow.o"
+    },
+    {
+      "name": "files/OpenSpace",
+      "target_path": "build/tu-targets/files_OpenSpace.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_OpenSpace.o"
+    },
+    {
+      "name": "files/OpenSpaceBoardMenu",
+      "target_path": "build/tu-targets/files_OpenSpaceBoardMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_OpenSpaceBoardMenu.o"
+    },
+    {
+      "name": "files/Opening",
+      "target_path": "build/tu-targets/files_Opening.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Opening.o"
+    },
+    {
+      "name": "files/Owner",
+      "target_path": "build/tu-targets/files_Owner.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Owner.o"
+    },
+    {
+      "name": "files/PVtx",
+      "target_path": "build/tu-targets/files_PVtx.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_PVtx.o"
+    },
+    {
+      "name": "files/ParticleMan",
+      "target_path": "build/tu-targets/files_ParticleMan.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_ParticleMan.o"
+    },
+    {
+      "name": "files/Path",
+      "target_path": "build/tu-targets/files_Path.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Path.o"
+    },
+    {
+      "name": "files/People",
+      "target_path": "build/tu-targets/files_People.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_People.o"
+    },
+    {
+      "name": "files/PeopleTalkSequence",
+      "target_path": "build/tu-targets/files_PeopleTalkSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_PeopleTalkSequence.o"
+    },
+    {
+      "name": "files/Perf",
+      "target_path": "build/tu-targets/files_Perf.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Perf.o"
+    },
+    {
+      "name": "files/Person",
+      "target_path": "build/tu-targets/files_Person.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Person.o"
+    },
+    {
+      "name": "files/Personality",
+      "target_path": "build/tu-targets/files_Personality.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Personality.o"
+    },
+    {
+      "name": "files/PicaDumpString",
+      "target_path": "build/tu-targets/files_PicaDumpString.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_PicaDumpString.o"
+    },
+    {
+      "name": "files/PicaHelper",
+      "target_path": "build/tu-targets/files_PicaHelper.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_PicaHelper.o"
+    },
+    {
+      "name": "files/PlantFactory",
+      "target_path": "build/tu-targets/files_PlantFactory.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_PlantFactory.o"
+    },
+    {
+      "name": "files/PlayDataExporter",
+      "target_path": "build/tu-targets/files_PlayDataExporter.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_PlayDataExporter.o"
+    },
+    {
+      "name": "files/Prim",
+      "target_path": "build/tu-targets/files_Prim.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Prim.o"
+    },
+    {
+      "name": "files/PrimCallback",
+      "target_path": "build/tu-targets/files_PrimCallback.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_PrimCallback.o"
+    },
+    {
+      "name": "files/PrimContext",
+      "target_path": "build/tu-targets/files_PrimContext.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_PrimContext.o"
+    },
+    {
+      "name": "files/PrimState",
+      "target_path": "build/tu-targets/files_PrimState.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_PrimState.o"
+    },
+    {
+      "name": "files/ProcGameInfo",
+      "target_path": "build/tu-targets/files_ProcGameInfo.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_ProcGameInfo.o"
+    },
+    {
+      "name": "files/ProcLayout",
+      "target_path": "build/tu-targets/files_ProcLayout.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_ProcLayout.o"
+    },
+    {
+      "name": "files/QuadTree",
+      "target_path": "build/tu-targets/files_QuadTree.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_QuadTree.o"
+    },
+    {
+      "name": "files/RadialBlur",
+      "target_path": "build/tu-targets/files_RadialBlur.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_RadialBlur.o"
+    },
+    {
+      "name": "files/RadialBlurCtrl",
+      "target_path": "build/tu-targets/files_RadialBlurCtrl.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_RadialBlurCtrl.o"
+    },
+    {
+      "name": "files/Random",
+      "target_path": "build/tu-targets/files_Random.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Random.o"
+    },
+    {
+      "name": "files/Refine",
+      "target_path": "build/tu-targets/files_Refine.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Refine.o"
+    },
+    {
+      "name": "files/RefineSequence",
+      "target_path": "build/tu-targets/files_RefineSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_RefineSequence.o"
+    },
+    {
+      "name": "files/Reliance",
+      "target_path": "build/tu-targets/files_Reliance.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Reliance.o"
+    },
+    {
+      "name": "files/RelianceTalkSequence",
+      "target_path": "build/tu-targets/files_RelianceTalkSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_RelianceTalkSequence.o"
+    },
+    {
+      "name": "files/ResAccessories",
+      "target_path": "build/tu-targets/files_ResAccessories.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_ResAccessories.o"
+    },
+    {
+      "name": "files/ResHolder",
+      "target_path": "build/tu-targets/files_ResHolder.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_ResHolder.o"
+    },
+    {
+      "name": "files/ResName",
+      "target_path": "build/tu-targets/files_ResName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_ResName.o"
+    },
+    {
+      "name": "files/Resource",
+      "target_path": "build/tu-targets/files_Resource.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Resource.o"
+    },
+    {
+      "name": "files/RootAnim",
+      "target_path": "build/tu-targets/files_RootAnim.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_RootAnim.o"
+    },
+    {
+      "name": "files/Route",
+      "target_path": "build/tu-targets/files_Route.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Route.o"
+    },
+    {
+      "name": "files/SceneLight",
+      "target_path": "build/tu-targets/files_SceneLight.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_SceneLight.o"
+    },
+    {
+      "name": "files/SceneNode",
+      "target_path": "build/tu-targets/files_SceneNode.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_SceneNode.o"
+    },
+    {
+      "name": "files/SceneSystem",
+      "target_path": "build/tu-targets/files_SceneSystem.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_SceneSystem.o"
+    },
+    {
+      "name": "files/ScreenShot",
+      "target_path": "build/tu-targets/files_ScreenShot.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_ScreenShot.o"
+    },
+    {
+      "name": "files/ScrollText",
+      "target_path": "build/tu-targets/files_ScrollText.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_ScrollText.o"
+    },
+    {
+      "name": "files/SequenceSoundTest",
+      "target_path": "build/tu-targets/files_SequenceSoundTest.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_SequenceSoundTest.o"
+    },
+    {
+      "name": "files/Shader",
+      "target_path": "build/tu-targets/files_Shader.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Shader.o"
+    },
+    {
+      "name": "files/ShadowActor",
+      "target_path": "build/tu-targets/files_ShadowActor.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_ShadowActor.o"
+    },
+    {
+      "name": "files/ShadowGauss",
+      "target_path": "build/tu-targets/files_ShadowGauss.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_ShadowGauss.o"
+    },
+    {
+      "name": "files/Shop",
+      "target_path": "build/tu-targets/files_Shop.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Shop.o"
+    },
+    {
+      "name": "files/ShopData",
+      "target_path": "build/tu-targets/files_ShopData.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_ShopData.o"
+    },
+    {
+      "name": "files/ShopSequence",
+      "target_path": "build/tu-targets/files_ShopSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_ShopSequence.o"
+    },
+    {
+      "name": "files/ShortTalkFactory",
+      "target_path": "build/tu-targets/files_ShortTalkFactory.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_ShortTalkFactory.o"
+    },
+    {
+      "name": "files/SideStoryOpenSequence",
+      "target_path": "build/tu-targets/files_SideStoryOpenSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_SideStoryOpenSequence.o"
+    },
+    {
+      "name": "files/SignalListener",
+      "target_path": "build/tu-targets/files_SignalListener.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_SignalListener.o"
+    },
+    {
+      "name": "files/SimpleSeqPlayer",
+      "target_path": "build/tu-targets/files_SimpleSeqPlayer.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_SimpleSeqPlayer.o"
+    },
+    {
+      "name": "files/Situation",
+      "target_path": "build/tu-targets/files_Situation.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Situation.o"
+    },
+    {
+      "name": "files/Skill",
+      "target_path": "build/tu-targets/files_Skill.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Skill.o"
+    },
+    {
+      "name": "files/SkillDrawer",
+      "target_path": "build/tu-targets/files_SkillDrawer.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_SkillDrawer.o"
+    },
+    {
+      "name": "files/SkillIndexProvider",
+      "target_path": "build/tu-targets/files_SkillIndexProvider.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_SkillIndexProvider.o"
+    },
+    {
+      "name": "files/SkillInheritanceMenu",
+      "target_path": "build/tu-targets/files_SkillInheritanceMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_SkillInheritanceMenu.o"
+    },
+    {
+      "name": "files/SortieDebugSequence",
+      "target_path": "build/tu-targets/files_SortieDebugSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_SortieDebugSequence.o"
+    },
+    {
+      "name": "files/SortieDebugUnitMenu",
+      "target_path": "build/tu-targets/files_SortieDebugUnitMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_SortieDebugUnitMenu.o"
+    },
+    {
+      "name": "files/SortieEntrust",
+      "target_path": "build/tu-targets/files_SortieEntrust.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_SortieEntrust.o"
+    },
+    {
+      "name": "files/SortieEntrustScore",
+      "target_path": "build/tu-targets/files_SortieEntrustScore.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_SortieEntrustScore.o"
+    },
+    {
+      "name": "files/SortieGraphics",
+      "target_path": "build/tu-targets/files_SortieGraphics.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_SortieGraphics.o"
+    },
+    {
+      "name": "files/SortieIntermediate",
+      "target_path": "build/tu-targets/files_SortieIntermediate.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_SortieIntermediate.o"
+    },
+    {
+      "name": "files/SortiePosition",
+      "target_path": "build/tu-targets/files_SortiePosition.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_SortiePosition.o"
+    },
+    {
+      "name": "files/SortiePropertyMenuCommon",
+      "target_path": "build/tu-targets/files_SortiePropertyMenuCommon.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_SortiePropertyMenuCommon.o"
+    },
+    {
+      "name": "files/SortiePropertyMenuCurrent",
+      "target_path": "build/tu-targets/files_SortiePropertyMenuCurrent.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_SortiePropertyMenuCurrent.o"
+    },
+    {
+      "name": "files/SortiePropertyMenuPool",
+      "target_path": "build/tu-targets/files_SortiePropertyMenuPool.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_SortiePropertyMenuPool.o"
+    },
+    {
+      "name": "files/SortiePropertySubMenu",
+      "target_path": "build/tu-targets/files_SortiePropertySubMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_SortiePropertySubMenu.o"
+    },
+    {
+      "name": "files/SortieSkillMenuCommon",
+      "target_path": "build/tu-targets/files_SortieSkillMenuCommon.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_SortieSkillMenuCommon.o"
+    },
+    {
+      "name": "files/SortieSkillMenuCurrent",
+      "target_path": "build/tu-targets/files_SortieSkillMenuCurrent.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_SortieSkillMenuCurrent.o"
+    },
+    {
+      "name": "files/SortieSkillMenuPool",
+      "target_path": "build/tu-targets/files_SortieSkillMenuPool.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_SortieSkillMenuPool.o"
+    },
+    {
+      "name": "files/SortieSkillMenuUnitSelect",
+      "target_path": "build/tu-targets/files_SortieSkillMenuUnitSelect.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_SortieSkillMenuUnitSelect.o"
+    },
+    {
+      "name": "files/SortieSkillSubMenu",
+      "target_path": "build/tu-targets/files_SortieSkillSubMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_SortieSkillSubMenu.o"
+    },
+    {
+      "name": "files/SortieSound",
+      "target_path": "build/tu-targets/files_SortieSound.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_SortieSound.o"
+    },
+    {
+      "name": "files/SortieTest",
+      "target_path": "build/tu-targets/files_SortieTest.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_SortieTest.o"
+    },
+    {
+      "name": "files/SortieTopMenu",
+      "target_path": "build/tu-targets/files_SortieTopMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_SortieTopMenu.o"
+    },
+    {
+      "name": "files/SortieTradeMenu",
+      "target_path": "build/tu-targets/files_SortieTradeMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_SortieTradeMenu.o"
+    },
+    {
+      "name": "files/SortieTransporter",
+      "target_path": "build/tu-targets/files_SortieTransporter.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_SortieTransporter.o"
+    },
+    {
+      "name": "files/SortieUnit",
+      "target_path": "build/tu-targets/files_SortieUnit.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_SortieUnit.o"
+    },
+    {
+      "name": "files/SortieUnitSelectMenu",
+      "target_path": "build/tu-targets/files_SortieUnitSelectMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_SortieUnitSelectMenu.o"
+    },
+    {
+      "name": "files/SortieUnitSelectSubMenu",
+      "target_path": "build/tu-targets/files_SortieUnitSelectSubMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_SortieUnitSelectSubMenu.o"
+    },
+    {
+      "name": "files/SortieUnitSelectWholeMenu",
+      "target_path": "build/tu-targets/files_SortieUnitSelectWholeMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_SortieUnitSelectWholeMenu.o"
+    },
+    {
+      "name": "files/SortieUtil",
+      "target_path": "build/tu-targets/files_SortieUtil.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_SortieUtil.o"
+    },
+    {
+      "name": "files/SoundDebugMenuItem",
+      "target_path": "build/tu-targets/files_SoundDebugMenuItem.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_SoundDebugMenuItem.o"
+    },
+    {
+      "name": "files/SoundDuplicateChecker",
+      "target_path": "build/tu-targets/files_SoundDuplicateChecker.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_SoundDuplicateChecker.o"
+    },
+    {
+      "name": "files/SoundHandle",
+      "target_path": "build/tu-targets/files_SoundHandle.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_SoundHandle.o"
+    },
+    {
+      "name": "files/SoundHelper",
+      "target_path": "build/tu-targets/files_SoundHelper.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_SoundHelper.o"
+    },
+    {
+      "name": "files/SoundPrivate",
+      "target_path": "build/tu-targets/files_SoundPrivate.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_SoundPrivate.o"
+    },
+    {
+      "name": "files/SpaSequence",
+      "target_path": "build/tu-targets/files_SpaSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_SpaSequence.o"
+    },
+    {
+      "name": "files/Spells",
+      "target_path": "build/tu-targets/files_Spells.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Spells.o"
+    },
+    {
+      "name": "files/Spot",
+      "target_path": "build/tu-targets/files_Spot.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Spot.o"
+    },
+    {
+      "name": "files/SpotData",
+      "target_path": "build/tu-targets/files_SpotData.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_SpotData.o"
+    },
+    {
+      "name": "files/SpotDebugDataEditMenu",
+      "target_path": "build/tu-targets/files_SpotDebugDataEditMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_SpotDebugDataEditMenu.o"
+    },
+    {
+      "name": "files/SpotDebugDataListMenu",
+      "target_path": "build/tu-targets/files_SpotDebugDataListMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_SpotDebugDataListMenu.o"
+    },
+    {
+      "name": "files/SpotDebugSequence",
+      "target_path": "build/tu-targets/files_SpotDebugSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_SpotDebugSequence.o"
+    },
+    {
+      "name": "files/SpotDebugTopMenu",
+      "target_path": "build/tu-targets/files_SpotDebugTopMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_SpotDebugTopMenu.o"
+    },
+    {
+      "name": "files/SpotMob",
+      "target_path": "build/tu-targets/files_SpotMob.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_SpotMob.o"
+    },
+    {
+      "name": "files/SpotProduct",
+      "target_path": "build/tu-targets/files_SpotProduct.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_SpotProduct.o"
+    },
+    {
+      "name": "files/StaffRollSequence",
+      "target_path": "build/tu-targets/files_StaffRollSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_StaffRollSequence.o"
+    },
+    {
+      "name": "files/StatusMenuUtil",
+      "target_path": "build/tu-targets/files_StatusMenuUtil.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_StatusMenuUtil.o"
+    },
+    {
+      "name": "files/StealthCapture",
+      "target_path": "build/tu-targets/files_StealthCapture.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_StealthCapture.o"
+    },
+    {
+      "name": "files/StealthMaterial",
+      "target_path": "build/tu-targets/files_StealthMaterial.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_StealthMaterial.o"
+    },
+    {
+      "name": "files/StrUtil",
+      "target_path": "build/tu-targets/files_StrUtil.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_StrUtil.o"
+    },
+    {
+      "name": "files/StructFile",
+      "target_path": "build/tu-targets/files_StructFile.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_StructFile.o"
+    },
+    {
+      "name": "files/StructMenu",
+      "target_path": "build/tu-targets/files_StructMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_StructMenu.o"
+    },
+    {
+      "name": "files/SupporterMenu",
+      "target_path": "build/tu-targets/files_SupporterMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_SupporterMenu.o"
+    },
+    {
+      "name": "files/SupporterMenuCommand",
+      "target_path": "build/tu-targets/files_SupporterMenuCommand.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_SupporterMenuCommand.o"
+    },
+    {
+      "name": "files/Swimwear",
+      "target_path": "build/tu-targets/files_Swimwear.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Swimwear.o"
+    },
+    {
+      "name": "files/TalkBg",
+      "target_path": "build/tu-targets/files_TalkBg.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_TalkBg.o"
+    },
+    {
+      "name": "files/TalkCodeDisposer",
+      "target_path": "build/tu-targets/files_TalkCodeDisposer.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_TalkCodeDisposer.o"
+    },
+    {
+      "name": "files/TalkCodeFactory",
+      "target_path": "build/tu-targets/files_TalkCodeFactory.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_TalkCodeFactory.o"
+    },
+    {
+      "name": "files/TalkData",
+      "target_path": "build/tu-targets/files_TalkData.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_TalkData.o"
+    },
+    {
+      "name": "files/TalkLog",
+      "target_path": "build/tu-targets/files_TalkLog.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_TalkLog.o"
+    },
+    {
+      "name": "files/TalkNamePlate",
+      "target_path": "build/tu-targets/files_TalkNamePlate.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_TalkNamePlate.o"
+    },
+    {
+      "name": "files/TalkString",
+      "target_path": "build/tu-targets/files_TalkString.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_TalkString.o"
+    },
+    {
+      "name": "files/TalkUtil",
+      "target_path": "build/tu-targets/files_TalkUtil.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_TalkUtil.o"
+    },
+    {
+      "name": "files/TalkWindow",
+      "target_path": "build/tu-targets/files_TalkWindow.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_TalkWindow.o"
+    },
+    {
+      "name": "files/Terrain",
+      "target_path": "build/tu-targets/files_Terrain.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Terrain.o"
+    },
+    {
+      "name": "files/TexFile",
+      "target_path": "build/tu-targets/files_TexFile.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_TexFile.o"
+    },
+    {
+      "name": "files/TextEditor",
+      "target_path": "build/tu-targets/files_TextEditor.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_TextEditor.o"
+    },
+    {
+      "name": "files/Texture",
+      "target_path": "build/tu-targets/files_Texture.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Texture.o"
+    },
+    {
+      "name": "files/TextureCoordinate",
+      "target_path": "build/tu-targets/files_TextureCoordinate.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_TextureCoordinate.o"
+    },
+    {
+      "name": "files/TextureCoordinateViewer",
+      "target_path": "build/tu-targets/files_TextureCoordinateViewer.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_TextureCoordinateViewer.o"
+    },
+    {
+      "name": "files/Thread",
+      "target_path": "build/tu-targets/files_Thread.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Thread.o"
+    },
+    {
+      "name": "files/TimeController",
+      "target_path": "build/tu-targets/files_TimeController.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_TimeController.o"
+    },
+    {
+      "name": "files/TimeStamp",
+      "target_path": "build/tu-targets/files_TimeStamp.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_TimeStamp.o"
+    },
+    {
+      "name": "files/TimeWatch",
+      "target_path": "build/tu-targets/files_TimeWatch.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_TimeWatch.o"
+    },
+    {
+      "name": "files/Title",
+      "target_path": "build/tu-targets/files_Title.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Title.o"
+    },
+    {
+      "name": "files/TitleUtil",
+      "target_path": "build/tu-targets/files_TitleUtil.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_TitleUtil.o"
+    },
+    {
+      "name": "files/ToggleButton",
+      "target_path": "build/tu-targets/files_ToggleButton.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_ToggleButton.o"
+    },
+    {
+      "name": "files/TouchButton",
+      "target_path": "build/tu-targets/files_TouchButton.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_TouchButton.o"
+    },
+    {
+      "name": "files/TransitionCamera",
+      "target_path": "build/tu-targets/files_TransitionCamera.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_TransitionCamera.o"
+    },
+    {
+      "name": "files/Transporter",
+      "target_path": "build/tu-targets/files_Transporter.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Transporter.o"
+    },
+    {
+      "name": "files/TravelerFallSequence",
+      "target_path": "build/tu-targets/files_TravelerFallSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_TravelerFallSequence.o"
+    },
+    {
+      "name": "files/TravelerHistoryMenu",
+      "target_path": "build/tu-targets/files_TravelerHistoryMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_TravelerHistoryMenu.o"
+    },
+    {
+      "name": "files/TrickEnhanceCalculator",
+      "target_path": "build/tu-targets/files_TrickEnhanceCalculator.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_TrickEnhanceCalculator.o"
+    },
+    {
+      "name": "files/Tutorial",
+      "target_path": "build/tu-targets/files_Tutorial.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Tutorial.o"
+    },
+    {
+      "name": "files/TutorialMenu",
+      "target_path": "build/tu-targets/files_TutorialMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_TutorialMenu.o"
+    },
+    {
+      "name": "files/UnitAI",
+      "target_path": "build/tu-targets/files_UnitAI.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_UnitAI.o"
+    },
+    {
+      "name": "files/UnitActor",
+      "target_path": "build/tu-targets/files_UnitActor.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_UnitActor.o"
+    },
+    {
+      "name": "files/UnitCloth",
+      "target_path": "build/tu-targets/files_UnitCloth.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_UnitCloth.o"
+    },
+    {
+      "name": "files/UnitEdit",
+      "target_path": "build/tu-targets/files_UnitEdit.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_UnitEdit.o"
+    },
+    {
+      "name": "files/UnitEnhance",
+      "target_path": "build/tu-targets/files_UnitEnhance.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_UnitEnhance.o"
+    },
+    {
+      "name": "files/UnitEntrust",
+      "target_path": "build/tu-targets/files_UnitEntrust.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_UnitEntrust.o"
+    },
+    {
+      "name": "files/UnitEquipSkillPool",
+      "target_path": "build/tu-targets/files_UnitEquipSkillPool.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_UnitEquipSkillPool.o"
+    },
+    {
+      "name": "files/UnitFamily",
+      "target_path": "build/tu-targets/files_UnitFamily.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_UnitFamily.o"
+    },
+    {
+      "name": "files/UnitIdentifier",
+      "target_path": "build/tu-targets/files_UnitIdentifier.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_UnitIdentifier.o"
+    },
+    {
+      "name": "files/UnitItem",
+      "target_path": "build/tu-targets/files_UnitItem.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_UnitItem.o"
+    },
+    {
+      "name": "files/UnitMenu",
+      "target_path": "build/tu-targets/files_UnitMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_UnitMenu.o"
+    },
+    {
+      "name": "files/UnitPool",
+      "target_path": "build/tu-targets/files_UnitPool.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_UnitPool.o"
+    },
+    {
+      "name": "files/UnitRecord",
+      "target_path": "build/tu-targets/files_UnitRecord.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_UnitRecord.o"
+    },
+    {
+      "name": "files/UnitSplitLargeFixedMenu",
+      "target_path": "build/tu-targets/files_UnitSplitLargeFixedMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_UnitSplitLargeFixedMenu.o"
+    },
+    {
+      "name": "files/UnitSplitLargeMenu",
+      "target_path": "build/tu-targets/files_UnitSplitLargeMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_UnitSplitLargeMenu.o"
+    },
+    {
+      "name": "files/UnitViewerCamera",
+      "target_path": "build/tu-targets/files_UnitViewerCamera.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_UnitViewerCamera.o"
+    },
+    {
+      "name": "files/UpdateOpenSpaceSequence",
+      "target_path": "build/tu-targets/files_UpdateOpenSpaceSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_UpdateOpenSpaceSequence.o"
+    },
+    {
+      "name": "files/Util",
+      "target_path": "build/tu-targets/files_Util.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Util.o"
+    },
+    {
+      "name": "files/VariableSizeDataManager",
+      "target_path": "build/tu-targets/files_VariableSizeDataManager.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_VariableSizeDataManager.o"
+    },
+    {
+      "name": "files/VersusConfig",
+      "target_path": "build/tu-targets/files_VersusConfig.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_VersusConfig.o"
+    },
+    {
+      "name": "files/VersusData",
+      "target_path": "build/tu-targets/files_VersusData.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_VersusData.o"
+    },
+    {
+      "name": "files/VersusSequenceMatched",
+      "target_path": "build/tu-targets/files_VersusSequenceMatched.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_VersusSequenceMatched.o"
+    },
+    {
+      "name": "files/VersusSequenceRuleEdit",
+      "target_path": "build/tu-targets/files_VersusSequenceRuleEdit.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_VersusSequenceRuleEdit.o"
+    },
+    {
+      "name": "files/VersusSequenceTeamEdit",
+      "target_path": "build/tu-targets/files_VersusSequenceTeamEdit.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_VersusSequenceTeamEdit.o"
+    },
+    {
+      "name": "files/VersusSequenceTeamSelect",
+      "target_path": "build/tu-targets/files_VersusSequenceTeamSelect.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_VersusSequenceTeamSelect.o"
+    },
+    {
+      "name": "files/VersusTeamViewMenu",
+      "target_path": "build/tu-targets/files_VersusTeamViewMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_VersusTeamViewMenu.o"
+    },
+    {
+      "name": "files/VersusTopMenu",
+      "target_path": "build/tu-targets/files_VersusTopMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_VersusTopMenu.o"
+    },
+    {
+      "name": "files/VersusWiFiMenu",
+      "target_path": "build/tu-targets/files_VersusWiFiMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_VersusWiFiMenu.o"
+    },
+    {
+      "name": "files/Vertex",
+      "target_path": "build/tu-targets/files_Vertex.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Vertex.o"
+    },
+    {
+      "name": "files/Viewer",
+      "target_path": "build/tu-targets/files_Viewer.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Viewer.o"
+    },
+    {
+      "name": "files/ViewerCamera",
+      "target_path": "build/tu-targets/files_ViewerCamera.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_ViewerCamera.o"
+    },
+    {
+      "name": "files/ViewerSituation",
+      "target_path": "build/tu-targets/files_ViewerSituation.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_ViewerSituation.o"
+    },
+    {
+      "name": "files/VisitBuildingSequence",
+      "target_path": "build/tu-targets/files_VisitBuildingSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_VisitBuildingSequence.o"
+    },
+    {
+      "name": "files/Wallpaper",
+      "target_path": "build/tu-targets/files_Wallpaper.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Wallpaper.o"
+    },
+    {
+      "name": "files/WarRecordSequence",
+      "target_path": "build/tu-targets/files_WarRecordSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_WarRecordSequence.o"
+    },
+    {
+      "name": "files/Weapon",
+      "target_path": "build/tu-targets/files_Weapon.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Weapon.o"
+    },
+    {
+      "name": "files/WeaponActor",
+      "target_path": "build/tu-targets/files_WeaponActor.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_WeaponActor.o"
+    },
+    {
+      "name": "files/WindGenerator",
+      "target_path": "build/tu-targets/files_WindGenerator.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_WindGenerator.o"
+    },
+    {
+      "name": "files/helper_GlVideoPresentation",
+      "target_path": "build/tu-targets/files_helper_GlVideoPresentation.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_helper_GlVideoPresentation.o"
+    },
+    {
+      "name": "files/helper_RgbImage",
+      "target_path": "build/tu-targets/files_helper_RgbImage.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_helper_RgbImage.o"
+    },
+    {
+      "name": "files/nitro_convert",
+      "target_path": "build/tu-targets/files_nitro_convert.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_nitro_convert.o"
+    },
+    {
+      "name": "files/viewer_Effect",
+      "target_path": "build/tu-targets/files_viewer_Effect.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_viewer_Effect.o"
+    },
+    {
+      "name": "files/viewer_Field",
+      "target_path": "build/tu-targets/files_viewer_Field.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_viewer_Field.o"
+    },
+    {
+      "name": "files/viewer_Link",
+      "target_path": "build/tu-targets/files_viewer_Link.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_viewer_Link.o"
+    },
+    {
+      "name": "files/viewer_Menu",
+      "target_path": "build/tu-targets/files_viewer_Menu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_viewer_Menu.o"
+    },
+    {
+      "name": "files/viewer_Scene",
+      "target_path": "build/tu-targets/files_viewer_Scene.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_viewer_Scene.o"
+    },
+    {
+      "name": "files/viewer_Seq",
+      "target_path": "build/tu-targets/files_viewer_Seq.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_viewer_Seq.o"
+    },
+    {
+      "name": "files/viewer_Texture",
+      "target_path": "build/tu-targets/files_viewer_Texture.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_viewer_Texture.o"
+    },
+    {
+      "name": "files/viewer_UnitIcon",
+      "target_path": "build/tu-targets/files_viewer_UnitIcon.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_viewer_UnitIcon.o"
+    },
+    {
+      "name": "files/zActor",
+      "target_path": "build/tu-targets/files_zActor.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_zActor.o"
+    },
+    {
       "name": "game/debug/NameMenuItem_GetName",
       "target_path": "build/tu-targets/game_debug_NameMenuItem_GetName.o",
       "metadata": {

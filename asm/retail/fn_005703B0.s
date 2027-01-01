@@ -1,0 +1,94 @@
+.syntax unified
+.text
+.global fn_005703B0
+.type fn_005703B0, %function
+fn_005703B0:
+    @ StackTrace: __sti___16_FieldWeather_cpp
+    @ files_FieldWeather
+    .inst 0xE59F0140    @ 005703B0
+    .inst 0xE3A010FF    @ 005703B4
+    .inst 0xE92D4010    @ 005703B8
+    .inst 0xE3A020FF    @ 005703BC
+    .inst 0xE5C01000    @ 005703C0
+    .inst 0xE5C01001    @ 005703C4
+    .inst 0xE5C01002    @ 005703C8
+    .inst 0xE5C01003    @ 005703CC
+    .inst 0xE2800004    @ 005703D0
+    .inst 0xE3A01000    @ 005703D4
+    .inst 0xE5C01000    @ 005703D8
+    .inst 0xE5C01001    @ 005703DC
+    .inst 0xE5C01002    @ 005703E0
+    .inst 0xE5C01003    @ 005703E4
+    .inst 0xE2800004    @ 005703E8
+    .inst 0xE3A010FF    @ 005703EC
+    .inst 0xE5C02000    @ 005703F0
+    .inst 0xE5C02001    @ 005703F4
+    .inst 0xE5C02002    @ 005703F8
+    .inst 0xE5C02003    @ 005703FC
+    .inst 0xE2800004    @ 00570400
+    .inst 0xE3A02000    @ 00570404
+    .inst 0xE5C02000    @ 00570408
+    .inst 0xE5C02001    @ 0057040C
+    .inst 0xE5C02002    @ 00570410
+    .inst 0xE5C01003    @ 00570414
+    .inst 0xE2800004    @ 00570418
+    .inst 0xE3A03000    @ 0057041C
+    .inst 0xE5C01000    @ 00570420
+    .inst 0xE5C02001    @ 00570424
+    .inst 0xE5C02002    @ 00570428
+    .inst 0xE5C01003    @ 0057042C
+    .inst 0xE2800004    @ 00570430
+    .inst 0xE1A01002    @ 00570434
+    .inst 0xE3A020FF    @ 00570438
+    .inst 0xE5C01000    @ 0057043C
+    .inst 0xE5C02001    @ 00570440
+    .inst 0xE5C03002    @ 00570444
+    .inst 0xE5C02003    @ 00570448
+    .inst 0xE2800004    @ 0057044C
+    .inst 0xE3A010FF    @ 00570450
+    .inst 0xE5C03000    @ 00570454
+    .inst 0xE5C03001    @ 00570458
+    .inst 0xE5C01002    @ 0057045C
+    .inst 0xE5C01003    @ 00570460
+    .inst 0xE2800004    @ 00570464
+    .inst 0xE3A0C0FF    @ 00570468
+    .inst 0xE5C01000    @ 0057046C
+    .inst 0xE5C02001    @ 00570470
+    .inst 0xE5C03002    @ 00570474
+    .inst 0xE5C01003    @ 00570478
+    .inst 0xE2800004    @ 0057047C
+    .inst 0xE1A03001    @ 00570480
+    .inst 0xE3A01000    @ 00570484
+    .inst 0xE5C03000    @ 00570488
+    .inst 0xE5C01001    @ 0057048C
+    .inst 0xE5C02002    @ 00570490
+    .inst 0xE5C02003    @ 00570494
+    .inst 0xE2800004    @ 00570498
+    .inst 0xE5C01000    @ 0057049C
+    .inst 0xE5C02001    @ 005704A0
+    .inst 0xE5C02002    @ 005704A4
+    .inst 0xE5C02003    @ 005704A8
+    .inst 0xE2800004    @ 005704AC
+    .inst 0xE3A01080    @ 005704B0
+    .inst 0xE5C01000    @ 005704B4
+    .inst 0xE5C01001    @ 005704B8
+    .inst 0xE5C01002    @ 005704BC
+    .inst 0xE5C0C003    @ 005704C0
+    .inst 0xE2800004    @ 005704C4
+    .inst 0xE3A02040    @ 005704C8
+    .inst 0xE5C02000    @ 005704CC
+    .inst 0xE5C02001    @ 005704D0
+    .inst 0xE3A010FF    @ 005704D4
+    .inst 0xE5C02002    @ 005704D8
+    .inst 0xE5C01003    @ 005704DC
+    .inst 0xE59F0014    @ 005704E0
+    .inst 0xEBF6D308    @ 005704E4
+    .inst 0xE59F2010    @ 005704E8
+    .inst 0xE59F1010    @ 005704EC
+    .inst 0xE8BD4010    @ 005704F0
+    .inst 0xEAF649E1    @ 005704F4
+    .inst 0x006BE3C4    @ 005704F8
+    .inst 0x00705478    @ 005704FC
+    .inst 0x00100000    @ 00570500
+    .inst 0x00325128    @ 00570504
+.size fn_005703B0, .-fn_005703B0

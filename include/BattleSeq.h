@@ -14,15 +14,15 @@ struct BattleSeq : ProcInst {
     void BeginBranch(void);
     void Sleep(void);
 
-    static void BeginFadeBattleSound(void);
-    static void EndFadeBattleSound(void);
-    static void EndFadeMapSound(void);
-    static void CreateBattleUnits(void);
-    static void HideMapIcon(void);
-    static void HideMapUnit(void);
-    static void ShowMapIcon(void);
-    static void ShowMapUnit(void);
-    static void ResetInitialLocation(void);
+    void BeginFadeBattleSound(void);
+    void EndFadeBattleSound(void);
+    void EndFadeMapSound(void);
+    void CreateBattleUnits(void);
+    void HideMapIcon(void);
+    void HideMapUnit(void);
+    void ShowMapIcon(void);
+    void ShowMapUnit(void);
+    void ResetInitialLocation(void);
 };
 
 #endif

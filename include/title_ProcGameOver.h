@@ -4,6 +4,11 @@
 namespace title {
 struct ProcGameOver {
     void GameOverPersistent(void);
+
+    void Initialize(void);
+    void GameOverTick(void);
+    void CreateDirectLoadCheckDialog(void);
+    void Finalize(void);
 };
 }
 

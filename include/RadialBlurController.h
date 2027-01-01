@@ -8,6 +8,9 @@ struct RadialBlurController {
     unsigned int value38;
 
     void Dispose(void) __attribute__((noinline));
+
+    void In(void);
+    void Out(void);
 };
 
 extern unsigned char g_RadialBlurState[];

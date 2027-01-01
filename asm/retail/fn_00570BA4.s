@@ -1,0 +1,94 @@
+.syntax unified
+.text
+.global fn_00570BA4
+.type fn_00570BA4, %function
+fn_00570BA4:
+    @ StackTrace: __sti___16_GameLinkData_cpp
+    @ files_GameLinkData
+    .inst 0xE59F0140    @ 00570BA4
+    .inst 0xE3A010FF    @ 00570BA8
+    .inst 0xE92D4010    @ 00570BAC
+    .inst 0xE3A020FF    @ 00570BB0
+    .inst 0xE5C01000    @ 00570BB4
+    .inst 0xE5C01001    @ 00570BB8
+    .inst 0xE5C01002    @ 00570BBC
+    .inst 0xE5C01003    @ 00570BC0
+    .inst 0xE2800004    @ 00570BC4
+    .inst 0xE3A01000    @ 00570BC8
+    .inst 0xE5C01000    @ 00570BCC
+    .inst 0xE5C01001    @ 00570BD0
+    .inst 0xE5C01002    @ 00570BD4
+    .inst 0xE5C01003    @ 00570BD8
+    .inst 0xE2800004    @ 00570BDC
+    .inst 0xE3A010FF    @ 00570BE0
+    .inst 0xE5C02000    @ 00570BE4
+    .inst 0xE5C02001    @ 00570BE8
+    .inst 0xE5C02002    @ 00570BEC
+    .inst 0xE5C02003    @ 00570BF0
+    .inst 0xE2800004    @ 00570BF4
+    .inst 0xE3A02000    @ 00570BF8
+    .inst 0xE5C02000    @ 00570BFC
+    .inst 0xE5C02001    @ 00570C00
+    .inst 0xE5C02002    @ 00570C04
+    .inst 0xE5C01003    @ 00570C08
+    .inst 0xE2800004    @ 00570C0C
+    .inst 0xE3A03000    @ 00570C10
+    .inst 0xE5C01000    @ 00570C14
+    .inst 0xE5C02001    @ 00570C18
+    .inst 0xE5C02002    @ 00570C1C
+    .inst 0xE5C01003    @ 00570C20
+    .inst 0xE2800004    @ 00570C24
+    .inst 0xE1A01002    @ 00570C28
+    .inst 0xE3A020FF    @ 00570C2C
+    .inst 0xE5C01000    @ 00570C30
+    .inst 0xE5C02001    @ 00570C34
+    .inst 0xE5C03002    @ 00570C38
+    .inst 0xE5C02003    @ 00570C3C
+    .inst 0xE2800004    @ 00570C40
+    .inst 0xE3A010FF    @ 00570C44
+    .inst 0xE5C03000    @ 00570C48
+    .inst 0xE5C03001    @ 00570C4C
+    .inst 0xE5C01002    @ 00570C50
+    .inst 0xE5C01003    @ 00570C54
+    .inst 0xE2800004    @ 00570C58
+    .inst 0xE3A0C0FF    @ 00570C5C
+    .inst 0xE5C01000    @ 00570C60
+    .inst 0xE5C02001    @ 00570C64
+    .inst 0xE5C03002    @ 00570C68
+    .inst 0xE5C01003    @ 00570C6C
+    .inst 0xE2800004    @ 00570C70
+    .inst 0xE1A03001    @ 00570C74
+    .inst 0xE3A01000    @ 00570C78
+    .inst 0xE5C03000    @ 00570C7C
+    .inst 0xE5C01001    @ 00570C80
+    .inst 0xE5C02002    @ 00570C84
+    .inst 0xE5C02003    @ 00570C88
+    .inst 0xE2800004    @ 00570C8C
+    .inst 0xE5C01000    @ 00570C90
+    .inst 0xE5C02001    @ 00570C94
+    .inst 0xE5C02002    @ 00570C98
+    .inst 0xE5C02003    @ 00570C9C
+    .inst 0xE2800004    @ 00570CA0
+    .inst 0xE3A01080    @ 00570CA4
+    .inst 0xE5C01000    @ 00570CA8
+    .inst 0xE5C01001    @ 00570CAC
+    .inst 0xE5C01002    @ 00570CB0
+    .inst 0xE5C0C003    @ 00570CB4
+    .inst 0xE2800004    @ 00570CB8
+    .inst 0xE3A02040    @ 00570CBC
+    .inst 0xE5C02000    @ 00570CC0
+    .inst 0xE5C02001    @ 00570CC4
+    .inst 0xE3A010FF    @ 00570CC8
+    .inst 0xE5C02002    @ 00570CCC
+    .inst 0xE5C01003    @ 00570CD0
+    .inst 0xE59F0014    @ 00570CD4
+    .inst 0xEBF6D10B    @ 00570CD8
+    .inst 0xE59F2010    @ 00570CDC
+    .inst 0xE59F1010    @ 00570CE0
+    .inst 0xE8BD4010    @ 00570CE4
+    .inst 0xEAF647E4    @ 00570CE8
+    .inst 0x006DA174    @ 00570CEC
+    .inst 0x00736E04    @ 00570CF0
+    .inst 0x00100000    @ 00570CF4
+    .inst 0x00325128    @ 00570CF8
+.size fn_00570BA4, .-fn_00570BA4

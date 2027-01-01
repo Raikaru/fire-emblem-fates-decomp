@@ -4,6 +4,10 @@
 struct MovieViewer {
     void Initialize(void);
     void Finalize(void);
+
+    void CreateMovieMenu(void);
+    void PlayMovie(void);
+    void AfterMovie(void);
 };
 
 #endif

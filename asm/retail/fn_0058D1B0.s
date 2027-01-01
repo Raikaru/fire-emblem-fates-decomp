@@ -1,0 +1,94 @@
+.syntax unified
+.text
+.global fn_0058D1B0
+.type fn_0058D1B0, %function
+fn_0058D1B0:
+    @ StackTrace: __sti___19_MapSoundMonitor_cpp
+    @ files_MapSoundMonitor
+    .inst 0xE59F0140    @ 0058D1B0
+    .inst 0xE3A010FF    @ 0058D1B4
+    .inst 0xE92D4010    @ 0058D1B8
+    .inst 0xE3A020FF    @ 0058D1BC
+    .inst 0xE5C01000    @ 0058D1C0
+    .inst 0xE5C01001    @ 0058D1C4
+    .inst 0xE5C01002    @ 0058D1C8
+    .inst 0xE5C01003    @ 0058D1CC
+    .inst 0xE2800004    @ 0058D1D0
+    .inst 0xE3A01000    @ 0058D1D4
+    .inst 0xE5C01000    @ 0058D1D8
+    .inst 0xE5C01001    @ 0058D1DC
+    .inst 0xE5C01002    @ 0058D1E0
+    .inst 0xE5C01003    @ 0058D1E4
+    .inst 0xE2800004    @ 0058D1E8
+    .inst 0xE3A010FF    @ 0058D1EC
+    .inst 0xE5C02000    @ 0058D1F0
+    .inst 0xE5C02001    @ 0058D1F4
+    .inst 0xE5C02002    @ 0058D1F8
+    .inst 0xE5C02003    @ 0058D1FC
+    .inst 0xE2800004    @ 0058D200
+    .inst 0xE3A02000    @ 0058D204
+    .inst 0xE5C02000    @ 0058D208
+    .inst 0xE5C02001    @ 0058D20C
+    .inst 0xE5C02002    @ 0058D210
+    .inst 0xE5C01003    @ 0058D214
+    .inst 0xE2800004    @ 0058D218
+    .inst 0xE3A03000    @ 0058D21C
+    .inst 0xE5C01000    @ 0058D220
+    .inst 0xE5C02001    @ 0058D224
+    .inst 0xE5C02002    @ 0058D228
+    .inst 0xE5C01003    @ 0058D22C
+    .inst 0xE2800004    @ 0058D230
+    .inst 0xE1A01002    @ 0058D234
+    .inst 0xE3A020FF    @ 0058D238
+    .inst 0xE5C01000    @ 0058D23C
+    .inst 0xE5C02001    @ 0058D240
+    .inst 0xE5C03002    @ 0058D244
+    .inst 0xE5C02003    @ 0058D248
+    .inst 0xE2800004    @ 0058D24C
+    .inst 0xE3A010FF    @ 0058D250
+    .inst 0xE5C03000    @ 0058D254
+    .inst 0xE5C03001    @ 0058D258
+    .inst 0xE5C01002    @ 0058D25C
+    .inst 0xE5C01003    @ 0058D260
+    .inst 0xE2800004    @ 0058D264
+    .inst 0xE3A0C0FF    @ 0058D268
+    .inst 0xE5C01000    @ 0058D26C
+    .inst 0xE5C02001    @ 0058D270
+    .inst 0xE5C03002    @ 0058D274
+    .inst 0xE5C01003    @ 0058D278
+    .inst 0xE2800004    @ 0058D27C
+    .inst 0xE1A03001    @ 0058D280
+    .inst 0xE3A01000    @ 0058D284
+    .inst 0xE5C03000    @ 0058D288
+    .inst 0xE5C01001    @ 0058D28C
+    .inst 0xE5C02002    @ 0058D290
+    .inst 0xE5C02003    @ 0058D294
+    .inst 0xE2800004    @ 0058D298
+    .inst 0xE5C01000    @ 0058D29C
+    .inst 0xE5C02001    @ 0058D2A0
+    .inst 0xE5C02002    @ 0058D2A4
+    .inst 0xE5C02003    @ 0058D2A8
+    .inst 0xE2800004    @ 0058D2AC
+    .inst 0xE3A01080    @ 0058D2B0
+    .inst 0xE5C01000    @ 0058D2B4
+    .inst 0xE5C01001    @ 0058D2B8
+    .inst 0xE5C01002    @ 0058D2BC
+    .inst 0xE5C0C003    @ 0058D2C0
+    .inst 0xE2800004    @ 0058D2C4
+    .inst 0xE3A02040    @ 0058D2C8
+    .inst 0xE5C02000    @ 0058D2CC
+    .inst 0xE5C02001    @ 0058D2D0
+    .inst 0xE3A010FF    @ 0058D2D4
+    .inst 0xE5C02002    @ 0058D2D8
+    .inst 0xE5C01003    @ 0058D2DC
+    .inst 0xE59F0014    @ 0058D2E0
+    .inst 0xEBF65F88    @ 0058D2E4
+    .inst 0xE59F2010    @ 0058D2E8
+    .inst 0xE59F1010    @ 0058D2EC
+    .inst 0xE8BD4010    @ 0058D2F0
+    .inst 0xEAF5D661    @ 0058D2F4
+    .inst 0x006D7F8C    @ 0058D2F8
+    .inst 0x0072DFE0    @ 0058D2FC
+    .inst 0x00100000    @ 0058D300
+    .inst 0x00325128    @ 0058D304
+.size fn_0058D1B0, .-fn_0058D1B0

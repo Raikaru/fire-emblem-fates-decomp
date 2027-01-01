@@ -11,8 +11,10 @@ extern unsigned char g_BattleControllerHandle[];
 extern void *GetBattleController(void *) __attribute__((noinline));
 
 struct BattleController {
-    int IsBlurring(void) __attribute__((noinline));
-    int IsRunning(void) __attribute__((noinline));
+    static int IsBlurring(void) __attribute__((noinline));
+    static int IsRunning(void) __attribute__((noinline));
+
+    static void Wakeup(void);
 };
 
 struct BattleSoundActor {

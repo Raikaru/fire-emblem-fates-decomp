@@ -13,6 +13,9 @@ struct ProcSequenceBattleCommon {
     void *vtable;             // 0x00
     unsigned char pad[0x2C];  // 0x04 - 0x2F
     unsigned int flags;       // 0x30
+
+    void EffectEndWait(void);
+    void EffectBeginWait(void);
 };
 
 }

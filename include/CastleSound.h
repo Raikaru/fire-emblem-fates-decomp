@@ -5,6 +5,9 @@ namespace castle {
 struct CastleSound {
     static void Pause(int);
     static void Resume(int);
+
+    static void Play(void);
+    static void Stop(void);
 };
 }
 

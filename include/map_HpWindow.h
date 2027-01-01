@@ -9,6 +9,9 @@ struct HpWindow {
 
     unsigned char pad[0xad];  // 0x00 - 0xAC
     unsigned char dualGuardGauge; // 0xAD
+
+    void WindowOpen(void);
+    void WindowClose(void);
 };
 namespace {
 
