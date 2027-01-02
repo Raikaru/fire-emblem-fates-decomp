@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 3450,
-  "translation_unit_count": 4341,
+  "implemented_function_count": 3474,
+  "translation_unit_count": 4365,
   "translation_units": [
     {
       "name": "AABB_GetSqRadius",
@@ -572,13 +572,16 @@
       "slug": "AIValue_GetPerson",
       "state": "implemented",
       "source": "src/AIValue_GetPerson.cpp",
-      "headers": [],
+      "headers": [
+        "include/AIValue.h",
+        "include/Person.h"
+      ],
       "functions": [
         {
           "label": "fn_0044A6F0",
           "source_name": "AIValue::GetPerson",
           "reference_label": "fn_0044A6F0",
-          "cxx_symbol": "_ZNK2ai7AIValue9GetPersonEv",
+          "cxx_symbol": "_ZNK7AIValue9GetPersonEv",
           "retail_name": "AIValue::GetPerson(void) const",
           "address": "0x0044A6F0",
           "size": 8,
@@ -10397,6 +10400,28 @@
       "function_count": 1
     },
     {
+      "name": "FieldWorld_ChangeLoad",
+      "slug": "FieldWorld_ChangeLoad",
+      "state": "implemented",
+      "source": "src/FieldWorld_ChangeLoad.cpp",
+      "headers": [
+        "include/FieldWorld.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001779C4",
+          "source_name": "FieldWorld::ChangeLoad(void)",
+          "reference_label": "FieldWorld_ChangeLoad",
+          "cxx_symbol": "_ZN10FieldWorld10ChangeLoadEv",
+          "retail_name": "FieldWorld::ChangeLoad(void)",
+          "address": "0x001779C4",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_001779C4.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "FieldWorld_EntryData",
       "slug": "FieldWorld_EntryData",
       "state": "implemented",
@@ -10434,6 +10459,28 @@
           "address": "0x0017826C",
           "size": 20,
           "reference_assembly": "asm/retail/fn_0017826C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "FieldWorld_Free",
+      "slug": "FieldWorld_Free",
+      "state": "implemented",
+      "source": "src/FieldWorld_Free.cpp",
+      "headers": [
+        "include/FieldWorld.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001780A8",
+          "source_name": "FieldWorld::Free(void)",
+          "reference_label": "FieldWorld_Free",
+          "cxx_symbol": "_ZN10FieldWorld4FreeEv",
+          "retail_name": "FieldWorld::Free(void)",
+          "address": "0x001780A8",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_001780A8.s"
         }
       ],
       "function_count": 1
@@ -10589,6 +10636,28 @@
       "function_count": 1
     },
     {
+      "name": "FieldWorld_Resume",
+      "slug": "FieldWorld_Resume",
+      "state": "implemented",
+      "source": "src/FieldWorld_Resume.cpp",
+      "headers": [
+        "include/FieldWorld.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001780EC",
+          "source_name": "FieldWorld::Resume(void)",
+          "reference_label": "FieldWorld_Resume",
+          "cxx_symbol": "_ZN10FieldWorld6ResumeEv",
+          "retail_name": "FieldWorld::Resume(void)",
+          "address": "0x001780EC",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_001780EC.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "FieldWorld_SetCallback",
       "slug": "FieldWorld_SetCallback",
       "state": "implemented",
@@ -10628,6 +10697,50 @@
           "address": "0x00177BB4",
           "size": 24,
           "reference_assembly": "asm/retail/fn_00177BB4.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "FieldWorld_Tick",
+      "slug": "FieldWorld_Tick",
+      "state": "implemented",
+      "source": "src/FieldWorld_Tick.cpp",
+      "headers": [
+        "include/FieldWorld.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001780DC",
+          "source_name": "FieldWorld::Tick(void)",
+          "reference_label": "FieldWorld_Tick",
+          "cxx_symbol": "_ZN10FieldWorld4TickEv",
+          "retail_name": "FieldWorld::Tick(void)",
+          "address": "0x001780DC",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_001780DC.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "FieldWorld_UpdateAll",
+      "slug": "FieldWorld_UpdateAll",
+      "state": "implemented",
+      "source": "src/FieldWorld_UpdateAll.cpp",
+      "headers": [
+        "include/FieldWorld.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00178320",
+          "source_name": "FieldWorld::UpdateAll(void)",
+          "reference_label": "FieldWorld_UpdateAll",
+          "cxx_symbol": "_ZN10FieldWorld9UpdateAllEv",
+          "retail_name": "FieldWorld::UpdateAll(void)",
+          "address": "0x00178320",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_00178320.s"
         }
       ],
       "function_count": 1
@@ -14278,7 +14391,9 @@
       "slug": "HitResult_GetAttr",
       "state": "implemented",
       "source": "src/HitResult_GetAttr.cpp",
-      "headers": [],
+      "headers": [
+        "include/GeoAttr.h"
+      ],
       "functions": [
         {
           "label": "fn_004DA3CC",
@@ -14408,7 +14523,9 @@
       "slug": "IActor_OnDrawOpa",
       "state": "implemented",
       "source": "src/IActor_OnDrawOpa.cpp",
-      "headers": [],
+      "headers": [
+        "include/IActor.h"
+      ],
       "functions": [
         {
           "label": "fn_0044598C",
@@ -14764,7 +14881,7 @@
           "label": "fn_004EBBE0",
           "source_name": "ITexture::GetImageSize",
           "reference_label": "fn_004EBBE0",
-          "cxx_symbol": "_ZNK8ITexture12GetImageSizeEv",
+          "cxx_symbol": "_ZN8ITexture12GetImageSizeEPKS_",
           "retail_name": "ITexture::GetImageSize(const ITexture*)",
           "address": "0x004EBBE0",
           "size": 48,
@@ -16273,7 +16390,8 @@
       "state": "implemented",
       "source": "src/Live2DCallBack_OnEnd.cpp",
       "headers": [
-        "include/Live2DCallBack.h"
+        "include/Live2DCallBack.h",
+        "include/prim.h"
       ],
       "functions": [
         {
@@ -16649,6 +16767,7 @@
           "reference_assembly": "asm/retail/fn_0020E9E8.s"
         }
       ],
+      "flags": "-O2 --cpp --arm --cpu MPCore --split_sections",
       "function_count": 2
     },
     {
@@ -17803,6 +17922,7 @@
           "reference_assembly": "asm/retail/fn_0021C1B8.s"
         }
       ],
+      "flags": "-O2 --cpp --arm --cpu MPCore --split_sections",
       "function_count": 2
     },
     {
@@ -19500,7 +19620,8 @@
       "state": "implemented",
       "source": "src/MoLiveReaderCtr_Next.cpp",
       "headers": [
-        "include/MoLiveReaderCtr.h"
+        "include/MoLiveReaderCtr.h",
+        "include/MoLiveReaderCtr_decls.h"
       ],
       "functions": [
         {
@@ -19544,7 +19665,8 @@
       "state": "implemented",
       "source": "src/MoLiveReaderCtr_SetPacketSize.cpp",
       "headers": [
-        "include/MoLiveReaderCtr.h"
+        "include/MoLiveReaderCtr.h",
+        "include/MoLiveReaderCtr_decls.h"
       ],
       "functions": [
         {
@@ -21449,7 +21571,8 @@
       "state": "implemented",
       "source": "src/ProcFormat_End.cpp",
       "headers": [
-        "include/ProcFormat.h"
+        "include/ProcFormat.h",
+        "include/CommonWaitMessage.h"
       ],
       "functions": [
         {
@@ -22392,6 +22515,94 @@
       "function_count": 1
     },
     {
+      "name": "ProcSpa_AddDismissClerk1stTalk",
+      "slug": "ProcSpa_AddDismissClerk1stTalk",
+      "state": "implemented",
+      "source": "src/ProcSpa_AddDismissClerk1stTalk.cpp",
+      "headers": [
+        "include/ProcSpa.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004DED54",
+          "source_name": "ProcSpa::AddDismissClerk1stTalk(void)",
+          "reference_label": "ProcSpa_AddDismissClerk1stTalk",
+          "cxx_symbol": "_ZN7ProcSpa22AddDismissClerk1stTalkEv",
+          "retail_name": "ProcSpa::AddDismissClerk1stTalk(void)",
+          "address": "0x004DED54",
+          "size": 64,
+          "reference_assembly": "asm/retail/fn_004DED54.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "ProcSpa_AddDismissClerk2ndTalk",
+      "slug": "ProcSpa_AddDismissClerk2ndTalk",
+      "state": "implemented",
+      "source": "src/ProcSpa_AddDismissClerk2ndTalk.cpp",
+      "headers": [
+        "include/ProcSpa.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004DED94",
+          "source_name": "ProcSpa::AddDismissClerk2ndTalk(void)",
+          "reference_label": "ProcSpa_AddDismissClerk2ndTalk",
+          "cxx_symbol": "_ZN7ProcSpa22AddDismissClerk2ndTalkEv",
+          "retail_name": "ProcSpa::AddDismissClerk2ndTalk(void)",
+          "address": "0x004DED94",
+          "size": 64,
+          "reference_assembly": "asm/retail/fn_004DED94.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "ProcSpa_AddDismissClerk3rdTalk",
+      "slug": "ProcSpa_AddDismissClerk3rdTalk",
+      "state": "implemented",
+      "source": "src/ProcSpa_AddDismissClerk3rdTalk.cpp",
+      "headers": [
+        "include/ProcSpa.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004DEDD4",
+          "source_name": "ProcSpa::AddDismissClerk3rdTalk(void)",
+          "reference_label": "ProcSpa_AddDismissClerk3rdTalk",
+          "cxx_symbol": "_ZN7ProcSpa22AddDismissClerk3rdTalkEv",
+          "retail_name": "ProcSpa::AddDismissClerk3rdTalk(void)",
+          "address": "0x004DEDD4",
+          "size": 64,
+          "reference_assembly": "asm/retail/fn_004DEDD4.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "ProcSpa_AddExtraGreetingTalk",
+      "slug": "ProcSpa_AddExtraGreetingTalk",
+      "state": "implemented",
+      "source": "src/ProcSpa_AddExtraGreetingTalk.cpp",
+      "headers": [
+        "include/ProcSpa.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004DDE04",
+          "source_name": "ProcSpa::AddExtraGreetingTalk(void)",
+          "reference_label": "ProcSpa_AddExtraGreetingTalk",
+          "cxx_symbol": "_ZN7ProcSpa20AddExtraGreetingTalkEv",
+          "retail_name": "ProcSpa::AddExtraGreetingTalk(void)",
+          "address": "0x004DDE04",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_004DDE04.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "ProcSpa_AddTogetherClerk1stTalk",
       "slug": "ProcSpa_AddTogetherClerk1stTalk",
       "state": "implemented",
@@ -22458,6 +22669,72 @@
       "function_count": 1
     },
     {
+      "name": "ProcSpa_AddTogetherExtraTalk",
+      "slug": "ProcSpa_AddTogetherExtraTalk",
+      "state": "implemented",
+      "source": "src/ProcSpa_AddTogetherExtraTalk.cpp",
+      "headers": [
+        "include/ProcSpa.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004DE8F0",
+          "source_name": "ProcSpa::AddTogetherExtraTalk(void)",
+          "reference_label": "ProcSpa_AddTogetherExtraTalk",
+          "cxx_symbol": "_ZN7ProcSpa20AddTogetherExtraTalkEv",
+          "retail_name": "ProcSpa::AddTogetherExtraTalk(void)",
+          "address": "0x004DE8F0",
+          "size": 8,
+          "reference_assembly": "asm/retail/fn_004DE8F0.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "ProcSpa_AddTogetherRelianceSTalk",
+      "slug": "ProcSpa_AddTogetherRelianceSTalk",
+      "state": "implemented",
+      "source": "src/ProcSpa_AddTogetherRelianceSTalk.cpp",
+      "headers": [
+        "include/ProcSpa.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004DF110",
+          "source_name": "ProcSpa::AddTogetherRelianceSTalk(void)",
+          "reference_label": "ProcSpa_AddTogetherRelianceSTalk",
+          "cxx_symbol": "_ZN7ProcSpa24AddTogetherRelianceSTalkEv",
+          "retail_name": "ProcSpa::AddTogetherRelianceSTalk(void)",
+          "address": "0x004DF110",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_004DF110.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "ProcSpa_CutInClerk_Wait",
+      "slug": "ProcSpa_CutInClerk_Wait",
+      "state": "implemented",
+      "source": "src/ProcSpa_CutInClerk_Wait.cpp",
+      "headers": [
+        "include/ProcSpa.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004DD950",
+          "source_name": "ProcSpa::CutInClerk_Wait(void)",
+          "reference_label": "ProcSpa_CutInClerk_Wait",
+          "cxx_symbol": "_ZN7ProcSpa15CutInClerk_WaitEv",
+          "retail_name": "ProcSpa::CutInClerk_Wait(void)",
+          "address": "0x004DD950",
+          "size": 44,
+          "reference_assembly": "asm/retail/fn_004DD950.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "ProcSpa_DisableSkip",
       "slug": "ProcSpa_DisableSkip",
       "state": "implemented",
@@ -22502,6 +22779,119 @@
       "function_count": 1
     },
     {
+      "name": "ProcSpa_EnableSkip",
+      "slug": "ProcSpa_EnableSkip",
+      "state": "implemented",
+      "source": "src/ProcSpa_EnableSkip.cpp",
+      "headers": [
+        "include/ProcSpa.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E0AF8",
+          "source_name": "ProcSpa::EnableSkip(void)",
+          "reference_label": "ProcSpa_EnableSkip",
+          "cxx_symbol": "_ZN7ProcSpa10EnableSkipEv",
+          "retail_name": "ProcSpa::EnableSkip(void)",
+          "address": "0x001E0AF8",
+          "size": 8,
+          "reference_assembly": "asm/retail/fn_001E0AF8.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "ProcSpa_ExitCounterScene",
+      "slug": "ProcSpa_ExitCounterScene",
+      "state": "implemented",
+      "source": "src/ProcSpa_ExitCounterScene.cpp",
+      "headers": [
+        "include/ProcSpa.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004DE0F0",
+          "source_name": "ProcSpa::ExitCounterScene(void)",
+          "reference_label": "ProcSpa_ExitCounterScene",
+          "cxx_symbol": "_ZN7ProcSpa16ExitCounterSceneEv",
+          "retail_name": "ProcSpa::ExitCounterScene(void)",
+          "address": "0x004DE0F0",
+          "size": 44,
+          "reference_assembly": "asm/retail/fn_004DE0F0.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "ProcSpa_FadeBlackInFastUpper",
+      "slug": "ProcSpa_FadeBlackInFastUpper",
+      "state": "implemented",
+      "source": "src/ProcSpa_FadeBlackInFastUpper.cpp",
+      "headers": [
+        "include/ProcSpa.h",
+        "include/Fade.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004DE9C8",
+          "source_name": "ProcSpa::FadeBlackInFastUpper(void)",
+          "reference_label": "ProcSpa_FadeBlackInFastUpper",
+          "cxx_symbol": "_ZN7ProcSpa20FadeBlackInFastUpperEv",
+          "retail_name": "ProcSpa::FadeBlackInFastUpper(void)",
+          "address": "0x004DE9C8",
+          "size": 48,
+          "reference_assembly": "asm/retail/fn_004DE9C8.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "ProcSpa_FadeBlackOutFastBoth",
+      "slug": "ProcSpa_FadeBlackOutFastBoth",
+      "state": "implemented",
+      "source": "src/ProcSpa_FadeBlackOutFastBoth.cpp",
+      "headers": [
+        "include/ProcSpa.h",
+        "include/Fade.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004DE9F8",
+          "source_name": "ProcSpa::FadeBlackOutFastBoth(void)",
+          "reference_label": "ProcSpa_FadeBlackOutFastBoth",
+          "cxx_symbol": "_ZN7ProcSpa20FadeBlackOutFastBothEv",
+          "retail_name": "ProcSpa::FadeBlackOutFastBoth(void)",
+          "address": "0x004DE9F8",
+          "size": 60,
+          "reference_assembly": "asm/retail/fn_004DE9F8.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "ProcSpa_FadeBlackOutFastUpper",
+      "slug": "ProcSpa_FadeBlackOutFastUpper",
+      "state": "implemented",
+      "source": "src/ProcSpa_FadeBlackOutFastUpper.cpp",
+      "headers": [
+        "include/ProcSpa.h",
+        "include/Fade.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004DEC24",
+          "source_name": "ProcSpa::FadeBlackOutFastUpper(void)",
+          "reference_label": "ProcSpa_FadeBlackOutFastUpper",
+          "cxx_symbol": "_ZN7ProcSpa21FadeBlackOutFastUpperEv",
+          "retail_name": "ProcSpa::FadeBlackOutFastUpper(void)",
+          "address": "0x004DEC24",
+          "size": 48,
+          "reference_assembly": "asm/retail/fn_004DEC24.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "ProcSpa_InitCounterSeq",
       "slug": "ProcSpa_InitCounterSeq",
       "state": "implemented",
@@ -22519,6 +22909,120 @@
           "address": "0x004DD6A4",
           "size": 4,
           "reference_assembly": "asm/retail/fn_004DD6A4.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "ProcSpa_InitTalkSeq",
+      "slug": "ProcSpa_InitTalkSeq",
+      "state": "implemented",
+      "source": "src/ProcSpa_InitTalkSeq.cpp",
+      "headers": [
+        "include/ProcSpa.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004DC9C8",
+          "source_name": "ProcSpa::InitTalkSeq(void)",
+          "reference_label": "ProcSpa_InitTalkSeq",
+          "cxx_symbol": "_ZN7ProcSpa11InitTalkSeqEv",
+          "retail_name": "ProcSpa::InitTalkSeq(void)",
+          "address": "0x004DC9C8",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_004DC9C8.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "ProcSpa_InitUnitViewerCameraSeq",
+      "slug": "ProcSpa_InitUnitViewerCameraSeq",
+      "state": "implemented",
+      "source": "src/ProcSpa_InitUnitViewerCameraSeq.cpp",
+      "headers": [
+        "include/ProcSpa.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004DF074",
+          "source_name": "ProcSpa::InitUnitViewerCameraSeq(void)",
+          "reference_label": "ProcSpa_InitUnitViewerCameraSeq",
+          "cxx_symbol": "_ZN7ProcSpa23InitUnitViewerCameraSeqEv",
+          "retail_name": "ProcSpa::InitUnitViewerCameraSeq(void)",
+          "address": "0x004DF074",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_004DF074.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "ProcSpa_PlayBathBGM",
+      "slug": "ProcSpa_PlayBathBGM",
+      "state": "implemented",
+      "source": "src/ProcSpa_PlayBathBGM.cpp",
+      "headers": [
+        "include/ProcSpa.h",
+        "include/Sound.h",
+        "include/CastleSound.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004DC9DC",
+          "source_name": "ProcSpa::PlayBathBGM(void)",
+          "reference_label": "ProcSpa_PlayBathBGM",
+          "cxx_symbol": "_ZN7ProcSpa11PlayBathBGMEv",
+          "retail_name": "ProcSpa::PlayBathBGM(void)",
+          "address": "0x004DC9DC",
+          "size": 52,
+          "reference_assembly": "asm/retail/fn_004DC9DC.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "ProcSpa_PlayExitBathSe",
+      "slug": "ProcSpa_PlayExitBathSe",
+      "state": "implemented",
+      "source": "src/ProcSpa_PlayExitBathSe.cpp",
+      "headers": [
+        "include/ProcSpa.h",
+        "include/Sound.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004DD6A8",
+          "source_name": "ProcSpa::PlayExitBathSe(void)",
+          "reference_label": "ProcSpa_PlayExitBathSe",
+          "cxx_symbol": "_ZN7ProcSpa14PlayExitBathSeEv",
+          "retail_name": "ProcSpa::PlayExitBathSe(void)",
+          "address": "0x004DD6A8",
+          "size": 48,
+          "reference_assembly": "asm/retail/fn_004DD6A8.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "ProcSpa_PlayLastSe",
+      "slug": "ProcSpa_PlayLastSe",
+      "state": "implemented",
+      "source": "src/ProcSpa_PlayLastSe.cpp",
+      "headers": [
+        "include/ProcSpa.h",
+        "include/Sound.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004DC824",
+          "source_name": "ProcSpa::PlayLastSe(void)",
+          "reference_label": "ProcSpa_PlayLastSe",
+          "cxx_symbol": "_ZN7ProcSpa10PlayLastSeEv",
+          "retail_name": "ProcSpa::PlayLastSe(void)",
+          "address": "0x004DC824",
+          "size": 60,
+          "reference_assembly": "asm/retail/fn_004DC824.s"
         }
       ],
       "function_count": 1
@@ -22564,6 +23068,29 @@
           "address": "0x004DEC54",
           "size": 16,
           "reference_assembly": "asm/retail/fn_004DEC54.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "ProcSpa_StopBgm",
+      "slug": "ProcSpa_StopBgm",
+      "state": "implemented",
+      "source": "src/ProcSpa_StopBgm.cpp",
+      "headers": [
+        "include/ProcSpa.h",
+        "include/Sound.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004DF8E0",
+          "source_name": "ProcSpa::StopBgm(void)",
+          "reference_label": "ProcSpa_StopBgm",
+          "cxx_symbol": "_ZN7ProcSpa7StopBgmEv",
+          "retail_name": "ProcSpa::StopBgm(void)",
+          "address": "0x004DF8E0",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_004DF8E0.s"
         }
       ],
       "function_count": 1
@@ -22630,6 +23157,28 @@
           "address": "0x004DEAD0",
           "size": 8,
           "reference_assembly": "asm/retail/fn_004DEAD0.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "ProcSpa_SurpriseMyUnit",
+      "slug": "ProcSpa_SurpriseMyUnit",
+      "state": "implemented",
+      "source": "src/ProcSpa_SurpriseMyUnit.cpp",
+      "headers": [
+        "include/ProcSpa.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004DCEDC",
+          "source_name": "ProcSpa::SurpriseMyUnit(void)",
+          "reference_label": "ProcSpa_SurpriseMyUnit",
+          "cxx_symbol": "_ZN7ProcSpa14SurpriseMyUnitEv",
+          "retail_name": "ProcSpa::SurpriseMyUnit(void)",
+          "address": "0x004DCEDC",
+          "size": 8,
+          "reference_assembly": "asm/retail/fn_004DCEDC.s"
         }
       ],
       "function_count": 1
@@ -80124,10 +80673,9 @@
       "name": "FieldWorld",
       "slug": "FieldWorld",
       "state": "inventory",
-      "function_count": 39,
+      "function_count": 34,
       "function_labels": [
         "fn_0017794C",
-        "fn_001779C4",
         "fn_001779D4",
         "fn_00177A3C",
         "fn_00177A54",
@@ -80151,10 +80699,7 @@
         "fn_00177F4C",
         "fn_00177F7C",
         "fn_00177FB0",
-        "fn_001780A8",
         "fn_001780C4",
-        "fn_001780DC",
-        "fn_001780EC",
         "fn_00178158",
         "fn_00178210",
         "fn_00178238",
@@ -80163,7 +80708,6 @@
         "fn_001782C4",
         "fn_001782F8",
         "fn_0017830C",
-        "fn_00178320",
         "fn_001C9B74"
       ]
     },
@@ -85412,41 +85956,32 @@
       "name": "ProcSpa",
       "slug": "ProcSpa",
       "state": "inventory",
-      "function_count": 74,
+      "function_count": 55,
       "function_labels": [
-        "fn_001E0AF8",
         "fn_0020B450",
         "fn_004DC6A0",
         "fn_004DC738",
-        "fn_004DC824",
         "fn_004DC860",
         "fn_004DC970",
-        "fn_004DC9C8",
-        "fn_004DC9DC",
         "fn_004DCA10",
         "fn_004DCA70",
         "fn_004DCAE0",
         "fn_004DCB44",
         "fn_004DCBD4",
-        "fn_004DCEDC",
         "fn_004DCEE4",
         "fn_004DD190",
         "fn_004DD38C",
         "fn_004DD610",
-        "fn_004DD6A8",
         "fn_004DD6D8",
         "fn_004DD8BC",
-        "fn_004DD950",
         "fn_004DD97C",
         "fn_004DDAA0",
         "fn_004DDAD4",
         "fn_004DDBF8",
-        "fn_004DDE04",
         "fn_004DDE10",
         "fn_004DDFCC",
         "fn_004DE05C",
         "fn_004DE074",
-        "fn_004DE0F0",
         "fn_004DE11C",
         "fn_004DE210",
         "fn_004DE2FC",
@@ -85458,33 +85993,23 @@
         "fn_004DE708",
         "fn_004DE76C",
         "fn_004DE848",
-        "fn_004DE8F0",
         "fn_004DE8F8",
-        "fn_004DE9C8",
-        "fn_004DE9F8",
         "fn_004DEA34",
         "fn_004DEA74",
         "fn_004DEAD8",
-        "fn_004DEC24",
         "fn_004DEC64",
         "fn_004DECE4",
-        "fn_004DED54",
-        "fn_004DED94",
-        "fn_004DEDD4",
         "fn_004DEE14",
         "fn_004DEE88",
         "fn_004DEEF8",
         "fn_004DEFFC",
-        "fn_004DF074",
         "fn_004DF0A8",
-        "fn_004DF110",
         "fn_004DF128",
         "fn_004DF3CC",
         "fn_004DF440",
         "fn_004DF4A0",
         "fn_004DF4FC",
         "fn_004DF62C",
-        "fn_004DF8E0",
         "fn_004DF8F8",
         "fn_004DFA44",
         "fn_004DFDAC"
