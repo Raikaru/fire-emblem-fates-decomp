@@ -4,7 +4,8 @@
 namespace prim {
 
 struct State {
-    unsigned char pad[14];
+    unsigned int flags0;
+    unsigned char pad04[10];
     short order;
 
     static bool SortComp(const State *, const State *)
@@ -12,5 +13,4 @@ struct State {
 };
 
 }
-
 #endif

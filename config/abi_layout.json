@@ -868,6 +868,81 @@
           }
         }
       ]
+    },
+    {
+      "name": "prim::State",
+      "known_size": null,
+      "fields": [
+        {
+          "name": "flags0",
+          "offset": "0x000",
+          "type": "unsigned int",
+          "evidence": {
+            "function": "0x004160BC",
+            "instruction": "ldr r3,[r0] @ 004160C8 followed by color-mode mask 0x700"
+          }
+        },
+        {
+          "name": "order",
+          "offset": "0x00E",
+          "type": "short",
+          "evidence": {
+            "function": "0x00415924",
+            "instruction": "strh r1,[r0,#14] @ 00415974 during state reset"
+          }
+        }
+      ]
+    },
+    {
+      "name": "prim::Context",
+      "known_size": null,
+      "fields": [
+        {
+          "name": "active",
+          "offset": "0x018",
+          "type": "State*",
+          "evidence": {
+            "function": "0x004160BC",
+            "instruction": "ldr r0,[r0,#24] @ 004160BC"
+          }
+        },
+        {
+          "name": "unk1C",
+          "offset": "0x01C",
+          "type": "unsigned int",
+          "evidence": {
+            "function": "0x00111600",
+            "instruction": "str r5,[r4,#28] @ 00111610 zero"
+          }
+        },
+        {
+          "name": "unk20",
+          "offset": "0x020",
+          "type": "unsigned int",
+          "evidence": {
+            "function": "0x00111600",
+            "instruction": "str r5,[r4,#32] @ 00111618 zero"
+          }
+        },
+        {
+          "name": "rendering",
+          "offset": "0x045",
+          "type": "bool",
+          "evidence": {
+            "function": "0x00111600",
+            "instruction": "strb r0,[r4,#69] @ 0011161C sets true"
+          }
+        },
+        {
+          "name": "shader",
+          "offset": "0x29E4",
+          "type": "ShaderObj*",
+          "evidence": {
+            "function": "0x00111600",
+            "instruction": "load literal 0x29e4 @ 001116C8, dereference before ShaderObj::Transfer @ 001116B4"
+          }
+        }
+      ]
     }
   ]
 }

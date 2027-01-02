@@ -75362,6 +75362,144 @@
           "reference_assembly": "asm/retail/fn_00200F58.s"
         }
       ]
+    },
+    {
+      "name": "prim/Context_RenderLower",
+      "slug": "prim_Context_RenderLower",
+      "state": "implemented",
+      "source": "src/prim/Context_RenderLower.cpp",
+      "headers": [
+        "include/prim_Context.h",
+        "include/prim_State.h",
+        "include/Pica_RenderState.h",
+        "include/DispType.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00111600",
+          "source_name": "prim::Context::RenderLower(void)",
+          "reference_label": "Context_RenderLower",
+          "cxx_symbol": "_ZN4prim7Context11RenderLowerEv",
+          "retail_name": "prim::Context::RenderLower(void)",
+          "address": "0x00111600",
+          "size": 204,
+          "reference_assembly": "asm/retail/fn_00111600.s"
+        }
+      ]
+    },
+    {
+      "name": "prim/Context_RenderUpper",
+      "slug": "prim_Context_RenderUpper",
+      "state": "implemented",
+      "source": "src/prim/Context_RenderUpper.cpp",
+      "headers": [
+        "include/prim_Context.h",
+        "include/prim_State.h",
+        "include/Pica_RenderState.h",
+        "include/DispType.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001116CC",
+          "source_name": "prim::Context::RenderUpper(void)",
+          "reference_label": "Context_RenderUpper",
+          "cxx_symbol": "_ZN4prim7Context11RenderUpperEv",
+          "retail_name": "prim::Context::RenderUpper(void)",
+          "address": "0x001116CC",
+          "size": 204,
+          "reference_assembly": "asm/retail/fn_001116CC.s"
+        }
+      ]
+    },
+    {
+      "name": "prim/Context_SetupFixedState",
+      "slug": "prim_Context_SetupFixedState",
+      "state": "implemented",
+      "source": "src/prim/Context_SetupFixedState.cpp",
+      "headers": [
+        "include/prim_Context.h",
+        "include/prim_State.h",
+        "include/Pica_RenderState.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0011BFDC",
+          "source_name": "prim::Context::SetupFixedState(void)",
+          "reference_label": "Context_SetupFixedState",
+          "cxx_symbol": "_ZN4prim7Context15SetupFixedStateEv",
+          "retail_name": "prim::Context::SetupFixedState(void)",
+          "address": "0x0011BFDC",
+          "size": 144,
+          "reference_assembly": "asm/retail/fn_0011BFDC.s"
+        }
+      ]
+    },
+    {
+      "name": "prim/Context_SetColorMode",
+      "slug": "prim_Context_SetColorMode",
+      "state": "implemented",
+      "source": "src/prim/Context_SetColorMode.cpp",
+      "headers": [
+        "include/prim_Context.h",
+        "include/prim_State.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004160BC",
+          "source_name": "prim::Context::SetColorMode(prim::ColorMode::Type)",
+          "reference_label": "Context_SetColorMode",
+          "cxx_symbol": "_ZN4prim7Context12SetColorModeENS_9ColorMode4TypeE",
+          "retail_name": "prim::Context::SetColorMode(prim::ColorMode::Type)",
+          "address": "0x004160BC",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_004160BC.s"
+        }
+      ]
+    },
+    {
+      "name": "prim/Context_CleanupFixedState",
+      "slug": "prim_Context_CleanupFixedState",
+      "state": "implemented",
+      "source": "src/prim/Context_CleanupFixedState.cpp",
+      "headers": [
+        "include/prim_Context.h",
+        "include/prim_State.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00416388",
+          "source_name": "prim::Context::CleanupFixedState(void)",
+          "reference_label": "Context_CleanupFixedState",
+          "cxx_symbol": "_ZN4prim7Context17CleanupFixedStateEv",
+          "retail_name": "prim::Context::CleanupFixedState(void)",
+          "address": "0x00416388",
+          "size": 44,
+          "reference_assembly": "asm/retail/fn_00416388.s"
+        }
+      ]
+    },
+    {
+      "name": "files/GameColor",
+      "slug": "files_GameColor",
+      "state": "implemented",
+      "source": "src/files/GameColor.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/Color8.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00558F78",
+          "source_name": "__sti___13_GameColor_cpp",
+          "reference_label": "__sti___13_GameColor_cpp",
+          "cxx_symbol": "__sti___13_GameColor_cpp",
+          "retail_name": "__sti___13_GameColor_cpp",
+          "address": "0x00558F78",
+          "size": 1768,
+          "reference_assembly": "asm/retail/fn_00558F78.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
     }
   ]
 }
