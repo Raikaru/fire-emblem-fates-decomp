@@ -1287,6 +1287,15 @@
       "base_path": "build/tu-base/BasicMenu_BuildScrollBarW.o"
     },
     {
+      "name": "BasicMenu_Close",
+      "target_path": "build/tu-targets/BasicMenu_Close.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/BasicMenu_Close.o"
+    },
+    {
       "name": "BasicMenu_CustomCall",
       "target_path": "build/tu-targets/BasicMenu_CustomCall.o",
       "metadata": {
@@ -1305,6 +1314,24 @@
       "base_path": "build/tu-base/BasicMenu_Customized.o"
     },
     {
+      "name": "BasicMenu_DarknessStart",
+      "target_path": "build/tu-targets/BasicMenu_DarknessStart.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/BasicMenu_DarknessStart.o"
+    },
+    {
+      "name": "BasicMenu_DarknessStop",
+      "target_path": "build/tu-targets/BasicMenu_DarknessStop.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/BasicMenu_DarknessStop.o"
+    },
+    {
       "name": "BasicMenu_Destructor",
       "target_path": "build/tu-targets/BasicMenu_Destructor.o",
       "metadata": {
@@ -1312,6 +1339,33 @@
         "complete": false
       },
       "base_path": "build/tu-base/BasicMenu_Destructor.o"
+    },
+    {
+      "name": "BasicMenu_FadeIn",
+      "target_path": "build/tu-targets/BasicMenu_FadeIn.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/BasicMenu_FadeIn.o"
+    },
+    {
+      "name": "BasicMenu_FadeOut",
+      "target_path": "build/tu-targets/BasicMenu_FadeOut.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/BasicMenu_FadeOut.o"
+    },
+    {
+      "name": "BasicMenu_GetSelectFromDetail",
+      "target_path": "build/tu-targets/BasicMenu_GetSelectFromDetail.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/BasicMenu_GetSelectFromDetail.o"
     },
     {
       "name": "BasicMenu_IsInactiveDraw",
@@ -1350,6 +1404,15 @@
       "base_path": "build/tu-base/BasicMenu_LCall.o"
     },
     {
+      "name": "BasicMenu_Pose",
+      "target_path": "build/tu-targets/BasicMenu_Pose.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/BasicMenu_Pose.o"
+    },
+    {
       "name": "BasicMenu_RCall",
       "target_path": "build/tu-targets/BasicMenu_RCall.o",
       "metadata": {
@@ -1357,6 +1420,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/BasicMenu_RCall.o"
+    },
+    {
+      "name": "BasicMenu_RebuildInstant",
+      "target_path": "build/tu-targets/BasicMenu_RebuildInstant.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/BasicMenu_RebuildInstant.o"
     },
     {
       "name": "BasicMenu_SECancel",
@@ -1411,6 +1483,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/BasicMenu_SEMiss.o"
+    },
+    {
+      "name": "BasicMenu_SetSelectFromDetail",
+      "target_path": "build/tu-targets/BasicMenu_SetSelectFromDetail.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/BasicMenu_SetSelectFromDetail.o"
     },
     {
       "name": "BasicMenu_SetSelectFromPosition",
@@ -4995,6 +5076,24 @@
       "base_path": "build/tu-base/GameEffectManager_Persistent.o"
     },
     {
+      "name": "GameEffect_Finalize",
+      "target_path": "build/tu-targets/GameEffect_Finalize.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/GameEffect_Finalize.o"
+    },
+    {
+      "name": "GameEffect_GameEffect",
+      "target_path": "build/tu-targets/GameEffect_GameEffect.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/GameEffect_GameEffect.o"
+    },
+    {
       "name": "GameEffect_GetData",
       "target_path": "build/tu-targets/GameEffect_GetData.o",
       "metadata": {
@@ -5040,6 +5139,15 @@
       "base_path": "build/tu-base/GameEffect_GetRemain.o"
     },
     {
+      "name": "GameEffect_GetTranslate",
+      "target_path": "build/tu-targets/GameEffect_GetTranslate.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/GameEffect_GetTranslate.o"
+    },
+    {
       "name": "GameEffect_IsAlive",
       "target_path": "build/tu-targets/GameEffect_IsAlive.o",
       "metadata": {
@@ -5065,6 +5173,105 @@
         "complete": false
       },
       "base_path": "build/tu-base/GameEffect_IsFinished.o"
+    },
+    {
+      "name": "GameEffect_SetColor",
+      "target_path": "build/tu-targets/GameEffect_SetColor.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/GameEffect_SetColor.o"
+    },
+    {
+      "name": "GameEffect_SetDelay",
+      "target_path": "build/tu-targets/GameEffect_SetDelay.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/GameEffect_SetDelay.o"
+    },
+    {
+      "name": "GameEffect_SetEmitterRatio",
+      "target_path": "build/tu-targets/GameEffect_SetEmitterRatio.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/GameEffect_SetEmitterRatio.o"
+    },
+    {
+      "name": "GameEffect_SetFrame",
+      "target_path": "build/tu-targets/GameEffect_SetFrame.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/GameEffect_SetFrame.o"
+    },
+    {
+      "name": "GameEffect_SetIdling",
+      "target_path": "build/tu-targets/GameEffect_SetIdling.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/GameEffect_SetIdling.o"
+    },
+    {
+      "name": "GameEffect_SetLayerId",
+      "target_path": "build/tu-targets/GameEffect_SetLayerId.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/GameEffect_SetLayerId.o"
+    },
+    {
+      "name": "GameEffect_SetMapPosition",
+      "target_path": "build/tu-targets/GameEffect_SetMapPosition.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/GameEffect_SetMapPosition.o"
+    },
+    {
+      "name": "GameEffect_SetPriority",
+      "target_path": "build/tu-targets/GameEffect_SetPriority.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/GameEffect_SetPriority.o"
+    },
+    {
+      "name": "GameEffect_SetStatus",
+      "target_path": "build/tu-targets/GameEffect_SetStatus.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/GameEffect_SetStatus.o"
+    },
+    {
+      "name": "GameEffect_SetTarget",
+      "target_path": "build/tu-targets/GameEffect_SetTarget.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/GameEffect_SetTarget.o"
+    },
+    {
+      "name": "GameEffect_SetTimeCh",
+      "target_path": "build/tu-targets/GameEffect_SetTimeCh.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/GameEffect_SetTimeCh.o"
     },
     {
       "name": "GameFileMenuHandler_IsDecide",
