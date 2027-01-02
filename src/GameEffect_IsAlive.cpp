@@ -4,5 +4,5 @@
 
 namespace ObjectManager { void *Get(const GameHandle &) __attribute__((noinline)); }
 bool GameEffect::IsAlive(void) const {
-    return ObjectManager::Get(*reinterpret_cast<const GameHandle *>(&this->handle)) != 0;
+    return ObjectManager::Get(this->handle) != 0;
 }
