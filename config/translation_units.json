@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 3795,
-  "translation_unit_count": 4618,
+  "implemented_function_count": 3799,
+  "translation_unit_count": 4622,
   "translation_units": [
     {
       "name": "AABB_Add",
@@ -3786,6 +3786,29 @@
       "function_count": 1
     },
     {
+      "name": "BasicMenu_DrawText",
+      "slug": "BasicMenu_DrawText",
+      "state": "implemented",
+      "source": "src/BasicMenu_DrawText.cpp",
+      "headers": [
+        "include/BasicMenu.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004FB000",
+          "source_name": "BasicMenu::DrawText",
+          "reference_label": "fn_004FB000",
+          "cxx_symbol": "_ZN9BasicMenu8DrawTextEv",
+          "retail_name": "BasicMenu::DrawText(void)",
+          "address": "0x004FB000",
+          "size": 72,
+          "reference_assembly": "asm/retail/fn_004FB000.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "BasicMenu_FadeIn",
       "slug": "BasicMenu_FadeIn",
       "state": "implemented",
@@ -3851,6 +3874,30 @@
           "reference_assembly": "asm/retail/fn_00547950.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "BasicMenu_IsFadeWait",
+      "slug": "BasicMenu_IsFadeWait",
+      "state": "implemented",
+      "source": "src/BasicMenu_IsFadeWait.cpp",
+      "headers": [
+        "include/BasicMenu.h",
+        "include/Fade.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004F8694",
+          "source_name": "BasicMenu::IsFadeWait",
+          "reference_label": "fn_004F8694",
+          "cxx_symbol": "_ZN9BasicMenu10IsFadeWaitEv",
+          "retail_name": "BasicMenu::IsFadeWait(void)",
+          "address": "0x004F8694",
+          "size": 88,
+          "reference_assembly": "asm/retail/fn_004F8694.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -4009,6 +4056,30 @@
           "reference_assembly": "asm/retail/fn_004F9A30.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "BasicMenu_PoseUpdateItem",
+      "slug": "BasicMenu_PoseUpdateItem",
+      "state": "implemented",
+      "source": "src/BasicMenu_PoseUpdateItem.cpp",
+      "headers": [
+        "include/BasicMenu.h",
+        "include/BasicMenuItem.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004F8FB0",
+          "source_name": "BasicMenu::PoseUpdateItem",
+          "reference_label": "fn_004F8FB0",
+          "cxx_symbol": "_ZN9BasicMenu14PoseUpdateItemEv",
+          "retail_name": "BasicMenu::PoseUpdateItem(void)",
+          "address": "0x004F8FB0",
+          "size": 408,
+          "reference_assembly": "asm/retail/fn_004F8FB0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -4259,6 +4330,30 @@
           "reference_assembly": "asm/retail/fn_004F960C.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "BasicMenu_SetText",
+      "slug": "BasicMenu_SetText",
+      "state": "implemented",
+      "source": "src/BasicMenu_SetText.cpp",
+      "headers": [
+        "include/BasicMenu.h",
+        "include/std_nothrow.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004FAFAC",
+          "source_name": "BasicMenu::SetText",
+          "reference_label": "fn_004FAFAC",
+          "cxx_symbol": "_ZN9BasicMenu7SetTextEPKw",
+          "retail_name": "BasicMenu::SetText(const wchar_t*)",
+          "address": "0x004FAFAC",
+          "size": 80,
+          "reference_assembly": "asm/retail/fn_004FAFAC.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -85003,11 +85098,10 @@
       "name": "BasicMenu",
       "slug": "BasicMenu",
       "state": "inventory",
-      "function_count": 44,
+      "function_count": 40,
       "function_labels": [
         "fn_004F84CC",
         "fn_004F8630",
-        "fn_004F8694",
         "fn_004F8708",
         "fn_004F886C",
         "fn_004F89B8",
@@ -85018,7 +85112,6 @@
         "fn_004F8DF0",
         "fn_004F8EE0",
         "fn_004F8F24",
-        "fn_004F8FB0",
         "fn_004F9218",
         "fn_004F92A8",
         "fn_004F932C",
@@ -85037,8 +85130,6 @@
         "fn_004FAA64",
         "fn_004FABAC",
         "fn_004FAE64",
-        "fn_004FAFAC",
-        "fn_004FB000",
         "fn_004FB0DC",
         "fn_004FB314",
         "fn_004FB46C",

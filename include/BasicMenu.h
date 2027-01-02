@@ -153,6 +153,7 @@ struct BasicMenu : ProcInst {
     virtual void WindowClose(void);
 
     void SetVisible(bool visible);
+    void SetText(const wchar_t *value);
     int GetSelectFromDetail(int scroll, int column, int row) const;
     void SetSelectFromDetail(int scroll, int column, int row, unsigned int key);
     void SetSelectFromPosition(const BasicMenuPosition *position, unsigned int key);

@@ -80048,6 +80048,97 @@
         }
       ],
       "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "BasicMenu_IsFadeWait",
+      "slug": "BasicMenu_IsFadeWait",
+      "state": "implemented",
+      "source": "src/BasicMenu_IsFadeWait.cpp",
+      "headers": [
+        "include/BasicMenu.h",
+        "include/Fade.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004F8694",
+          "source_name": "BasicMenu::IsFadeWait",
+          "reference_label": "fn_004F8694",
+          "cxx_symbol": "_ZN9BasicMenu10IsFadeWaitEv",
+          "retail_name": "BasicMenu::IsFadeWait(void)",
+          "address": "0x004F8694",
+          "size": 88,
+          "reference_assembly": "asm/retail/fn_004F8694.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "BasicMenu_PoseUpdateItem",
+      "slug": "BasicMenu_PoseUpdateItem",
+      "state": "implemented",
+      "source": "src/BasicMenu_PoseUpdateItem.cpp",
+      "headers": [
+        "include/BasicMenu.h",
+        "include/BasicMenuItem.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004F8FB0",
+          "source_name": "BasicMenu::PoseUpdateItem",
+          "reference_label": "fn_004F8FB0",
+          "cxx_symbol": "_ZN9BasicMenu14PoseUpdateItemEv",
+          "retail_name": "BasicMenu::PoseUpdateItem(void)",
+          "address": "0x004F8FB0",
+          "size": 408,
+          "reference_assembly": "asm/retail/fn_004F8FB0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "BasicMenu_SetText",
+      "slug": "BasicMenu_SetText",
+      "state": "implemented",
+      "source": "src/BasicMenu_SetText.cpp",
+      "headers": [
+        "include/BasicMenu.h",
+        "include/std_nothrow.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004FAFAC",
+          "source_name": "BasicMenu::SetText",
+          "reference_label": "fn_004FAFAC",
+          "cxx_symbol": "_ZN9BasicMenu7SetTextEPKw",
+          "retail_name": "BasicMenu::SetText(const wchar_t*)",
+          "address": "0x004FAFAC",
+          "size": 80,
+          "reference_assembly": "asm/retail/fn_004FAFAC.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "BasicMenu_DrawText",
+      "slug": "BasicMenu_DrawText",
+      "state": "implemented",
+      "source": "src/BasicMenu_DrawText.cpp",
+      "headers": [
+        "include/BasicMenu.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004FB000",
+          "source_name": "BasicMenu::DrawText",
+          "reference_label": "fn_004FB000",
+          "cxx_symbol": "_ZN9BasicMenu8DrawTextEv",
+          "retail_name": "BasicMenu::DrawText(void)",
+          "address": "0x004FB000",
+          "size": 72,
+          "reference_assembly": "asm/retail/fn_004FB000.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
     }
   ]
 }

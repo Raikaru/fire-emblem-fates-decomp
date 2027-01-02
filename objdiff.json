@@ -1458,6 +1458,15 @@
       "base_path": "build/tu-base/BasicMenu_Destructor.o"
     },
     {
+      "name": "BasicMenu_DrawText",
+      "target_path": "build/tu-targets/BasicMenu_DrawText.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/BasicMenu_DrawText.o"
+    },
+    {
       "name": "BasicMenu_FadeIn",
       "target_path": "build/tu-targets/BasicMenu_FadeIn.o",
       "metadata": {
@@ -1483,6 +1492,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/BasicMenu_GetSelectFromDetail.o"
+    },
+    {
+      "name": "BasicMenu_IsFadeWait",
+      "target_path": "build/tu-targets/BasicMenu_IsFadeWait.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/BasicMenu_IsFadeWait.o"
     },
     {
       "name": "BasicMenu_IsInactiveDraw",
@@ -1546,6 +1564,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/BasicMenu_Pose.o"
+    },
+    {
+      "name": "BasicMenu_PoseUpdateItem",
+      "target_path": "build/tu-targets/BasicMenu_PoseUpdateItem.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/BasicMenu_PoseUpdateItem.o"
     },
     {
       "name": "BasicMenu_PoseXY",
@@ -1645,6 +1672,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/BasicMenu_SetSelectFromPosition.o"
+    },
+    {
+      "name": "BasicMenu_SetText",
+      "target_path": "build/tu-targets/BasicMenu_SetText.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/BasicMenu_SetText.o"
     },
     {
       "name": "BasicMenu_SetVisible",
