@@ -77354,6 +77354,76 @@
         }
       ],
       "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "GameFileMenuItem_DeleteHeader",
+      "slug": "GameFileMenuItem_DeleteHeader",
+      "state": "implemented",
+      "source": "src/GameFileMenuItem_DeleteHeader.cpp",
+      "headers": [
+        "include/GameFileMenuItem.h",
+        "include/Mess.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001ED00C",
+          "source_name": "GameFileMenuItem::DeleteHeader",
+          "reference_label": "fn_001ED00C",
+          "cxx_symbol": "_ZN16GameFileMenuItem12DeleteHeaderEv",
+          "retail_name": "GameFileMenuItem::DeleteHeader(void)",
+          "address": "0x001ED00C",
+          "size": 80,
+          "reference_assembly": "asm/retail/fn_001ED00C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "GameFileMenuItem_BuildAttribute",
+      "slug": "GameFileMenuItem_BuildAttribute",
+      "state": "implemented",
+      "source": "src/GameFileMenuItem_BuildAttribute.cpp",
+      "headers": [
+        "include/GameFileMenuItem.h",
+        "include/Mess.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001ED05C",
+          "source_name": "GameFileMenuItem::BuildAttribute",
+          "reference_label": "fn_001ED05C",
+          "cxx_symbol": "_ZN16GameFileMenuItem14BuildAttributeEv",
+          "retail_name": "GameFileMenuItem::BuildAttribute(void)",
+          "address": "0x001ED05C",
+          "size": 132,
+          "reference_assembly": "asm/retail/fn_001ED05C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "GameFileMenuItem_OnSelect",
+      "slug": "GameFileMenuItem_OnSelect",
+      "state": "implemented",
+      "source": "src/GameFileMenuItem_OnSelect.cpp",
+      "headers": [
+        "include/GameFileMenuItem.h",
+        "include/GameUserGlobalData.h",
+        "include/SaveMenuState.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001ED358",
+          "source_name": "GameFileMenuItem::OnSelect",
+          "reference_label": "fn_001ED358",
+          "cxx_symbol": "_ZN16GameFileMenuItem8OnSelectEv",
+          "retail_name": "GameFileMenuItem::OnSelect(void)",
+          "address": "0x001ED358",
+          "size": 128,
+          "reference_assembly": "asm/retail/fn_001ED358.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
     }
   ]
 }

@@ -1,5 +1,5 @@
 #include "GameFileMenuItem.h"
 
-char* GameFileMenuItem::GetName(void) {
+wchar_t* GameFileMenuItem::GetName(void) {
     return name;
 }
