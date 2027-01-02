@@ -6,9 +6,9 @@
 #include "LeaveMenuSequence.h"
 #include "ExitCounterScene.h"
 
-struct ProcMagicCardShop {
-    unsigned char pad[0x614];
-    LeaveMenuSequence* proc614;        // 0x614
+struct ProcMagicCardShop : ProcInst {
+    unsigned char pad[0x614 - 0x30];
+    Unit *leaveMenuUnit;        // 0x614
     unsigned char pad2[0x620 - 0x618]; // 0x618 .. 0x61f
     ExitCounterScene* exitCounterScene; // 0x620
 

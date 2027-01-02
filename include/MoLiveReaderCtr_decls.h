@@ -10,13 +10,13 @@
 // slot 7 (vtable + 0x1c).
 
 struct StreamVtbl {
-    void *v0;    // slot 0
+    void (*SetPacketSize)(void *, unsigned int); // slot 0
     void *v1;    // slot 1
     void *v2;    // slot 2
-    void *v3;    // slot 3
+    void (*Next)(void *, unsigned int);          // slot 3
     void *v4;    // slot 4
-    void *v5;    // slot 5 (GetPosition)
+    void *(*GetPosition)(void *);                // slot 5
     void *v6;    // slot 6
-    void *v7;    // slot 7 (IsEndOfStream)
+    bool (*IsEndOfStream)(void *);               // slot 7
     void *v8;    // slot 8
 };
