@@ -11925,6 +11925,51 @@
       "base_path": "build/tu-base/UnitIconCharaMenuItem_GetMenu.o"
     },
     {
+      "name": "UnitIconHandle_Cleanup",
+      "target_path": "build/tu-targets/UnitIconHandle_Cleanup.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/UnitIconHandle_Cleanup.o"
+    },
+    {
+      "name": "UnitIconHandle_GetAnimData",
+      "target_path": "build/tu-targets/UnitIconHandle_GetAnimData.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/UnitIconHandle_GetAnimData.o"
+    },
+    {
+      "name": "UnitIconHandle_IsDone",
+      "target_path": "build/tu-targets/UnitIconHandle_IsDone.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/UnitIconHandle_IsDone.o"
+    },
+    {
+      "name": "UnitIconHandle_IsTall",
+      "target_path": "build/tu-targets/UnitIconHandle_IsTall.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/UnitIconHandle_IsTall.o"
+    },
+    {
+      "name": "UnitIconHandle_Setup",
+      "target_path": "build/tu-targets/UnitIconHandle_Setup.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/UnitIconHandle_Setup.o"
+    },
+    {
       "name": "UnitIconInstance_OnEnd",
       "target_path": "build/tu-targets/UnitIconInstance_OnEnd.o",
       "metadata": {
@@ -11961,6 +12006,15 @@
       "base_path": "build/tu-base/UnitIcon_DrawCallback_Destructor.o"
     },
     {
+      "name": "UnitIcon_GetActive",
+      "target_path": "build/tu-targets/UnitIcon_GetActive.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/UnitIcon_GetActive.o"
+    },
+    {
       "name": "UnitIcon_GetForceColor",
       "target_path": "build/tu-targets/UnitIcon_GetForceColor.o",
       "metadata": {
@@ -11970,6 +12024,24 @@
       "base_path": "build/tu-base/UnitIcon_GetForceColor.o"
     },
     {
+      "name": "UnitIcon_GetMoveAnimeDirection",
+      "target_path": "build/tu-targets/UnitIcon_GetMoveAnimeDirection.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/UnitIcon_GetMoveAnimeDirection.o"
+    },
+    {
+      "name": "UnitIcon_GetRotDir",
+      "target_path": "build/tu-targets/UnitIcon_GetRotDir.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/UnitIcon_GetRotDir.o"
+    },
+    {
       "name": "UnitIcon_GetWidth",
       "target_path": "build/tu-targets/UnitIcon_GetWidth.o",
       "metadata": {
@@ -11977,6 +12049,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/UnitIcon_GetWidth.o"
+    },
+    {
+      "name": "UnitIcon_SetAnimeProgress",
+      "target_path": "build/tu-targets/UnitIcon_SetAnimeProgress.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/UnitIcon_SetAnimeProgress.o"
     },
     {
       "name": "UnitListMenu_GetResult",

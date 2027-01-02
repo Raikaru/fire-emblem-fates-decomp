@@ -76677,6 +76677,227 @@
         }
       ],
       "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "UnitIconHandle_Setup",
+      "slug": "UnitIconHandle_Setup",
+      "state": "implemented",
+      "source": "src/UnitIconHandle_Setup.cpp",
+      "headers": [
+        "include/UnitIconHandle.h",
+        "include/UnitIconInstance.h",
+        "include/UnitColor_Type.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001D5F38",
+          "source_name": "UnitIconHandle::Setup",
+          "reference_label": "fn_001D5F38",
+          "cxx_symbol": "_ZN14UnitIconHandle5SetupEPKcS1_N9UnitColor4TypeE",
+          "retail_name": "UnitIconHandle::Setup(const char*,const char*,UnitColor::Type)",
+          "address": "0x001D5F38",
+          "size": 116,
+          "reference_assembly": "asm/retail/fn_001D5F38.s"
+        }
+      ],
+      "flags": "-O2 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "UnitIconHandle_Cleanup",
+      "slug": "UnitIconHandle_Cleanup",
+      "state": "implemented",
+      "source": "src/UnitIconHandle_Cleanup.cpp",
+      "headers": [
+        "include/UnitIcon.h",
+        "include/UnitIconHandle.h",
+        "include/UnitAnim_Type.h",
+        "include/FileBase.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001D5FC8",
+          "source_name": "UnitIconHandle::Cleanup",
+          "reference_label": "fn_001D5FC8",
+          "cxx_symbol": "_ZN14UnitIconHandle7CleanupEv",
+          "retail_name": "UnitIconHandle::Cleanup(void)",
+          "address": "0x001D5FC8",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_001D5FC8.s"
+        }
+      ],
+      "flags": "-O2 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "UnitIcon_GetMoveAnimeDirection",
+      "slug": "UnitIcon_GetMoveAnimeDirection",
+      "state": "implemented",
+      "source": "src/UnitIcon_GetMoveAnimeDirection.cpp",
+      "headers": [
+        "include/UnitIcon.h",
+        "include/UnitAnim_Type.h",
+        "include/UnitIconMoveAnime.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004F3954",
+          "source_name": "UnitIcon::GetMoveAnime",
+          "reference_label": "fn_004F3954",
+          "cxx_symbol": "_ZN8UnitIcon12GetMoveAnimeEh",
+          "retail_name": "UnitIcon::GetMoveAnime(unsigned char)",
+          "address": "0x004F3954",
+          "size": 128,
+          "reference_assembly": "asm/retail/fn_004F3954.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "UnitIcon_SetAnimeProgress",
+      "slug": "UnitIcon_SetAnimeProgress",
+      "state": "implemented",
+      "source": "src/UnitIcon_SetAnimeProgress.cpp",
+      "headers": [
+        "include/UnitIcon.h",
+        "include/UnitIconHandle.h",
+        "include/UnitAnim_Type.h",
+        "include/FileBase.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004F4880",
+          "source_name": "UnitIcon::SetAnimeProgress",
+          "reference_label": "fn_004F4880",
+          "cxx_symbol": "_ZN8UnitIcon16SetAnimeProgressEf",
+          "retail_name": "UnitIcon::SetAnimeProgress(float)",
+          "address": "0x004F4880",
+          "size": 116,
+          "reference_assembly": "asm/retail/fn_004F4880.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "UnitIcon_GetRotDir",
+      "slug": "UnitIcon_GetRotDir",
+      "state": "implemented",
+      "source": "src/UnitIcon_GetRotDir.cpp",
+      "headers": [
+        "include/UnitIcon.h",
+        "include/UnitAnim_Type.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004F55CC",
+          "source_name": "UnitIcon::GetRotDir",
+          "reference_label": "fn_004F55CC",
+          "cxx_symbol": "_ZN8UnitIcon9GetRotDirEN8UnitAnim4TypeES1_",
+          "retail_name": "UnitIcon::GetRotDir(UnitAnim::Type,UnitAnim::Type)",
+          "address": "0x004F55CC",
+          "size": 316,
+          "reference_assembly": "asm/retail/fn_004F55CC.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "UnitIconHandle_GetAnimData",
+      "slug": "UnitIconHandle_GetAnimData",
+      "state": "implemented",
+      "source": "src/UnitIconHandle_GetAnimData.cpp",
+      "headers": [
+        "include/UnitIcon.h",
+        "include/UnitIconHandle.h",
+        "include/UnitAnim_Type.h",
+        "include/FileBase.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0050B560",
+          "source_name": "UnitIconHandle::GetAnimData",
+          "reference_label": "fn_0050B560",
+          "cxx_symbol": "_ZNK14UnitIconHandle11GetAnimDataEN8UnitAnim4TypeE",
+          "retail_name": "UnitIconHandle::GetAnimData(UnitAnim::Type) const",
+          "address": "0x0050B560",
+          "size": 64,
+          "reference_assembly": "asm/retail/fn_0050B560.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "UnitIconHandle_IsDone",
+      "slug": "UnitIconHandle_IsDone",
+      "state": "implemented",
+      "source": "src/UnitIconHandle_IsDone.cpp",
+      "headers": [
+        "include/UnitIcon.h",
+        "include/UnitIconHandle.h",
+        "include/UnitAnim_Type.h",
+        "include/FileBase.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0050B5C4",
+          "source_name": "UnitIconHandle::IsDone",
+          "reference_label": "fn_0050B5C4",
+          "cxx_symbol": "_ZNK14UnitIconHandle6IsDoneEN8UnitAnim4TypeE",
+          "retail_name": "UnitIconHandle::IsDone(UnitAnim::Type) const",
+          "address": "0x0050B5C4",
+          "size": 56,
+          "reference_assembly": "asm/retail/fn_0050B5C4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "UnitIconHandle_IsTall",
+      "slug": "UnitIconHandle_IsTall",
+      "state": "implemented",
+      "source": "src/UnitIconHandle_IsTall.cpp",
+      "headers": [
+        "include/UnitIcon.h",
+        "include/UnitIconHandle.h",
+        "include/UnitAnim_Type.h",
+        "include/FileBase.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0050B5FC",
+          "source_name": "UnitIconHandle::IsTall",
+          "reference_label": "fn_0050B5FC",
+          "cxx_symbol": "_ZNK14UnitIconHandle6IsTallEv",
+          "retail_name": "UnitIconHandle::IsTall(void) const",
+          "address": "0x0050B5FC",
+          "size": 52,
+          "reference_assembly": "asm/retail/fn_0050B5FC.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "UnitIcon_GetActive",
+      "slug": "UnitIcon_GetActive",
+      "state": "implemented",
+      "source": "src/UnitIcon_GetActive.cpp",
+      "headers": [
+        "include/UnitIcon.h",
+        "include/UnitIconHandle.h",
+        "include/UnitAnim_Type.h",
+        "include/FileBase.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00547738",
+          "source_name": "UnitIcon::GetActive",
+          "reference_label": "fn_00547738",
+          "cxx_symbol": "_ZNK8UnitIcon9GetActiveEv",
+          "retail_name": "UnitIcon::GetActive(void) const",
+          "address": "0x00547738",
+          "size": 96,
+          "reference_assembly": "asm/retail/fn_00547738.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
     }
   ]
 }
