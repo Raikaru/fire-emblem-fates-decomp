@@ -813,9 +813,11 @@ def constdata_symbol_addresses(
             word = int.from_bytes(code[at : at + 4], "little")
             addend = int.from_bytes(constdata[offset : offset + 4], "little")
             address = (word - addend) & 0xFFFFFFFF
-            if names is not None and demangled_name(symbol) not in names.get(
-                address & ~1, set()
-            ):
+            # Retail names only its functions, not the type information of classes.
+            data = symbol.startswith(("_ZTI", "_ZTS", "_ZTV"))
+            if names is not None and not data and demangled_name(
+                symbol
+            ) not in names.get(address & ~1, set()):
                 raise ValueError(
                     f"{unit['name']}: retail has another function at "
                     f"0x{address:08X} than {demangled_name(symbol)}"

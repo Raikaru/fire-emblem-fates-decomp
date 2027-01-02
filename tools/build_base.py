@@ -11,6 +11,7 @@ from pathlib import Path
 import re
 import shlex
 import shutil
+import struct
 import subprocess
 import tempfile
 from typing import Any
@@ -113,6 +114,56 @@ def canonicalize_anonymous_symbols(path: Path) -> None:
         path.write_bytes(canonical)
 
 
+def separate_type_information(path: Path) -> None:
+    """Give a class's type information and type name sections of their own.
+
+    ARMCC can emit them as extra sections that are also called ``.constdata``.
+    Merging by name would join them to the file's constants. The type name of a
+    class in an anonymous namespace contains the build hash, so it never equals
+    retail; the names used here are the ones ARMCC gives shared classes.
+    """
+    data = bytearray(path.read_bytes())
+    table = struct.unpack_from("<I", data, 32)[0]
+    count, names_index = struct.unpack_from("<HH", data, 48)
+    headers = [
+        list(struct.unpack_from("<10I", data, table + 40 * index))
+        for index in range(count)
+    ]
+
+    def text_at(section: int, offset: int) -> bytes:
+        start = headers[section][4] + offset
+        return bytes(data[start : data.index(b"\0", start)])
+
+    renamed: dict[int, bytes] = {}
+    for header in headers:
+        if header[1] != 2:  # SHT_SYMTAB
+            continue
+        for index in range(header[5] // 16):
+            name, _, _, _, _, section = struct.unpack_from(
+                "<IIIBBH", data, header[4] + 16 * index
+            )
+            symbol = text_at(header[6], name)
+            if (
+                symbol.startswith((b"_ZTI", b"_ZTS"))
+                and 0 < section < count
+                and text_at(names_index, headers[section][0]) == b".constdata"
+            ):
+                renamed[section] = b".constdata_" + symbol
+    if not renamed:
+        return
+    start, size = headers[names_index][4], headers[names_index][5]
+    strings = bytearray(data[start : start + size])
+    for section, name in renamed.items():
+        struct.pack_into("<I", data, table + 40 * section, len(strings))
+        strings += name + b"\0"
+    data += bytes(-len(data) % 4)
+    struct.pack_into(
+        "<II", data, table + 40 * names_index + 16, len(data), len(strings)
+    )
+    data += strings
+    path.write_bytes(data)
+
+
 def merge_function_sections(path: Path) -> None:
     """Join the per-function sections of a ``--split_sections`` object.
 
@@ -123,6 +174,7 @@ def merge_function_sections(path: Path) -> None:
     # A section name can also be stored as the end of its relocation section's name.
     if not re.search(rb"(?:\0|\.rel)i\.\w", path.read_bytes()):
         return
+    separate_type_information(path)
     linker = shutil.which("arm-none-eabi-ld")
     if linker is None:
         raise RuntimeError("arm-none-eabi-ld is required for --split_sections units")
