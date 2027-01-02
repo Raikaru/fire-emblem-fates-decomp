@@ -77907,6 +77907,538 @@
         }
       ],
       "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "GameConfigData_Deserialize",
+      "slug": "GameConfigData_Deserialize",
+      "state": "implemented",
+      "source": "src/GameConfigData_Deserialize.cpp",
+      "headers": [
+        "include/GameConfigData.h",
+        "include/Stream.h",
+        "include/SoundPrivate.h",
+        "include/GameUserGlobalData.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001D0374",
+          "source_name": "GameConfigData::Deserialize",
+          "reference_label": "fn_001D0374",
+          "cxx_symbol": "_ZN14GameConfigData11DeserializeEP6Stream",
+          "retail_name": "GameConfigData::Deserialize(Stream*)",
+          "address": "0x001D0374",
+          "size": 288,
+          "reference_assembly": "asm/retail/fn_001D0374.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "GameConfigData_SetInfoCapability",
+      "slug": "GameConfigData_SetInfoCapability",
+      "state": "implemented",
+      "source": "src/GameConfigData_SetInfoCapability.cpp",
+      "headers": [
+        "include/GameConfigData.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001D05E4",
+          "source_name": "GameConfigData::SetInfoCapability",
+          "reference_label": "fn_001D05E4",
+          "cxx_symbol": "_ZN14GameConfigData17SetInfoCapabilityENS_14InfoCapability4TypeE",
+          "retail_name": "GameConfigData::SetInfoCapability(GameConfigData::InfoCapability::Type)",
+          "address": "0x001D05E4",
+          "size": 52,
+          "reference_assembly": "asm/retail/fn_001D05E4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "GameConfigData_StartFromBeginning",
+      "slug": "GameConfigData_StartFromBeginning",
+      "state": "implemented",
+      "source": "src/GameConfigData_StartFromBeginning.cpp",
+      "headers": [
+        "include/GameConfigData.h",
+        "include/GameUserData.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001D0618",
+          "source_name": "GameConfigData::StartFromBeginning",
+          "reference_label": "fn_001D0618",
+          "cxx_symbol": "_ZN14GameConfigData18StartFromBeginningEv",
+          "retail_name": "GameConfigData::StartFromBeginning(void)",
+          "address": "0x001D0618",
+          "size": 148,
+          "reference_assembly": "asm/retail/fn_001D0618.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "ConfigItem_GetHelp",
+      "slug": "ConfigItem_GetHelp",
+      "state": "implemented",
+      "source": "src/ConfigItem_GetHelp.cpp",
+      "headers": [
+        "include/ConfigMenuItems.h",
+        "include/GameConfigData.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BA6D4",
+          "source_name": "ConfigItem::GetHelp",
+          "reference_label": "fn_003BA6D4",
+          "cxx_symbol": "_ZN46_GLOBAL__N__22_ConfigItem_GetHelp_cpp_0000000010ConfigItem7GetHelpEv",
+          "retail_name": "anonymous_namespace::ConfigItem::GetHelp(void)",
+          "address": "0x003BA6D4",
+          "size": 48,
+          "reference_assembly": "asm/retail/fn_003BA6D4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "ConfigItem_GetValue",
+      "slug": "ConfigItem_GetValue",
+      "state": "implemented",
+      "source": "src/ConfigItem_GetValue.cpp",
+      "headers": [
+        "include/ConfigMenuItems.h",
+        "include/GameConfigData.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BA88C",
+          "source_name": "ConfigItem::GetValue",
+          "reference_label": "fn_003BA88C",
+          "cxx_symbol": "_ZN47_GLOBAL__N__23_ConfigItem_GetValue_cpp_0000000010ConfigItem8GetValueEv",
+          "retail_name": "anonymous_namespace::ConfigItem::GetValue(void)",
+          "address": "0x003BA88C",
+          "size": 44,
+          "reference_assembly": "asm/retail/fn_003BA88C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "EncountBGM_GetValueHelp",
+      "slug": "EncountBGM_GetValueHelp",
+      "state": "implemented",
+      "source": "src/EncountBGM_GetValueHelp.cpp",
+      "headers": [
+        "include/ConfigMenuItems.h",
+        "include/GameConfigData.h",
+        "include/Mess.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BAA40",
+          "source_name": "EncountBGM::GetValueHelp",
+          "reference_label": "fn_003BAA40",
+          "cxx_symbol": "_ZN51_GLOBAL__N__27_EncountBGM_GetValueHelp_cpp_0000000010EncountBGM12GetValueHelpEi",
+          "retail_name": "anonymous_namespace::EncountBGM::GetValueHelp(int)",
+          "address": "0x003BAA40",
+          "size": 60,
+          "reference_assembly": "asm/retail/fn_003BAA40.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "EncountBGM_SetValue",
+      "slug": "EncountBGM_SetValue",
+      "state": "implemented",
+      "source": "src/EncountBGM_SetValue.cpp",
+      "headers": [
+        "include/ConfigMenuItems.h",
+        "include/GameConfigData.h",
+        "include/Map.h",
+        "include/map_sound.h",
+        "include/map_sound_Bgm_decls.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BAD64",
+          "source_name": "EncountBGM::SetValue",
+          "reference_label": "fn_003BAD64",
+          "cxx_symbol": "_ZN47_GLOBAL__N__23_EncountBGM_SetValue_cpp_0000000010EncountBGM8SetValueEi",
+          "retail_name": "anonymous_namespace::EncountBGM::SetValue(int)",
+          "address": "0x003BAD64",
+          "size": 88,
+          "reference_assembly": "asm/retail/fn_003BAD64.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "DangerPanel_GetValue",
+      "slug": "DangerPanel_GetValue",
+      "state": "implemented",
+      "source": "src/DangerPanel_GetValue.cpp",
+      "headers": [
+        "include/ConfigMenuItems.h",
+        "include/GameConfigData.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BAEEC",
+          "source_name": "DangerPanel::GetValue",
+          "reference_label": "fn_003BAEEC",
+          "cxx_symbol": "_ZN48_GLOBAL__N__24_DangerPanel_GetValue_cpp_0000000011DangerPanel8GetValueEv",
+          "retail_name": "anonymous_namespace::DangerPanel::GetValue(void)",
+          "address": "0x003BAEEC",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_003BAEEC.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "DangerPanel_SetValue",
+      "slug": "DangerPanel_SetValue",
+      "state": "implemented",
+      "source": "src/DangerPanel_SetValue.cpp",
+      "headers": [
+        "include/ConfigMenuItems.h",
+        "include/GameConfigData.h",
+        "include/Map.h",
+        "include/map_Image.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BAF00",
+          "source_name": "DangerPanel::SetValue",
+          "reference_label": "fn_003BAF00",
+          "cxx_symbol": "_ZN48_GLOBAL__N__24_DangerPanel_SetValue_cpp_0000000011DangerPanel8SetValueEi",
+          "retail_name": "anonymous_namespace::DangerPanel::SetValue(int)",
+          "address": "0x003BAF00",
+          "size": 64,
+          "reference_assembly": "asm/retail/fn_003BAF00.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "VolumeSysSE_ResetValue",
+      "slug": "VolumeSysSE_ResetValue",
+      "state": "implemented",
+      "source": "src/VolumeSysSE_ResetValue.cpp",
+      "headers": [
+        "include/ConfigMenuItems.h",
+        "include/GameConfigData.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BB024",
+          "source_name": "VolumeSysSE::ResetValue",
+          "reference_label": "fn_003BB024",
+          "cxx_symbol": "_ZN50_GLOBAL__N__26_VolumeSysSE_ResetValue_cpp_0000000011VolumeSysSE10ResetValueEv",
+          "retail_name": "anonymous_namespace::VolumeSysSE::ResetValue(void)",
+          "address": "0x003BB024",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_003BB024.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "VolumeSysSE_GetValue",
+      "slug": "VolumeSysSE_GetValue",
+      "state": "implemented",
+      "source": "src/VolumeSysSE_GetValue.cpp",
+      "headers": [
+        "include/ConfigMenuItems.h",
+        "include/GameConfigData.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BB078",
+          "source_name": "VolumeSysSE::GetValue",
+          "reference_label": "fn_003BB078",
+          "cxx_symbol": "_ZN48_GLOBAL__N__24_VolumeSysSE_GetValue_cpp_0000000011VolumeSysSE8GetValueEv",
+          "retail_name": "anonymous_namespace::VolumeSysSE::GetValue(void)",
+          "address": "0x003BB078",
+          "size": 84,
+          "reference_assembly": "asm/retail/fn_003BB078.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "VolumeSysSE_SetValue",
+      "slug": "VolumeSysSE_SetValue",
+      "state": "implemented",
+      "source": "src/VolumeSysSE_SetValue.cpp",
+      "headers": [
+        "include/ConfigMenuItems.h",
+        "include/GameConfigData.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BB0CC",
+          "source_name": "VolumeSysSE::SetValue",
+          "reference_label": "fn_003BB0CC",
+          "cxx_symbol": "_ZN48_GLOBAL__N__24_VolumeSysSE_SetValue_cpp_0000000011VolumeSysSE8SetValueEi",
+          "retail_name": "anonymous_namespace::VolumeSysSE::SetValue(int)",
+          "address": "0x003BB0CC",
+          "size": 68,
+          "reference_assembly": "asm/retail/fn_003BB0CC.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "VolumeVoice_ResetValue",
+      "slug": "VolumeVoice_ResetValue",
+      "state": "implemented",
+      "source": "src/VolumeVoice_ResetValue.cpp",
+      "headers": [
+        "include/ConfigMenuItems.h",
+        "include/GameConfigData.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BB114",
+          "source_name": "VolumeVoice::ResetValue",
+          "reference_label": "fn_003BB114",
+          "cxx_symbol": "_ZN50_GLOBAL__N__26_VolumeVoice_ResetValue_cpp_0000000011VolumeVoice10ResetValueEv",
+          "retail_name": "anonymous_namespace::VolumeVoice::ResetValue(void)",
+          "address": "0x003BB114",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_003BB114.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "VolumeVoice_GetValue",
+      "slug": "VolumeVoice_GetValue",
+      "state": "implemented",
+      "source": "src/VolumeVoice_GetValue.cpp",
+      "headers": [
+        "include/ConfigMenuItems.h",
+        "include/GameConfigData.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BB168",
+          "source_name": "VolumeVoice::GetValue",
+          "reference_label": "fn_003BB168",
+          "cxx_symbol": "_ZN48_GLOBAL__N__24_VolumeVoice_GetValue_cpp_0000000011VolumeVoice8GetValueEv",
+          "retail_name": "anonymous_namespace::VolumeVoice::GetValue(void)",
+          "address": "0x003BB168",
+          "size": 84,
+          "reference_assembly": "asm/retail/fn_003BB168.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "VolumeVoice_SetValue",
+      "slug": "VolumeVoice_SetValue",
+      "state": "implemented",
+      "source": "src/VolumeVoice_SetValue.cpp",
+      "headers": [
+        "include/ConfigMenuItems.h",
+        "include/GameConfigData.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BB1BC",
+          "source_name": "VolumeVoice::SetValue",
+          "reference_label": "fn_003BB1BC",
+          "cxx_symbol": "_ZN48_GLOBAL__N__24_VolumeVoice_SetValue_cpp_0000000011VolumeVoice8SetValueEi",
+          "retail_name": "anonymous_namespace::VolumeVoice::SetValue(int)",
+          "address": "0x003BB1BC",
+          "size": 68,
+          "reference_assembly": "asm/retail/fn_003BB1BC.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "EasyEntrustAI_GetValue",
+      "slug": "EasyEntrustAI_GetValue",
+      "state": "implemented",
+      "source": "src/EasyEntrustAI_GetValue.cpp",
+      "headers": [
+        "include/ConfigMenuItems.h",
+        "include/GameConfigData.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BB280",
+          "source_name": "EasyEntrustAI::GetValue",
+          "reference_label": "fn_003BB280",
+          "cxx_symbol": "_ZN50_GLOBAL__N__26_EasyEntrustAI_GetValue_cpp_0000000013EasyEntrustAI8GetValueEv",
+          "retail_name": "anonymous_namespace::EasyEntrustAI::GetValue(void)",
+          "address": "0x003BB280",
+          "size": 48,
+          "reference_assembly": "asm/retail/fn_003BB280.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "ConfigGaugeItem_XCall",
+      "slug": "ConfigGaugeItem_XCall",
+      "state": "implemented",
+      "source": "src/ConfigGaugeItem_XCall.cpp",
+      "headers": [
+        "include/ConfigMenuItems.h",
+        "include/GameConfigData.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BB728",
+          "source_name": "ConfigGaugeItem::XCall",
+          "reference_label": "fn_003BB728",
+          "cxx_symbol": "_ZN49_GLOBAL__N__25_ConfigGaugeItem_XCall_cpp_0000000015ConfigGaugeItem5XCallEv",
+          "retail_name": "anonymous_namespace::ConfigGaugeItem::XCall(void)",
+          "address": "0x003BB728",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_003BB728.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "ConfigGaugeItem_GetNum",
+      "slug": "ConfigGaugeItem_GetNum",
+      "state": "implemented",
+      "source": "src/ConfigGaugeItem_GetNum.cpp",
+      "headers": [
+        "include/ConfigMenuItems.h",
+        "include/GameConfigData.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BB740",
+          "source_name": "ConfigGaugeItem::GetNum",
+          "reference_label": "fn_003BB740",
+          "cxx_symbol": "_ZN50_GLOBAL__N__26_ConfigGaugeItem_GetNum_cpp_0000000015ConfigGaugeItem6GetNumEv",
+          "retail_name": "anonymous_namespace::ConfigGaugeItem::GetNum(void)",
+          "address": "0x003BB740",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_003BB740.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "GameConfigData_SetVolumeSE",
+      "slug": "GameConfigData_SetVolumeSE",
+      "state": "implemented",
+      "source": "src/GameConfigData_SetVolumeSE.cpp",
+      "headers": [
+        "include/GameConfigData.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0041F490",
+          "source_name": "GameConfigData::SetVolumeSE",
+          "reference_label": "fn_0041F490",
+          "cxx_symbol": "_ZN14GameConfigData11SetVolumeSEEh",
+          "retail_name": "GameConfigData::SetVolumeSE(unsigned char)",
+          "address": "0x0041F490",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_0041F490.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "GameConfigData_SetVolumeBGM",
+      "slug": "GameConfigData_SetVolumeBGM",
+      "state": "implemented",
+      "source": "src/GameConfigData_SetVolumeBGM.cpp",
+      "headers": [
+        "include/GameConfigData.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0041F5E8",
+          "source_name": "GameConfigData::SetVolumeBGM",
+          "reference_label": "fn_0041F5E8",
+          "cxx_symbol": "_ZN14GameConfigData12SetVolumeBGMEh",
+          "retail_name": "GameConfigData::SetVolumeBGM(unsigned char)",
+          "address": "0x0041F5E8",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_0041F5E8.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "GameConfigData_SetVolumeSysSE",
+      "slug": "GameConfigData_SetVolumeSysSE",
+      "state": "implemented",
+      "source": "src/GameConfigData_SetVolumeSysSE.cpp",
+      "headers": [
+        "include/GameConfigData.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0041F874",
+          "source_name": "GameConfigData::SetVolumeSysSE",
+          "reference_label": "fn_0041F874",
+          "cxx_symbol": "_ZN14GameConfigData14SetVolumeSysSEEh",
+          "retail_name": "GameConfigData::SetVolumeSysSE(unsigned char)",
+          "address": "0x0041F874",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_0041F874.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "GameConfigData_SetVolumeVoice",
+      "slug": "GameConfigData_SetVolumeVoice",
+      "state": "implemented",
+      "source": "src/GameConfigData_SetVolumeVoice.cpp",
+      "headers": [
+        "include/GameConfigData.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0041F92C",
+          "source_name": "GameConfigData::SetVolumeVoice",
+          "reference_label": "fn_0041F92C",
+          "cxx_symbol": "_ZN14GameConfigData14SetVolumeVoiceEh",
+          "retail_name": "GameConfigData::SetVolumeVoice(unsigned char)",
+          "address": "0x0041F92C",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_0041F92C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "GameConfigData_Serialize",
+      "slug": "GameConfigData_Serialize",
+      "state": "implemented",
+      "source": "src/GameConfigData_Serialize.cpp",
+      "headers": [
+        "include/GameConfigData.h",
+        "include/Stream.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0050AEA0",
+          "source_name": "GameConfigData::Serialize",
+          "reference_label": "fn_0050AEA0",
+          "cxx_symbol": "_ZNK14GameConfigData9SerializeEP6Stream",
+          "retail_name": "GameConfigData::Serialize(Stream*) const",
+          "address": "0x0050AEA0",
+          "size": 220,
+          "reference_assembly": "asm/retail/fn_0050AEA0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
     }
   ]
 }

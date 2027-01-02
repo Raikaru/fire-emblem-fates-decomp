@@ -6,6 +6,7 @@ struct Mess {
     static void FileFree(const char *);
     static bool IsExist(const char *);
     static void SetLinkName(int, const wchar_t *);
+    static void SetArgument(int,const wchar_t *);
     static const wchar_t *Get(const char *) __attribute__((noinline));
 };
 
