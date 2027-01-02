@@ -1,6 +1,13 @@
 #ifndef FATES_CHAPTER_H
 #define FATES_CHAPTER_H
 
+struct ChapterTable {
+    unsigned char *records; // 0x00
+    int count;              // 0x04
+};
+
+extern ChapterTable g_chapter_table;
+
 struct Chapter {
     static Chapter *Get(const char*) __attribute__((noinline, used));
     const wchar_t *GetCastleName(void) __attribute__((noinline, used));

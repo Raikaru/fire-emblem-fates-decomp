@@ -1,7 +1,7 @@
 {
-  "linked_functions": 3413,
-  "link_mismatches": 37,
-  "matched_functions": 1928,
-  "matched_code_bytes": 24564,
+  "linked_functions": 3421,
+  "link_mismatches": 29,
+  "matched_functions": 1929,
+  "matched_code_bytes": 24576,
   "total_code_bytes": 5308628
 }

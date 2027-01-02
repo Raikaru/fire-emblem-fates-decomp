@@ -1,9 +1,8 @@
 #include "StealthCaptureNode.h"
 
-struct StealthCaptureNodeBase {
-    void Capture(void);
-};
-
 void StealthCaptureNode::OnReplace(void) {
-    ((StealthCaptureNodeBase*)((char*)this - 0x90))->Capture();
+    // The callback receives the interface subobject at +0x90.
+    StealthCaptureNode *owner = reinterpret_cast<StealthCaptureNode *>(
+        reinterpret_cast<char *>(this) - 0x90);
+    owner->Capture();
 }

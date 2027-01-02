@@ -4,8 +4,7 @@
 
 #pragma Otime
 void* UniqueArchiveObject::TryGet(const char* name) const {
-    IdentHash* hash = *(IdentHash**)((char*)this + 0x80);
-    void* result = hash->GetIdent(name);
+    void* result = this->hash->GetIdent(name);
     if (result == 0) {
         return 0;
     }

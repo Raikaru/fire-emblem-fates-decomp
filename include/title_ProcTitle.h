@@ -6,7 +6,7 @@ namespace title {
 struct ProcTitle {
     int GetMainMenuExtraSelectIndex(void);
     int GetMainMenuSelectIndex(void);
-    void SetMainMenuSelectIndex(int);
+    static void SetMainMenuSelectIndex(int);
 
     void Initialize(void);
     void Branch(void);

@@ -14278,7 +14278,9 @@
       "slug": "HitResult_GetAttr",
       "state": "implemented",
       "source": "src/HitResult_GetAttr.cpp",
-      "headers": [],
+      "headers": [
+        "include/GeoAttr.h"
+      ],
       "functions": [
         {
           "label": "fn_004DA3CC",
@@ -21449,7 +21451,8 @@
       "state": "implemented",
       "source": "src/ProcFormat_End.cpp",
       "headers": [
-        "include/ProcFormat.h"
+        "include/ProcFormat.h",
+        "include/CommonWaitMessage.h"
       ],
       "functions": [
         {
