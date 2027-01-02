@@ -9,7 +9,7 @@ namespace SequenceBattle {
 namespace anonymous_namespace {
 
 void ProcSequence::ActionWait(void) {
-    if (g_GameSkipData->IsSkip() || Binder::Get()->actionCount == 0) {
+    if (g_GameSkipData->IsSkip() || Binder::Get()->action.count == 0) {
         NextImm();
     }
 }

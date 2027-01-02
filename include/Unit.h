@@ -42,7 +42,6 @@ struct Unit {
     int GetForceAbsentType() const;
     int ItemAdd(const unit::Item *);
     void ItemMove(int, int);
-    bool CanItemEquip(const unit::Item *, bool, bool) const;
     unsigned long long IsItemSkillCanEquip(unsigned long long) const;
     enum { ITEM_MAX = 5, EQUIP_SKILL_MAX = 5, CAPABILITY_MAX = 8 };
 

@@ -74486,10 +74486,147 @@
       "headers": [
         "include/GameColors.h",
         "include/GameSoundArchive.h",
+        "include/FieldWorld.h",
+        "include/HeightMap.h",
+        "include/Proc.h",
         "include/ProcInst.h",
-        "include/Vec3.h"
+        "include/Unit.h",
+        "include/UnitIcon.h",
+        "include/Vec3.h",
+        "include/map_Actor.h",
+        "include/map_Binder_decls.h"
       ],
       "functions": [
+        {
+          "label": "fn_00372DB8",
+          "source_name": "map::anonymous_namespace::ProcActorCallbackDelete::Callback(ProcInst*)",
+          "reference_label": "map_anonymous_namespace_ProcActorCallbackDelete_Callback",
+          "cxx_symbol": "_ZN3map36_GLOBAL__N__12_MapActor_cpp_0000000023ProcActorCallbackDelete8CallbackEP8ProcInst",
+          "retail_name": "map::anonymous_namespace::ProcActorCallbackDelete::Callback(ProcInst*)",
+          "address": "0x00372DB8",
+          "size": 88,
+          "reference_assembly": "asm/retail/fn_00372DB8.s"
+        },
+        {
+          "label": "fn_0038BE7C",
+          "source_name": "map::Actor::ActionBind(void)",
+          "reference_label": "map_Actor_ActionBind",
+          "cxx_symbol": "_ZN3map5Actor10ActionBindEv",
+          "retail_name": "map::Actor::ActionBind(void)",
+          "address": "0x0038BE7C",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_0038BE7C.s"
+        },
+        {
+          "label": "fn_0038BE94",
+          "source_name": "map::Actor::ResetAlpha(bool)",
+          "reference_label": "map_Actor_ResetAlpha",
+          "cxx_symbol": "_ZN3map5Actor10ResetAlphaEb",
+          "retail_name": "map::Actor::ResetAlpha(bool)",
+          "address": "0x0038BE94",
+          "size": 56,
+          "reference_assembly": "asm/retail/fn_0038BE94.s"
+        },
+        {
+          "label": "fn_0038C090",
+          "source_name": "map::Actor::ResetMotion(bool)",
+          "reference_label": "map_Actor_ResetMotion",
+          "cxx_symbol": "_ZN3map5Actor11ResetMotionEb",
+          "retail_name": "map::Actor::ResetMotion(bool)",
+          "address": "0x0038C090",
+          "size": 72,
+          "reference_assembly": "asm/retail/fn_0038C090.s"
+        },
+        {
+          "label": "fn_0038C1F4",
+          "source_name": "map::Actor::ActionUnbind(void)",
+          "reference_label": "map_Actor_ActionUnbind",
+          "cxx_symbol": "_ZN3map5Actor12ActionUnbindEv",
+          "retail_name": "map::Actor::ActionUnbind(void)",
+          "address": "0x0038C1F4",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_0038C1F4.s"
+        },
+        {
+          "label": "fn_0038C594",
+          "source_name": "map::Actor::MoveComplete(void)",
+          "reference_label": "map_Actor_MoveComplete",
+          "cxx_symbol": "_ZN3map5Actor12MoveCompleteEv",
+          "retail_name": "map::Actor::MoveComplete(void)",
+          "address": "0x0038C594",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_0038C594.s"
+        },
+        {
+          "label": "fn_0038C5BC",
+          "source_name": "map::Actor::UpdateHeight(void)",
+          "reference_label": "map_Actor_UpdateHeight",
+          "cxx_symbol": "_ZN3map5Actor12UpdateHeightEv",
+          "retail_name": "map::Actor::UpdateHeight(void)",
+          "address": "0x0038C5BC",
+          "size": 84,
+          "reference_assembly": "asm/retail/fn_0038C5BC.s"
+        },
+        {
+          "label": "fn_0038C8E4",
+          "source_name": "map::Actor::SetUnitMotion(UnitAnim::Type,bool)",
+          "reference_label": "map_Actor_SetUnitMotion",
+          "cxx_symbol": "_ZN3map5Actor13SetUnitMotionEN8UnitAnim4TypeEb",
+          "retail_name": "map::Actor::SetUnitMotion(UnitAnim::Type,bool)",
+          "address": "0x0038C8E4",
+          "size": 64,
+          "reference_assembly": "asm/retail/fn_0038C8E4.s"
+        },
+        {
+          "label": "fn_0038CA88",
+          "source_name": "map::Actor::UpdatePosition(bool)",
+          "reference_label": "map_Actor_UpdatePosition",
+          "cxx_symbol": "_ZN3map5Actor14UpdatePositionEb",
+          "retail_name": "map::Actor::UpdatePosition(bool)",
+          "address": "0x0038CA88",
+          "size": 92,
+          "reference_assembly": "asm/retail/fn_0038CA88.s"
+        },
+        {
+          "label": "fn_0038CAE4",
+          "source_name": "map::Actor::UpdateUnitIcon(void)",
+          "reference_label": "map_Actor_UpdateUnitIcon",
+          "cxx_symbol": "_ZN3map5Actor14UpdateUnitIconEv",
+          "retail_name": "map::Actor::UpdateUnitIcon(void)",
+          "address": "0x0038CAE4",
+          "size": 52,
+          "reference_assembly": "asm/retail/fn_0038CAE4.s"
+        },
+        {
+          "label": "fn_0038CBA4",
+          "source_name": "map::Actor::SetActiveMotion(bool)",
+          "reference_label": "map_Actor_SetActiveMotion",
+          "cxx_symbol": "_ZN3map5Actor15SetActiveMotionEb",
+          "retail_name": "map::Actor::SetActiveMotion(bool)",
+          "address": "0x0038CBA4",
+          "size": 60,
+          "reference_assembly": "asm/retail/fn_0038CBA4.s"
+        },
+        {
+          "label": "fn_00504CD8",
+          "source_name": "map::Actor::SetPickUpMotion(bool)",
+          "reference_label": "map_Actor_SetPickUpMotion",
+          "cxx_symbol": "_ZN3map5Actor15SetPickUpMotionEb",
+          "retail_name": "map::Actor::SetPickUpMotion(bool)",
+          "address": "0x00504CD8",
+          "size": 60,
+          "reference_assembly": "asm/retail/fn_00504CD8.s"
+        },
+        {
+          "label": "fn_005263C4",
+          "source_name": "map::Actor::GetCellOffset(void) const",
+          "reference_label": "map_Actor_GetCellOffset",
+          "cxx_symbol": "_ZNK3map5Actor13GetCellOffsetEv",
+          "retail_name": "map::Actor::GetCellOffset(void) const",
+          "address": "0x005263C4",
+          "size": 60,
+          "reference_assembly": "asm/retail/fn_005263C4.s"
+        },
         {
           "label": "fn_00554FA0",
           "source_name": "__sti___12_MapActor_cpp",

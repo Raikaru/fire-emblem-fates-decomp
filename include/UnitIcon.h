@@ -5,6 +5,8 @@
 #include "UnitAnim_Type.h"
 #include "UnitIconHandle.h"
 
+struct Unit;
+
 struct UnitIcon {
     unsigned char unknown00[4];
     unsigned int flags;
@@ -21,6 +23,8 @@ struct UnitIcon {
     static int GetRotDir(UnitAnim::Type from, UnitAnim::Type to);
     const UnitIconHandle *GetActive() const;
     void SetAnimeProgress(float);
+    void SetIcon(const Unit *);
+    void SetAnime(UnitAnim::Type);
     static int GetForceColor(Force::Type force, bool isPlayer) __attribute__((noinline,used));
     void Tick(void);
 };

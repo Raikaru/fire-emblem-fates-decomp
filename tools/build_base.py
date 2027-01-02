@@ -139,13 +139,14 @@ def separate_type_information(path: Path) -> None:
         if header[1] != 2:  # SHT_SYMTAB
             continue
         for index in range(header[5] // 16):
-            name, _, _, _, _, section = struct.unpack_from(
+            name, _, size, _, _, section = struct.unpack_from(
                 "<IIIBBH", data, header[4] + 16 * index
             )
             symbol = text_at(header[6], name)
             if (
                 symbol.startswith((b"_ZTI", b"_ZTS"))
                 and 0 < section < count
+                and size == headers[section][5]
                 and text_at(names_index, headers[section][0]) == b".constdata"
             ):
                 renamed[section] = b".constdata_" + symbol
@@ -167,8 +168,8 @@ def separate_type_information(path: Path) -> None:
 def separate_vtables(path: Path) -> None:
     """Give the vtables at the end of ``.constdata`` sections of their own.
 
-    ARMCC puts the vtables of classes in an anonymous namespace after the
-    constants of the file. In a file that is not complete yet, the constants of
+    ARMCC puts the vtables, and some of the type information, of classes in an
+    anonymous namespace after the constants of the file. In a file that is not complete yet, the constants of
     the missing functions lie between the two in retail, so they have to be
     placed separately. The names are the ones ARMCC gives shared classes.
     """
@@ -194,7 +195,7 @@ def separate_vtables(path: Path) -> None:
     for index, (name, value, size, _, _, section) in enumerate(symbols):
         symbol = text_at(headers[symtab][6], name)
         if (
-            symbol.startswith(b"_ZTV")
+            symbol.startswith((b"_ZTV", b"_ZTI"))
             and 0 < section < count
             and text_at(names_index, headers[section][0]) == b".constdata"
         ):

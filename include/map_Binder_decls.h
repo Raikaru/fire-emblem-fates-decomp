@@ -4,7 +4,7 @@
 
 namespace map {
 struct Binder : BindManager {
-    unsigned int actionCount; // 0x04: ActionWait waits until zero
+    BindManager action;  // 0x04: ActionWait waits until its count is zero
     static Binder* s_instance;
     static Binder* Get(void);
     static void CursorBindForDesc(void);
