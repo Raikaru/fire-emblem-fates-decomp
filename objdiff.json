@@ -12159,6 +12159,42 @@
       "base_path": "build/tu-base/Unit_CreateActor.o"
     },
     {
+      "name": "Unit_CreateChapterReliance",
+      "target_path": "build/tu-targets/Unit_CreateChapterReliance.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Unit_CreateChapterReliance.o"
+    },
+    {
+      "name": "Unit_CreateEdit",
+      "target_path": "build/tu-targets/Unit_CreateEdit.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Unit_CreateEdit.o"
+    },
+    {
+      "name": "Unit_DeleteChapterReliance",
+      "target_path": "build/tu-targets/Unit_DeleteChapterReliance.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Unit_DeleteChapterReliance.o"
+    },
+    {
+      "name": "Unit_DeleteReliance",
+      "target_path": "build/tu-targets/Unit_DeleteReliance.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Unit_DeleteReliance.o"
+    },
+    {
       "name": "Unit_DetachClone",
       "target_path": "build/tu-targets/Unit_DetachClone.o",
       "metadata": {
@@ -12166,6 +12202,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/Unit_DetachClone.o"
+    },
+    {
+      "name": "Unit_GetChapterReliance",
+      "target_path": "build/tu-targets/Unit_GetChapterReliance.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Unit_GetChapterReliance.o"
     },
     {
       "name": "Unit_GetDoubleMovePower",
@@ -23146,6 +23191,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/map_BattleCalculator_CreateNewScene.o"
+    },
+    {
+      "name": "map/BattleCalculator_InitializeProgress",
+      "target_path": "build/tu-targets/map_BattleCalculator_InitializeProgress.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/map_BattleCalculator_InitializeProgress.o"
     },
     {
       "name": "map/BattleCalculator_Status_Status",
