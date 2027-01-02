@@ -41,7 +41,9 @@ struct BattleUnit {
     signed char slot;
     unsigned char pad09[7];
     float timeRate;  // +0x10
-    unsigned char pad14[0x10];
+    unsigned char pad14[8];
+    unsigned char loadState; // +0x1C
+    unsigned char pad1D[7];
     Unit *unit; // +0x24
     unsigned char pad28[4];
     const char *name;

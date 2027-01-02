@@ -12628,7 +12628,11 @@
       "state": "implemented",
       "source": "src/title/ProcMyUnitEdit_NormalCameraTick.cpp",
       "headers": [
-        "include/title_ProcMyUnitEdit.h"
+        "include/title_ProcMyUnitEdit.h",
+        "include/unit_Edit.h",
+        "include/FaceInstance.h",
+        "include/util_Carrier.h",
+        "include/nn_math_VEC3.h"
       ],
       "functions": [
         {
@@ -81933,6 +81937,279 @@
           "address": "0x003A30B4",
           "size": 40,
           "reference_assembly": "asm/retail/fn_003A30B4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "title/ProcMyUnitEdit_MyRoomComplete",
+      "slug": "title_ProcMyUnitEdit_MyRoomComplete",
+      "state": "implemented",
+      "source": "src/title/ProcMyUnitEdit_MyRoomComplete.cpp",
+      "headers": [
+        "include/title_ProcMyUnitEdit.h",
+        "include/UnitPool.h",
+        "include/unit_Edit.h",
+        "include/FaceInstance.h",
+        "include/util_Carrier.h",
+        "include/nn_math_VEC3.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003D6078",
+          "source_name": "title::ProcMyUnitEdit::MyRoomComplete",
+          "reference_label": "fn_003D6078",
+          "cxx_symbol": "_ZN5title14ProcMyUnitEdit14MyRoomCompleteEv",
+          "retail_name": "title::ProcMyUnitEdit::MyRoomComplete(void)",
+          "address": "0x003D6078",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_003D6078.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "title/ProcMyUnitEdit_ReloadFace",
+      "slug": "title_ProcMyUnitEdit_ReloadFace",
+      "state": "implemented",
+      "source": "src/title/ProcMyUnitEdit_ReloadFace.cpp",
+      "headers": [
+        "include/title_ProcMyUnitEdit.h",
+        "include/unit_Edit.h",
+        "include/FaceInstance.h",
+        "include/util_Carrier.h",
+        "include/nn_math_VEC3.h",
+        "include/Vec3.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004356A8",
+          "source_name": "title::ProcMyUnitEdit::ReloadFace",
+          "reference_label": "fn_004356A8",
+          "cxx_symbol": "_ZN5title14ProcMyUnitEdit10ReloadFaceEv",
+          "retail_name": "title::ProcMyUnitEdit::ReloadFace(void)",
+          "address": "0x004356A8",
+          "size": 108,
+          "reference_assembly": "asm/retail/fn_004356A8.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "title/ProcMyUnitEdit_UpdateGraph",
+      "slug": "title_ProcMyUnitEdit_UpdateGraph",
+      "state": "implemented",
+      "source": "src/title/ProcMyUnitEdit_UpdateGraph.cpp",
+      "headers": [
+        "include/title_ProcMyUnitEdit.h",
+        "include/unit_Edit.h",
+        "include/FaceInstance.h",
+        "include/util_Carrier.h",
+        "include/nn_math_VEC3.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00435A68",
+          "source_name": "title::ProcMyUnitEdit::UpdateGraph",
+          "reference_label": "fn_00435A68",
+          "cxx_symbol": "_ZN5title14ProcMyUnitEdit11UpdateGraphEv",
+          "retail_name": "title::ProcMyUnitEdit::UpdateGraph(void)",
+          "address": "0x00435A68",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_00435A68.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "title/ProcMyUnitEdit_AfterNameEdit",
+      "slug": "title_ProcMyUnitEdit_AfterNameEdit",
+      "state": "implemented",
+      "source": "src/title/ProcMyUnitEdit_AfterNameEdit.cpp",
+      "headers": [
+        "include/title_ProcMyUnitEdit.h",
+        "include/TextEditor.h",
+        "include/unit_Edit.h",
+        "include/FaceInstance.h",
+        "include/util_Carrier.h",
+        "include/nn_math_VEC3.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00436214",
+          "source_name": "title::ProcMyUnitEdit::AfterNameEdit",
+          "reference_label": "fn_00436214",
+          "cxx_symbol": "_ZN5title14ProcMyUnitEdit13AfterNameEditEv",
+          "retail_name": "title::ProcMyUnitEdit::AfterNameEdit(void)",
+          "address": "0x00436214",
+          "size": 72,
+          "reference_assembly": "asm/retail/fn_00436214.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "title/ProcMyUnitEdit_WaitGraphAnim",
+      "slug": "title_ProcMyUnitEdit_WaitGraphAnim",
+      "state": "implemented",
+      "source": "src/title/ProcMyUnitEdit_WaitGraphAnim.cpp",
+      "headers": [
+        "include/title_ProcMyUnitEdit.h",
+        "include/unit_Edit.h",
+        "include/FaceInstance.h",
+        "include/util_Carrier.h",
+        "include/nn_math_VEC3.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00436C04",
+          "source_name": "title::ProcMyUnitEdit::WaitGraphAnim",
+          "reference_label": "fn_00436C04",
+          "cxx_symbol": "_ZN5title14ProcMyUnitEdit13WaitGraphAnimEv",
+          "retail_name": "title::ProcMyUnitEdit::WaitGraphAnim(void)",
+          "address": "0x00436C04",
+          "size": 64,
+          "reference_assembly": "asm/retail/fn_00436C04.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "title/ProcMyUnitEdit_CreateNameEdit",
+      "slug": "title_ProcMyUnitEdit_CreateNameEdit",
+      "state": "implemented",
+      "source": "src/title/ProcMyUnitEdit_CreateNameEdit.cpp",
+      "headers": [
+        "include/title_ProcMyUnitEdit.h",
+        "include/TextEditor.h",
+        "include/unit_Edit.h",
+        "include/FaceInstance.h",
+        "include/util_Carrier.h",
+        "include/nn_math_VEC3.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00436C64",
+          "source_name": "title::ProcMyUnitEdit::CreateNameEdit",
+          "reference_label": "fn_00436C64",
+          "cxx_symbol": "_ZN5title14ProcMyUnitEdit14CreateNameEditEv",
+          "retail_name": "title::ProcMyUnitEdit::CreateNameEdit(void)",
+          "address": "0x00436C64",
+          "size": 60,
+          "reference_assembly": "asm/retail/fn_00436C64.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "title/ProcMyUnitEdit_NamePersistent",
+      "slug": "title_ProcMyUnitEdit_NamePersistent",
+      "state": "implemented",
+      "source": "src/title/ProcMyUnitEdit_NamePersistent.cpp",
+      "headers": [
+        "include/title_ProcMyUnitEdit.h",
+        "include/prim.h",
+        "include/Darkness.h",
+        "include/GameHelp.h",
+        "include/gamefont.h",
+        "include/Color8.h",
+        "include/Mess.h",
+        "include/unit_Edit.h",
+        "include/FaceInstance.h",
+        "include/util_Carrier.h",
+        "include/nn_math_VEC3.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004375F8",
+          "source_name": "title::ProcMyUnitEdit::NamePersistent",
+          "reference_label": "fn_004375F8",
+          "cxx_symbol": "_ZN5title14ProcMyUnitEdit14NamePersistentEv",
+          "retail_name": "title::ProcMyUnitEdit::NamePersistent(void)",
+          "address": "0x004375F8",
+          "size": 148,
+          "reference_assembly": "asm/retail/fn_004375F8.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "title/ProcMyUnitEdit_WaitSetAcceTick",
+      "slug": "title_ProcMyUnitEdit_WaitSetAcceTick",
+      "state": "implemented",
+      "source": "src/title/ProcMyUnitEdit_WaitSetAcceTick.cpp",
+      "headers": [
+        "include/title_ProcMyUnitEdit.h",
+        "include/BattleUnit.h",
+        "include/unit_Edit.h",
+        "include/FaceInstance.h",
+        "include/util_Carrier.h",
+        "include/nn_math_VEC3.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00439148",
+          "source_name": "title::ProcMyUnitEdit::WaitSetAcceTick",
+          "reference_label": "fn_00439148",
+          "cxx_symbol": "_ZN5title14ProcMyUnitEdit15WaitSetAcceTickEv",
+          "retail_name": "title::ProcMyUnitEdit::WaitSetAcceTick(void)",
+          "address": "0x00439148",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_00439148.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "title/ProcMyUnitEdit_LookMenuPersistent",
+      "slug": "title_ProcMyUnitEdit_LookMenuPersistent",
+      "state": "implemented",
+      "source": "src/title/ProcMyUnitEdit_LookMenuPersistent.cpp",
+      "headers": [
+        "include/title_ProcMyUnitEdit.h",
+        "include/prim.h",
+        "include/Darkness.h",
+        "include/unit_Edit.h",
+        "include/FaceInstance.h",
+        "include/util_Carrier.h",
+        "include/nn_math_VEC3.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0043A1C4",
+          "source_name": "title::ProcMyUnitEdit::LookMenuPersistent",
+          "reference_label": "fn_0043A1C4",
+          "cxx_symbol": "_ZN5title14ProcMyUnitEdit18LookMenuPersistentEv",
+          "retail_name": "title::ProcMyUnitEdit::LookMenuPersistent(void)",
+          "address": "0x0043A1C4",
+          "size": 196,
+          "reference_assembly": "asm/retail/fn_0043A1C4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "title/ProcMyUnitEdit_Branch",
+      "slug": "title_ProcMyUnitEdit_Branch",
+      "state": "implemented",
+      "source": "src/title/ProcMyUnitEdit_Branch.cpp",
+      "headers": [
+        "include/title_ProcMyUnitEdit.h",
+        "include/unit_Edit.h",
+        "include/FaceInstance.h",
+        "include/util_Carrier.h",
+        "include/nn_math_VEC3.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0043AA20",
+          "source_name": "title::ProcMyUnitEdit::Branch",
+          "reference_label": "fn_0043AA20",
+          "cxx_symbol": "_ZN5title14ProcMyUnitEdit6BranchEv",
+          "retail_name": "title::ProcMyUnitEdit::Branch(void)",
+          "address": "0x0043AA20",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_0043AA20.s"
         }
       ],
       "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
