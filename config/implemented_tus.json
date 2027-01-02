@@ -55296,7 +55296,11 @@
       "state": "implemented",
       "source": "src/files/AIMove.cpp",
       "headers": [
-        "include/GameColors.h"
+        "include/GameColors.h",
+        "include/AIThink.h",
+        "include/TerrainCost.h",
+        "include/map_Image.h",
+        "include/map_Mind.h"
       ],
       "functions": [
         {
@@ -55310,7 +55314,7 @@
           "reference_assembly": "asm/retail/fn_0054C438.s"
         }
       ],
-      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
     },
     {
       "name": "files/Belong",
