@@ -45,5 +45,9 @@ struct MTX44 {
 }
 
 namespace VEC { nn::math::VEC3 Round(const nn::math::VEC3&); }
+namespace MTX {
+void SetTranslate(nn::math::MTX34 *, const nn::math::VEC3 &);
+void RotateXYZ(nn::math::MTX34 *, float, float, float);
+}
 
 #endif
