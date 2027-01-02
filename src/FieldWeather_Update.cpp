@@ -3,8 +3,7 @@
 
 // Retail symbol: FieldWeather::Update(float)
 void FieldWeather::Update(float value) {
-    FieldWeatherImpl *weather =
-        *reinterpret_cast<FieldWeatherImpl **>(g_FieldWeatherState);
+    FieldWeatherImpl *weather = g_FieldWeatherState;
     if (weather)
         weather->Update(value);
 }

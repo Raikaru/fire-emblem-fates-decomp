@@ -3,8 +3,7 @@
 
 // Retail symbol: FieldWeather::Free(void)
 void FieldWeather::Free(void) {
-    FieldWeatherImpl *weather =
-        *reinterpret_cast<FieldWeatherImpl **>(g_FieldWeatherState);
+    FieldWeatherImpl *weather = g_FieldWeatherState;
     if (weather)
         delete weather;
 }
