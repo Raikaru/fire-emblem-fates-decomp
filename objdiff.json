@@ -7425,6 +7425,141 @@
       "base_path": "build/tu-base/JobIntroWaitCamera_Leave.o"
     },
     {
+      "name": "Job_FreeArchive",
+      "target_path": "build/tu-targets/Job_FreeArchive.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Job_FreeArchive.o"
+    },
+    {
+      "name": "Job_GetArchive",
+      "target_path": "build/tu-targets/Job_GetArchive.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Job_GetArchive.o"
+    },
+    {
+      "name": "Job_GetFromNoPrefix",
+      "target_path": "build/tu-targets/Job_GetFromNoPrefix.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Job_GetFromNoPrefix.o"
+    },
+    {
+      "name": "Job_GetHelp",
+      "target_path": "build/tu-targets/Job_GetHelp.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Job_GetHelp.o"
+    },
+    {
+      "name": "Job_GetId",
+      "target_path": "build/tu-targets/Job_GetId.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Job_GetId.o"
+    },
+    {
+      "name": "Job_GetName",
+      "target_path": "build/tu-targets/Job_GetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Job_GetName.o"
+    },
+    {
+      "name": "Job_GetWeaponIcon",
+      "target_path": "build/tu-targets/Job_GetWeaponIcon.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Job_GetWeaponIcon.o"
+    },
+    {
+      "name": "Job_Initialize",
+      "target_path": "build/tu-targets/Job_Initialize.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Job_Initialize.o"
+    },
+    {
+      "name": "Job_IsDownload",
+      "target_path": "build/tu-targets/Job_IsDownload.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Job_IsDownload.o"
+    },
+    {
+      "name": "Job_IsExistId",
+      "target_path": "build/tu-targets/Job_IsExistId.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Job_IsExistId.o"
+    },
+    {
+      "name": "Job_IsExistName",
+      "target_path": "build/tu-targets/Job_IsExistName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Job_IsExistName.o"
+    },
+    {
+      "name": "Job_IsLoad",
+      "target_path": "build/tu-targets/Job_IsLoad.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Job_IsLoad.o"
+    },
+    {
+      "name": "Job_SerializePointer",
+      "target_path": "build/tu-targets/Job_SerializePointer.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Job_SerializePointer.o"
+    },
+    {
+      "name": "Job_TryGetId",
+      "target_path": "build/tu-targets/Job_TryGetId.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Job_TryGetId.o"
+    },
+    {
+      "name": "Job_TryGetName",
+      "target_path": "build/tu-targets/Job_TryGetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Job_TryGetName.o"
+    },
+    {
       "name": "L2DExitMenu_IsSystemCall",
       "target_path": "build/tu-targets/L2DExitMenu_IsSystemCall.o",
       "metadata": {
