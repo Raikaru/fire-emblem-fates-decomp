@@ -8,5 +8,7 @@ extern const nothrow_t nothrow;
 
 void *operator new(unsigned int size, const std::nothrow_t &) throw();
 void operator delete(void *memory);
+void *operator new[](unsigned int size, const std::nothrow_t &) throw();
+void operator delete[](void *memory);
 
 #endif

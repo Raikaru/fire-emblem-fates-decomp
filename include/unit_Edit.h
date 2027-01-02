@@ -10,7 +10,10 @@ struct Edit {
     signed char voiceType;
     unsigned char pad2B[5];
 
+    Edit(void) { Clear(); }
     void Clear(void);
+    void SetDefault(void);
+    void Copy(const Edit *);
     void SetVoiceType(int voiceType);
     void Serialize(Stream*) const __attribute__((noinline, used));
 };

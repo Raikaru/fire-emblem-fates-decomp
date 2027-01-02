@@ -4,7 +4,6 @@
 
 // CastleLowerDrawer::CardInfo::CardInfo(void)
 CastleLowerDrawer::CardInfo::CardInfo(void) {
-    Clear();
     unsigned char *value = reinterpret_cast<unsigned char *>(this);
     value[0x73] = 0;
     value[0xD3] = 0;
