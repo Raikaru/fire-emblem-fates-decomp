@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 3552,
-  "translation_unit_count": 4436,
+  "implemented_function_count": 3558,
+  "translation_unit_count": 4442,
   "translation_units": [
     {
       "name": "AABB_Add",
@@ -42410,6 +42410,30 @@
       "function_count": 1
     },
     {
+      "name": "files/GameColor",
+      "slug": "files_GameColor",
+      "state": "implemented",
+      "source": "src/files/GameColor.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/Color8.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00558F78",
+          "source_name": "__sti___13_GameColor_cpp",
+          "reference_label": "__sti___13_GameColor_cpp",
+          "cxx_symbol": "__sti___13_GameColor_cpp",
+          "retail_name": "__sti___13_GameColor_cpp",
+          "address": "0x00558F78",
+          "size": 1768,
+          "reference_assembly": "asm/retail/fn_00558F78.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "files/GameConfig",
       "slug": "files_GameConfig",
       "state": "implemented",
@@ -73403,6 +73427,126 @@
           "address": "0x00415850",
           "size": 4,
           "reference_assembly": "asm/retail/fn_00415850.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "prim/Context_CleanupFixedState",
+      "slug": "prim_Context_CleanupFixedState",
+      "state": "implemented",
+      "source": "src/prim/Context_CleanupFixedState.cpp",
+      "headers": [
+        "include/prim_Context.h",
+        "include/prim_State.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00416388",
+          "source_name": "prim::Context::CleanupFixedState(void)",
+          "reference_label": "Context_CleanupFixedState",
+          "cxx_symbol": "_ZN4prim7Context17CleanupFixedStateEv",
+          "retail_name": "prim::Context::CleanupFixedState(void)",
+          "address": "0x00416388",
+          "size": 44,
+          "reference_assembly": "asm/retail/fn_00416388.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "prim/Context_RenderLower",
+      "slug": "prim_Context_RenderLower",
+      "state": "implemented",
+      "source": "src/prim/Context_RenderLower.cpp",
+      "headers": [
+        "include/prim_Context.h",
+        "include/prim_State.h",
+        "include/Pica_RenderState.h",
+        "include/DispType.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00111600",
+          "source_name": "prim::Context::RenderLower(void)",
+          "reference_label": "Context_RenderLower",
+          "cxx_symbol": "_ZN4prim7Context11RenderLowerEv",
+          "retail_name": "prim::Context::RenderLower(void)",
+          "address": "0x00111600",
+          "size": 204,
+          "reference_assembly": "asm/retail/fn_00111600.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "prim/Context_RenderUpper",
+      "slug": "prim_Context_RenderUpper",
+      "state": "implemented",
+      "source": "src/prim/Context_RenderUpper.cpp",
+      "headers": [
+        "include/prim_Context.h",
+        "include/prim_State.h",
+        "include/Pica_RenderState.h",
+        "include/DispType.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001116CC",
+          "source_name": "prim::Context::RenderUpper(void)",
+          "reference_label": "Context_RenderUpper",
+          "cxx_symbol": "_ZN4prim7Context11RenderUpperEv",
+          "retail_name": "prim::Context::RenderUpper(void)",
+          "address": "0x001116CC",
+          "size": 204,
+          "reference_assembly": "asm/retail/fn_001116CC.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "prim/Context_SetColorMode",
+      "slug": "prim_Context_SetColorMode",
+      "state": "implemented",
+      "source": "src/prim/Context_SetColorMode.cpp",
+      "headers": [
+        "include/prim_Context.h",
+        "include/prim_State.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004160BC",
+          "source_name": "prim::Context::SetColorMode(prim::ColorMode::Type)",
+          "reference_label": "Context_SetColorMode",
+          "cxx_symbol": "_ZN4prim7Context12SetColorModeENS_9ColorMode4TypeE",
+          "retail_name": "prim::Context::SetColorMode(prim::ColorMode::Type)",
+          "address": "0x004160BC",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_004160BC.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "prim/Context_SetupFixedState",
+      "slug": "prim_Context_SetupFixedState",
+      "state": "implemented",
+      "source": "src/prim/Context_SetupFixedState.cpp",
+      "headers": [
+        "include/prim_Context.h",
+        "include/prim_State.h",
+        "include/Pica_RenderState.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0011BFDC",
+          "source_name": "prim::Context::SetupFixedState(void)",
+          "reference_label": "Context_SetupFixedState",
+          "cxx_symbol": "_ZN4prim7Context15SetupFixedStateEv",
+          "retail_name": "prim::Context::SetupFixedState(void)",
+          "address": "0x0011BFDC",
+          "size": 144,
+          "reference_assembly": "asm/retail/fn_0011BFDC.s"
         }
       ],
       "function_count": 1
@@ -106224,7 +106368,7 @@
       "name": "prim",
       "slug": "prim",
       "state": "inventory",
-      "function_count": 102,
+      "function_count": 97,
       "function_labels": [
         "fn_00108BE4",
         "fn_00108DF8",
@@ -106234,12 +106378,9 @@
         "fn_0011068C",
         "fn_001106B0",
         "fn_001106D4",
-        "fn_00111600",
-        "fn_001116CC",
         "fn_00111798",
         "fn_0011BCD8",
         "fn_0011BDF0",
-        "fn_0011BFDC",
         "fn_0011C06C",
         "fn_0011C21C",
         "fn_001267B8",
@@ -106289,13 +106430,11 @@
         "fn_00415F44",
         "fn_00415F84",
         "fn_00416014",
-        "fn_004160BC",
         "fn_004160DC",
         "fn_00416184",
         "fn_004161F8",
         "fn_00416284",
         "fn_00416320",
-        "fn_00416388",
         "fn_004163B4",
         "fn_00416410",
         "fn_004164D0",
@@ -106334,7 +106473,7 @@
       "name": "runtime",
       "slug": "runtime",
       "state": "inventory",
-      "function_count": 1012,
+      "function_count": 1011,
       "function_labels": [
         "fn_00100048",
         "fn_001002EC",
@@ -106724,7 +106863,6 @@
         "fn_0055761C",
         "fn_00557654",
         "fn_005584E4",
-        "fn_00558F78",
         "fn_00559C64",
         "fn_0055AB44",
         "fn_0055AC98",

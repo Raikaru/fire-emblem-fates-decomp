@@ -17100,6 +17100,15 @@
       "base_path": "build/tu-base/files_GameCamera.o"
     },
     {
+      "name": "files/GameColor",
+      "target_path": "build/tu-targets/files_GameColor.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameColor.o"
+    },
+    {
       "name": "files/GameConfig",
       "target_path": "build/tu-targets/files_GameConfig.o",
       "metadata": {
@@ -29446,6 +29455,51 @@
         "complete": false
       },
       "base_path": "build/tu-base/prim_CaptureCallback_OnBegin.o"
+    },
+    {
+      "name": "prim/Context_CleanupFixedState",
+      "target_path": "build/tu-targets/prim_Context_CleanupFixedState.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/prim_Context_CleanupFixedState.o"
+    },
+    {
+      "name": "prim/Context_RenderLower",
+      "target_path": "build/tu-targets/prim_Context_RenderLower.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/prim_Context_RenderLower.o"
+    },
+    {
+      "name": "prim/Context_RenderUpper",
+      "target_path": "build/tu-targets/prim_Context_RenderUpper.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/prim_Context_RenderUpper.o"
+    },
+    {
+      "name": "prim/Context_SetColorMode",
+      "target_path": "build/tu-targets/prim_Context_SetColorMode.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/prim_Context_SetColorMode.o"
+    },
+    {
+      "name": "prim/Context_SetupFixedState",
+      "target_path": "build/tu-targets/prim_Context_SetupFixedState.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/prim_Context_SetupFixedState.o"
     },
     {
       "name": "prim/State_SortComp",
