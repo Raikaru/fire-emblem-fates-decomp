@@ -4,6 +4,7 @@
 
 
 struct ItemSubKind {
+    enum Type { Invalid = -1, FirstSpecial = 14, LastSpecial = 19 };
     unsigned char pad00[0x1];
     signed char type;  // 0x01
     unsigned char pad02[0x2];

@@ -83082,6 +83082,372 @@
         }
       ],
       "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "Job_GetArchive",
+      "slug": "Job_GetArchive",
+      "state": "implemented",
+      "source": "src/Job_GetArchive.cpp",
+      "headers": [
+        "include/Job.h",
+        "include/JobArchive.h",
+        "include/IdentHash.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00341790",
+          "source_name": "Job::GetArchive",
+          "reference_label": "fn_00341790",
+          "cxx_symbol": "_ZN3Job10GetArchiveEPcit",
+          "retail_name": "Job::GetArchive(char*,int,unsigned short)",
+          "address": "0x00341790",
+          "size": 108,
+          "reference_assembly": "asm/retail/fn_00341790.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "Job_Initialize",
+      "slug": "Job_Initialize",
+      "state": "implemented",
+      "source": "src/Job_Initialize.cpp",
+      "headers": [
+        "include/Job.h",
+        "include/JobArchive.h",
+        "include/IdentHash.h",
+        "include/std_nothrow.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003417FC",
+          "source_name": "Job::Initialize",
+          "reference_label": "fn_003417FC",
+          "cxx_symbol": "_ZN3Job10InitializeEPKv",
+          "retail_name": "Job::Initialize(const void*)",
+          "address": "0x003417FC",
+          "size": 48,
+          "reference_assembly": "asm/retail/fn_003417FC.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "Job_FreeArchive",
+      "slug": "Job_FreeArchive",
+      "state": "implemented",
+      "source": "src/Job_FreeArchive.cpp",
+      "headers": [
+        "include/Job.h",
+        "include/JobArchive.h",
+        "include/IdentHash.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0034182C",
+          "source_name": "Job::FreeArchive",
+          "reference_label": "fn_0034182C",
+          "cxx_symbol": "_ZN3Job11FreeArchiveEPKc",
+          "retail_name": "Job::FreeArchive(const char*)",
+          "address": "0x0034182C",
+          "size": 100,
+          "reference_assembly": "asm/retail/fn_0034182C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "Job_GetFromNoPrefix",
+      "slug": "Job_GetFromNoPrefix",
+      "state": "implemented",
+      "source": "src/Job_GetFromNoPrefix.cpp",
+      "headers": [
+        "include/Job.h",
+        "include/JobArchive.h",
+        "include/IdentHash.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003418E8",
+          "source_name": "Job::GetFromNoPrefix",
+          "reference_label": "fn_003418E8",
+          "cxx_symbol": "_ZN3Job15GetFromNoPrefixEPKc",
+          "retail_name": "Job::GetFromNoPrefix(const char*)",
+          "address": "0x003418E8",
+          "size": 72,
+          "reference_assembly": "asm/retail/fn_003418E8.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "Job_SerializePointer",
+      "slug": "Job_SerializePointer",
+      "state": "implemented",
+      "source": "src/Job_SerializePointer.cpp",
+      "headers": [
+        "include/Job.h",
+        "include/JobArchive.h",
+        "include/IdentHash.h",
+        "include/Stream.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00341930",
+          "source_name": "Job::SerializePointer",
+          "reference_label": "fn_00341930",
+          "cxx_symbol": "_ZN3Job16SerializePointerEP6StreamPKS_",
+          "retail_name": "Job::SerializePointer(Stream*,const Job*)",
+          "address": "0x00341930",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_00341930.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "Job_GetId",
+      "slug": "Job_GetId",
+      "state": "implemented",
+      "source": "src/Job_GetId.cpp",
+      "headers": [
+        "include/Job.h",
+        "include/JobArchive.h",
+        "include/IdentHash.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00341AA4",
+          "source_name": "Job::Get",
+          "reference_label": "fn_00341AA4",
+          "cxx_symbol": "_ZN3Job3GetEt",
+          "retail_name": "Job::Get(unsigned short)",
+          "address": "0x00341AA4",
+          "size": 104,
+          "reference_assembly": "asm/retail/fn_00341AA4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "Job_IsLoad",
+      "slug": "Job_IsLoad",
+      "state": "implemented",
+      "source": "src/Job_IsLoad.cpp",
+      "headers": [
+        "include/Job.h",
+        "include/JobArchive.h",
+        "include/IdentHash.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00341C3C",
+          "source_name": "Job::IsLoad",
+          "reference_label": "fn_00341C3C",
+          "cxx_symbol": "_ZN3Job6IsLoadEPKc",
+          "retail_name": "Job::IsLoad(const char*)",
+          "address": "0x00341C3C",
+          "size": 84,
+          "reference_assembly": "asm/retail/fn_00341C3C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "Job_TryGetName",
+      "slug": "Job_TryGetName",
+      "state": "implemented",
+      "source": "src/Job_TryGetName.cpp",
+      "headers": [
+        "include/Job.h",
+        "include/JobArchive.h",
+        "include/IdentHash.h",
+        "include/PackageFile.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00341C90",
+          "source_name": "Job::TryGet",
+          "reference_label": "fn_00341C90",
+          "cxx_symbol": "_ZN3Job6TryGetEPKc",
+          "retail_name": "Job::TryGet(const char*)",
+          "address": "0x00341C90",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_00341C90.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "Job_TryGetId",
+      "slug": "Job_TryGetId",
+      "state": "implemented",
+      "source": "src/Job_TryGetId.cpp",
+      "headers": [
+        "include/Job.h",
+        "include/JobArchive.h",
+        "include/IdentHash.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00341CB4",
+          "source_name": "Job::TryGet",
+          "reference_label": "fn_00341CB4",
+          "cxx_symbol": "_ZN3Job6TryGetEt",
+          "retail_name": "Job::TryGet(unsigned short)",
+          "address": "0x00341CB4",
+          "size": 96,
+          "reference_assembly": "asm/retail/fn_00341CB4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "Job_IsExistName",
+      "slug": "Job_IsExistName",
+      "state": "implemented",
+      "source": "src/Job_IsExistName.cpp",
+      "headers": [
+        "include/Job.h",
+        "include/JobArchive.h",
+        "include/IdentHash.h",
+        "include/PackageFile.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00341D14",
+          "source_name": "Job::IsExist",
+          "reference_label": "fn_00341D14",
+          "cxx_symbol": "_ZN3Job7IsExistEPKc",
+          "retail_name": "Job::IsExist(const char*)",
+          "address": "0x00341D14",
+          "size": 48,
+          "reference_assembly": "asm/retail/fn_00341D14.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "Job_IsExistId",
+      "slug": "Job_IsExistId",
+      "state": "implemented",
+      "source": "src/Job_IsExistId.cpp",
+      "headers": [
+        "include/Job.h",
+        "include/JobArchive.h",
+        "include/IdentHash.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00341D44",
+          "source_name": "Job::IsExist",
+          "reference_label": "fn_00341D44",
+          "cxx_symbol": "_ZN3Job7IsExistEt",
+          "retail_name": "Job::IsExist(unsigned short)",
+          "address": "0x00341D44",
+          "size": 104,
+          "reference_assembly": "asm/retail/fn_00341D44.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "Job_IsDownload",
+      "slug": "Job_IsDownload",
+      "state": "implemented",
+      "source": "src/Job_IsDownload.cpp",
+      "headers": [
+        "include/Job.h",
+        "include/JobArchive.h",
+        "include/IdentHash.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00524118",
+          "source_name": "Job::IsDownload",
+          "reference_label": "fn_00524118",
+          "cxx_symbol": "_ZNK3Job10IsDownloadEv",
+          "retail_name": "Job::IsDownload(void) const",
+          "address": "0x00524118",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_00524118.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "Job_GetWeaponIcon",
+      "slug": "Job_GetWeaponIcon",
+      "state": "implemented",
+      "source": "src/Job_GetWeaponIcon.cpp",
+      "headers": [
+        "include/Job.h",
+        "include/ItemKind.h",
+        "include/ItemSubKind.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_005243D4",
+          "source_name": "Job::GetWeaponIcon",
+          "reference_label": "fn_005243D4",
+          "cxx_symbol": "_ZNK3Job13GetWeaponIconEN8ItemKind4TypeE",
+          "retail_name": "Job::GetWeaponIcon(ItemKind::Type) const",
+          "address": "0x005243D4",
+          "size": 76,
+          "reference_assembly": "asm/retail/fn_005243D4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "Job_GetHelp",
+      "slug": "Job_GetHelp",
+      "state": "implemented",
+      "source": "src/Job_GetHelp.cpp",
+      "headers": [
+        "include/JobArchive.h",
+        "include/Job.h",
+        "include/Mess.h",
+        "include/PackageFile.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00524888",
+          "source_name": "Job::GetHelp",
+          "reference_label": "fn_00524888",
+          "cxx_symbol": "_ZNK3Job7GetHelpEv",
+          "retail_name": "Job::GetHelp(void) const",
+          "address": "0x00524888",
+          "size": 128,
+          "reference_assembly": "asm/retail/fn_00524888.s"
+        }
+      ],
+      "flags": "-O2 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "Job_GetName",
+      "slug": "Job_GetName",
+      "state": "implemented",
+      "source": "src/Job_GetName.cpp",
+      "headers": [
+        "include/JobArchive.h",
+        "include/Job.h",
+        "include/Mess.h",
+        "include/PackageFile.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00524910",
+          "source_name": "Job::GetName",
+          "reference_label": "fn_00524910",
+          "cxx_symbol": "_ZNK3Job7GetNameEv",
+          "retail_name": "Job::GetName(void) const",
+          "address": "0x00524910",
+          "size": 112,
+          "reference_assembly": "asm/retail/fn_00524910.s"
+        }
+      ],
+      "flags": "-O2 -Otime --cpp --arm --cpu MPCore -I include"
     }
   ]
 }
