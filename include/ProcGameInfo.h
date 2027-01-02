@@ -15,6 +15,7 @@ struct ProcGameInfo {
 
     static void Create(ProcInst *);
     static void SetUnit(const Unit *, bool);
+    static void EnableChangeViewer(void);
     static void ChangeViewer(Info::Type) __attribute__((noinline));
     static void DisableChangeViewer(void) __attribute__((noinline));
     static void SetMapActive(bool) __attribute__((noinline, used));

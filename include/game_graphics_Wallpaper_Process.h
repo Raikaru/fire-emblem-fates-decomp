@@ -6,6 +6,9 @@ struct ProcInst;
 namespace game {
 namespace graphics {
 namespace Wallpaper {
+
+void DrawLower(int);
+
 namespace Process {
 
 void Create(ProcInst *);

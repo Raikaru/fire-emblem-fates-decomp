@@ -17,6 +17,7 @@ struct GameFileMenuHandler {
     static signed char IsDecide(void);
     int GetCursorOffset(int index);
     void CreateMenu(ProcInst* proc, GameBackup::Type type, ACCESS_MODE mode);
+    static void CreateMenu(ProcInst* proc, GameBackup::Type type, ACCESS_MODE mode, bool flag, bool flag2);
     void CreateWriteCheckDialog(BasicMenu* menu, GameBackupHeaderManager::Data* data);
     void CreateReadSkipCheckDialog(BasicMenu* menu);
     void CreateDeleteCheckDialog(BasicMenu* menu);

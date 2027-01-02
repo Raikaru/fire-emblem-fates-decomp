@@ -21,6 +21,13 @@ struct Image {
         ::Unit *GetUnit(int x, int y) const __attribute__((noinline, used));
     };
 
+    struct Danger {
+        unsigned char pad000[0x200];
+        unsigned int flags;  // 0x200
+
+        void Update(void);
+    };
+
     static Image *s_instance;  // 0x006D73E8
 
     unsigned char pad000[2];
@@ -32,6 +39,8 @@ struct Image {
     Unit unit;                     // 0x008
     unsigned char pad408[0x400];
     Core<unsigned char> terrain;   // 0x808
+    unsigned char padC08[0x400];
+    Danger danger;                 // 0x1008
 };
 
 }

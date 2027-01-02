@@ -5,15 +5,35 @@ struct ProcInst;
 
 namespace sortie {
 
-struct Sequence {
-    static void Decide(void) __attribute__((noinline, used));
-    static int IsDecide(void) __attribute__((noinline, used));
-    static Sequence *GetInstance(void);
+namespace Sequence {
 
-    static void Create(ProcInst*);
-
-    static void CreateWithFadeIn(ProcInst*);
+struct Category {
+    enum Type {
+        Type_0 = 0,
+        Type_1 = 1,
+        Type_2 = 2,
+        Type_3 = 3,
+    };
 };
+
+enum Label {
+    Label_0 = 0,
+};
+
+Category::Type GetCategory(void);
+void CreateWithFadeIn(ProcInst*);
+void CreateVersusTeamEdit(ProcInst*);
+void Jump(Label);
+void Create(ProcInst*);
+void Decide(void);
+int IsDecide(void);
+
+}  // namespace Sequence
+
+namespace intermediate {
+void Initialize(void);
+void Finalize(void);
+}  // namespace intermediate
 
 }  // namespace sortie
 

@@ -24,6 +24,8 @@ struct World {
     void ShowIcon(void) __attribute__((noinline));
 };
 
+extern World *g_pWorld;  // 0x006D71FC
+
 }  // namespace map
 
 #endif

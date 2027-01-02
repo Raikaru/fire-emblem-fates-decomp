@@ -49284,27 +49284,6 @@
       ]
     },
     {
-      "name": "sortie/Sequence_GetInstance",
-      "slug": "sortie_Sequence_GetInstance",
-      "state": "implemented",
-      "source": "src/sortie/Sequence_GetInstance.cpp",
-      "headers": [
-        "include/sortie_sequences.h"
-      ],
-      "functions": [
-        {
-          "label": "fn_004BCFD8",
-          "source_name": "sortie::Sequence::GetInstance(void)",
-          "reference_label": "sortie_Sequence_GetInstance",
-          "cxx_symbol": "_ZN6sortie8Sequence11GetInstanceEv",
-          "retail_name": "sortie::Sequence::GetInstance(void)",
-          "address": "0x004BCFD8",
-          "size": 16,
-          "reference_assembly": "asm/retail/fn_004BCFD8.s"
-        }
-      ]
-    },
-    {
       "name": "castle/MainSeq_GetAreaList",
       "slug": "castle_MainSeq_GetAreaList",
       "state": "implemented",
@@ -50267,48 +50246,6 @@
           "address": "0x004B8DB0",
           "size": 4,
           "reference_assembly": "asm/retail/fn_004B8DB0.s"
-        }
-      ]
-    },
-    {
-      "name": "sortie/Sequence_Decide",
-      "slug": "sortie_Sequence_Decide",
-      "state": "implemented",
-      "source": "src/sortie/Sequence_Decide.cpp",
-      "headers": [
-        "include/sortie_strings.h"
-      ],
-      "functions": [
-        {
-          "label": "fn_004BD510",
-          "source_name": "sortie::Sequence::Decide(void)",
-          "reference_label": "sortie_Sequence_Decide",
-          "cxx_symbol": "_ZN6sortie8Sequence6DecideEv",
-          "retail_name": "sortie::Sequence::Decide(void)",
-          "address": "0x004BD510",
-          "size": 20,
-          "reference_assembly": "asm/retail/fn_004BD510.s"
-        }
-      ]
-    },
-    {
-      "name": "sortie/Sequence_IsDecide",
-      "slug": "sortie_Sequence_IsDecide",
-      "state": "implemented",
-      "source": "src/sortie/Sequence_IsDecide.cpp",
-      "headers": [
-        "include/sortie_strings.h"
-      ],
-      "functions": [
-        {
-          "label": "fn_004BD524",
-          "source_name": "sortie::Sequence::IsDecide(void)",
-          "reference_label": "sortie_Sequence_IsDecide",
-          "cxx_symbol": "_ZN6sortie8Sequence8IsDecideEv",
-          "retail_name": "sortie::Sequence::IsDecide(void)",
-          "address": "0x004BD524",
-          "size": 16,
-          "reference_assembly": "asm/retail/fn_004BD524.s"
         }
       ]
     },
@@ -54503,7 +54440,10 @@
       "slug": "map_Panel_Route_IsShowUnitIcon",
       "state": "implemented",
       "source": "src/map/Panel_Route_IsShowUnitIcon.cpp",
-      "headers": [],
+      "headers": [
+        "include/map_Panel_Route.h",
+        "include/map_Panel_VertexBuffer.h"
+      ],
       "functions": [
         {
           "label": "fn_00526470",
@@ -54522,7 +54462,10 @@
       "slug": "map_Panel_Route_IsHide",
       "state": "implemented",
       "source": "src/map/Panel_Route_IsHide.cpp",
-      "headers": [],
+      "headers": [
+        "include/map_Panel_Route.h",
+        "include/map_Panel_VertexBuffer.h"
+      ],
       "functions": [
         {
           "label": "fn_005264A8",
@@ -54541,7 +54484,9 @@
       "slug": "map_Panel_Danger_IsHide",
       "state": "implemented",
       "source": "src/map/Panel_Danger_IsHide.cpp",
-      "headers": [],
+      "headers": [
+        "include/map_Panel_VertexBuffer.h"
+      ],
       "functions": [
         {
           "label": "fn_005264C4",
@@ -54560,7 +54505,9 @@
       "slug": "map_Panel_Deploy_IsHide",
       "state": "implemented",
       "source": "src/map/Panel_Deploy_IsHide.cpp",
-      "headers": [],
+      "headers": [
+        "include/map_Panel_VertexBuffer.h"
+      ],
       "functions": [
         {
           "label": "fn_005264E0",
@@ -75576,37 +75523,6 @@
       "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
     },
     {
-      "name": "files/SortieSequence",
-      "slug": "files_SortieSequence",
-      "state": "implemented",
-      "source": "src/files/SortieSequence.cpp",
-      "headers": [
-        "include/GameColors.h",
-        "include/ProcInst.h",
-        "include/Fade.h",
-        "include/sortie.h",
-        "include/sortie_sound.h",
-        "include/sortie_SequenceSkill.h",
-        "include/map_SequenceHuman.h",
-        "include/RelianceTalkSequence.h",
-        "include/TutorialMenu.h",
-        "include/ProcTutorialViewer.h"
-      ],
-      "functions": [
-        {
-          "label": "fn_005862A4",
-          "source_name": "__sti___18_SortieSequence_cpp",
-          "reference_label": "__sti___18_SortieSequence_cpp",
-          "cxx_symbol": "__sti___18_SortieSequence_cpp",
-          "retail_name": "__sti___18_SortieSequence_cpp",
-          "address": "0x005862A4",
-          "size": 1160,
-          "reference_assembly": "asm/retail/fn_005862A4.s"
-        }
-      ],
-      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
-    },
-    {
       "name": "files/ProcStoryViewer",
       "slug": "files_ProcStoryViewer",
       "state": "implemented",
@@ -76301,6 +76217,218 @@
         }
       ],
       "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "files/SortieSequence",
+      "slug": "files_SortieSequence",
+      "state": "implemented",
+      "source": "src/files/SortieSequence.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/std_nothrow.h",
+        "include/Fade.h",
+        "include/ProcInst.h",
+        "include/ProcTutorialViewer.h",
+        "include/RelianceTalkSequence.h",
+        "include/TutorialMenu.h",
+        "include/map_SequenceHuman.h",
+        "include/sortie.h",
+        "include/sortie_Sequence.h",
+        "include/sortie_SequenceSkill.h",
+        "include/sortie_sequences.h",
+        "include/sortie_sound.h",
+        "include/Map.h",
+        "include/map_TerrainInfo.h",
+        "include/map_Cursor.h",
+        "include/map_Image.h",
+        "include/map_Actor.h",
+        "include/map_World.h",
+        "include/Force.h",
+        "include/Unit.h",
+        "include/GameUserData.h",
+        "include/Mess.h",
+        "include/ProcGameInfo.h",
+        "include/GameFileMenuHandler.h",
+        "include/game_graphics_Wallpaper_Process.h",
+        "include/castle_MainSeqDrawer.h",
+        "include/FrameManager.h",
+        "include/sortie_unit.h",
+        "include/map_Panel.h",
+        "include/GameConfigMenu.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004BCF98",
+          "source_name": "sortie::Sequence::GetCategory(void)",
+          "reference_label": "sortie_Sequence_GetCategory",
+          "cxx_symbol": "_ZN6sortie8Sequence11GetCategoryEv",
+          "retail_name": "sortie::Sequence::GetCategory(void)",
+          "address": "0x004BCF98",
+          "size": 64,
+          "reference_assembly": "asm/retail/fn_004BCF98.s"
+        },
+        {
+          "label": "fn_004BCFD8",
+          "source_name": "sortie::Sequence::GetInstance(void)",
+          "reference_label": "sortie_Sequence_GetInstance",
+          "cxx_symbol": "_ZN6sortie8Sequence11GetInstanceEv",
+          "retail_name": "sortie::Sequence::GetInstance(void)",
+          "address": "0x004BCFD8",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_004BCFD8.s"
+        },
+        {
+          "label": "fn_004BCFE8",
+          "source_name": "sortie::Sequence::CreateWithFadeIn(ProcInst*)",
+          "reference_label": "sortie_Sequence_CreateWithFadeIn",
+          "cxx_symbol": "_ZN6sortie8Sequence16CreateWithFadeInEP8ProcInst",
+          "retail_name": "sortie::Sequence::CreateWithFadeIn(ProcInst*)",
+          "address": "0x004BCFE8",
+          "size": 116,
+          "reference_assembly": "asm/retail/fn_004BCFE8.s"
+        },
+        {
+          "label": "fn_004BD0B8",
+          "source_name": "sortie::Sequence::CreateVersusTeamEdit(ProcInst*)",
+          "reference_label": "sortie_Sequence_CreateVersusTeamEdit",
+          "cxx_symbol": "_ZN6sortie8Sequence20CreateVersusTeamEditEP8ProcInst",
+          "retail_name": "sortie::Sequence::CreateVersusTeamEdit(ProcInst*)",
+          "address": "0x004BD0B8",
+          "size": 80,
+          "reference_assembly": "asm/retail/fn_004BD0B8.s"
+        },
+        {
+          "label": "fn_004BD108",
+          "source_name": "sortie::Sequence::anonymous_namespace::SetInfoMap(void)",
+          "reference_label": "sortie_Sequence_anonymous_namespace_SetInfoMap",
+          "cxx_symbol": "_ZN6sortie8Sequence42_GLOBAL__N__18_SortieSequence_cpp_0000000010SetInfoMapEv",
+          "retail_name": "sortie::Sequence::anonymous_namespace::SetInfoMap(void)",
+          "address": "0x004BD108",
+          "size": 136,
+          "reference_assembly": "asm/retail/fn_004BD108.s"
+        },
+        {
+          "label": "fn_004BD190",
+          "source_name": "sortie::Sequence::anonymous_namespace::ProcSequence::CreateConfig(void)",
+          "reference_label": "sortie_Sequence_anonymous_namespace_ProcSequence_CreateConfig",
+          "cxx_symbol": "_ZN6sortie8Sequence42_GLOBAL__N__18_SortieSequence_cpp_0000000012ProcSequence12CreateConfigEv",
+          "retail_name": "sortie::Sequence::anonymous_namespace::ProcSequence::CreateConfig(void)",
+          "address": "0x004BD190",
+          "size": 8,
+          "reference_assembly": "asm/retail/fn_004BD190.s"
+        },
+        {
+          "label": "fn_004BD198",
+          "source_name": "sortie::Sequence::anonymous_namespace::ProcSequence::HideFrameManager(void)",
+          "reference_label": "sortie_Sequence_anonymous_namespace_ProcSequence_HideFrameManager",
+          "cxx_symbol": "_ZN6sortie8Sequence42_GLOBAL__N__18_SortieSequence_cpp_0000000012ProcSequence16HideFrameManagerEv",
+          "retail_name": "sortie::Sequence::anonymous_namespace::ProcSequence::HideFrameManager(void)",
+          "address": "0x004BD198",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_004BD198.s"
+        },
+        {
+          "label": "fn_004BD1AC",
+          "source_name": "sortie::Sequence::anonymous_namespace::ProcSequence::CreateChapterSave(void)",
+          "reference_label": "sortie_Sequence_anonymous_namespace_ProcSequence_CreateChapterSave",
+          "cxx_symbol": "_ZN6sortie8Sequence42_GLOBAL__N__18_SortieSequence_cpp_0000000012ProcSequence17CreateChapterSaveEv",
+          "retail_name": "sortie::Sequence::anonymous_namespace::ProcSequence::CreateChapterSave(void)",
+          "address": "0x004BD1AC",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_004BD1AC.s"
+        },
+        {
+          "label": "fn_004BD1CC",
+          "source_name": "sortie::Sequence::anonymous_namespace::ProcSequence::ProcSequence(sortie::Sequence::Category::Type)",
+          "reference_label": "sortie_Sequence_anonymous_namespace_ProcSequence_ProcSequence",
+          "cxx_symbol": "_ZN6sortie8Sequence42_GLOBAL__N__18_SortieSequence_cpp_0000000012ProcSequenceC2ENS0_8Category4TypeE",
+          "retail_name": "sortie::Sequence::anonymous_namespace::ProcSequence::ProcSequence(sortie::Sequence::Category::Type)",
+          "address": "0x004BD1CC",
+          "size": 280,
+          "reference_assembly": "asm/retail/fn_004BD1CC.s"
+        },
+        {
+          "label": "fn_004BD2E4",
+          "source_name": "sortie::Sequence::anonymous_namespace::ProcSequence::~ProcSequence(void)",
+          "reference_label": "sortie_Sequence_anonymous_namespace_ProcSequence_ProcSequence",
+          "cxx_symbol": "_ZN6sortie8Sequence42_GLOBAL__N__18_SortieSequence_cpp_0000000012ProcSequenceD0Ev",
+          "retail_name": "sortie::Sequence::anonymous_namespace::ProcSequence::~ProcSequence(void)",
+          "address": "0x004BD2E4",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_004BD2E4.s"
+        },
+        {
+          "label": "fn_004BD2F4",
+          "source_name": "sortie::Sequence::anonymous_namespace::ProcSequence::~ProcSequence(void)",
+          "reference_label": "sortie_Sequence_anonymous_namespace_ProcSequence_ProcSequence",
+          "cxx_symbol": "_ZN6sortie8Sequence42_GLOBAL__N__18_SortieSequence_cpp_0000000012ProcSequenceD1Ev",
+          "retail_name": "sortie::Sequence::anonymous_namespace::ProcSequence::~ProcSequence(void)",
+          "address": "0x004BD2F4",
+          "size": 312,
+          "reference_assembly": "asm/retail/fn_004BD2F4.s"
+        },
+        {
+          "label": "fn_004BD42C",
+          "source_name": "sortie::Sequence::anonymous_namespace::SetInfoSortie(void)",
+          "reference_label": "sortie_Sequence_anonymous_namespace_SetInfoSortie",
+          "cxx_symbol": "_ZN6sortie8Sequence42_GLOBAL__N__18_SortieSequence_cpp_0000000013SetInfoSortieEv",
+          "retail_name": "sortie::Sequence::anonymous_namespace::SetInfoSortie(void)",
+          "address": "0x004BD42C",
+          "size": 84,
+          "reference_assembly": "asm/retail/fn_004BD42C.s"
+        },
+        {
+          "label": "fn_004BD480",
+          "source_name": "sortie::Sequence::Jump(sortie::Sequence::Label)",
+          "reference_label": "sortie_Sequence_Jump",
+          "cxx_symbol": "_ZN6sortie8Sequence4JumpENS0_5LabelE",
+          "retail_name": "sortie::Sequence::Jump(sortie::Sequence::Label)",
+          "address": "0x004BD480",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_004BD480.s"
+        },
+        {
+          "label": "fn_004BD4A4",
+          "source_name": "sortie::Sequence::Create(ProcInst*)",
+          "reference_label": "sortie_Sequence_Create",
+          "cxx_symbol": "_ZN6sortie8Sequence6CreateEP8ProcInst",
+          "retail_name": "sortie::Sequence::Create(ProcInst*)",
+          "address": "0x004BD4A4",
+          "size": 108,
+          "reference_assembly": "asm/retail/fn_004BD4A4.s"
+        },
+        {
+          "label": "fn_004BD510",
+          "source_name": "sortie::Sequence::Decide(void)",
+          "reference_label": "sortie_Sequence_Decide",
+          "cxx_symbol": "_ZN6sortie8Sequence6DecideEv",
+          "retail_name": "sortie::Sequence::Decide(void)",
+          "address": "0x004BD510",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_004BD510.s"
+        },
+        {
+          "label": "fn_004BD524",
+          "source_name": "sortie::Sequence::IsDecide(void)",
+          "reference_label": "sortie_Sequence_IsDecide",
+          "cxx_symbol": "_ZN6sortie8Sequence8IsDecideEv",
+          "retail_name": "sortie::Sequence::IsDecide(void)",
+          "address": "0x004BD524",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_004BD524.s"
+        },
+        {
+          "label": "fn_005862A4",
+          "source_name": "__sti___18_SortieSequence_cpp",
+          "reference_label": "__sti___18_SortieSequence_cpp",
+          "cxx_symbol": "__sti___18_SortieSequence_cpp",
+          "retail_name": "__sti___18_SortieSequence_cpp",
+          "address": "0x005862A4",
+          "size": 1160,
+          "reference_assembly": "asm/retail/fn_005862A4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
     }
   ]
 }

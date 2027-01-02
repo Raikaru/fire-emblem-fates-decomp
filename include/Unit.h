@@ -8,6 +8,7 @@
 #include "unit_Identifier.h"
 #include "unit_Item.h"
 #include "unit_Record.h"
+#include "Flags64.h"
 
 struct Force;
 struct Job;
@@ -101,6 +102,8 @@ struct Unit {
     unsigned short unk138;                    // 0x138
     unsigned short unk13A;                    // 0x13A
     unsigned char hairColor[4];               // 0x13C
+
+    bool TstStatus(const unsigned long long &mask) const { return flags64::Test(status, mask); }
 
     Unit &operator=(const Unit &);
 

@@ -2,14 +2,12 @@
 #define FATES_MAP_PANEL_ROUTE_H
 
 #include "UnitAnim_Type.h"
+#include "map_Panel.h"
 
-namespace map { namespace Panel { struct UnitInfo; } }
-namespace map { namespace Panel { struct VertexBuffer; } }
 
 namespace map {
-namespace Panel {
 
-struct Route {
+struct Panel::Route {
     VertexBuffer *buffer;  // 0x00
     unsigned char pad04[0x4];
     UnitInfo *unitInfo;  // 0x08
@@ -23,7 +21,6 @@ struct Route {
     bool IsShowUnitIcon(void) const __attribute__((noinline, used));
 };
 
-}  // namespace Panel
 }  // namespace map
 
 #endif
