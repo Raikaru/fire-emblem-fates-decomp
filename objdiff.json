@@ -8721,6 +8721,42 @@
       "base_path": "build/tu-base/OneMemberItem_GetUnit.o"
     },
     {
+      "name": "PVtxUt_SetOffsetUV0",
+      "target_path": "build/tu-targets/PVtxUt_SetOffsetUV0.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/PVtxUt_SetOffsetUV0.o"
+    },
+    {
+      "name": "PVtxUt_SetOffsetUV1",
+      "target_path": "build/tu-targets/PVtxUt_SetOffsetUV1.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/PVtxUt_SetOffsetUV1.o"
+    },
+    {
+      "name": "PVtxUt_SetOffsetUV2",
+      "target_path": "build/tu-targets/PVtxUt_SetOffsetUV2.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/PVtxUt_SetOffsetUV2.o"
+    },
+    {
+      "name": "PVtxUt_SetXYWH",
+      "target_path": "build/tu-targets/PVtxUt_SetXYWH.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/PVtxUt_SetXYWH.o"
+    },
+    {
       "name": "PackageFile_Dump",
       "target_path": "build/tu-targets/PackageFile_Dump.o",
       "metadata": {

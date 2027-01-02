@@ -648,6 +648,57 @@
           }
         }
       ]
+    },
+    {
+      "name": "PostEffectVertex",
+      "known_size": "0x028",
+      "fields": [
+        {
+          "name": "x",
+          "offset": "0x000",
+          "type": "float",
+          "evidence": {
+            "function": "0x00449F0C",
+            "instruction": "vstmia r0, {s0-s1} @ 00449F18; next vertex x +0x28 @ 00449F20"
+          }
+        },
+        {
+          "name": "y",
+          "offset": "0x004",
+          "type": "float",
+          "evidence": {
+            "function": "0x00449F0C",
+            "instruction": "vstmia r0, {s0-s1} @ 00449F18"
+          }
+        },
+        {
+          "name": "z",
+          "offset": "0x008",
+          "type": "float",
+          "evidence": {
+            "function": "0x00449F0C",
+            "instruction": "vstr s4, [r0,#8] @ 00449F14"
+          }
+        },
+        {
+          "name": "uv",
+          "offset": "0x00C",
+          "type": "UV[3]",
+          "evidence": {
+            "function": "0x00449C84",
+            "instruction": "vldr s3,[r0,#12] @ 00449C84; second UV at +20 in 00449CE8, third at +28 in 00449D4C"
+          }
+        },
+        {
+          "name": "color",
+          "offset": "0x024",
+          "type": "unsigned int",
+          "evidence": {
+            "function": "0x00449DB0",
+            "instruction": "str r1,[r0,#36] @ 00449DC8"
+          }
+        }
+      ]
     }
   ]
 }
