@@ -142,7 +142,7 @@ _TOKEN = re.compile(
 
 
 def defined_types(text: str) -> set[str]:
-    """Return the qualified names of classes and structs defined in ``text``.
+    """Return the qualified names of classes, structs and enums defined in ``text``.
 
     This is a light scan, not a C++ parser: it tracks braces and the
     namespaces and classes that own them. Types inside an anonymous namespace
@@ -184,9 +184,7 @@ def _opened_scope(head: list[str]) -> tuple[str, str] | None:
             depth += 1
         elif token == ">":
             depth -= 1
-        elif depth == 0 and token in {"namespace", "class", "struct"}:
-            if index and head[index - 1] == "enum":
-                return None
+        elif depth == 0 and token in {"namespace", "class", "struct", "enum"}:
             rest = head[index + 1 :]
             while rest[:1] == ["__attribute__"]:
                 level = 0

@@ -8,13 +8,7 @@ enum Icon {
 }
 }
 
-namespace castle {
-namespace CIcon {
-enum BalloonType {
-    BALLOON_0 = 0,
-};
-}
-}
+#include "castle_CIcon_BalloonType.h"
 
 namespace CastleLowerDrawer {
 

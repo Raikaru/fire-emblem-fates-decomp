@@ -101,6 +101,8 @@ struct ProcDesc {
     ProcDesc(ProcDesc::OPCODE_WAIT_WHILE_MEMBER, (ProcMember)&func)
 #define PROC_UPDATE_MEMBER(func) \
     ProcDesc(ProcDesc::OPCODE_UPDATE_MEMBER, (ProcMember)&func)
+#define PROC_CLEAR_PERSISTENT \
+    ProcDesc(ProcDesc::OPCODE_SET_PERSISTENT, (ProcMember)0)
 #define PROC_SET_PERSISTENT(func) \
     ProcDesc(ProcDesc::OPCODE_SET_PERSISTENT, (ProcMember)&func)
 #define PROC_CALL_PROC_ARG(func, value) \

@@ -35100,7 +35100,7 @@
           "label": "fn_0035EA64",
           "source_name": "GoldGainSilent",
           "reference_label": "fn_0035EA64",
-          "cxx_symbol": "_ZN3map14SequenceHelper42_GLOBAL__N__18_GoldGainSilent_cpp_0000000014GoldGainSilentEPN4cmvm9CmContextEii",
+          "cxx_symbol": "_ZN42_GLOBAL__N__18_GoldGainSilent_cpp_0000000014GoldGainSilentEPN4cmvm9CmContextEii",
           "retail_name": "anonymous_namespace::GoldGainSilent(cmvm::CmContext*,int,int)",
           "address": "0x0035EA64",
           "size": 12,

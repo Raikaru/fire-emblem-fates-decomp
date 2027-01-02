@@ -15,11 +15,7 @@ struct NexExpHeapSetting {
 };
 }
 
-namespace AnimClip {
-enum Type {
-    Type0
-};
-}
+#include "AnimClip.h"
 
 struct BattlePhase {
     union {

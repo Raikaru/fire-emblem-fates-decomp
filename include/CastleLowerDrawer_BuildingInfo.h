@@ -1,13 +1,7 @@
 #ifndef FATES_CASTLE_LOWER_DRAWER_BUILDING_INFO_H
 #define FATES_CASTLE_LOWER_DRAWER_BUILDING_INFO_H
 
-namespace castle {
-namespace CIcon {
-enum BalloonType {
-    BALLOON_0 = 0,
-};
-}
-}
+#include "castle_CIcon_BalloonType.h"
 
 namespace CastleLowerDrawer {
 

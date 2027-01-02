@@ -1,6 +1,6 @@
 #pragma Otime
 extern unsigned char g_priority[];
-struct AnimClip { enum Type { Dummy = 0 }; static int FixedPriority(Type) __attribute__((noinline, used)); };
+#include "AnimClip.h"
 // AnimClip::FixedPriority(AnimClip::Type)
 int AnimClip::FixedPriority(Type type) {
     int value = (int)type;

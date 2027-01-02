@@ -14,7 +14,7 @@ struct GameFileMenuHandler {
     enum ACCESS_MODE { ACCESS_MODE_0 = 0 };
     signed char state;
 
-    signed char IsDecide(void) const;
+    signed char IsDecide(void);
     int GetCursorOffset(int index);
     void CreateMenu(ProcInst* proc, GameBackup::Type type, ACCESS_MODE mode);
     void CreateWriteCheckDialog(BasicMenu* menu, GameBackupHeaderManager::Data* data);

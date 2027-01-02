@@ -749,7 +749,7 @@
       "address": "0x0035EA70",
       "kind": "function",
       "signature": "void(Force::Type, int)",
-      "link_name": "_ZN3map14SequenceHelper18GoldGainSilentImplE5Forcei",
+      "link_name": "_ZN3map14SequenceHelper14GoldGainSilentEN5Force4TypeEi",
       "evidence": {
         "source": "StackTrace",
         "relocation": {

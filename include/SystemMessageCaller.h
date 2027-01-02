@@ -1,12 +1,7 @@
 #ifndef FATES_SYSTEM_MESSAGE_CALLER_H
 #define FATES_SYSTEM_MESSAGE_CALLER_H
 
-namespace Fade {
-enum Target { Target0 = 0 };
-enum Type { Type0 = 0 };
-void FadeIn(int, Target, Type) __attribute__((noinline));
-void FadeOut(int, Target, Type) __attribute__((noinline));
-}
+#include "Fade.h"
 
 struct SystemMessageCaller {
     unsigned char padding[0x30];
