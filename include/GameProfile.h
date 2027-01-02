@@ -9,15 +9,18 @@ struct Stream;
 struct GameProfile {
     unsigned char pad0[6];
     unsigned short flags;
-    unsigned char pad1[0x18 - 0x08];
+    unsigned char pad08[4];
+    int evaluationBattle;
+    int evaluationVisit;
+    unsigned char pad14[4];
     unsigned long long castleAddress;
     unsigned int castleStatus;
     unsigned short reliance[2][2];
     unsigned char messagePadding[0x70];
     struct Message {
-        unsigned char data[66];
+        wchar_t text[33];
     };
-    Message messages[1];
+    Message messages[4];
 
     enum Expression {
         Expression0,
@@ -28,6 +31,13 @@ struct GameProfile {
         Expression5,
     };
 
+    void SetMessage(int,const wchar_t *);
+    void SetEvaluationBattle(int);
+    void SetEvaluationVisit(int);
+    static const wchar_t *GetMessReal(int,bool);
+    static const wchar_t *GetMessEpithet(int,bool);
+    static const wchar_t *GetMessHometown(int,bool);
+    static const wchar_t *GetMessExpression(int);
     void SetHideRank(bool);
     void SetCastleAddress(const unsigned long long&);
     static const char* GetExpressionName(Expression);

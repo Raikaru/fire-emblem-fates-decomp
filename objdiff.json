@@ -6282,6 +6282,42 @@
       "base_path": "build/tu-base/GameProfile_GetExpressionName.o"
     },
     {
+      "name": "GameProfile_GetMessEpithet",
+      "target_path": "build/tu-targets/GameProfile_GetMessEpithet.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/GameProfile_GetMessEpithet.o"
+    },
+    {
+      "name": "GameProfile_GetMessExpression",
+      "target_path": "build/tu-targets/GameProfile_GetMessExpression.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/GameProfile_GetMessExpression.o"
+    },
+    {
+      "name": "GameProfile_GetMessHometown",
+      "target_path": "build/tu-targets/GameProfile_GetMessHometown.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/GameProfile_GetMessHometown.o"
+    },
+    {
+      "name": "GameProfile_GetMessReal",
+      "target_path": "build/tu-targets/GameProfile_GetMessReal.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/GameProfile_GetMessReal.o"
+    },
+    {
       "name": "GameProfile_GetMessage",
       "target_path": "build/tu-targets/GameProfile_GetMessage.o",
       "metadata": {
@@ -6354,6 +6390,24 @@
       "base_path": "build/tu-base/GameProfile_SetCastleAddress.o"
     },
     {
+      "name": "GameProfile_SetEvaluationBattle",
+      "target_path": "build/tu-targets/GameProfile_SetEvaluationBattle.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/GameProfile_SetEvaluationBattle.o"
+    },
+    {
+      "name": "GameProfile_SetEvaluationVisit",
+      "target_path": "build/tu-targets/GameProfile_SetEvaluationVisit.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/GameProfile_SetEvaluationVisit.o"
+    },
+    {
       "name": "GameProfile_SetHideRank",
       "target_path": "build/tu-targets/GameProfile_SetHideRank.o",
       "metadata": {
@@ -6361,6 +6415,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/GameProfile_SetHideRank.o"
+    },
+    {
+      "name": "GameProfile_SetMessage",
+      "target_path": "build/tu-targets/GameProfile_SetMessage.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/GameProfile_SetMessage.o"
     },
     {
       "name": "GameSkipControl_Enable",
