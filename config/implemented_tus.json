@@ -72690,6 +72690,322 @@
         }
       ],
       "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "GameEffect_SetLayerId",
+      "slug": "GameEffect_SetLayerId",
+      "state": "implemented",
+      "source": "src/GameEffect_SetLayerId.cpp",
+      "headers": [
+        "include/GameEffect.h",
+        "include/ObjectManager.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0017A870",
+          "source_name": "GameEffect::SetLayerId(int)",
+          "reference_label": "GameEffect_SetLayerId",
+          "cxx_symbol": "_ZN10GameEffect10SetLayerIdEi",
+          "retail_name": "GameEffect::SetLayerId(int)",
+          "address": "0x0017A870",
+          "size": 48,
+          "reference_assembly": "asm/retail/fn_0017A870.s"
+        }
+      ],
+      "flags": "-O2 -Ospace --cpp --arm --cpu MPCore"
+    },
+    {
+      "name": "GameEffect_SetPriority",
+      "slug": "GameEffect_SetPriority",
+      "state": "implemented",
+      "source": "src/GameEffect_SetPriority.cpp",
+      "headers": [
+        "include/GameEffect.h",
+        "include/ObjectManager.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0017ACAC",
+          "source_name": "GameEffect::SetPriority(int)",
+          "reference_label": "GameEffect_SetPriority",
+          "cxx_symbol": "_ZN10GameEffect11SetPriorityEi",
+          "retail_name": "GameEffect::SetPriority(int)",
+          "address": "0x0017ACAC",
+          "size": 52,
+          "reference_assembly": "asm/retail/fn_0017ACAC.s"
+        }
+      ]
+    },
+    {
+      "name": "GameEffect_SetMapPosition",
+      "slug": "GameEffect_SetMapPosition",
+      "state": "implemented",
+      "source": "src/GameEffect_SetMapPosition.cpp",
+      "headers": [
+        "include/GameEffect.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0017B160",
+          "source_name": "GameEffect::SetMapPosition(const nn::math::VEC3&)",
+          "reference_label": "GameEffect_SetMapPosition",
+          "cxx_symbol": "_ZN10GameEffect14SetMapPositionERKN2nn4math4VEC3E",
+          "retail_name": "GameEffect::SetMapPosition(const nn::math::VEC3&)",
+          "address": "0x0017B160",
+          "size": 8,
+          "reference_assembly": "asm/retail/fn_0017B160.s"
+        }
+      ]
+    },
+    {
+      "name": "GameEffect_SetEmitterRatio",
+      "slug": "GameEffect_SetEmitterRatio",
+      "state": "implemented",
+      "source": "src/GameEffect_SetEmitterRatio.cpp",
+      "headers": [
+        "include/GameEffect.h",
+        "include/ObjectManager.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0017B298",
+          "source_name": "GameEffect::SetEmitterRatio(float)",
+          "reference_label": "GameEffect_SetEmitterRatio",
+          "cxx_symbol": "_ZN10GameEffect15SetEmitterRatioEf",
+          "retail_name": "GameEffect::SetEmitterRatio(float)",
+          "address": "0x0017B298",
+          "size": 68,
+          "reference_assembly": "asm/retail/fn_0017B298.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore"
+    },
+    {
+      "name": "GameEffect_Finalize",
+      "slug": "GameEffect_Finalize",
+      "state": "implemented",
+      "source": "src/GameEffect_Finalize.cpp",
+      "headers": [
+        "include/GameEffect.h",
+        "include/ProcInst.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0017B81C",
+          "source_name": "GameEffect::Finalize(void)",
+          "reference_label": "GameEffect_Finalize",
+          "cxx_symbol": "_ZN10GameEffect8FinalizeEv",
+          "retail_name": "GameEffect::Finalize(void)",
+          "address": "0x0017B81C",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_0017B81C.s"
+        }
+      ]
+    },
+    {
+      "name": "GameEffect_SetColor",
+      "slug": "GameEffect_SetColor",
+      "state": "implemented",
+      "source": "src/GameEffect_SetColor.cpp",
+      "headers": [
+        "include/GameEffect.h",
+        "include/ObjectManager.h",
+        "include/Color8.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0017B838",
+          "source_name": "GameEffect::SetColor(const Color8&)",
+          "reference_label": "GameEffect_SetColor",
+          "cxx_symbol": "_ZN10GameEffect8SetColorERK6Color8",
+          "retail_name": "GameEffect::SetColor(const Color8&)",
+          "address": "0x0017B838",
+          "size": 72,
+          "reference_assembly": "asm/retail/fn_0017B838.s"
+        }
+      ],
+      "flags": "-O2 -Ospace --cpp --arm --cpu MPCore"
+    },
+    {
+      "name": "GameEffect_SetDelay",
+      "slug": "GameEffect_SetDelay",
+      "state": "implemented",
+      "source": "src/GameEffect_SetDelay.cpp",
+      "headers": [
+        "include/GameEffect.h",
+        "include/ObjectManager.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0017B880",
+          "source_name": "GameEffect::SetDelay(int)",
+          "reference_label": "GameEffect_SetDelay",
+          "cxx_symbol": "_ZN10GameEffect8SetDelayEi",
+          "retail_name": "GameEffect::SetDelay(int)",
+          "address": "0x0017B880",
+          "size": 80,
+          "reference_assembly": "asm/retail/fn_0017B880.s"
+        }
+      ],
+      "flags": "-O2 -Ospace --cpp --arm --cpu MPCore"
+    },
+    {
+      "name": "GameEffect_SetFrame",
+      "slug": "GameEffect_SetFrame",
+      "state": "implemented",
+      "source": "src/GameEffect_SetFrame.cpp",
+      "headers": [
+        "include/GameEffect.h",
+        "include/ObjectManager.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0017B8D0",
+          "source_name": "GameEffect::SetFrame(float)",
+          "reference_label": "GameEffect_SetFrame",
+          "cxx_symbol": "_ZN10GameEffect8SetFrameEf",
+          "retail_name": "GameEffect::SetFrame(float)",
+          "address": "0x0017B8D0",
+          "size": 68,
+          "reference_assembly": "asm/retail/fn_0017B8D0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore"
+    },
+    {
+      "name": "GameEffect_SetIdling",
+      "slug": "GameEffect_SetIdling",
+      "state": "implemented",
+      "source": "src/GameEffect_SetIdling.cpp",
+      "headers": [
+        "include/GameEffect.h",
+        "include/ObjectManager.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0017B948",
+          "source_name": "GameEffect::SetIdling(int)",
+          "reference_label": "GameEffect_SetIdling",
+          "cxx_symbol": "_ZN10GameEffect9SetIdlingEi",
+          "retail_name": "GameEffect::SetIdling(int)",
+          "address": "0x0017B948",
+          "size": 60,
+          "reference_assembly": "asm/retail/fn_0017B948.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore"
+    },
+    {
+      "name": "GameEffect_SetStatus",
+      "slug": "GameEffect_SetStatus",
+      "state": "implemented",
+      "source": "src/GameEffect_SetStatus.cpp",
+      "headers": [
+        "include/GameEffect.h",
+        "include/ObjectManager.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0017BA5C",
+          "source_name": "GameEffect::SetStatus(unsigned int)",
+          "reference_label": "GameEffect_SetStatus",
+          "cxx_symbol": "_ZN10GameEffect9SetStatusEj",
+          "retail_name": "GameEffect::SetStatus(unsigned int)",
+          "address": "0x0017BA5C",
+          "size": 60,
+          "reference_assembly": "asm/retail/fn_0017BA5C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore"
+    },
+    {
+      "name": "GameEffect_SetTarget",
+      "slug": "GameEffect_SetTarget",
+      "state": "implemented",
+      "source": "src/GameEffect_SetTarget.cpp",
+      "headers": [
+        "include/GameEffect.h",
+        "include/ObjectManager.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0017BA98",
+          "source_name": "GameEffect::SetTarget(prim::Target::Type)",
+          "reference_label": "GameEffect_SetTarget",
+          "cxx_symbol": "_ZN10GameEffect9SetTargetEN4prim6Target4TypeE",
+          "retail_name": "GameEffect::SetTarget(prim::Target::Type)",
+          "address": "0x0017BA98",
+          "size": 48,
+          "reference_assembly": "asm/retail/fn_0017BA98.s"
+        }
+      ],
+      "flags": "-O2 -Ospace --cpp --arm --cpu MPCore"
+    },
+    {
+      "name": "GameEffect_SetTimeCh",
+      "slug": "GameEffect_SetTimeCh",
+      "state": "implemented",
+      "source": "src/GameEffect_SetTimeCh.cpp",
+      "headers": [
+        "include/GameEffect.h",
+        "include/ObjectManager.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0017BAC8",
+          "source_name": "GameEffect::SetTimeCh(int)",
+          "reference_label": "GameEffect_SetTimeCh",
+          "cxx_symbol": "_ZN10GameEffect9SetTimeChEi",
+          "retail_name": "GameEffect::SetTimeCh(int)",
+          "address": "0x0017BAC8",
+          "size": 48,
+          "reference_assembly": "asm/retail/fn_0017BAC8.s"
+        }
+      ],
+      "flags": "-O2 -Ospace --cpp --arm --cpu MPCore"
+    },
+    {
+      "name": "GameEffect_GameEffect",
+      "slug": "GameEffect_GameEffect",
+      "state": "implemented",
+      "source": "src/GameEffect_GameEffect.cpp",
+      "headers": [
+        "include/GameEffect.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0017BDAC",
+          "source_name": "GameEffect::GameEffect(void)",
+          "reference_label": "GameEffect_GameEffect",
+          "cxx_symbol": "_ZN10GameEffectC1Ev",
+          "retail_name": "GameEffect::GameEffect(void)",
+          "address": "0x0017BDAC",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_0017BDAC.s"
+        }
+      ]
+    },
+    {
+      "name": "GameEffect_GetTranslate",
+      "slug": "GameEffect_GetTranslate",
+      "state": "implemented",
+      "source": "src/GameEffect_GetTranslate.cpp",
+      "headers": [
+        "include/GameEffect.h",
+        "include/ObjectManager.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_005066E4",
+          "source_name": "GameEffect::GetTranslate(void) const",
+          "reference_label": "GameEffect_GetTranslate",
+          "cxx_symbol": "_ZNK10GameEffect12GetTranslateEv",
+          "retail_name": "GameEffect::GetTranslate(void) const",
+          "address": "0x005066E4",
+          "size": 44,
+          "reference_assembly": "asm/retail/fn_005066E4.s"
+        }
+      ]
     }
   ]
 }

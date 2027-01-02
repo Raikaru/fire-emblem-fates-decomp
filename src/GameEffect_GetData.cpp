@@ -3,9 +3,9 @@
 #include "ObjectManager.h"
 
 void* GameEffect::GetData(void) const {
-    void* obj = ObjectManager::Get(*reinterpret_cast<const GameHandle*>(&this->handle));
+    GameEffectObject *obj = static_cast<GameEffectObject *>(ObjectManager::Get(this->handle));
     if (obj != 0) {
-        return *(void**)((char*)obj + 0x1ec);
+        return obj->data;
     }
     return 0;
 }

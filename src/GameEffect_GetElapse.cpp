@@ -4,7 +4,7 @@
 
 namespace ObjectManager { void *Get(const GameHandle &) __attribute__((noinline)); }
 float GameEffect::GetElapse(void) const {
-    void *obj = ObjectManager::Get(*reinterpret_cast<const GameHandle *>(&this->handle));
-    if (obj != 0) return *(float *)((char *)obj + 0x1c4);
+    GameEffectObject *obj = static_cast<GameEffectObject *>(ObjectManager::Get(this->handle));
+    if (obj != 0) return obj->node.elapsed;
     return 0.0f;
 }

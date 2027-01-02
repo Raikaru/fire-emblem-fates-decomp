@@ -5,7 +5,7 @@
 
 namespace ObjectManager { void *Get(const GameHandle &) __attribute__((noinline)); }
 float GameEffect::GetRemain(void) const {
-    void *obj = ObjectManager::Get(*reinterpret_cast<const GameHandle *>(&this->handle));
+    GameEffectObject *obj = static_cast<GameEffectObject *>(ObjectManager::Get(this->handle));
     if (obj == 0) return 0.0f;
-    return ((EffectNode *)((char *)obj + 0x14))->GetRemainFrame();
+    return obj->node.GetRemainFrame();
 }
