@@ -1,13 +1,7 @@
 #ifndef FATES_TALK_CODE_FACTORY_H
 #define FATES_TALK_CODE_FACTORY_H
 
-namespace TalkConst {
-enum TalkType {
-    TALK_0 = 0,
-    TALK_1 = 1,
-    TALK_2 = 2,
-};
-}
+#include "TalkConst.h"
 
 struct TalkCodeFactory {
     virtual ~TalkCodeFactory(void);

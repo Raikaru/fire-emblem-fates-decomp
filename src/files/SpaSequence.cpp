@@ -565,7 +565,7 @@ void ProcSpa::TalkCodeFactory_Reset(void) {
         talkFactory = 0;
     }
     talkFactory = new (std::nothrow) TalkCodeFactory(0x400);
-    talkFactory->TalkType((TalkConst::TalkType)0);
+    talkFactory->TalkType(TalkConst::Talk0);
     talkFactory->AddDirect(g_TalkCodeLr);
     talkFactory->AddDirect(g_TalkCodeLv);
 }
@@ -578,7 +578,7 @@ void ProcSpa::TalkCodeFactory_Flush(void) {
         talkFactory = 0;
     }
     talkFactory = new (std::nothrow) TalkCodeFactory(0x400);
-    talkFactory->TalkType((TalkConst::TalkType)0);
+    talkFactory->TalkType(TalkConst::Talk0);
     talkFactory->AddDirect(g_TalkCodeLr);
     talkFactory->AddDirect(g_TalkCodeLv);
 }

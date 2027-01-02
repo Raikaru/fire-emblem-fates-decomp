@@ -27,7 +27,9 @@ struct FaceInstance {
     TexFile hairFile;
     TexFile accessoryFiles[2];
     unsigned char expressionSlot;
-    unsigned char unknown5D[0xBC];
+    unsigned char unknown5D[3];
+    util::Carrier position;  // 0x60
+    unsigned char unknown61[0xB8];  // the carrier's own size is not known yet
     signed char hairStyle;
     unsigned char unknown11A[2];
     const void *accessoryData1;
@@ -44,8 +46,6 @@ struct FaceInstance {
     void Tick(void);
     void Draw(void);
     void LoadByUnitEdit(const unit::Edit*,FaceData::Type,bool,bool,bool);
-    // The position carrier resides inside the face instance at +0x60.
-    util::Carrier *PositionCarrier() { return reinterpret_cast<util::Carrier*>(reinterpret_cast<char*>(this)+0x60); }
     bool IsLoadDone();
     const char *GetMessName();
     ITexture *GetTextureNow();
