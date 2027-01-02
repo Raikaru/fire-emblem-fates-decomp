@@ -2,19 +2,33 @@
 #define FATES_PERSON_H
 
 struct Stream;
+struct ArchiveFile;
 
 struct Person {
     unsigned char pad00[0x08];
     char *unk08;       // 0x08: identifier text at unk08 + 4
-    unsigned char pad0C[0x24 - 0x0C];
+    const char *fid; // +0x0C
+    unsigned char pad10[0x24 - 0x10];
     unsigned short id;  // 0x24
     unsigned char pad26[0x22];
     signed char limits[8];
+    unsigned char pad50[0x98-0x50]; // full table record stride
 
     bool IsDownload(void) const;
     bool IsPlayer(void) const;
 
     static bool IsResident(const Person *);
+    static bool IsResidentFirst(const Person *);
+    static bool IsExist(const char *);
+    static bool IsExist(unsigned short);
+    static bool IsLoad(const char *);
+    static Person *TryGet(const char *);
+    static Person *GetFromNoPrefix(const char *);
+    static Person *GetFromFid(const char *);
+    static const ArchiveFile *GetArchive(char *, int, unsigned short);
+    static void Initialize(const void *);
+    static void Serialize(Stream *);
+    static void FreeArchive(const char *);
     static Person *Get(const char *pid);
     static Person *Get(unsigned short id);
     static void SerializePointer(Stream *stream, const Person *person);

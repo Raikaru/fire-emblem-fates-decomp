@@ -80048,6 +80048,348 @@
         }
       ],
       "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "Person_GetArchive",
+      "slug": "Person_GetArchive",
+      "state": "implemented",
+      "source": "src/Person_GetArchive.cpp",
+      "headers": [
+        "include/Person.h",
+        "include/PersonArchive.h",
+        "include/IdentHash.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00449F4C",
+          "source_name": "Person::GetArchive",
+          "reference_label": "fn_00449F4C",
+          "cxx_symbol": "_ZN6Person10GetArchiveEPcit",
+          "retail_name": "Person::GetArchive(char*,int,unsigned short)",
+          "address": "0x00449F4C",
+          "size": 108,
+          "reference_assembly": "asm/retail/fn_00449F4C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "Person_GetFromFid",
+      "slug": "Person_GetFromFid",
+      "state": "implemented",
+      "source": "src/Person_GetFromFid.cpp",
+      "headers": [
+        "include/Person.h",
+        "include/PersonArchive.h",
+        "include/IdentHash.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00449FB8",
+          "source_name": "Person::GetFromFid",
+          "reference_label": "fn_00449FB8",
+          "cxx_symbol": "_ZN6Person10GetFromFidEPKc",
+          "retail_name": "Person::GetFromFid(const char*)",
+          "address": "0x00449FB8",
+          "size": 148,
+          "reference_assembly": "asm/retail/fn_00449FB8.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "Person_Initialize",
+      "slug": "Person_Initialize",
+      "state": "implemented",
+      "source": "src/Person_Initialize.cpp",
+      "headers": [
+        "include/Person.h",
+        "include/PersonArchive.h",
+        "include/IdentHash.h",
+        "include/Reliance.h",
+        "include/std_nothrow.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0044A04C",
+          "source_name": "Person::Initialize",
+          "reference_label": "fn_0044A04C",
+          "cxx_symbol": "_ZN6Person10InitializeEPKv",
+          "retail_name": "Person::Initialize(const void*)",
+          "address": "0x0044A04C",
+          "size": 80,
+          "reference_assembly": "asm/retail/fn_0044A04C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "Person_IsResident",
+      "slug": "Person_IsResident",
+      "state": "implemented",
+      "source": "src/Person_IsResident.cpp",
+      "headers": [
+        "include/Person.h",
+        "include/PersonArchive.h",
+        "include/IdentHash.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0044A09C",
+          "source_name": "Person::IsResident",
+          "reference_label": "fn_0044A09C",
+          "cxx_symbol": "_ZN6Person10IsResidentEPKS_",
+          "retail_name": "Person::IsResident(const Person*)",
+          "address": "0x0044A09C",
+          "size": 96,
+          "reference_assembly": "asm/retail/fn_0044A09C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "Person_FreeArchive",
+      "slug": "Person_FreeArchive",
+      "state": "implemented",
+      "source": "src/Person_FreeArchive.cpp",
+      "headers": [
+        "include/Person.h",
+        "include/PersonArchive.h",
+        "include/IdentHash.h",
+        "include/Reliance.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0044A314",
+          "source_name": "Person::FreeArchive",
+          "reference_label": "fn_0044A314",
+          "cxx_symbol": "_ZN6Person11FreeArchiveEPKc",
+          "retail_name": "Person::FreeArchive(const char*)",
+          "address": "0x0044A314",
+          "size": 116,
+          "reference_assembly": "asm/retail/fn_0044A314.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "Person_GetFromNoPrefix",
+      "slug": "Person_GetFromNoPrefix",
+      "state": "implemented",
+      "source": "src/Person_GetFromNoPrefix.cpp",
+      "headers": [
+        "include/Person.h",
+        "include/PersonArchive.h",
+        "include/IdentHash.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0044A4BC",
+          "source_name": "Person::GetFromNoPrefix",
+          "reference_label": "fn_0044A4BC",
+          "cxx_symbol": "_ZN6Person15GetFromNoPrefixEPKc",
+          "retail_name": "Person::GetFromNoPrefix(const char*)",
+          "address": "0x0044A4BC",
+          "size": 72,
+          "reference_assembly": "asm/retail/fn_0044A4BC.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "Person_IsResidentFirst",
+      "slug": "Person_IsResidentFirst",
+      "state": "implemented",
+      "source": "src/Person_IsResidentFirst.cpp",
+      "headers": [
+        "include/Person.h",
+        "include/PersonArchive.h",
+        "include/IdentHash.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0044A504",
+          "source_name": "Person::IsResidentFirst",
+          "reference_label": "fn_0044A504",
+          "cxx_symbol": "_ZN6Person15IsResidentFirstEPKS_",
+          "retail_name": "Person::IsResidentFirst(const Person*)",
+          "address": "0x0044A504",
+          "size": 72,
+          "reference_assembly": "asm/retail/fn_0044A504.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "Person_GetId",
+      "slug": "Person_GetId",
+      "state": "implemented",
+      "source": "src/Person_GetId.cpp",
+      "headers": [
+        "include/Person.h",
+        "include/PersonArchive.h",
+        "include/IdentHash.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0044A6F8",
+          "source_name": "Person::Get",
+          "reference_label": "fn_0044A6F8",
+          "cxx_symbol": "_ZN6Person3GetEt",
+          "retail_name": "Person::Get(unsigned short)",
+          "address": "0x0044A6F8",
+          "size": 112,
+          "reference_assembly": "asm/retail/fn_0044A6F8.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "Person_IsLoad",
+      "slug": "Person_IsLoad",
+      "state": "implemented",
+      "source": "src/Person_IsLoad.cpp",
+      "headers": [
+        "include/Person.h",
+        "include/PersonArchive.h",
+        "include/IdentHash.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0044A8EC",
+          "source_name": "Person::IsLoad",
+          "reference_label": "fn_0044A8EC",
+          "cxx_symbol": "_ZN6Person6IsLoadEPKc",
+          "retail_name": "Person::IsLoad(const char*)",
+          "address": "0x0044A8EC",
+          "size": 84,
+          "reference_assembly": "asm/retail/fn_0044A8EC.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "Person_TryGetName",
+      "slug": "Person_TryGetName",
+      "state": "implemented",
+      "source": "src/Person_TryGetName.cpp",
+      "headers": [
+        "include/Person.h",
+        "include/PersonArchive.h",
+        "include/IdentHash.h",
+        "include/PackageFile.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0044A940",
+          "source_name": "Person::TryGet",
+          "reference_label": "fn_0044A940",
+          "cxx_symbol": "_ZN6Person6TryGetEPKc",
+          "retail_name": "Person::TryGet(const char*)",
+          "address": "0x0044A940",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_0044A940.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "Person_TryGetId",
+      "slug": "Person_TryGetId",
+      "state": "implemented",
+      "source": "src/Person_TryGetId.cpp",
+      "headers": [
+        "include/Person.h",
+        "include/PersonArchive.h",
+        "include/IdentHash.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0044A964",
+          "source_name": "Person::TryGet",
+          "reference_label": "fn_0044A964",
+          "cxx_symbol": "_ZN6Person6TryGetEt",
+          "retail_name": "Person::TryGet(unsigned short)",
+          "address": "0x0044A964",
+          "size": 104,
+          "reference_assembly": "asm/retail/fn_0044A964.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "Person_IsExistName",
+      "slug": "Person_IsExistName",
+      "state": "implemented",
+      "source": "src/Person_IsExistName.cpp",
+      "headers": [
+        "include/Person.h",
+        "include/PersonArchive.h",
+        "include/IdentHash.h",
+        "include/PackageFile.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0044A9CC",
+          "source_name": "Person::IsExist",
+          "reference_label": "fn_0044A9CC",
+          "cxx_symbol": "_ZN6Person7IsExistEPKc",
+          "retail_name": "Person::IsExist(const char*)",
+          "address": "0x0044A9CC",
+          "size": 48,
+          "reference_assembly": "asm/retail/fn_0044A9CC.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "Person_IsExistId",
+      "slug": "Person_IsExistId",
+      "state": "implemented",
+      "source": "src/Person_IsExistId.cpp",
+      "headers": [
+        "include/Person.h",
+        "include/PersonArchive.h",
+        "include/IdentHash.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0044A9FC",
+          "source_name": "Person::IsExist",
+          "reference_label": "fn_0044A9FC",
+          "cxx_symbol": "_ZN6Person7IsExistEt",
+          "retail_name": "Person::IsExist(unsigned short)",
+          "address": "0x0044A9FC",
+          "size": 112,
+          "reference_assembly": "asm/retail/fn_0044A9FC.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "Person_Serialize",
+      "slug": "Person_Serialize",
+      "state": "implemented",
+      "source": "src/Person_Serialize.cpp",
+      "headers": [
+        "include/Person.h",
+        "include/PersonArchive.h",
+        "include/IdentHash.h",
+        "include/Stream.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0044AB60",
+          "source_name": "Person::Serialize",
+          "reference_label": "fn_0044AB60",
+          "cxx_symbol": "_ZN6Person9SerializeEP6Stream",
+          "retail_name": "Person::Serialize(Stream*)",
+          "address": "0x0044AB60",
+          "size": 100,
+          "reference_assembly": "asm/retail/fn_0044AB60.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
     }
   ]
 }

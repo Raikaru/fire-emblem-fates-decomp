@@ -9405,6 +9405,132 @@
       "base_path": "build/tu-base/Path_IsCompressPath.o"
     },
     {
+      "name": "Person_FreeArchive",
+      "target_path": "build/tu-targets/Person_FreeArchive.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Person_FreeArchive.o"
+    },
+    {
+      "name": "Person_GetArchive",
+      "target_path": "build/tu-targets/Person_GetArchive.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Person_GetArchive.o"
+    },
+    {
+      "name": "Person_GetFromFid",
+      "target_path": "build/tu-targets/Person_GetFromFid.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Person_GetFromFid.o"
+    },
+    {
+      "name": "Person_GetFromNoPrefix",
+      "target_path": "build/tu-targets/Person_GetFromNoPrefix.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Person_GetFromNoPrefix.o"
+    },
+    {
+      "name": "Person_GetId",
+      "target_path": "build/tu-targets/Person_GetId.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Person_GetId.o"
+    },
+    {
+      "name": "Person_Initialize",
+      "target_path": "build/tu-targets/Person_Initialize.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Person_Initialize.o"
+    },
+    {
+      "name": "Person_IsExistId",
+      "target_path": "build/tu-targets/Person_IsExistId.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Person_IsExistId.o"
+    },
+    {
+      "name": "Person_IsExistName",
+      "target_path": "build/tu-targets/Person_IsExistName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Person_IsExistName.o"
+    },
+    {
+      "name": "Person_IsLoad",
+      "target_path": "build/tu-targets/Person_IsLoad.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Person_IsLoad.o"
+    },
+    {
+      "name": "Person_IsResident",
+      "target_path": "build/tu-targets/Person_IsResident.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Person_IsResident.o"
+    },
+    {
+      "name": "Person_IsResidentFirst",
+      "target_path": "build/tu-targets/Person_IsResidentFirst.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Person_IsResidentFirst.o"
+    },
+    {
+      "name": "Person_Serialize",
+      "target_path": "build/tu-targets/Person_Serialize.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Person_Serialize.o"
+    },
+    {
+      "name": "Person_TryGetId",
+      "target_path": "build/tu-targets/Person_TryGetId.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Person_TryGetId.o"
+    },
+    {
+      "name": "Person_TryGetName",
+      "target_path": "build/tu-targets/Person_TryGetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Person_TryGetName.o"
+    },
+    {
       "name": "Personality_Get",
       "target_path": "build/tu-targets/Personality_Get.o",
       "metadata": {

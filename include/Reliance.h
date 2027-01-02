@@ -16,6 +16,9 @@ struct Reliance {
     unsigned char GetLevelPoint(int index) const __attribute__((noinline,used));
     Person *GetPerson(void) const __attribute__((noinline,used));
     static int GetNum(const Person *);
+    static void Initialize(void);
+    static void Load(const void *);
+    static void Free(const void *);
     static const Reliance *GetFromPerson(const Person *, const Person *);
 };
 
