@@ -15,12 +15,10 @@ enum VillagerType {
 };
 
 namespace cut {
-bool InOthersCastle(void);
-void DrawLowerHelp(const wchar_t*);
 
 struct HelpItem;
 
-bool InOthersCastle();
+bool InOthersCastle(void);
 void DrawLowerShop(const wchar_t*,const HelpItem*,int);
 
 Unit *GetClerkUnit(int);

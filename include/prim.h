@@ -9,8 +9,8 @@ void PopState(void);
 void BeginState(void);
 void EndState(void);
 void SetTarget(Target::Type);
-
 void SetPriority(short);
+
 struct Callback {
     static void ResetState(void);
     static void ResetCombiner(void);
