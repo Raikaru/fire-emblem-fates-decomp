@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 3584,
-  "translation_unit_count": 4467,
+  "implemented_function_count": 3632,
+  "translation_unit_count": 4499,
   "translation_units": [
     {
       "name": "AABB_Add",
@@ -4704,6 +4704,30 @@
           "reference_assembly": "asm/retail/fn_0050BD38.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "BattleUnitResHolder_PreloadAnims",
+      "slug": "BattleUnitResHolder_PreloadAnims",
+      "state": "implemented",
+      "source": "src/BattleUnitResHolder_PreloadAnims.cpp",
+      "headers": [
+        "include/BattleUnitResHolder.h",
+        "include/BattleUnitResName.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0021378C",
+          "source_name": "BattleUnitResHolder::PreloadAnims",
+          "reference_label": "fn_0021378C",
+          "cxx_symbol": "_ZN19BattleUnitResHolder12PreloadAnimsERK17BattleUnitResName",
+          "retail_name": "BattleUnitResHolder::PreloadAnims(const BattleUnitResName&)",
+          "address": "0x0021378C",
+          "size": 700,
+          "reference_assembly": "asm/retail/fn_0021378C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -10526,6 +10550,55 @@
           "reference_assembly": "asm/retail/fn_004FDF4C.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "FieldArea_CanExpand",
+      "slug": "FieldArea_CanExpand",
+      "state": "implemented",
+      "source": "src/FieldArea_CanExpand.cpp",
+      "headers": [
+        "include/FieldArea.h",
+        "include/FieldWorld.h",
+        "include/HeightMap.h",
+        "include/MapRange.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00548358",
+          "source_name": "FieldArea::CanExpand",
+          "reference_label": "fn_00548358",
+          "cxx_symbol": "_ZNK9FieldArea9CanExpandERK8MapRangeN10FieldConst9DirectionE",
+          "retail_name": "FieldArea::CanExpand(const MapRange&,FieldConst::Direction) const",
+          "address": "0x00548358",
+          "size": 196,
+          "reference_assembly": "asm/retail/fn_00548358.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "FieldArea_InvalidateArea",
+      "slug": "FieldArea_InvalidateArea",
+      "state": "implemented",
+      "source": "src/FieldArea_InvalidateArea.cpp",
+      "headers": [
+        "include/FieldArea.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004FE5F4",
+          "source_name": "FieldArea::InvalidateArea",
+          "reference_label": "fn_004FE5F4",
+          "cxx_symbol": "_ZN9FieldArea14InvalidateAreaEv",
+          "retail_name": "FieldArea::InvalidateArea(void)",
+          "address": "0x004FE5F4",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_004FE5F4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -20320,6 +20393,29 @@
       "function_count": 1
     },
     {
+      "name": "MapRange_Reset_2",
+      "slug": "MapRange_Reset_2",
+      "state": "implemented",
+      "source": "src/MapRange_Reset_2.cpp",
+      "headers": [
+        "include/MapRange.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004ED954",
+          "source_name": "MapRange::Reset",
+          "reference_label": "fn_004ED954",
+          "cxx_symbol": "_ZN8MapRange5ResetEii",
+          "retail_name": "MapRange::Reset(int,int)",
+          "address": "0x004ED954",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_004ED954.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "MapTempBaseItem_BuildH",
       "slug": "MapTempBaseItem_BuildH",
       "state": "implemented",
@@ -24952,6 +25048,29 @@
       "function_count": 1
     },
     {
+      "name": "ProcTutorialViewer_Close",
+      "slug": "ProcTutorialViewer_Close",
+      "state": "implemented",
+      "source": "src/ProcTutorialViewer_Close.cpp",
+      "headers": [
+        "include/ProcTutorialViewer.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0020FB80",
+          "source_name": "ProcTutorialViewer::Close",
+          "reference_label": "fn_0020FB80",
+          "cxx_symbol": "_ZN18ProcTutorialViewer5CloseEv",
+          "retail_name": "ProcTutorialViewer::Close(void)",
+          "address": "0x0020FB80",
+          "size": 44,
+          "reference_assembly": "asm/retail/fn_0020FB80.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "ProcTutorialViewer_IsExist",
       "slug": "ProcTutorialViewer_IsExist",
       "state": "implemented",
@@ -25015,6 +25134,146 @@
           "reference_assembly": "asm/retail/fn_002103D0.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "ProcTutorialViewer_TickDownIn",
+      "slug": "ProcTutorialViewer_TickDownIn",
+      "state": "implemented",
+      "source": "src/ProcTutorialViewer_TickDownIn.cpp",
+      "headers": [
+        "include/ProcTutorialViewer.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0020F5D0",
+          "source_name": "ProcTutorialViewer::TickDownIn",
+          "reference_label": "fn_0020F5D0",
+          "cxx_symbol": "_ZN18ProcTutorialViewer10TickDownInEv",
+          "retail_name": "ProcTutorialViewer::TickDownIn(void)",
+          "address": "0x0020F5D0",
+          "size": 108,
+          "reference_assembly": "asm/retail/fn_0020F5D0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcTutorialViewer_TickLeftIn",
+      "slug": "ProcTutorialViewer_TickLeftIn",
+      "state": "implemented",
+      "source": "src/ProcTutorialViewer_TickLeftIn.cpp",
+      "headers": [
+        "include/ProcTutorialViewer.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0020F63C",
+          "source_name": "ProcTutorialViewer::TickLeftIn",
+          "reference_label": "fn_0020F63C",
+          "cxx_symbol": "_ZN18ProcTutorialViewer10TickLeftInEv",
+          "retail_name": "ProcTutorialViewer::TickLeftIn(void)",
+          "address": "0x0020F63C",
+          "size": 88,
+          "reference_assembly": "asm/retail/fn_0020F63C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcTutorialViewer_TickLeftOut",
+      "slug": "ProcTutorialViewer_TickLeftOut",
+      "state": "implemented",
+      "source": "src/ProcTutorialViewer_TickLeftOut.cpp",
+      "headers": [
+        "include/ProcTutorialViewer.h",
+        "include/DecorationText.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0020F778",
+          "source_name": "ProcTutorialViewer::TickLeftOut",
+          "reference_label": "fn_0020F778",
+          "cxx_symbol": "_ZN18ProcTutorialViewer11TickLeftOutEv",
+          "retail_name": "ProcTutorialViewer::TickLeftOut(void)",
+          "address": "0x0020F778",
+          "size": 120,
+          "reference_assembly": "asm/retail/fn_0020F778.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcTutorialViewer_TickRightIn",
+      "slug": "ProcTutorialViewer_TickRightIn",
+      "state": "implemented",
+      "source": "src/ProcTutorialViewer_TickRightIn.cpp",
+      "headers": [
+        "include/ProcTutorialViewer.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0020F7F0",
+          "source_name": "ProcTutorialViewer::TickRightIn",
+          "reference_label": "fn_0020F7F0",
+          "cxx_symbol": "_ZN18ProcTutorialViewer11TickRightInEv",
+          "retail_name": "ProcTutorialViewer::TickRightIn(void)",
+          "address": "0x0020F7F0",
+          "size": 88,
+          "reference_assembly": "asm/retail/fn_0020F7F0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcTutorialViewer_TickRightOut",
+      "slug": "ProcTutorialViewer_TickRightOut",
+      "state": "implemented",
+      "source": "src/ProcTutorialViewer_TickRightOut.cpp",
+      "headers": [
+        "include/ProcTutorialViewer.h",
+        "include/DecorationText.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0020F848",
+          "source_name": "ProcTutorialViewer::TickRightOut",
+          "reference_label": "fn_0020F848",
+          "cxx_symbol": "_ZN18ProcTutorialViewer12TickRightOutEv",
+          "retail_name": "ProcTutorialViewer::TickRightOut(void)",
+          "address": "0x0020F848",
+          "size": 120,
+          "reference_assembly": "asm/retail/fn_0020F848.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcTutorialViewer_TickUpIn",
+      "slug": "ProcTutorialViewer_TickUpIn",
+      "state": "implemented",
+      "source": "src/ProcTutorialViewer_TickUpIn.cpp",
+      "headers": [
+        "include/ProcTutorialViewer.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00210620",
+          "source_name": "ProcTutorialViewer::TickUpIn",
+          "reference_label": "fn_00210620",
+          "cxx_symbol": "_ZN18ProcTutorialViewer8TickUpInEv",
+          "retail_name": "ProcTutorialViewer::TickUpIn(void)",
+          "address": "0x00210620",
+          "size": 108,
+          "reference_assembly": "asm/retail/fn_00210620.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -51655,17 +51914,198 @@
       "source": "src/files/SortieSequence.cpp",
       "headers": [
         "include/GameColors.h",
-        "include/ProcInst.h",
+        "include/std_nothrow.h",
         "include/Fade.h",
-        "include/sortie.h",
-        "include/sortie_sound.h",
-        "include/sortie_SequenceSkill.h",
-        "include/map_SequenceHuman.h",
+        "include/ProcInst.h",
+        "include/ProcTutorialViewer.h",
         "include/RelianceTalkSequence.h",
         "include/TutorialMenu.h",
-        "include/ProcTutorialViewer.h"
+        "include/map_SequenceHuman.h",
+        "include/sortie.h",
+        "include/sortie_Sequence.h",
+        "include/sortie_SequenceSkill.h",
+        "include/sortie_sequences.h",
+        "include/sortie_sound.h",
+        "include/Map.h",
+        "include/map_TerrainInfo.h",
+        "include/map_Cursor.h",
+        "include/map_Image.h",
+        "include/map_Actor.h",
+        "include/map_World.h",
+        "include/Force.h",
+        "include/Unit.h",
+        "include/GameUserData.h",
+        "include/Mess.h",
+        "include/ProcGameInfo.h",
+        "include/GameFileMenuHandler.h",
+        "include/game_graphics_Wallpaper_Process.h",
+        "include/castle_MainSeqDrawer.h",
+        "include/FrameManager.h",
+        "include/sortie_unit.h",
+        "include/map_Panel.h",
+        "include/GameConfigMenu.h"
       ],
       "functions": [
+        {
+          "label": "fn_004BCF98",
+          "source_name": "sortie::Sequence::GetCategory(void)",
+          "reference_label": "sortie_Sequence_GetCategory",
+          "cxx_symbol": "_ZN6sortie8Sequence11GetCategoryEv",
+          "retail_name": "sortie::Sequence::GetCategory(void)",
+          "address": "0x004BCF98",
+          "size": 64,
+          "reference_assembly": "asm/retail/fn_004BCF98.s"
+        },
+        {
+          "label": "fn_004BCFD8",
+          "source_name": "sortie::Sequence::GetInstance(void)",
+          "reference_label": "sortie_Sequence_GetInstance",
+          "cxx_symbol": "_ZN6sortie8Sequence11GetInstanceEv",
+          "retail_name": "sortie::Sequence::GetInstance(void)",
+          "address": "0x004BCFD8",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_004BCFD8.s"
+        },
+        {
+          "label": "fn_004BCFE8",
+          "source_name": "sortie::Sequence::CreateWithFadeIn(ProcInst*)",
+          "reference_label": "sortie_Sequence_CreateWithFadeIn",
+          "cxx_symbol": "_ZN6sortie8Sequence16CreateWithFadeInEP8ProcInst",
+          "retail_name": "sortie::Sequence::CreateWithFadeIn(ProcInst*)",
+          "address": "0x004BCFE8",
+          "size": 116,
+          "reference_assembly": "asm/retail/fn_004BCFE8.s"
+        },
+        {
+          "label": "fn_004BD0B8",
+          "source_name": "sortie::Sequence::CreateVersusTeamEdit(ProcInst*)",
+          "reference_label": "sortie_Sequence_CreateVersusTeamEdit",
+          "cxx_symbol": "_ZN6sortie8Sequence20CreateVersusTeamEditEP8ProcInst",
+          "retail_name": "sortie::Sequence::CreateVersusTeamEdit(ProcInst*)",
+          "address": "0x004BD0B8",
+          "size": 80,
+          "reference_assembly": "asm/retail/fn_004BD0B8.s"
+        },
+        {
+          "label": "fn_004BD108",
+          "source_name": "sortie::Sequence::anonymous_namespace::SetInfoMap(void)",
+          "reference_label": "sortie_Sequence_anonymous_namespace_SetInfoMap",
+          "cxx_symbol": "_ZN6sortie8Sequence42_GLOBAL__N__18_SortieSequence_cpp_0000000010SetInfoMapEv",
+          "retail_name": "sortie::Sequence::anonymous_namespace::SetInfoMap(void)",
+          "address": "0x004BD108",
+          "size": 136,
+          "reference_assembly": "asm/retail/fn_004BD108.s"
+        },
+        {
+          "label": "fn_004BD190",
+          "source_name": "sortie::Sequence::anonymous_namespace::ProcSequence::CreateConfig(void)",
+          "reference_label": "sortie_Sequence_anonymous_namespace_ProcSequence_CreateConfig",
+          "cxx_symbol": "_ZN6sortie8Sequence42_GLOBAL__N__18_SortieSequence_cpp_0000000012ProcSequence12CreateConfigEv",
+          "retail_name": "sortie::Sequence::anonymous_namespace::ProcSequence::CreateConfig(void)",
+          "address": "0x004BD190",
+          "size": 8,
+          "reference_assembly": "asm/retail/fn_004BD190.s"
+        },
+        {
+          "label": "fn_004BD198",
+          "source_name": "sortie::Sequence::anonymous_namespace::ProcSequence::HideFrameManager(void)",
+          "reference_label": "sortie_Sequence_anonymous_namespace_ProcSequence_HideFrameManager",
+          "cxx_symbol": "_ZN6sortie8Sequence42_GLOBAL__N__18_SortieSequence_cpp_0000000012ProcSequence16HideFrameManagerEv",
+          "retail_name": "sortie::Sequence::anonymous_namespace::ProcSequence::HideFrameManager(void)",
+          "address": "0x004BD198",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_004BD198.s"
+        },
+        {
+          "label": "fn_004BD1AC",
+          "source_name": "sortie::Sequence::anonymous_namespace::ProcSequence::CreateChapterSave(void)",
+          "reference_label": "sortie_Sequence_anonymous_namespace_ProcSequence_CreateChapterSave",
+          "cxx_symbol": "_ZN6sortie8Sequence42_GLOBAL__N__18_SortieSequence_cpp_0000000012ProcSequence17CreateChapterSaveEv",
+          "retail_name": "sortie::Sequence::anonymous_namespace::ProcSequence::CreateChapterSave(void)",
+          "address": "0x004BD1AC",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_004BD1AC.s"
+        },
+        {
+          "label": "fn_004BD1CC",
+          "source_name": "sortie::Sequence::anonymous_namespace::ProcSequence::ProcSequence(sortie::Sequence::Category::Type)",
+          "reference_label": "sortie_Sequence_anonymous_namespace_ProcSequence_ProcSequence",
+          "cxx_symbol": "_ZN6sortie8Sequence42_GLOBAL__N__18_SortieSequence_cpp_0000000012ProcSequenceC2ENS0_8Category4TypeE",
+          "retail_name": "sortie::Sequence::anonymous_namespace::ProcSequence::ProcSequence(sortie::Sequence::Category::Type)",
+          "address": "0x004BD1CC",
+          "size": 280,
+          "reference_assembly": "asm/retail/fn_004BD1CC.s"
+        },
+        {
+          "label": "fn_004BD2E4",
+          "source_name": "sortie::Sequence::anonymous_namespace::ProcSequence::~ProcSequence(void)",
+          "reference_label": "sortie_Sequence_anonymous_namespace_ProcSequence_ProcSequence",
+          "cxx_symbol": "_ZN6sortie8Sequence42_GLOBAL__N__18_SortieSequence_cpp_0000000012ProcSequenceD0Ev",
+          "retail_name": "sortie::Sequence::anonymous_namespace::ProcSequence::~ProcSequence(void)",
+          "address": "0x004BD2E4",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_004BD2E4.s"
+        },
+        {
+          "label": "fn_004BD2F4",
+          "source_name": "sortie::Sequence::anonymous_namespace::ProcSequence::~ProcSequence(void)",
+          "reference_label": "sortie_Sequence_anonymous_namespace_ProcSequence_ProcSequence",
+          "cxx_symbol": "_ZN6sortie8Sequence42_GLOBAL__N__18_SortieSequence_cpp_0000000012ProcSequenceD1Ev",
+          "retail_name": "sortie::Sequence::anonymous_namespace::ProcSequence::~ProcSequence(void)",
+          "address": "0x004BD2F4",
+          "size": 312,
+          "reference_assembly": "asm/retail/fn_004BD2F4.s"
+        },
+        {
+          "label": "fn_004BD42C",
+          "source_name": "sortie::Sequence::anonymous_namespace::SetInfoSortie(void)",
+          "reference_label": "sortie_Sequence_anonymous_namespace_SetInfoSortie",
+          "cxx_symbol": "_ZN6sortie8Sequence42_GLOBAL__N__18_SortieSequence_cpp_0000000013SetInfoSortieEv",
+          "retail_name": "sortie::Sequence::anonymous_namespace::SetInfoSortie(void)",
+          "address": "0x004BD42C",
+          "size": 84,
+          "reference_assembly": "asm/retail/fn_004BD42C.s"
+        },
+        {
+          "label": "fn_004BD480",
+          "source_name": "sortie::Sequence::Jump(sortie::Sequence::Label)",
+          "reference_label": "sortie_Sequence_Jump",
+          "cxx_symbol": "_ZN6sortie8Sequence4JumpENS0_5LabelE",
+          "retail_name": "sortie::Sequence::Jump(sortie::Sequence::Label)",
+          "address": "0x004BD480",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_004BD480.s"
+        },
+        {
+          "label": "fn_004BD4A4",
+          "source_name": "sortie::Sequence::Create(ProcInst*)",
+          "reference_label": "sortie_Sequence_Create",
+          "cxx_symbol": "_ZN6sortie8Sequence6CreateEP8ProcInst",
+          "retail_name": "sortie::Sequence::Create(ProcInst*)",
+          "address": "0x004BD4A4",
+          "size": 108,
+          "reference_assembly": "asm/retail/fn_004BD4A4.s"
+        },
+        {
+          "label": "fn_004BD510",
+          "source_name": "sortie::Sequence::Decide(void)",
+          "reference_label": "sortie_Sequence_Decide",
+          "cxx_symbol": "_ZN6sortie8Sequence6DecideEv",
+          "retail_name": "sortie::Sequence::Decide(void)",
+          "address": "0x004BD510",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_004BD510.s"
+        },
+        {
+          "label": "fn_004BD524",
+          "source_name": "sortie::Sequence::IsDecide(void)",
+          "reference_label": "sortie_Sequence_IsDecide",
+          "cxx_symbol": "_ZN6sortie8Sequence8IsDecideEv",
+          "retail_name": "sortie::Sequence::IsDecide(void)",
+          "address": "0x004BD524",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_004BD524.s"
+        },
         {
           "label": "fn_005862A4",
           "source_name": "__sti___18_SortieSequence_cpp",
@@ -51678,7 +52118,7 @@
         }
       ],
       "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
-      "function_count": 1
+      "function_count": 17
     },
     {
       "name": "files/SortieSequenceProperty",
@@ -59319,7 +59759,9 @@
       "slug": "map_Panel_Danger_IsHide",
       "state": "implemented",
       "source": "src/map/Panel_Danger_IsHide.cpp",
-      "headers": [],
+      "headers": [
+        "include/map_Panel_VertexBuffer.h"
+      ],
       "functions": [
         {
           "label": "fn_005264C4",
@@ -59339,7 +59781,9 @@
       "slug": "map_Panel_Deploy_IsHide",
       "state": "implemented",
       "source": "src/map/Panel_Deploy_IsHide.cpp",
-      "headers": [],
+      "headers": [
+        "include/map_Panel_VertexBuffer.h"
+      ],
       "functions": [
         {
           "label": "fn_005264E0",
@@ -59359,7 +59803,10 @@
       "slug": "map_Panel_Route_IsHide",
       "state": "implemented",
       "source": "src/map/Panel_Route_IsHide.cpp",
-      "headers": [],
+      "headers": [
+        "include/map_Panel_Route.h",
+        "include/map_Panel_VertexBuffer.h"
+      ],
       "functions": [
         {
           "label": "fn_005264A8",
@@ -59379,7 +59826,10 @@
       "slug": "map_Panel_Route_IsShowUnitIcon",
       "state": "implemented",
       "source": "src/map/Panel_Route_IsShowUnitIcon.cpp",
-      "headers": [],
+      "headers": [
+        "include/map_Panel_Route.h",
+        "include/map_Panel_VertexBuffer.h"
+      ],
       "functions": [
         {
           "label": "fn_00526470",
@@ -59594,6 +60044,30 @@
       "function_count": 1
     },
     {
+      "name": "map/ProcSequenceBattleCommon_ClearEffect",
+      "slug": "map_ProcSequenceBattleCommon_ClearEffect",
+      "state": "implemented",
+      "source": "src/map/ProcSequenceBattleCommon_ClearEffect.cpp",
+      "headers": [
+        "include/map_ProcSequenceBattleCommon.h",
+        "include/map_ProcSequenceBattleCommon_effects.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003721B4",
+          "source_name": "ProcSequenceBattleCommon::ClearEffect",
+          "reference_label": "fn_003721B4",
+          "cxx_symbol": "_ZN3map24ProcSequenceBattleCommon11ClearEffectEv",
+          "retail_name": "map::ProcSequenceBattleCommon::ClearEffect(void)",
+          "address": "0x003721B4",
+          "size": 132,
+          "reference_assembly": "asm/retail/fn_003721B4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "map/ProcSequenceBattleCommon_ClearSkip",
       "slug": "map_ProcSequenceBattleCommon_ClearSkip",
       "state": "implemented",
@@ -59613,6 +60087,76 @@
           "reference_assembly": "asm/retail/fn_00372810.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "map/ProcSequenceBattleCommon_Constructor",
+      "slug": "map_ProcSequenceBattleCommon_Constructor",
+      "state": "implemented",
+      "source": "src/map/ProcSequenceBattleCommon_Constructor.cpp",
+      "headers": [
+        "include/map_ProcSequenceBattleCommon.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00372820",
+          "source_name": "ProcSequenceBattleCommon::ProcSequenceBattleCommon",
+          "reference_label": "fn_00372820",
+          "cxx_symbol": "_ZN3map24ProcSequenceBattleCommonC1Ev",
+          "retail_name": "map::ProcSequenceBattleCommon::ProcSequenceBattleCommon(void)",
+          "address": "0x00372820",
+          "size": 112,
+          "reference_assembly": "asm/retail/fn_00372820.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "map/ProcSequenceBattleCommon_EffectBeginWait",
+      "slug": "map_ProcSequenceBattleCommon_EffectBeginWait",
+      "state": "implemented",
+      "source": "src/map/ProcSequenceBattleCommon_EffectBeginWait.cpp",
+      "headers": [
+        "include/map_ProcSequenceBattleCommon.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003725A0",
+          "source_name": "ProcSequenceBattleCommon::EffectBeginWait",
+          "reference_label": "fn_003725A0",
+          "cxx_symbol": "_ZN3map24ProcSequenceBattleCommon15EffectBeginWaitEv",
+          "retail_name": "map::ProcSequenceBattleCommon::EffectBeginWait(void)",
+          "address": "0x003725A0",
+          "size": 120,
+          "reference_assembly": "asm/retail/fn_003725A0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "map/ProcSequenceBattleCommon_EffectEndWait",
+      "slug": "map_ProcSequenceBattleCommon_EffectEndWait",
+      "state": "implemented",
+      "source": "src/map/ProcSequenceBattleCommon_EffectEndWait.cpp",
+      "headers": [
+        "include/map_ProcSequenceBattleCommon.h",
+        "include/map_ProcSequenceBattleCommon_effects.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0037240C",
+          "source_name": "ProcSequenceBattleCommon::EffectEndWait",
+          "reference_label": "fn_0037240C",
+          "cxx_symbol": "_ZN3map24ProcSequenceBattleCommon13EffectEndWaitEv",
+          "retail_name": "map::ProcSequenceBattleCommon::EffectEndWait(void)",
+          "address": "0x0037240C",
+          "size": 404,
+          "reference_assembly": "asm/retail/fn_0037240C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -59657,6 +60201,30 @@
           "reference_assembly": "asm/retail/fn_00526188.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "map/ProcSequenceBattleCommon_Persistent",
+      "slug": "map_ProcSequenceBattleCommon_Persistent",
+      "state": "implemented",
+      "source": "src/map/ProcSequenceBattleCommon_Persistent.cpp",
+      "headers": [
+        "include/map_ProcSequenceBattleCommon.h",
+        "include/GameConfigData.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00372178",
+          "source_name": "ProcSequenceBattleCommon::Persistent",
+          "reference_label": "fn_00372178",
+          "cxx_symbol": "_ZN3map24ProcSequenceBattleCommon10PersistentEv",
+          "retail_name": "map::ProcSequenceBattleCommon::Persistent(void)",
+          "address": "0x00372178",
+          "size": 60,
+          "reference_assembly": "asm/retail/fn_00372178.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -60117,6 +60685,463 @@
           "reference_assembly": "asm/retail/fn_003A0238.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "map/SequenceBattle_ProcSequence_ActionWait",
+      "slug": "map_SequenceBattle_ProcSequence_ActionWait",
+      "state": "implemented",
+      "source": "src/map/SequenceBattle_ProcSequence_ActionWait.cpp",
+      "headers": [
+        "include/map_SequenceBattle_ProcSequence.h",
+        "include/map_Binder_decls.h",
+        "include/GameSkip.h",
+        "include/GameSkipControl.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00354DA8",
+          "source_name": "ProcSequence::ActionWait",
+          "reference_label": "fn_00354DA8",
+          "cxx_symbol": "_ZN3map14SequenceBattle19anonymous_namespace12ProcSequence10ActionWaitEv",
+          "retail_name": "map::SequenceBattle::anonymous_namespace::ProcSequence::ActionWait(void)",
+          "address": "0x00354DA8",
+          "size": 64,
+          "reference_assembly": "asm/retail/fn_00354DA8.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "map/SequenceBattle_ProcSequence_AfterDetailBattle",
+      "slug": "map_SequenceBattle_ProcSequence_AfterDetailBattle",
+      "state": "implemented",
+      "source": "src/map/SequenceBattle_ProcSequence_AfterDetailBattle.cpp",
+      "headers": [
+        "include/map_SequenceBattle_ProcSequence.h",
+        "include/map_Binder_decls.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00359670",
+          "source_name": "ProcSequence::AfterDetailBattle",
+          "reference_label": "fn_00359670",
+          "cxx_symbol": "_ZN3map14SequenceBattle19anonymous_namespace12ProcSequence17AfterDetailBattleEv",
+          "retail_name": "map::SequenceBattle::anonymous_namespace::ProcSequence::AfterDetailBattle(void)",
+          "address": "0x00359670",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_00359670.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "map/SequenceBattle_ProcSequence_BeforeDetailBattle",
+      "slug": "map_SequenceBattle_ProcSequence_BeforeDetailBattle",
+      "state": "implemented",
+      "source": "src/map/SequenceBattle_ProcSequence_BeforeDetailBattle.cpp",
+      "headers": [
+        "include/map_SequenceBattle_ProcSequence.h",
+        "include/map_Binder_decls.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00359680",
+          "source_name": "ProcSequence::BeforeDetailBattle",
+          "reference_label": "fn_00359680",
+          "cxx_symbol": "_ZN3map14SequenceBattle19anonymous_namespace12ProcSequence18BeforeDetailBattleEv",
+          "retail_name": "map::SequenceBattle::anonymous_namespace::ProcSequence::BeforeDetailBattle(void)",
+          "address": "0x00359680",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_00359680.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "map/SequenceBattle_ProcSequence_CheerAfterBattleDf",
+      "slug": "map_SequenceBattle_ProcSequence_CheerAfterBattleDf",
+      "state": "implemented",
+      "source": "src/map/SequenceBattle_ProcSequence_CheerAfterBattleDf.cpp",
+      "headers": [
+        "include/map_SequenceBattle_ProcSequence.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00359FDC",
+          "source_name": "ProcSequence::CheerAfterBattleDf",
+          "reference_label": "fn_00359FDC",
+          "cxx_symbol": "_ZN3map14SequenceBattle19anonymous_namespace12ProcSequence18CheerAfterBattleDfEv",
+          "retail_name": "map::SequenceBattle::anonymous_namespace::ProcSequence::CheerAfterBattleDf(void)",
+          "address": "0x00359FDC",
+          "size": 8,
+          "reference_assembly": "asm/retail/fn_00359FDC.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "map/SequenceBattle_ProcSequence_CheerAfterBattleDualDf",
+      "slug": "map_SequenceBattle_ProcSequence_CheerAfterBattleDualDf",
+      "state": "implemented",
+      "source": "src/map/SequenceBattle_ProcSequence_CheerAfterBattleDualDf.cpp",
+      "headers": [
+        "include/map_SequenceBattle_ProcSequence.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0035A878",
+          "source_name": "ProcSequence::CheerAfterBattleDualDf",
+          "reference_label": "fn_0035A878",
+          "cxx_symbol": "_ZN3map14SequenceBattle19anonymous_namespace12ProcSequence22CheerAfterBattleDualDfEv",
+          "retail_name": "map::SequenceBattle::anonymous_namespace::ProcSequence::CheerAfterBattleDualDf(void)",
+          "address": "0x0035A878",
+          "size": 8,
+          "reference_assembly": "asm/retail/fn_0035A878.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "map/SequenceBattle_ProcSequence_CheerAfterBattleDualOf",
+      "slug": "map_SequenceBattle_ProcSequence_CheerAfterBattleDualOf",
+      "state": "implemented",
+      "source": "src/map/SequenceBattle_ProcSequence_CheerAfterBattleDualOf.cpp",
+      "headers": [
+        "include/map_SequenceBattle_ProcSequence.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0035A880",
+          "source_name": "ProcSequence::CheerAfterBattleDualOf",
+          "reference_label": "fn_0035A880",
+          "cxx_symbol": "_ZN3map14SequenceBattle19anonymous_namespace12ProcSequence22CheerAfterBattleDualOfEv",
+          "retail_name": "map::SequenceBattle::anonymous_namespace::ProcSequence::CheerAfterBattleDualOf(void)",
+          "address": "0x0035A880",
+          "size": 8,
+          "reference_assembly": "asm/retail/fn_0035A880.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "map/SequenceBattle_ProcSequence_CheerAfterBattleOf",
+      "slug": "map_SequenceBattle_ProcSequence_CheerAfterBattleOf",
+      "state": "implemented",
+      "source": "src/map/SequenceBattle_ProcSequence_CheerAfterBattleOf.cpp",
+      "headers": [
+        "include/map_SequenceBattle_ProcSequence.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00359690",
+          "source_name": "ProcSequence::CheerAfterBattleOf",
+          "reference_label": "fn_00359690",
+          "cxx_symbol": "_ZN3map14SequenceBattle19anonymous_namespace12ProcSequence18CheerAfterBattleOfEv",
+          "retail_name": "map::SequenceBattle::anonymous_namespace::ProcSequence::CheerAfterBattleOf(void)",
+          "address": "0x00359690",
+          "size": 8,
+          "reference_assembly": "asm/retail/fn_00359690.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "map/SequenceBattle_ProcSequence_CommonWait",
+      "slug": "map_SequenceBattle_ProcSequence_CommonWait",
+      "state": "implemented",
+      "source": "src/map/SequenceBattle_ProcSequence_CommonWait.cpp",
+      "headers": [
+        "include/map_SequenceBattle_ProcSequence.h",
+        "include/GameConfigData.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00354DE8",
+          "source_name": "ProcSequence::CommonWait",
+          "reference_label": "fn_00354DE8",
+          "cxx_symbol": "_ZN3map14SequenceBattle19anonymous_namespace12ProcSequence10CommonWaitEv",
+          "retail_name": "map::SequenceBattle::anonymous_namespace::ProcSequence::CommonWait(void)",
+          "address": "0x00354DE8",
+          "size": 108,
+          "reference_assembly": "asm/retail/fn_00354DE8.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "map/SequenceBattle_ProcSequence_CreateDetailBattle",
+      "slug": "map_SequenceBattle_ProcSequence_CreateDetailBattle",
+      "state": "implemented",
+      "source": "src/map/SequenceBattle_ProcSequence_CreateDetailBattle.cpp",
+      "headers": [
+        "include/map_SequenceBattle_ProcSequence.h",
+        "include/battle_dialog.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003596D0",
+          "source_name": "ProcSequence::CreateDetailBattle",
+          "reference_label": "fn_003596D0",
+          "cxx_symbol": "_ZN3map14SequenceBattle19anonymous_namespace12ProcSequence18CreateDetailBattleEv",
+          "retail_name": "map::SequenceBattle::anonymous_namespace::ProcSequence::CreateDetailBattle(void)",
+          "address": "0x003596D0",
+          "size": 8,
+          "reference_assembly": "asm/retail/fn_003596D0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "map/SequenceBattle_ProcSequence_CursorEnd",
+      "slug": "map_SequenceBattle_ProcSequence_CursorEnd",
+      "state": "implemented",
+      "source": "src/map/SequenceBattle_ProcSequence_CursorEnd.cpp",
+      "headers": [
+        "include/map_SequenceBattle_ProcSequence.h",
+        "include/map_Cursor.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0035CAC4",
+          "source_name": "ProcSequence::CursorEnd",
+          "reference_label": "fn_0035CAC4",
+          "cxx_symbol": "_ZN3map14SequenceBattle19anonymous_namespace12ProcSequence9CursorEndEv",
+          "retail_name": "map::SequenceBattle::anonymous_namespace::ProcSequence::CursorEnd(void)",
+          "address": "0x0035CAC4",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_0035CAC4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "map/SequenceBattle_ProcSequence_EnhanceAfterBattle",
+      "slug": "map_SequenceBattle_ProcSequence_EnhanceAfterBattle",
+      "state": "implemented",
+      "source": "src/map/SequenceBattle_ProcSequence_EnhanceAfterBattle.cpp",
+      "headers": [
+        "include/map_SequenceBattle_ProcSequence.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0035A928",
+          "source_name": "ProcSequence::EnhanceAfterBattle",
+          "reference_label": "fn_0035A928",
+          "cxx_symbol": "_ZN3map14SequenceBattle19anonymous_namespace12ProcSequence18EnhanceAfterBattleEv",
+          "retail_name": "map::SequenceBattle::anonymous_namespace::ProcSequence::EnhanceAfterBattle(void)",
+          "address": "0x0035A928",
+          "size": 8,
+          "reference_assembly": "asm/retail/fn_0035A928.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "map/SequenceBattle_ProcSequence_EnhanceAfterBattleCalculateEffect",
+      "slug": "map_SequenceBattle_ProcSequence_EnhanceAfterBattleCalculateEffect",
+      "state": "implemented",
+      "source": "src/map/SequenceBattle_ProcSequence_EnhanceAfterBattleCalculateEffect.cpp",
+      "headers": [
+        "include/map_SequenceBattle_ProcSequence.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0035ADA0",
+          "source_name": "ProcSequence::EnhanceAfterBattleCalculateEffect",
+          "reference_label": "fn_0035ADA0",
+          "cxx_symbol": "_ZN3map14SequenceBattle19anonymous_namespace12ProcSequence33EnhanceAfterBattleCalculateEffectEv",
+          "retail_name": "map::SequenceBattle::anonymous_namespace::ProcSequence::EnhanceAfterBattleCalculateEffect(void)",
+          "address": "0x0035ADA0",
+          "size": 8,
+          "reference_assembly": "asm/retail/fn_0035ADA0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "map/SequenceBattle_ProcSequence_GaleReflect",
+      "slug": "map_SequenceBattle_ProcSequence_GaleReflect",
+      "state": "implemented",
+      "source": "src/map/SequenceBattle_ProcSequence_GaleReflect.cpp",
+      "headers": [
+        "include/map_SequenceBattle_ProcSequence.h",
+        "include/Unit.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00355DD4",
+          "source_name": "ProcSequence::GaleReflect",
+          "reference_label": "fn_00355DD4",
+          "cxx_symbol": "_ZN3map14SequenceBattle19anonymous_namespace12ProcSequence11GaleReflectEv",
+          "retail_name": "map::SequenceBattle::anonymous_namespace::ProcSequence::GaleReflect(void)",
+          "address": "0x00355DD4",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_00355DD4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "map/SequenceBattle_ProcSequence_HpWindowClose",
+      "slug": "map_SequenceBattle_ProcSequence_HpWindowClose",
+      "state": "implemented",
+      "source": "src/map/SequenceBattle_ProcSequence_HpWindowClose.cpp",
+      "headers": [
+        "include/map_SequenceBattle_ProcSequence.h",
+        "include/map_HpWindow.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00357440",
+          "source_name": "ProcSequence::HpWindowClose",
+          "reference_label": "fn_00357440",
+          "cxx_symbol": "_ZN3map14SequenceBattle19anonymous_namespace12ProcSequence13HpWindowCloseEv",
+          "retail_name": "map::SequenceBattle::anonymous_namespace::ProcSequence::HpWindowClose(void)",
+          "address": "0x00357440",
+          "size": 44,
+          "reference_assembly": "asm/retail/fn_00357440.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "map/SequenceBattle_ProcSequence_HpWindowDelete",
+      "slug": "map_SequenceBattle_ProcSequence_HpWindowDelete",
+      "state": "implemented",
+      "source": "src/map/SequenceBattle_ProcSequence_HpWindowDelete.cpp",
+      "headers": [
+        "include/map_SequenceBattle_ProcSequence.h",
+        "include/map_HpWindow.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003584E0",
+          "source_name": "ProcSequence::HpWindowDelete",
+          "reference_label": "fn_003584E0",
+          "cxx_symbol": "_ZN3map14SequenceBattle19anonymous_namespace12ProcSequence14HpWindowDeleteEv",
+          "retail_name": "map::SequenceBattle::anonymous_namespace::ProcSequence::HpWindowDelete(void)",
+          "address": "0x003584E0",
+          "size": 56,
+          "reference_assembly": "asm/retail/fn_003584E0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "map/SequenceBattle_ProcSequence_HpWindowOpen",
+      "slug": "map_SequenceBattle_ProcSequence_HpWindowOpen",
+      "state": "implemented",
+      "source": "src/map/SequenceBattle_ProcSequence_HpWindowOpen.cpp",
+      "headers": [
+        "include/map_SequenceBattle_ProcSequence.h",
+        "include/map_HpWindow.h",
+        "include/GameSkip.h",
+        "include/GameSkipControl.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003564D8",
+          "source_name": "ProcSequence::HpWindowOpen",
+          "reference_label": "fn_003564D8",
+          "cxx_symbol": "_ZN3map14SequenceBattle19anonymous_namespace12ProcSequence12HpWindowOpenEv",
+          "retail_name": "map::SequenceBattle::anonymous_namespace::ProcSequence::HpWindowOpen(void)",
+          "address": "0x003564D8",
+          "size": 68,
+          "reference_assembly": "asm/retail/fn_003564D8.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "map/SequenceBattle_ProcSequence_PopEvent",
+      "slug": "map_SequenceBattle_ProcSequence_PopEvent",
+      "state": "implemented",
+      "source": "src/map/SequenceBattle_ProcSequence_PopEvent.cpp",
+      "headers": [
+        "include/map_SequenceBattle_ProcSequence.h",
+        "include/event_Instance.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0035C630",
+          "source_name": "ProcSequence::PopEvent",
+          "reference_label": "fn_0035C630",
+          "cxx_symbol": "_ZN3map14SequenceBattle19anonymous_namespace12ProcSequence8PopEventEv",
+          "retail_name": "map::SequenceBattle::anonymous_namespace::ProcSequence::PopEvent(void)",
+          "address": "0x0035C630",
+          "size": 68,
+          "reference_assembly": "asm/retail/fn_0035C630.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "map/SequenceBattle_ProcSequence_PushEvent",
+      "slug": "map_SequenceBattle_ProcSequence_PushEvent",
+      "state": "implemented",
+      "source": "src/map/SequenceBattle_ProcSequence_PushEvent.cpp",
+      "headers": [
+        "include/map_SequenceBattle_ProcSequence.h",
+        "include/event_Instance.h",
+        "include/event_Unit2Holder.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0035D0D8",
+          "source_name": "ProcSequence::PushEvent",
+          "reference_label": "fn_0035D0D8",
+          "cxx_symbol": "_ZN3map14SequenceBattle19anonymous_namespace12ProcSequence9PushEventEv",
+          "retail_name": "map::SequenceBattle::anonymous_namespace::ProcSequence::PushEvent(void)",
+          "address": "0x0035D0D8",
+          "size": 56,
+          "reference_assembly": "asm/retail/fn_0035D0D8.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "map/SequenceBattle_ProcSequence_RodMotionWait",
+      "slug": "map_SequenceBattle_ProcSequence_RodMotionWait",
+      "state": "implemented",
+      "source": "src/map/SequenceBattle_ProcSequence_RodMotionWait.cpp",
+      "headers": [
+        "include/map_SequenceBattle_ProcSequence.h",
+        "include/map_Actor.h",
+        "include/UnitActor.h",
+        "include/Unit.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00357E8C",
+          "source_name": "ProcSequence::RodMotionWait",
+          "reference_label": "fn_00357E8C",
+          "cxx_symbol": "_ZN3map14SequenceBattle19anonymous_namespace12ProcSequence13RodMotionWaitEv",
+          "retail_name": "map::SequenceBattle::anonymous_namespace::ProcSequence::RodMotionWait(void)",
+          "address": "0x00357E8C",
+          "size": 68,
+          "reference_assembly": "asm/retail/fn_00357E8C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -74870,72 +75895,6 @@
       "function_count": 1
     },
     {
-      "name": "sortie/Sequence_Decide",
-      "slug": "sortie_Sequence_Decide",
-      "state": "implemented",
-      "source": "src/sortie/Sequence_Decide.cpp",
-      "headers": [
-        "include/sortie_strings.h"
-      ],
-      "functions": [
-        {
-          "label": "fn_004BD510",
-          "source_name": "sortie::Sequence::Decide(void)",
-          "reference_label": "sortie_Sequence_Decide",
-          "cxx_symbol": "_ZN6sortie8Sequence6DecideEv",
-          "retail_name": "sortie::Sequence::Decide(void)",
-          "address": "0x004BD510",
-          "size": 20,
-          "reference_assembly": "asm/retail/fn_004BD510.s"
-        }
-      ],
-      "function_count": 1
-    },
-    {
-      "name": "sortie/Sequence_GetInstance",
-      "slug": "sortie_Sequence_GetInstance",
-      "state": "implemented",
-      "source": "src/sortie/Sequence_GetInstance.cpp",
-      "headers": [
-        "include/sortie_sequences.h"
-      ],
-      "functions": [
-        {
-          "label": "fn_004BCFD8",
-          "source_name": "sortie::Sequence::GetInstance(void)",
-          "reference_label": "sortie_Sequence_GetInstance",
-          "cxx_symbol": "_ZN6sortie8Sequence11GetInstanceEv",
-          "retail_name": "sortie::Sequence::GetInstance(void)",
-          "address": "0x004BCFD8",
-          "size": 16,
-          "reference_assembly": "asm/retail/fn_004BCFD8.s"
-        }
-      ],
-      "function_count": 1
-    },
-    {
-      "name": "sortie/Sequence_IsDecide",
-      "slug": "sortie_Sequence_IsDecide",
-      "state": "implemented",
-      "source": "src/sortie/Sequence_IsDecide.cpp",
-      "headers": [
-        "include/sortie_strings.h"
-      ],
-      "functions": [
-        {
-          "label": "fn_004BD524",
-          "source_name": "sortie::Sequence::IsDecide(void)",
-          "reference_label": "sortie_Sequence_IsDecide",
-          "cxx_symbol": "_ZN6sortie8Sequence8IsDecideEv",
-          "retail_name": "sortie::Sequence::IsDecide(void)",
-          "address": "0x004BD524",
-          "size": 16,
-          "reference_assembly": "asm/retail/fn_004BD524.s"
-        }
-      ],
-      "function_count": 1
-    },
-    {
       "name": "sortie/SkillItem_GetHelp",
       "slug": "sortie_SkillItem_GetHelp",
       "state": "implemented",
@@ -80904,11 +81863,10 @@
       "name": "BattleUnitResHolder",
       "slug": "BattleUnitResHolder",
       "state": "inventory",
-      "function_count": 8,
+      "function_count": 7,
       "function_labels": [
         "fn_00212F38",
         "fn_00212FF4",
-        "fn_0021378C",
         "fn_00213A48",
         "fn_00213B38",
         "fn_00214104",
@@ -83009,13 +83967,12 @@
       "name": "FieldArea",
       "slug": "FieldArea",
       "state": "inventory",
-      "function_count": 18,
+      "function_count": 16,
       "function_labels": [
         "fn_004FD944",
         "fn_004FDAA0",
         "fn_004FDCF0",
         "fn_004FDF6C",
-        "fn_004FE5F4",
         "fn_004FE610",
         "fn_004FEB8C",
         "fn_004FECC4",
@@ -83027,8 +83984,7 @@
         "fn_00547F10",
         "fn_00548074",
         "fn_005481D8",
-        "fn_00548210",
-        "fn_00548358"
+        "fn_00548210"
       ]
     },
     {
@@ -86540,7 +87496,7 @@
       "name": "MapRange",
       "slug": "MapRange",
       "state": "inventory",
-      "function_count": 11,
+      "function_count": 10,
       "function_labels": [
         "fn_004ED540",
         "fn_004ED6E0",
@@ -86548,7 +87504,6 @@
         "fn_004ED7D0",
         "fn_004ED860",
         "fn_004ED8B4",
-        "fn_004ED954",
         "fn_004ED960",
         "fn_004ED9F0",
         "fn_004EDA0C",
@@ -88648,25 +89603,18 @@
       "name": "ProcTutorialViewer",
       "slug": "ProcTutorialViewer",
       "state": "inventory",
-      "function_count": 22,
+      "function_count": 15,
       "function_labels": [
         "fn_0020F070",
         "fn_0020F0DC",
         "fn_0020F1E4",
-        "fn_0020F5D0",
-        "fn_0020F63C",
         "fn_0020F694",
-        "fn_0020F778",
-        "fn_0020F7F0",
-        "fn_0020F848",
         "fn_0020F8C0",
         "fn_0020FAAC",
-        "fn_0020FB80",
         "fn_0020FBAC",
         "fn_00210284",
         "fn_002103FC",
         "fn_00210458",
-        "fn_00210620",
         "fn_0021068C",
         "fn_002107CC",
         "fn_00210874",
@@ -98685,7 +99633,7 @@
       "name": "map",
       "slug": "map_37745ed7",
       "state": "inventory",
-      "function_count": 1512,
+      "function_count": 1488,
       "function_labels": [
         "fn_00176E20",
         "fn_0017AB50",
@@ -98874,8 +99822,6 @@
         "fn_00354C8C",
         "fn_00354CE0",
         "fn_00354D2C",
-        "fn_00354DA8",
-        "fn_00354DE8",
         "fn_00354E54",
         "fn_00354ED4",
         "fn_00355184",
@@ -98890,14 +99836,12 @@
         "fn_00355AAC",
         "fn_00355B9C",
         "fn_00355D04",
-        "fn_00355DD4",
         "fn_00355DEC",
         "fn_00355E24",
         "fn_00355FE8",
         "fn_00356174",
         "fn_00356234",
         "fn_003563AC",
-        "fn_003564D8",
         "fn_0035651C",
         "fn_0035657C",
         "fn_003565E0",
@@ -98907,16 +99851,13 @@
         "fn_003569F4",
         "fn_00356F90",
         "fn_00357120",
-        "fn_00357440",
         "fn_0035746C",
         "fn_003575E8",
-        "fn_00357E8C",
         "fn_00357ED0",
         "fn_00357F2C",
         "fn_00358000",
         "fn_00358044",
         "fn_00358318",
-        "fn_003584E0",
         "fn_00358518",
         "fn_00358684",
         "fn_0035872C",
@@ -98928,18 +99869,13 @@
         "fn_00358EA4",
         "fn_0035947C",
         "fn_00359550",
-        "fn_00359670",
-        "fn_00359680",
-        "fn_00359690",
         "fn_00359698",
-        "fn_003596D0",
         "fn_003596D8",
         "fn_00359714",
         "fn_0035978C",
         "fn_0035984C",
         "fn_00359894",
         "fn_00359F70",
-        "fn_00359FDC",
         "fn_00359FE4",
         "fn_0035A12C",
         "fn_0035A1D0",
@@ -98947,16 +99883,12 @@
         "fn_0035A2C8",
         "fn_0035A738",
         "fn_0035A774",
-        "fn_0035A878",
-        "fn_0035A880",
         "fn_0035A888",
-        "fn_0035A928",
         "fn_0035A930",
         "fn_0035AA4C",
         "fn_0035AA74",
         "fn_0035AB20",
         "fn_0035ABF8",
-        "fn_0035ADA0",
         "fn_0035ADA8",
         "fn_0035AE40",
         "fn_0035AF14",
@@ -98970,17 +99902,14 @@
         "fn_0035BF5C",
         "fn_0035C488",
         "fn_0035C540",
-        "fn_0035C630",
         "fn_0035C674",
         "fn_0035C710",
         "fn_0035C784",
         "fn_0035C7B8",
         "fn_0035C9B8",
-        "fn_0035CAC4",
         "fn_0035CADC",
         "fn_0035CBCC",
         "fn_0035CC24",
-        "fn_0035D0D8",
         "fn_0035D110",
         "fn_0035D1AC",
         "fn_0035D2E8",
@@ -99145,19 +100074,14 @@
         "fn_00371928",
         "fn_00371930",
         "fn_00371DB4",
-        "fn_00372178",
-        "fn_003721B4",
         "fn_00372238",
         "fn_00372320",
         "fn_00372394",
-        "fn_0037240C",
-        "fn_003725A0",
         "fn_00372618",
         "fn_00372678",
         "fn_003726D8",
         "fn_00372728",
         "fn_003727A4",
-        "fn_00372820",
         "fn_00372890",
         "fn_003728AC",
         "fn_003729A4",
@@ -108127,7 +109051,7 @@
       "name": "sortie",
       "slug": "sortie",
       "state": "inventory",
-      "function_count": 376,
+      "function_count": 363,
       "function_labels": [
         "fn_001758D8",
         "fn_004AF654",
@@ -108428,19 +109352,6 @@
         "fn_004BCCA0",
         "fn_004BCCC8",
         "fn_004BCF68",
-        "fn_004BCF98",
-        "fn_004BCFE8",
-        "fn_004BD0B8",
-        "fn_004BD108",
-        "fn_004BD190",
-        "fn_004BD198",
-        "fn_004BD1AC",
-        "fn_004BD1CC",
-        "fn_004BD2E4",
-        "fn_004BD2F4",
-        "fn_004BD42C",
-        "fn_004BD480",
-        "fn_004BD4A4",
         "fn_004BD550",
         "fn_004BD644",
         "fn_004BD668",
