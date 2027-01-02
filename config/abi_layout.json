@@ -567,6 +567,87 @@
           }
         }
       ]
+    },
+    {
+      "name": "CounterScene",
+      "known_size": "0x024",
+      "fields": [
+        {
+          "name": "units",
+          "offset": "0x004",
+          "type": "const Unit*[4]",
+          "evidence": {
+            "function": "0x001AD4C0",
+            "instruction": "strd r2, [r4, #4] @ 001AD4F8 and stm r6, {r0, ip} @ 001AD4DC where r6 = this+0x0C"
+          }
+        },
+        {
+          "name": "unk14",
+          "offset": "0x014",
+          "type": "unsigned int[4]",
+          "evidence": {
+            "function": "0x001AD4C0",
+            "instruction": "str r0, [r4, #20] through [r4,#32] @ 001AD4E4..001AD4F0; initialized to zero"
+          }
+        }
+      ]
+    },
+    {
+      "name": "MyRoomScene",
+      "known_size": "0x03C",
+      "fields": [
+        {
+          "name": "unk24",
+          "offset": "0x024",
+          "type": "unsigned int",
+          "evidence": {
+            "function": "0x0018CA68",
+            "instruction": "str r1, [r0,#36] @ 0018CAC0 after CounterScene construction"
+          }
+        },
+        {
+          "name": "unk28",
+          "offset": "0x028",
+          "type": "unsigned int",
+          "evidence": {
+            "function": "0x0018CA68",
+            "instruction": "str r1, [r0,#40] @ 0018CAC8; both initialized to zero; allocation size 60 at 0018CA78"
+          }
+        }
+      ]
+    },
+    {
+      "name": "ProcMyRoom",
+      "known_size": null,
+      "fields": [
+        {
+          "name": "visitUnit",
+          "offset": "0x04C",
+          "type": "Unit*",
+          "evidence": {
+            "function": "0x0018CD28",
+            "instruction": "ldr r1, [r1,#76] @ 0018CD30 supplies SetupVisitScene argument"
+          }
+        },
+        {
+          "name": "unit",
+          "offset": "0x050",
+          "type": "Unit*",
+          "evidence": {
+            "function": "0x0018CA68",
+            "instruction": "ldr r3, [r4,#80] @ 0018CA94 passed to CounterScene constructor"
+          }
+        },
+        {
+          "name": "counterScene",
+          "offset": "0x840",
+          "type": "MyRoomScene*",
+          "evidence": {
+            "function": "0x0018CA68",
+            "instruction": "str r0, [r4,#2112] @ 0018CACC after allocation and construction"
+          }
+        }
+      ]
     }
   ]
 }

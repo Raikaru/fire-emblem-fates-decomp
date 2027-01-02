@@ -1187,6 +1187,17 @@
         "function": "0x00109AC4",
         "literal_pool": "0x0010A0EC"
       }
+    },
+    {
+      "name": "g_MyRoomScene",
+      "address": "0x006FEB88",
+      "kind": "object",
+      "section": "data",
+      "type": "MyRoomScene*",
+      "evidence": {
+        "function": "0x0018CA68",
+        "literal_pool": "0x0018CAEC"
+      }
     }
   ]
 }
