@@ -5,6 +5,7 @@ namespace map {
 namespace trick {
 
 struct Data {
+    void GetFocusPoint(int*,int*) const;
     int IsDestroyTargetCastleOffense(void) const;
 
     unsigned char pad[0x0c];  // 0x00 - 0x0B

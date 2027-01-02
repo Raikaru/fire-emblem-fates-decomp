@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 3736,
-  "translation_unit_count": 4572,
+  "implemented_function_count": 3742,
+  "translation_unit_count": 4578,
   "translation_units": [
     {
       "name": "AABB_Add",
@@ -63693,6 +63693,103 @@
       "function_count": 1
     },
     {
+      "name": "map/Target_Data_SetPosition",
+      "slug": "map_Target_Data_SetPosition",
+      "state": "implemented",
+      "source": "src/map/Target_Data_SetPosition.cpp",
+      "headers": [
+        "include/map_Target.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003A2FD0",
+          "source_name": "map::Target::Data::Set",
+          "reference_label": "fn_003A2FD0",
+          "cxx_symbol": "_ZN3map6Target4Data3SetEiiti",
+          "retail_name": "map::Target::Data::Set(int,int,unsigned short,int)",
+          "address": "0x003A2FD0",
+          "size": 132,
+          "reference_assembly": "asm/retail/fn_003A2FD0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "map/Target_Data_SetUnit",
+      "slug": "map_Target_Data_SetUnit",
+      "state": "implemented",
+      "source": "src/map/Target_Data_SetUnit.cpp",
+      "headers": [
+        "include/map_Target.h",
+        "include/Unit.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003A2F2C",
+          "source_name": "map::Target::Data::Set",
+          "reference_label": "fn_003A2F2C",
+          "cxx_symbol": "_ZN3map6Target4Data3SetEP4Unitti",
+          "retail_name": "map::Target::Data::Set(Unit*,unsigned short,int)",
+          "address": "0x003A2F2C",
+          "size": 164,
+          "reference_assembly": "asm/retail/fn_003A2F2C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "map/Target_EnumerateTransform",
+      "slug": "map_Target_EnumerateTransform",
+      "state": "implemented",
+      "source": "src/map/Target_EnumerateTransform.cpp",
+      "headers": [
+        "include/map_Target.h",
+        "include/map_trick_Data.h",
+        "include/map_trick_Enumerator.h",
+        "include/map_Image.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003A223C",
+          "source_name": "map::Target::EnumerateTransform",
+          "reference_label": "fn_003A223C",
+          "cxx_symbol": "_ZN3map6Target18EnumerateTransformEv",
+          "retail_name": "map::Target::EnumerateTransform(void)",
+          "address": "0x003A223C",
+          "size": 240,
+          "reference_assembly": "asm/retail/fn_003A223C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "map/Target_Finalize",
+      "slug": "map_Target_Finalize",
+      "state": "implemented",
+      "source": "src/map/Target_Finalize.cpp",
+      "headers": [
+        "include/map_Target.h",
+        "include/std_nothrow.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003A30B4",
+          "source_name": "map::Target::Finalize",
+          "reference_label": "fn_003A30B4",
+          "cxx_symbol": "_ZN3map6Target8FinalizeEv",
+          "retail_name": "map::Target::Finalize(void)",
+          "address": "0x003A30B4",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_003A30B4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "map/Target_Get",
       "slug": "map_Target_Get",
       "state": "implemented",
@@ -63715,6 +63812,30 @@
       "function_count": 1
     },
     {
+      "name": "map/Target_Reset",
+      "slug": "map_Target_Reset",
+      "state": "implemented",
+      "source": "src/map/Target_Reset.cpp",
+      "headers": [
+        "include/map_Target.h",
+        "include/std_nothrow.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003A3054",
+          "source_name": "map::Target::Reset",
+          "reference_label": "fn_003A3054",
+          "cxx_symbol": "_ZN3map6Target5ResetEv",
+          "retail_name": "map::Target::Reset(void)",
+          "address": "0x003A3054",
+          "size": 96,
+          "reference_assembly": "asm/retail/fn_003A3054.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "map/Target_SetSelectPosition",
       "slug": "map_Target_SetSelectPosition",
       "state": "implemented",
@@ -63734,6 +63855,30 @@
           "reference_assembly": "asm/retail/fn_003A2030.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "map/Target_SetSelectUnit",
+      "slug": "map_Target_SetSelectUnit",
+      "state": "implemented",
+      "source": "src/map/Target_SetSelectUnit.cpp",
+      "headers": [
+        "include/map_Target.h",
+        "include/Unit.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003A0A14",
+          "source_name": "map::Target::SetSelectUnit",
+          "reference_label": "fn_003A0A14",
+          "cxx_symbol": "_ZN3map6Target13SetSelectUnitEPK4Unit",
+          "retail_name": "map::Target::SetSelectUnit(const Unit*)",
+          "address": "0x003A0A14",
+          "size": 68,
+          "reference_assembly": "asm/retail/fn_003A0A14.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -101695,7 +101840,7 @@
       "name": "map",
       "slug": "map_37745ed7",
       "state": "inventory",
-      "function_count": 1487,
+      "function_count": 1481,
       "function_labels": [
         "fn_00176E20",
         "fn_0017AB50",
@@ -103019,7 +103164,6 @@
         "fn_003A0330",
         "fn_003A0508",
         "fn_003A0758",
-        "fn_003A0A14",
         "fn_003A0A58",
         "fn_003A0C48",
         "fn_003A0E08",
@@ -103030,17 +103174,12 @@
         "fn_003A1B88",
         "fn_003A1DCC",
         "fn_003A2044",
-        "fn_003A223C",
         "fn_003A232C",
         "fn_003A2684",
         "fn_003A2880",
         "fn_003A2A54",
         "fn_003A2B74",
         "fn_003A2D48",
-        "fn_003A2F2C",
-        "fn_003A2FD0",
-        "fn_003A3054",
-        "fn_003A30B4",
         "fn_003A30DC",
         "fn_003A3360",
         "fn_003A34B4",

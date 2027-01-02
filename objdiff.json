@@ -25092,6 +25092,42 @@
       "base_path": "build/tu-base/map_TargetInfoWindow_ResetOption.o"
     },
     {
+      "name": "map/Target_Data_SetPosition",
+      "target_path": "build/tu-targets/map_Target_Data_SetPosition.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/map_Target_Data_SetPosition.o"
+    },
+    {
+      "name": "map/Target_Data_SetUnit",
+      "target_path": "build/tu-targets/map_Target_Data_SetUnit.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/map_Target_Data_SetUnit.o"
+    },
+    {
+      "name": "map/Target_EnumerateTransform",
+      "target_path": "build/tu-targets/map_Target_EnumerateTransform.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/map_Target_EnumerateTransform.o"
+    },
+    {
+      "name": "map/Target_Finalize",
+      "target_path": "build/tu-targets/map_Target_Finalize.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/map_Target_Finalize.o"
+    },
+    {
       "name": "map/Target_Get",
       "target_path": "build/tu-targets/map_Target_Get.o",
       "metadata": {
@@ -25101,6 +25137,15 @@
       "base_path": "build/tu-base/map_Target_Get.o"
     },
     {
+      "name": "map/Target_Reset",
+      "target_path": "build/tu-targets/map_Target_Reset.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/map_Target_Reset.o"
+    },
+    {
       "name": "map/Target_SetSelectPosition",
       "target_path": "build/tu-targets/map_Target_SetSelectPosition.o",
       "metadata": {
@@ -25108,6 +25153,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/map_Target_SetSelectPosition.o"
+    },
+    {
+      "name": "map/Target_SetSelectUnit",
+      "target_path": "build/tu-targets/map_Target_SetSelectUnit.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/map_Target_SetSelectUnit.o"
     },
     {
       "name": "map/TerrainInfo_Get",

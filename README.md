@@ -45,14 +45,14 @@ Compiled with the game's compiler, this gives exactly the same 88 bytes as in th
 | | Functions | |
 |---|---:|---:|
 | In the game | 26,122 | |
-| Written in C++ | **3,736** | 14.3% |
-| Byte-identical once linked | **3,730** | 14.3% |
+| Written in C++ | **3,742** | 14.3% |
+| Byte-identical once linked | **3,736** | 14.3% |
 
-Most of these are short functions. By size they are 480 KB of 5.1 MB, or **9.26%** of the code.
+Most of these are short functions. By size they are 481 KB of 5.1 MB, or **9.28%** of the code.
 
 | Part of the game | Written | Total | |
 |---|---:|---:|---:|
-| Battle maps | 167 | 1,654 | 10.1% |
+| Battle maps | 173 | 1,654 | 10.5% |
 | My Castle | 199 | 2,575 | 7.7% |
 | Preparations, title, multiplayer | 227 | 1,021 | 22.2% |
 | Online and local link | 111 | 2,007 | 5.5% |

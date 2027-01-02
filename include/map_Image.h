@@ -37,6 +37,9 @@ struct Image {
     unsigned char right;           // 0x004: one past the last column
     unsigned char bottom;          // 0x005: one past the last row
     unsigned char pad006[2];
+    bool IsInside(int x,int y) const {
+        return left <= x && top <= y && x < right && y < bottom;
+    }
     Unit unit;                     // 0x008
     unsigned char pad408[0x400];
     Core<unsigned char> terrain;   // 0x808
