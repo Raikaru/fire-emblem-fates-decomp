@@ -17244,6 +17244,15 @@
       "base_path": "build/tu-base/files_GameCamera.o"
     },
     {
+      "name": "files/GameColor",
+      "target_path": "build/tu-targets/files_GameColor.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameColor.o"
+    },
+    {
       "name": "files/GameConfig",
       "target_path": "build/tu-targets/files_GameConfig.o",
       "metadata": {
@@ -19701,6 +19710,15 @@
       "base_path": "build/tu-base/files_Move.o"
     },
     {
+      "name": "files/Movie",
+      "target_path": "build/tu-targets/files_Movie.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Movie.o"
+    },
+    {
       "name": "files/MovieBGM",
       "target_path": "build/tu-targets/files_MovieBGM.o",
       "metadata": {
@@ -20016,6 +20034,15 @@
       "base_path": "build/tu-base/files_ProcGameInfo.o"
     },
     {
+      "name": "files/ProcJingleFader",
+      "target_path": "build/tu-targets/files_ProcJingleFader.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_ProcJingleFader.o"
+    },
+    {
       "name": "files/ProcLayout",
       "target_path": "build/tu-targets/files_ProcLayout.o",
       "metadata": {
@@ -20023,6 +20050,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/files_ProcLayout.o"
+    },
+    {
+      "name": "files/ProcStoryViewer",
+      "target_path": "build/tu-targets/files_ProcStoryViewer.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_ProcStoryViewer.o"
     },
     {
       "name": "files/ProcTalkManager",
@@ -20464,6 +20500,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/files_SortiePropertySubMenu.o"
+    },
+    {
+      "name": "files/SortieSequence",
+      "target_path": "build/tu-targets/files_SortieSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_SortieSequence.o"
     },
     {
       "name": "files/SortieSequenceProperty",
@@ -29590,6 +29635,51 @@
         "complete": false
       },
       "base_path": "build/tu-base/prim_CaptureCallback_OnBegin.o"
+    },
+    {
+      "name": "prim/Context_CleanupFixedState",
+      "target_path": "build/tu-targets/prim_Context_CleanupFixedState.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/prim_Context_CleanupFixedState.o"
+    },
+    {
+      "name": "prim/Context_RenderLower",
+      "target_path": "build/tu-targets/prim_Context_RenderLower.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/prim_Context_RenderLower.o"
+    },
+    {
+      "name": "prim/Context_RenderUpper",
+      "target_path": "build/tu-targets/prim_Context_RenderUpper.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/prim_Context_RenderUpper.o"
+    },
+    {
+      "name": "prim/Context_SetColorMode",
+      "target_path": "build/tu-targets/prim_Context_SetColorMode.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/prim_Context_SetColorMode.o"
+    },
+    {
+      "name": "prim/Context_SetupFixedState",
+      "target_path": "build/tu-targets/prim_Context_SetupFixedState.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/prim_Context_SetupFixedState.o"
     },
     {
       "name": "prim/State_SortComp",
