@@ -73215,6 +73215,174 @@
           "reference_assembly": "asm/retail/fn_004DEDD4.s"
         }
       ]
+    },
+    {
+      "name": "ProcInst_RecursiveTick",
+      "slug": "ProcInst_RecursiveTick",
+      "state": "implemented",
+      "source": "src/ProcInst_RecursiveTick.cpp",
+      "headers": [
+        "include/ProcInst.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00109AC4",
+          "source_name": "ProcInst::RecursiveTick(void)",
+          "reference_label": "ProcInst_RecursiveTick",
+          "cxx_symbol": "_ZN8ProcInst13RecursiveTickEv",
+          "retail_name": "ProcInst::RecursiveTick(void)",
+          "address": "0x00109AC4",
+          "size": 1584,
+          "reference_assembly": "asm/retail/fn_00109AC4.s"
+        }
+      ]
+    },
+    {
+      "name": "ProcInst_RecursivePersistentTask",
+      "slug": "ProcInst_RecursivePersistentTask",
+      "state": "implemented",
+      "source": "src/ProcInst_RecursivePersistentTask.cpp",
+      "headers": [
+        "include/ProcInst.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0010A17C",
+          "source_name": "ProcInst::RecursivePersistentTask(void)",
+          "reference_label": "ProcInst_RecursivePersistentTask",
+          "cxx_symbol": "_ZN8ProcInst23RecursivePersistentTaskEv",
+          "retail_name": "ProcInst::RecursivePersistentTask(void)",
+          "address": "0x0010A17C",
+          "size": 120,
+          "reference_assembly": "asm/retail/fn_0010A17C.s"
+        }
+      ]
+    },
+    {
+      "name": "ProcInst_Constructor",
+      "slug": "ProcInst_Constructor",
+      "state": "implemented",
+      "source": "src/ProcInst_Constructor.cpp",
+      "headers": [
+        "include/ProcInst.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0010A2A8",
+          "source_name": "ProcInst::ProcInst(void)",
+          "reference_label": "ProcInst_Constructor",
+          "cxx_symbol": "_ZN8ProcInstC1Ev",
+          "retail_name": "ProcInst::ProcInst(void)",
+          "address": "0x0010A2A8",
+          "size": 76,
+          "reference_assembly": "asm/retail/fn_0010A2A8.s"
+        }
+      ]
+    },
+    {
+      "name": "ProcInst_MarkingDeath",
+      "slug": "ProcInst_MarkingDeath",
+      "state": "implemented",
+      "source": "src/ProcInst_MarkingDeath.cpp",
+      "headers": [
+        "include/ProcInst.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0011D268",
+          "source_name": "ProcInst::MarkingDeath(bool)",
+          "reference_label": "ProcInst_MarkingDeath",
+          "cxx_symbol": "_ZN8ProcInst12MarkingDeathEb",
+          "retail_name": "ProcInst::MarkingDeath(bool)",
+          "address": "0x0011D268",
+          "size": 132,
+          "reference_assembly": "asm/retail/fn_0011D268.s"
+        }
+      ]
+    },
+    {
+      "name": "ProcInst_Delete",
+      "slug": "ProcInst_Delete",
+      "state": "implemented",
+      "source": "src/ProcInst_Delete.cpp",
+      "headers": [
+        "include/ProcInst.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0011D300",
+          "source_name": "ProcInst::Delete(void)",
+          "reference_label": "ProcInst_Delete",
+          "cxx_symbol": "_ZN8ProcInst6DeleteEv",
+          "retail_name": "ProcInst::Delete(void)",
+          "address": "0x0011D300",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_0011D300.s"
+        }
+      ]
+    },
+    {
+      "name": "ProcInst_Jump",
+      "slug": "ProcInst_Jump",
+      "state": "implemented",
+      "source": "src/ProcInst_Jump.cpp",
+      "headers": [
+        "include/ProcInst.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004EDFCC",
+          "source_name": "ProcInst::Jump(int)",
+          "reference_label": "ProcInst_Jump",
+          "cxx_symbol": "_ZN8ProcInst4JumpEi",
+          "retail_name": "ProcInst::Jump(int)",
+          "address": "0x004EDFCC",
+          "size": 52,
+          "reference_assembly": "asm/retail/fn_004EDFCC.s"
+        }
+      ]
+    },
+    {
+      "name": "ProcInst_JumpImm",
+      "slug": "ProcInst_JumpImm",
+      "state": "implemented",
+      "source": "src/ProcInst_JumpImm.cpp",
+      "headers": [
+        "include/ProcInst.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004EE200",
+          "source_name": "ProcInst::JumpImm(int)",
+          "reference_label": "ProcInst_JumpImm",
+          "cxx_symbol": "_ZN8ProcInst7JumpImmEi",
+          "retail_name": "ProcInst::JumpImm(int)",
+          "address": "0x004EE200",
+          "size": 64,
+          "reference_assembly": "asm/retail/fn_004EE200.s"
+        }
+      ]
+    },
+    {
+      "name": "ProcInst_NextImm",
+      "slug": "ProcInst_NextImm",
+      "state": "implemented",
+      "source": "src/ProcInst_NextImm.cpp",
+      "headers": [
+        "include/ProcInst.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004EE290",
+          "source_name": "ProcInst::NextImm(void)",
+          "reference_label": "ProcInst_NextImm",
+          "cxx_symbol": "_ZN8ProcInst7NextImmEv",
+          "retail_name": "ProcInst::NextImm(void)",
+          "address": "0x004EE290",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_004EE290.s"
+        }
+      ]
     }
   ]
 }

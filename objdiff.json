@@ -8874,6 +8874,24 @@
       "base_path": "build/tu-base/ProcGameInfo_SetMapActive.o"
     },
     {
+      "name": "ProcInst_Constructor",
+      "target_path": "build/tu-targets/ProcInst_Constructor.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcInst_Constructor.o"
+    },
+    {
+      "name": "ProcInst_Delete",
+      "target_path": "build/tu-targets/ProcInst_Delete.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcInst_Delete.o"
+    },
+    {
       "name": "ProcInst_Destructor",
       "target_path": "build/tu-targets/ProcInst_Destructor.o",
       "metadata": {
@@ -8892,6 +8910,33 @@
       "base_path": "build/tu-base/ProcInst_Dispose.o"
     },
     {
+      "name": "ProcInst_Jump",
+      "target_path": "build/tu-targets/ProcInst_Jump.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcInst_Jump.o"
+    },
+    {
+      "name": "ProcInst_JumpImm",
+      "target_path": "build/tu-targets/ProcInst_JumpImm.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcInst_JumpImm.o"
+    },
+    {
+      "name": "ProcInst_MarkingDeath",
+      "target_path": "build/tu-targets/ProcInst_MarkingDeath.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcInst_MarkingDeath.o"
+    },
+    {
       "name": "ProcInst_Next",
       "target_path": "build/tu-targets/ProcInst_Next.o",
       "metadata": {
@@ -8901,6 +8946,15 @@
       "base_path": "build/tu-base/ProcInst_Next.o"
     },
     {
+      "name": "ProcInst_NextImm",
+      "target_path": "build/tu-targets/ProcInst_NextImm.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcInst_NextImm.o"
+    },
+    {
       "name": "ProcInst_Persistent",
       "target_path": "build/tu-targets/ProcInst_Persistent.o",
       "metadata": {
@@ -8908,6 +8962,24 @@
         "complete": false
       },
       "base_path": "build/tu-base/ProcInst_Persistent.o"
+    },
+    {
+      "name": "ProcInst_RecursivePersistentTask",
+      "target_path": "build/tu-targets/ProcInst_RecursivePersistentTask.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcInst_RecursivePersistentTask.o"
+    },
+    {
+      "name": "ProcInst_RecursiveTick",
+      "target_path": "build/tu-targets/ProcInst_RecursiveTick.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcInst_RecursiveTick.o"
     },
     {
       "name": "ProcInst_Tick",

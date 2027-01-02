@@ -6,6 +6,10 @@ struct ProcInst;
 typedef void (*ProcFunction)(void);
 typedef void (ProcInst::*ProcMember)(void);
 
+// Retail member-pointer constants: null then virtual Persistent.
+extern const ProcMember g_ProcMemberDefaults[2];
+
+
 // One step of a process script. A script is an array of these, 0x14 bytes
 // apart, ending at PROC_END. ProcInst::RecursiveTick (0x00109AC4) runs it; the
 // constructors come from the file initializers that build the scripts.
@@ -25,7 +29,7 @@ struct ProcDesc {
         OPCODE_CALL_MEMBER = 11,
         OPCODE_WAIT_WHILE_MEMBER = 12,
         OPCODE_UPDATE_MEMBER = 13,
-        OPCODE_SET_PERSISTENT = 14, // store the member in ProcInst::unk20
+        OPCODE_SET_PERSISTENT = 14, // store the member in ProcInst::persistent
         OPCODE_CALL_PROC_ARG = 15,  // function(proc, arg)
         OPCODE_CALL_PROC_ARGS = 16, // function(proc, arg, arg2)
         OPCODE_CALL_ARG = 17,       // function(arg)
@@ -45,6 +49,15 @@ struct ProcDesc {
         ProcFunction function;                 // 0x0C
         void (*callback)(ProcInst *);
         int member[2];                         // 0x0C: a ProcMember
+        ProcMember memberCall;
+        bool (ProcInst::*memberPredicate)(void);
+        void (ProcInst::*memberArg)(int);
+        void (ProcInst::*memberArgs)(int, int);
+        bool (*predicate)(ProcInst*);
+        void (*procArg)(ProcInst*, int);
+        void (*procArgs)(ProcInst*, int, int);
+        void (*argCall)(int);
+        void (*argsCall)(int, int);
     };
 
     ProcDesc(unsigned char op, int value) {
@@ -143,7 +156,7 @@ struct ProcInst {
     ProcInst *child;             // 0x14: newest child
     ProcInst *prev;              // 0x18
     ProcInst *next;              // 0x1C
-    unsigned int unk20[2];       // 0x20: pointer to member, set by opcode 14
+    ProcMember persistent;       // 0x20: pointer to member, set by opcode 14
     unsigned char flags;         // 0x28
     unsigned char blockCount;    // 0x29: script is paused while nonzero
     short waitFrame;             // 0x2A
@@ -158,6 +171,9 @@ struct ProcInst {
     void Next(void);
     void NextImm(void);
     void Jump(int label);
+    void JumpImm(int label);
+    void RecursiveTick(void);
+    void RecursivePersistentTask(void);
     void WaitFrame(int frames);
     void WaitMSec(int msec);
     ProcInst *Create(const char *name, bool flag, ProcInst *parent);

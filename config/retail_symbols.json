@@ -1142,6 +1142,29 @@
         "function": "0x004DD6A8",
         "literal_pool": "0x004DD6D4"
       }
+    },
+    {
+      "name": "g_ProcMemberDefaults",
+      "address": "0x00644D04",
+      "kind": "object",
+      "section": "ro",
+      "type": "const ProcMember[2]",
+      "evidence": {
+        "function": "0x0010A2A8",
+        "literal_pool": "0x0010A2F0"
+      }
+    },
+    {
+      "name": "g_ProcFrameStep",
+      "address": "0x006DCA9C",
+      "kind": "object",
+      "section": "data",
+      "type": "unsigned int",
+      "value": 1,
+      "evidence": {
+        "function": "0x00109AC4",
+        "literal_pool": "0x0010A0EC"
+      }
     }
   ]
 }
