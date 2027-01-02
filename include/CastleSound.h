@@ -3,6 +3,8 @@
 
 namespace castle {
 struct CastleSound {
+    enum JingleType { Jingle0, Jingle1, Jingle2, Jingle3 };
+    static void PlayJingle(JingleType);
     static void Pause(int);
     static void Resume(int);
 

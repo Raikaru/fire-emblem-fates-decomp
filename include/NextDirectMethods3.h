@@ -19,6 +19,7 @@ struct SimpleStandTalkWindow {
     void LoadFace(const Unit *);
     void LoadFace(const char *);
     void SetName(const wchar_t *);
+    void SetMessage(const wchar_t *);
 };
 }
 
