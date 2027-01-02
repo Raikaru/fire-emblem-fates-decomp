@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 3584,
-  "translation_unit_count": 4467,
+  "implemented_function_count": 3591,
+  "translation_unit_count": 4474,
   "translation_units": [
     {
       "name": "AABB_Add",
@@ -24952,6 +24952,29 @@
       "function_count": 1
     },
     {
+      "name": "ProcTutorialViewer_Close",
+      "slug": "ProcTutorialViewer_Close",
+      "state": "implemented",
+      "source": "src/ProcTutorialViewer_Close.cpp",
+      "headers": [
+        "include/ProcTutorialViewer.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0020FB80",
+          "source_name": "ProcTutorialViewer::Close",
+          "reference_label": "fn_0020FB80",
+          "cxx_symbol": "_ZN18ProcTutorialViewer5CloseEv",
+          "retail_name": "ProcTutorialViewer::Close(void)",
+          "address": "0x0020FB80",
+          "size": 44,
+          "reference_assembly": "asm/retail/fn_0020FB80.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "ProcTutorialViewer_IsExist",
       "slug": "ProcTutorialViewer_IsExist",
       "state": "implemented",
@@ -25015,6 +25038,146 @@
           "reference_assembly": "asm/retail/fn_002103D0.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "ProcTutorialViewer_TickDownIn",
+      "slug": "ProcTutorialViewer_TickDownIn",
+      "state": "implemented",
+      "source": "src/ProcTutorialViewer_TickDownIn.cpp",
+      "headers": [
+        "include/ProcTutorialViewer.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0020F5D0",
+          "source_name": "ProcTutorialViewer::TickDownIn",
+          "reference_label": "fn_0020F5D0",
+          "cxx_symbol": "_ZN18ProcTutorialViewer10TickDownInEv",
+          "retail_name": "ProcTutorialViewer::TickDownIn(void)",
+          "address": "0x0020F5D0",
+          "size": 108,
+          "reference_assembly": "asm/retail/fn_0020F5D0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcTutorialViewer_TickLeftIn",
+      "slug": "ProcTutorialViewer_TickLeftIn",
+      "state": "implemented",
+      "source": "src/ProcTutorialViewer_TickLeftIn.cpp",
+      "headers": [
+        "include/ProcTutorialViewer.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0020F63C",
+          "source_name": "ProcTutorialViewer::TickLeftIn",
+          "reference_label": "fn_0020F63C",
+          "cxx_symbol": "_ZN18ProcTutorialViewer10TickLeftInEv",
+          "retail_name": "ProcTutorialViewer::TickLeftIn(void)",
+          "address": "0x0020F63C",
+          "size": 88,
+          "reference_assembly": "asm/retail/fn_0020F63C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcTutorialViewer_TickLeftOut",
+      "slug": "ProcTutorialViewer_TickLeftOut",
+      "state": "implemented",
+      "source": "src/ProcTutorialViewer_TickLeftOut.cpp",
+      "headers": [
+        "include/ProcTutorialViewer.h",
+        "include/DecorationText.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0020F778",
+          "source_name": "ProcTutorialViewer::TickLeftOut",
+          "reference_label": "fn_0020F778",
+          "cxx_symbol": "_ZN18ProcTutorialViewer11TickLeftOutEv",
+          "retail_name": "ProcTutorialViewer::TickLeftOut(void)",
+          "address": "0x0020F778",
+          "size": 120,
+          "reference_assembly": "asm/retail/fn_0020F778.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcTutorialViewer_TickRightIn",
+      "slug": "ProcTutorialViewer_TickRightIn",
+      "state": "implemented",
+      "source": "src/ProcTutorialViewer_TickRightIn.cpp",
+      "headers": [
+        "include/ProcTutorialViewer.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0020F7F0",
+          "source_name": "ProcTutorialViewer::TickRightIn",
+          "reference_label": "fn_0020F7F0",
+          "cxx_symbol": "_ZN18ProcTutorialViewer11TickRightInEv",
+          "retail_name": "ProcTutorialViewer::TickRightIn(void)",
+          "address": "0x0020F7F0",
+          "size": 88,
+          "reference_assembly": "asm/retail/fn_0020F7F0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcTutorialViewer_TickRightOut",
+      "slug": "ProcTutorialViewer_TickRightOut",
+      "state": "implemented",
+      "source": "src/ProcTutorialViewer_TickRightOut.cpp",
+      "headers": [
+        "include/ProcTutorialViewer.h",
+        "include/DecorationText.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0020F848",
+          "source_name": "ProcTutorialViewer::TickRightOut",
+          "reference_label": "fn_0020F848",
+          "cxx_symbol": "_ZN18ProcTutorialViewer12TickRightOutEv",
+          "retail_name": "ProcTutorialViewer::TickRightOut(void)",
+          "address": "0x0020F848",
+          "size": 120,
+          "reference_assembly": "asm/retail/fn_0020F848.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcTutorialViewer_TickUpIn",
+      "slug": "ProcTutorialViewer_TickUpIn",
+      "state": "implemented",
+      "source": "src/ProcTutorialViewer_TickUpIn.cpp",
+      "headers": [
+        "include/ProcTutorialViewer.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00210620",
+          "source_name": "ProcTutorialViewer::TickUpIn",
+          "reference_label": "fn_00210620",
+          "cxx_symbol": "_ZN18ProcTutorialViewer8TickUpInEv",
+          "retail_name": "ProcTutorialViewer::TickUpIn(void)",
+          "address": "0x00210620",
+          "size": 108,
+          "reference_assembly": "asm/retail/fn_00210620.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -88648,25 +88811,18 @@
       "name": "ProcTutorialViewer",
       "slug": "ProcTutorialViewer",
       "state": "inventory",
-      "function_count": 22,
+      "function_count": 15,
       "function_labels": [
         "fn_0020F070",
         "fn_0020F0DC",
         "fn_0020F1E4",
-        "fn_0020F5D0",
-        "fn_0020F63C",
         "fn_0020F694",
-        "fn_0020F778",
-        "fn_0020F7F0",
-        "fn_0020F848",
         "fn_0020F8C0",
         "fn_0020FAAC",
-        "fn_0020FB80",
         "fn_0020FBAC",
         "fn_00210284",
         "fn_002103FC",
         "fn_00210458",
-        "fn_00210620",
         "fn_0021068C",
         "fn_002107CC",
         "fn_00210874",

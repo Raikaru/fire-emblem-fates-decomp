@@ -10143,6 +10143,15 @@
       "base_path": "build/tu-base/ProcThread_End.o"
     },
     {
+      "name": "ProcTutorialViewer_Close",
+      "target_path": "build/tu-targets/ProcTutorialViewer_Close.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcTutorialViewer_Close.o"
+    },
+    {
       "name": "ProcTutorialViewer_IsExist",
       "target_path": "build/tu-targets/ProcTutorialViewer_IsExist.o",
       "metadata": {
@@ -10168,6 +10177,60 @@
         "complete": false
       },
       "base_path": "build/tu-base/ProcTutorialViewer_Suspend.o"
+    },
+    {
+      "name": "ProcTutorialViewer_TickDownIn",
+      "target_path": "build/tu-targets/ProcTutorialViewer_TickDownIn.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcTutorialViewer_TickDownIn.o"
+    },
+    {
+      "name": "ProcTutorialViewer_TickLeftIn",
+      "target_path": "build/tu-targets/ProcTutorialViewer_TickLeftIn.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcTutorialViewer_TickLeftIn.o"
+    },
+    {
+      "name": "ProcTutorialViewer_TickLeftOut",
+      "target_path": "build/tu-targets/ProcTutorialViewer_TickLeftOut.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcTutorialViewer_TickLeftOut.o"
+    },
+    {
+      "name": "ProcTutorialViewer_TickRightIn",
+      "target_path": "build/tu-targets/ProcTutorialViewer_TickRightIn.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcTutorialViewer_TickRightIn.o"
+    },
+    {
+      "name": "ProcTutorialViewer_TickRightOut",
+      "target_path": "build/tu-targets/ProcTutorialViewer_TickRightOut.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcTutorialViewer_TickRightOut.o"
+    },
+    {
+      "name": "ProcTutorialViewer_TickUpIn",
+      "target_path": "build/tu-targets/ProcTutorialViewer_TickUpIn.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcTutorialViewer_TickUpIn.o"
     },
     {
       "name": "ProfileNode_GetName",
