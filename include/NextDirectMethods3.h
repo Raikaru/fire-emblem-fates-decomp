@@ -16,8 +16,6 @@ struct SimpleStandTalkWindow {
     void Draw(void);
     void SetMessage(const wchar_t*);
     void SetVisible(bool visible) __attribute__((noinline,used));
-    void Draw(void);
-    void SetMessage(const wchar_t *);
     void LoadFace(const Unit *);
     void LoadFace(const char *);
     void SetName(const wchar_t *);

@@ -46,7 +46,6 @@ struct ReleaseSceneData {
 
 struct ShortTalkFactory {
     static void MidToRelianceS(const char *, char *, unsigned int);
-    static void MidToRelianceS(const char*,char*,unsigned int);
     static const char *GetAccessoryMID(void) __attribute__((noinline));
     static const char *GetAccessoryFileName(void) __attribute__((noinline));
 };
