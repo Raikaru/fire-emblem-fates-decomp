@@ -79,12 +79,12 @@
           }
         },
         {
-          "name": "unk20",
+          "name": "persistent",
           "offset": "0x020",
-          "type": "unsigned int[2]",
+          "type": "ProcMember",
           "evidence": {
-            "function": "0x0010A1F4",
-            "instruction": "str r4, [r0, #0x20] @ 0010A270 and str ip, [r0, #0x24] @ 0010A274: args[0]/args[1] copied from ProcDesc+0x08/0x0C at Create; read back as a pair (ldm r3, {r1, r2} from inst+0x20 @ 00109F18) by opcode 0x0E handler"
+            "function": "0x0010A17C",
+            "instruction": "ldr r1, [r4, #0x20] @ 0010A1A4 and ldr r0, [r4, #0x24] @ 0010A1C4; EABI member-pointer adjustment and virtual dispatch followed by blx r1 at 0010A1E0; opcode 14 copies this pair from descriptor+0x0C"
           }
         },
         {
@@ -304,7 +304,7 @@
     },
     {
       "name": "ProcDesc",
-      "known_size": null,
+      "known_size": "0x014",
       "element_stride": "0x014",
       "fields": [
         {
@@ -313,7 +313,7 @@
           "type": "unsigned char",
           "evidence": {
             "function": "0x00109AC4",
-            "instruction": "ldrb r0, [r0]  @ 00109B3C: opcode byte loaded from ProcInst::proc_desc (ProcInst+0x08); compared to 0x19 and used to index the dispatch table"
+            "instruction": "ldrb r0, [r0]  @ 00109B3C: opcode byte loaded from ProcInst::cursor (ProcInst+0x08); unsigned <0x19 and used to index the dispatch table"
           }
         },
         {
@@ -326,21 +326,21 @@
           }
         },
         {
-          "name": "args",
+          "name": "arg2",
           "offset": "0x008",
-          "type": "unsigned int[2]",
+          "type": "int",
           "evidence": {
-            "function": "0x0010A1F4",
-            "instruction": "ldr r4, [r4, #8] @ 0010A268: first word of the args pair read by ProcInst::Create and stored to ProcInst+0x20; second word read at [r4,#0xc] @ 0010A264 and stored to ProcInst+0x24"
+            "function": "0x00109AC4",
+            "instruction": "ldm r1, {r1, r2, r3} @ 00109FF8 (descriptor+0x04), r1 and r2 carry arg and arg2 into opcode 16 callback"
           }
         },
         {
-          "name": "callback",
+          "name": "callback_or_member",
           "offset": "0x00C",
-          "type": "ProcCallback *",
+          "type": "union of function pointer and ProcMember",
           "evidence": {
             "function": "0x00109AC4",
-            "instruction": "ldr r1, [r1, #0xc] @ 00109C10: callback invoked as blx r1 with ProcInst* in r0 for opcode 0x15 (ProcCallback)"
+            "instruction": "ldr r1, [r1, #0xc] @ 00109C10 for predicate callback; opcode 14 copies two-word ProcMember from descriptor+0x0C @ 00109F0C..00109F18"
           }
         },
         {
@@ -353,7 +353,7 @@
           }
         }
       ],
-      "note": "Descriptor array elements are 0x14 bytes; first element is pointed to by ProcInst+0x08. Opcode dispatch table at 0x00109B4C covers opcodes 0x00..0x19 (0x1A entries). ProcInst+0x20/0x24 cache args[0]/args[1] copied from ProcDesc+0x08/0x0C at Create; ProcInst+0x08 is the live descriptor cursor advanced by 0x14."
+      "note": "Descriptor elements are 0x14 bytes. Dispatch table at 0x00109B4C contains 25 entries (opcodes 0..24). ProcInst::cursor is advanced by 0x14. Opcode 14 sets the persistent EABI member pointer at ProcInst+0x20/0x24; Create initializes it using the read-only member-pointer constants, not descriptor argument words."
     },
     {
       "name": "Unit",
