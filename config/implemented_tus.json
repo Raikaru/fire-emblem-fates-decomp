@@ -75750,6 +75750,75 @@
         }
       ],
       "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "MapRange_Reset_2",
+      "slug": "MapRange_Reset_2",
+      "state": "implemented",
+      "source": "src/MapRange_Reset_2.cpp",
+      "headers": [
+        "include/MapRange.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004ED954",
+          "source_name": "MapRange::Reset",
+          "reference_label": "fn_004ED954",
+          "cxx_symbol": "_ZN8MapRange5ResetEii",
+          "retail_name": "MapRange::Reset(int,int)",
+          "address": "0x004ED954",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_004ED954.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "FieldArea_InvalidateArea",
+      "slug": "FieldArea_InvalidateArea",
+      "state": "implemented",
+      "source": "src/FieldArea_InvalidateArea.cpp",
+      "headers": [
+        "include/FieldArea.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004FE5F4",
+          "source_name": "FieldArea::InvalidateArea",
+          "reference_label": "fn_004FE5F4",
+          "cxx_symbol": "_ZN9FieldArea14InvalidateAreaEv",
+          "retail_name": "FieldArea::InvalidateArea(void)",
+          "address": "0x004FE5F4",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_004FE5F4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "FieldArea_CanExpand",
+      "slug": "FieldArea_CanExpand",
+      "state": "implemented",
+      "source": "src/FieldArea_CanExpand.cpp",
+      "headers": [
+        "include/FieldArea.h",
+        "include/FieldWorld.h",
+        "include/HeightMap.h",
+        "include/MapRange.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00548358",
+          "source_name": "FieldArea::CanExpand",
+          "reference_label": "fn_00548358",
+          "cxx_symbol": "_ZNK9FieldArea9CanExpandERK8MapRangeN10FieldConst9DirectionE",
+          "retail_name": "FieldArea::CanExpand(const MapRange&,FieldConst::Direction) const",
+          "address": "0x00548358",
+          "size": 196,
+          "reference_assembly": "asm/retail/fn_00548358.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
     }
   ]
 }

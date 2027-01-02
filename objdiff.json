@@ -4302,6 +4302,24 @@
       "base_path": "build/tu-base/FieldArea_CalcBattleArea_2.o"
     },
     {
+      "name": "FieldArea_CanExpand",
+      "target_path": "build/tu-targets/FieldArea_CanExpand.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/FieldArea_CanExpand.o"
+    },
+    {
+      "name": "FieldArea_InvalidateArea",
+      "target_path": "build/tu-targets/FieldArea_InvalidateArea.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/FieldArea_InvalidateArea.o"
+    },
+    {
       "name": "FieldCamera_IsBindControl",
       "target_path": "build/tu-targets/FieldCamera_IsBindControl.o",
       "metadata": {
@@ -8278,6 +8296,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/MapRange_Reset.o"
+    },
+    {
+      "name": "MapRange_Reset_2",
+      "target_path": "build/tu-targets/MapRange_Reset_2.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/MapRange_Reset_2.o"
     },
     {
       "name": "MapTempBaseItem_BuildH",

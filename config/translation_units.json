@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 3584,
-  "translation_unit_count": 4467,
+  "implemented_function_count": 3587,
+  "translation_unit_count": 4470,
   "translation_units": [
     {
       "name": "AABB_Add",
@@ -10529,6 +10529,55 @@
       "function_count": 1
     },
     {
+      "name": "FieldArea_CanExpand",
+      "slug": "FieldArea_CanExpand",
+      "state": "implemented",
+      "source": "src/FieldArea_CanExpand.cpp",
+      "headers": [
+        "include/FieldArea.h",
+        "include/FieldWorld.h",
+        "include/HeightMap.h",
+        "include/MapRange.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00548358",
+          "source_name": "FieldArea::CanExpand",
+          "reference_label": "fn_00548358",
+          "cxx_symbol": "_ZNK9FieldArea9CanExpandERK8MapRangeN10FieldConst9DirectionE",
+          "retail_name": "FieldArea::CanExpand(const MapRange&,FieldConst::Direction) const",
+          "address": "0x00548358",
+          "size": 196,
+          "reference_assembly": "asm/retail/fn_00548358.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "FieldArea_InvalidateArea",
+      "slug": "FieldArea_InvalidateArea",
+      "state": "implemented",
+      "source": "src/FieldArea_InvalidateArea.cpp",
+      "headers": [
+        "include/FieldArea.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004FE5F4",
+          "source_name": "FieldArea::InvalidateArea",
+          "reference_label": "fn_004FE5F4",
+          "cxx_symbol": "_ZN9FieldArea14InvalidateAreaEv",
+          "retail_name": "FieldArea::InvalidateArea(void)",
+          "address": "0x004FE5F4",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_004FE5F4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "FieldCamera_IsBindControl",
       "slug": "FieldCamera_IsBindControl",
       "state": "implemented",
@@ -20317,6 +20366,29 @@
           "reference_assembly": "asm/retail/fn_004ED930.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "MapRange_Reset_2",
+      "slug": "MapRange_Reset_2",
+      "state": "implemented",
+      "source": "src/MapRange_Reset_2.cpp",
+      "headers": [
+        "include/MapRange.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004ED954",
+          "source_name": "MapRange::Reset",
+          "reference_label": "fn_004ED954",
+          "cxx_symbol": "_ZN8MapRange5ResetEii",
+          "retail_name": "MapRange::Reset(int,int)",
+          "address": "0x004ED954",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_004ED954.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -83009,13 +83081,12 @@
       "name": "FieldArea",
       "slug": "FieldArea",
       "state": "inventory",
-      "function_count": 18,
+      "function_count": 16,
       "function_labels": [
         "fn_004FD944",
         "fn_004FDAA0",
         "fn_004FDCF0",
         "fn_004FDF6C",
-        "fn_004FE5F4",
         "fn_004FE610",
         "fn_004FEB8C",
         "fn_004FECC4",
@@ -83027,8 +83098,7 @@
         "fn_00547F10",
         "fn_00548074",
         "fn_005481D8",
-        "fn_00548210",
-        "fn_00548358"
+        "fn_00548210"
       ]
     },
     {
@@ -86540,7 +86610,7 @@
       "name": "MapRange",
       "slug": "MapRange",
       "state": "inventory",
-      "function_count": 11,
+      "function_count": 10,
       "function_labels": [
         "fn_004ED540",
         "fn_004ED6E0",
@@ -86548,7 +86618,6 @@
         "fn_004ED7D0",
         "fn_004ED860",
         "fn_004ED8B4",
-        "fn_004ED954",
         "fn_004ED960",
         "fn_004ED9F0",
         "fn_004EDA0C",

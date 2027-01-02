@@ -256,11 +256,7 @@ struct TeamButton {
 };
 
 
-namespace HeightConst {
-enum Layer {
-    Layer0
-};
-}
+#include "HeightConst_Layer.h"
 
 struct HeightData {
     unsigned char value0;
