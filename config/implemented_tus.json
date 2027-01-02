@@ -78439,6 +78439,121 @@
         }
       ],
       "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "ResAccessories_Remove",
+      "slug": "ResAccessories_Remove",
+      "state": "implemented",
+      "source": "src/ResAccessories_Remove.cpp",
+      "headers": [
+        "include/ResAccessories.h",
+        "include/FileBase.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001D4E24",
+          "source_name": "ResAccessories::Remove",
+          "reference_label": "fn_001D4E24",
+          "cxx_symbol": "_ZN14ResAccessories6RemoveEi",
+          "retail_name": "ResAccessories::Remove(int)",
+          "address": "0x001D4E24",
+          "size": 88,
+          "reference_assembly": "asm/retail/fn_001D4E24.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "ResAccessories_IsLoading",
+      "slug": "ResAccessories_IsLoading",
+      "state": "implemented",
+      "source": "src/ResAccessories_IsLoading.cpp",
+      "headers": [
+        "include/ResAccessories.h",
+        "include/FileBase.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001D4F90",
+          "source_name": "ResAccessories::IsLoading",
+          "reference_label": "fn_001D4F90",
+          "cxx_symbol": "_ZN14ResAccessories9IsLoadingEv",
+          "retail_name": "ResAccessories::IsLoading(void)",
+          "address": "0x001D4F90",
+          "size": 212,
+          "reference_assembly": "asm/retail/fn_001D4F90.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "ResAccessories_LoadAsync",
+      "slug": "ResAccessories_LoadAsync",
+      "state": "implemented",
+      "source": "src/ResAccessories_LoadAsync.cpp",
+      "headers": [
+        "include/ResAccessories.h",
+        "include/FileBase.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001D5064",
+          "source_name": "ResAccessories::LoadAsync",
+          "reference_label": "fn_001D5064",
+          "cxx_symbol": "_ZN14ResAccessories9LoadAsyncEv",
+          "retail_name": "ResAccessories::LoadAsync(void)",
+          "address": "0x001D5064",
+          "size": 68,
+          "reference_assembly": "asm/retail/fn_001D5064.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "ResAcc_Delete",
+      "slug": "ResAcc_Delete",
+      "state": "implemented",
+      "source": "src/ResAcc_Delete.cpp",
+      "headers": [
+        "include/ResAccessories.h",
+        "include/FileBase.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0044B478",
+          "source_name": "ResAcc::Delete",
+          "reference_label": "fn_0044B478",
+          "cxx_symbol": "_ZN6ResAcc6DeleteEv",
+          "retail_name": "ResAcc::Delete(void)",
+          "address": "0x0044B478",
+          "size": 68,
+          "reference_assembly": "asm/retail/fn_0044B478.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "ResAccessories_FindShopAcc",
+      "slug": "ResAccessories_FindShopAcc",
+      "state": "implemented",
+      "source": "src/ResAccessories_FindShopAcc.cpp",
+      "headers": [
+        "include/ResAccessories.h",
+        "include/FileBase.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0050B34C",
+          "source_name": "ResAccessories::FindShopAcc",
+          "reference_label": "fn_0050B34C",
+          "cxx_symbol": "_ZNK14ResAccessories11FindShopAccEPKcS1_",
+          "retail_name": "ResAccessories::FindShopAcc(const char*,const char*) const",
+          "address": "0x0050B34C",
+          "size": 120,
+          "reference_assembly": "asm/retail/fn_0050B34C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
     }
   ]
 }
