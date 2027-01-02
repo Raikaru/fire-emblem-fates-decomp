@@ -21,6 +21,7 @@ void DrawLowerHelp(const wchar_t*);
 struct HelpItem;
 
 bool InOthersCastle();
+void DrawLowerShop(const wchar_t*,const HelpItem*,int);
 
 Unit *GetClerkUnit(int);
 const char *GetMidName(VillagerType);
