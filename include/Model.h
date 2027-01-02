@@ -15,6 +15,8 @@ struct Model {
     unsigned char padding[0x20];
     Data *data;
 
+    void SetMaterialVisible(const char*,bool);
+    unsigned short GetMaterialIndex(const char*) const;
     void DrawOpa(RenderState &, const nn::math::MTX34 &);
 
     unsigned short GetBoneCount(void) const __attribute__((noinline,used));

@@ -1,11 +1,14 @@
 #ifndef FATES_WEAPON_ACTOR_H
 #define FATES_WEAPON_ACTOR_H
 
-struct WeaponActor {
-    unsigned char pad[0x82d];
+#include "SceneNode.h"
+
+struct WeaponActor : SceneNode {
+    unsigned char pad38[0x82d - sizeof(SceneNode)];
     char magicNames[1];  // 24-byte stride
 
     const char *GetMagicName(int index) const;
+    void SetEffectVisible(bool);
 };
 
 #endif
