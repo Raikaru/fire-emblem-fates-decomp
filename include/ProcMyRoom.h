@@ -1,7 +1,7 @@
 #ifndef FATES_PROC_MY_ROOM_H
 #define FATES_PROC_MY_ROOM_H
 
-#include "ExitCounterScene.h"
+#include "MyRoomScene.h"
 #include "ProcInst.h"
 #include "Singleton.h"
 
@@ -17,10 +17,11 @@ struct ProcMyRoom : ProcInst, Singleton<ProcMyRoom> {
 
     unsigned char pad30[0x49 - 0x30];
     unsigned char helpVisible;           // 0x049
-    unsigned char pad4A[0x50 - 0x4a];
+    unsigned char pad4A[0x4c - 0x4a];
+    Unit* visitUnit;                     // +0x4C
     Unit *unit;                          // 0x050: passed to CounterScene
     unsigned char pad54[0x840 - 0x54];
-    ExitCounterScene *exitCounterScene;  // 0x840
+    MyRoomScene *counterScene;  // 0x840
 
     virtual ~ProcMyRoom(void);
     virtual void CorePersistent(void);

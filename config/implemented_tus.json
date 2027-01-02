@@ -73215,6 +73215,229 @@
           "reference_assembly": "asm/retail/fn_004DEDD4.s"
         }
       ]
+    },
+    {
+      "name": "ProcMyRoom_SetupSpaCounterScene",
+      "slug": "ProcMyRoom_SetupSpaCounterScene",
+      "state": "implemented",
+      "source": "src/ProcMyRoom_SetupSpaCounterScene.cpp",
+      "headers": [
+        "include/ProcMyRoom.h",
+        "include/MyRoomScene.h",
+        "include/CounterScene.h",
+        "include/UnitPool.h",
+        "include/std_nothrow.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0018CA68",
+          "source_name": "ProcMyRoom::SetupSpaCounterScene(void)",
+          "reference_label": "ProcMyRoom_SetupSpaCounterScene",
+          "cxx_symbol": "_ZN10ProcMyRoom20SetupSpaCounterSceneEv",
+          "retail_name": "ProcMyRoom::SetupSpaCounterScene(void)",
+          "address": "0x0018CA68",
+          "size": 140,
+          "reference_assembly": "asm/retail/fn_0018CA68.s"
+        }
+      ]
+    },
+    {
+      "name": "ProcMyRoom_SetupEnterCounterScene",
+      "slug": "ProcMyRoom_SetupEnterCounterScene",
+      "state": "implemented",
+      "source": "src/ProcMyRoom_SetupEnterCounterScene.cpp",
+      "headers": [
+        "include/ProcMyRoom.h",
+        "include/MyRoomScene.h",
+        "include/CounterScene.h",
+        "include/UnitPool.h",
+        "include/std_nothrow.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0018CC10",
+          "source_name": "ProcMyRoom::SetupEnterCounterScene(void)",
+          "reference_label": "ProcMyRoom_SetupEnterCounterScene",
+          "cxx_symbol": "_ZN10ProcMyRoom22SetupEnterCounterSceneEv",
+          "retail_name": "ProcMyRoom::SetupEnterCounterScene(void)",
+          "address": "0x0018CC10",
+          "size": 140,
+          "reference_assembly": "asm/retail/fn_0018CC10.s"
+        }
+      ]
+    },
+    {
+      "name": "ProcMyRoom_SetupSleepCounterScene",
+      "slug": "ProcMyRoom_SetupSleepCounterScene",
+      "state": "implemented",
+      "source": "src/ProcMyRoom_SetupSleepCounterScene.cpp",
+      "headers": [
+        "include/ProcMyRoom.h",
+        "include/MyRoomScene.h",
+        "include/CounterScene.h",
+        "include/UnitPool.h",
+        "include/std_nothrow.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0018CC9C",
+          "source_name": "ProcMyRoom::SetupSleepCounterScene(void)",
+          "reference_label": "ProcMyRoom_SetupSleepCounterScene",
+          "cxx_symbol": "_ZN10ProcMyRoom22SetupSleepCounterSceneEv",
+          "retail_name": "ProcMyRoom::SetupSleepCounterScene(void)",
+          "address": "0x0018CC9C",
+          "size": 140,
+          "reference_assembly": "asm/retail/fn_0018CC9C.s"
+        }
+      ]
+    },
+    {
+      "name": "ProcMyRoom_SetupVisitCounterScene",
+      "slug": "ProcMyRoom_SetupVisitCounterScene",
+      "state": "implemented",
+      "source": "src/ProcMyRoom_SetupVisitCounterScene.cpp",
+      "headers": [
+        "include/ProcMyRoom.h",
+        "include/MyRoomScene.h",
+        "include/CounterScene.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0018CD28",
+          "source_name": "ProcMyRoom::SetupVisitCounterScene(void)",
+          "reference_label": "ProcMyRoom_SetupVisitCounterScene",
+          "cxx_symbol": "_ZN10ProcMyRoom22SetupVisitCounterSceneEv",
+          "retail_name": "ProcMyRoom::SetupVisitCounterScene(void)",
+          "address": "0x0018CD28",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_0018CD28.s"
+        }
+      ]
+    },
+    {
+      "name": "ProcMyRoom_SetupEndSpaCounterScene",
+      "slug": "ProcMyRoom_SetupEndSpaCounterScene",
+      "state": "implemented",
+      "source": "src/ProcMyRoom_SetupEndSpaCounterScene.cpp",
+      "headers": [
+        "include/ProcMyRoom.h",
+        "include/MyRoomScene.h",
+        "include/CounterScene.h",
+        "include/UnitPool.h",
+        "include/std_nothrow.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0018CD40",
+          "source_name": "ProcMyRoom::SetupEndSpaCounterScene(void)",
+          "reference_label": "ProcMyRoom_SetupEndSpaCounterScene",
+          "cxx_symbol": "_ZN10ProcMyRoom23SetupEndSpaCounterSceneEv",
+          "retail_name": "ProcMyRoom::SetupEndSpaCounterScene(void)",
+          "address": "0x0018CD40",
+          "size": 140,
+          "reference_assembly": "asm/retail/fn_0018CD40.s"
+        }
+      ]
+    },
+    {
+      "name": "ProcMyRoom_SetupPresentCounterScene",
+      "slug": "ProcMyRoom_SetupPresentCounterScene",
+      "state": "implemented",
+      "source": "src/ProcMyRoom_SetupPresentCounterScene.cpp",
+      "headers": [
+        "include/ProcMyRoom.h",
+        "include/MyRoomScene.h",
+        "include/CounterScene.h",
+        "include/UnitPool.h",
+        "include/std_nothrow.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0018CDCC",
+          "source_name": "ProcMyRoom::SetupPresentCounterScene(void)",
+          "reference_label": "ProcMyRoom_SetupPresentCounterScene",
+          "cxx_symbol": "_ZN10ProcMyRoom24SetupPresentCounterSceneEv",
+          "retail_name": "ProcMyRoom::SetupPresentCounterScene(void)",
+          "address": "0x0018CDCC",
+          "size": 140,
+          "reference_assembly": "asm/retail/fn_0018CDCC.s"
+        }
+      ]
+    },
+    {
+      "name": "ProcMyRoom_SetupEndSleepCounterScene",
+      "slug": "ProcMyRoom_SetupEndSleepCounterScene",
+      "state": "implemented",
+      "source": "src/ProcMyRoom_SetupEndSleepCounterScene.cpp",
+      "headers": [
+        "include/ProcMyRoom.h",
+        "include/MyRoomScene.h",
+        "include/CounterScene.h",
+        "include/UnitPool.h",
+        "include/std_nothrow.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0018CE58",
+          "source_name": "ProcMyRoom::SetupEndSleepCounterScene(void)",
+          "reference_label": "ProcMyRoom_SetupEndSleepCounterScene",
+          "cxx_symbol": "_ZN10ProcMyRoom25SetupEndSleepCounterSceneEv",
+          "retail_name": "ProcMyRoom::SetupEndSleepCounterScene(void)",
+          "address": "0x0018CE58",
+          "size": 140,
+          "reference_assembly": "asm/retail/fn_0018CE58.s"
+        }
+      ]
+    },
+    {
+      "name": "ProcMyRoom_SetupEndNormalCounterScene",
+      "slug": "ProcMyRoom_SetupEndNormalCounterScene",
+      "state": "implemented",
+      "source": "src/ProcMyRoom_SetupEndNormalCounterScene.cpp",
+      "headers": [
+        "include/ProcMyRoom.h",
+        "include/MyRoomScene.h",
+        "include/CounterScene.h",
+        "include/UnitPool.h",
+        "include/std_nothrow.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0018CEE4",
+          "source_name": "ProcMyRoom::SetupEndNormalCounterScene(void)",
+          "reference_label": "ProcMyRoom_SetupEndNormalCounterScene",
+          "cxx_symbol": "_ZN10ProcMyRoom26SetupEndNormalCounterSceneEv",
+          "retail_name": "ProcMyRoom::SetupEndNormalCounterScene(void)",
+          "address": "0x0018CEE4",
+          "size": 140,
+          "reference_assembly": "asm/retail/fn_0018CEE4.s"
+        }
+      ]
+    },
+    {
+      "name": "ProcMyRoom_SetupEndMarrigeCounterScene",
+      "slug": "ProcMyRoom_SetupEndMarrigeCounterScene",
+      "state": "implemented",
+      "source": "src/ProcMyRoom_SetupEndMarrigeCounterScene.cpp",
+      "headers": [
+        "include/ProcMyRoom.h",
+        "include/MyRoomScene.h",
+        "include/CounterScene.h",
+        "include/UnitPool.h",
+        "include/std_nothrow.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0018CF70",
+          "source_name": "ProcMyRoom::SetupEndMarrigeCounterScene(void)",
+          "reference_label": "ProcMyRoom_SetupEndMarrigeCounterScene",
+          "cxx_symbol": "_ZN10ProcMyRoom27SetupEndMarrigeCounterSceneEv",
+          "retail_name": "ProcMyRoom::SetupEndMarrigeCounterScene(void)",
+          "address": "0x0018CF70",
+          "size": 140,
+          "reference_assembly": "asm/retail/fn_0018CF70.s"
+        }
+      ]
     }
   ]
 }

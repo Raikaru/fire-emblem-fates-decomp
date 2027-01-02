@@ -9135,6 +9135,51 @@
       "base_path": "build/tu-base/ProcMyRoom_ResumeVolume.o"
     },
     {
+      "name": "ProcMyRoom_SetupEndMarrigeCounterScene",
+      "target_path": "build/tu-targets/ProcMyRoom_SetupEndMarrigeCounterScene.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcMyRoom_SetupEndMarrigeCounterScene.o"
+    },
+    {
+      "name": "ProcMyRoom_SetupEndNormalCounterScene",
+      "target_path": "build/tu-targets/ProcMyRoom_SetupEndNormalCounterScene.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcMyRoom_SetupEndNormalCounterScene.o"
+    },
+    {
+      "name": "ProcMyRoom_SetupEndSleepCounterScene",
+      "target_path": "build/tu-targets/ProcMyRoom_SetupEndSleepCounterScene.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcMyRoom_SetupEndSleepCounterScene.o"
+    },
+    {
+      "name": "ProcMyRoom_SetupEndSpaCounterScene",
+      "target_path": "build/tu-targets/ProcMyRoom_SetupEndSpaCounterScene.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcMyRoom_SetupEndSpaCounterScene.o"
+    },
+    {
+      "name": "ProcMyRoom_SetupEnterCounterScene",
+      "target_path": "build/tu-targets/ProcMyRoom_SetupEnterCounterScene.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcMyRoom_SetupEnterCounterScene.o"
+    },
+    {
       "name": "ProcMyRoom_SetupExitCounterScene",
       "target_path": "build/tu-targets/ProcMyRoom_SetupExitCounterScene.o",
       "metadata": {
@@ -9142,6 +9187,42 @@
         "complete": false
       },
       "base_path": "build/tu-base/ProcMyRoom_SetupExitCounterScene.o"
+    },
+    {
+      "name": "ProcMyRoom_SetupPresentCounterScene",
+      "target_path": "build/tu-targets/ProcMyRoom_SetupPresentCounterScene.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcMyRoom_SetupPresentCounterScene.o"
+    },
+    {
+      "name": "ProcMyRoom_SetupSleepCounterScene",
+      "target_path": "build/tu-targets/ProcMyRoom_SetupSleepCounterScene.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcMyRoom_SetupSleepCounterScene.o"
+    },
+    {
+      "name": "ProcMyRoom_SetupSpaCounterScene",
+      "target_path": "build/tu-targets/ProcMyRoom_SetupSpaCounterScene.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcMyRoom_SetupSpaCounterScene.o"
+    },
+    {
+      "name": "ProcMyRoom_SetupVisitCounterScene",
+      "target_path": "build/tu-targets/ProcMyRoom_SetupVisitCounterScene.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcMyRoom_SetupVisitCounterScene.o"
     },
     {
       "name": "ProcMyRoom_SleepScene",
