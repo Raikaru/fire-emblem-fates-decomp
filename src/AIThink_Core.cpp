@@ -25,7 +25,7 @@ int AIThink::IsAllowIdleMutation(void) {
 }
 
 int AIThink::IsClever(void) {
-    return g_ai_state->unk08 != 1;
+    return map::Situation::s_instance->phase != 1;
 }
 
 int AIThink::IsMoveOver(Unit *unit, int x, int y) {

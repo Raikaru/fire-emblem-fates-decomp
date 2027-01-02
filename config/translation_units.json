@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 3632,
-  "translation_unit_count": 4499,
+  "implemented_function_count": 3736,
+  "translation_unit_count": 4572,
   "translation_units": [
     {
       "name": "AABB_Add",
@@ -448,6 +448,71 @@
       "function_count": 1
     },
     {
+      "name": "AIThink_Actions",
+      "slug": "AIThink_Actions",
+      "state": "implemented",
+      "source": "src/AIThink_Actions.cpp",
+      "headers": [
+        "include/AIThink.h",
+        "include/Force.h",
+        "include/map_Mind.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004CA67C",
+          "source_name": "AIThink::ActionAttackLow(int,AIValue*,AIValue*)",
+          "reference_label": "AIThink_ActionAttackLow",
+          "cxx_symbol": "_ZN7AIThink15ActionAttackLowEiP7AIValueS1_",
+          "retail_name": "AIThink::ActionAttackLow(int,AIValue*,AIValue*)",
+          "address": "0x004CA67C",
+          "size": 84,
+          "reference_assembly": "asm/retail/fn_004CA67C.s"
+        },
+        {
+          "label": "fn_004CB2D0",
+          "source_name": "AIThink::ResultCauseTalk(int,AIValue*,AIValue*)",
+          "reference_label": "AIThink_ResultCauseTalk",
+          "cxx_symbol": "_ZN7AIThink15ResultCauseTalkEiP7AIValueS1_",
+          "retail_name": "AIThink::ResultCauseTalk(int,AIValue*,AIValue*)",
+          "address": "0x004CB2D0",
+          "size": 88,
+          "reference_assembly": "asm/retail/fn_004CB2D0.s"
+        },
+        {
+          "label": "fn_004CCFF4",
+          "source_name": "AIThink::ActionHealDefault(int,AIValue*,AIValue*)",
+          "reference_label": "AIThink_ActionHealDefault",
+          "cxx_symbol": "_ZN7AIThink17ActionHealDefaultEiP7AIValueS1_",
+          "retail_name": "AIThink::ActionHealDefault(int,AIValue*,AIValue*)",
+          "address": "0x004CCFF4",
+          "size": 72,
+          "reference_assembly": "asm/retail/fn_004CCFF4.s"
+        },
+        {
+          "label": "fn_004D1C30",
+          "source_name": "AIThink::ActionAttackMiddleLow(int,AIValue*,AIValue*)",
+          "reference_label": "AIThink_ActionAttackMiddleLow",
+          "cxx_symbol": "_ZN7AIThink21ActionAttackMiddleLowEiP7AIValueS1_",
+          "retail_name": "AIThink::ActionAttackMiddleLow(int,AIValue*,AIValue*)",
+          "address": "0x004D1C30",
+          "size": 80,
+          "reference_assembly": "asm/retail/fn_004D1C30.s"
+        },
+        {
+          "label": "fn_004D4054",
+          "source_name": "AIThink::IsHealConditionForEntrust(Unit*)",
+          "reference_label": "AIThink_IsHealConditionForEntrust",
+          "cxx_symbol": "_ZN7AIThink25IsHealConditionForEntrustEP4Unit",
+          "retail_name": "AIThink::IsHealConditionForEntrust(Unit*)",
+          "address": "0x004D4054",
+          "size": 92,
+          "reference_assembly": "asm/retail/fn_004D4054.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 5
+    },
+    {
       "name": "AIThink_ActiveCauseEverytime",
       "slug": "AIThink_ActiveCauseEverytime",
       "state": "implemented",
@@ -510,6 +575,114 @@
       "function_count": 1
     },
     {
+      "name": "AIThink_Core",
+      "slug": "AIThink_Core",
+      "state": "implemented",
+      "source": "src/AIThink_Core.cpp",
+      "headers": [
+        "include/AIThink.h",
+        "include/AIState.h",
+        "include/AIOrder.h",
+        "include/Force.h",
+        "include/GameUserData.h",
+        "include/map_Situation.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004C8544",
+          "source_name": "AIThink::IsMoveOver(Unit*,int,int)",
+          "reference_label": "AIThink_IsMoveOver",
+          "cxx_symbol": "_ZN7AIThink10IsMoveOverEP4Unitii",
+          "retail_name": "AIThink::IsMoveOver(Unit*,int,int)",
+          "address": "0x004C8544",
+          "size": 64,
+          "reference_assembly": "asm/retail/fn_004C8544.s"
+        },
+        {
+          "label": "fn_004C8584",
+          "source_name": "AIThink::IsMoveOver(void)",
+          "reference_label": "AIThink_IsMoveOver",
+          "cxx_symbol": "_ZN7AIThink10IsMoveOverEv",
+          "retail_name": "AIThink::IsMoveOver(void)",
+          "address": "0x004C8584",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_004C8584.s"
+        },
+        {
+          "label": "fn_004C8DCC",
+          "source_name": "AIThink::EntrustMove(void)",
+          "reference_label": "AIThink_EntrustMove",
+          "cxx_symbol": "_ZN7AIThink11EntrustMoveEv",
+          "retail_name": "AIThink::EntrustMove(void)",
+          "address": "0x004C8DCC",
+          "size": 68,
+          "reference_assembly": "asm/retail/fn_004C8DCC.s"
+        },
+        {
+          "label": "fn_004C8EA0",
+          "source_name": "AIThink::UpdateTarget(void)",
+          "reference_label": "AIThink_UpdateTarget",
+          "cxx_symbol": "_ZN7AIThink12UpdateTargetEv",
+          "retail_name": "AIThink::UpdateTarget(void)",
+          "address": "0x004C8EA0",
+          "size": 84,
+          "reference_assembly": "asm/retail/fn_004C8EA0.s"
+        },
+        {
+          "label": "fn_004CAB08",
+          "source_name": "AIThink::ActiveCauseTurn(int,AIValue*,AIValue*)",
+          "reference_label": "AIThink_ActiveCauseTurn",
+          "cxx_symbol": "_ZN7AIThink15ActiveCauseTurnEiP7AIValueS1_",
+          "retail_name": "AIThink::ActiveCauseTurn(int,AIValue*,AIValue*)",
+          "address": "0x004CAB08",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_004CAB08.s"
+        },
+        {
+          "label": "fn_004CC818",
+          "source_name": "AIThink::GetMovePowerSlow(void)",
+          "reference_label": "AIThink_GetMovePowerSlow",
+          "cxx_symbol": "_ZN7AIThink16GetMovePowerSlowEv",
+          "retail_name": "AIThink::GetMovePowerSlow(void)",
+          "address": "0x004CC818",
+          "size": 88,
+          "reference_assembly": "asm/retail/fn_004CC818.s"
+        },
+        {
+          "label": "fn_004D0AC0",
+          "source_name": "AIThink::IsAllowIdleMutation(void)",
+          "reference_label": "AIThink_IsAllowIdleMutation",
+          "cxx_symbol": "_ZN7AIThink19IsAllowIdleMutationEv",
+          "retail_name": "AIThink::IsAllowIdleMutation(void)",
+          "address": "0x004D0AC0",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_004D0AC0.s"
+        },
+        {
+          "label": "fn_004D61E4",
+          "source_name": "AIThink::IsClever(void)",
+          "reference_label": "AIThink_IsClever",
+          "cxx_symbol": "_ZN7AIThink8IsCleverEv",
+          "retail_name": "AIThink::IsClever(void)",
+          "address": "0x004D61E4",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_004D61E4.s"
+        },
+        {
+          "label": "fn_004D6C34",
+          "source_name": "AIThink::AIThink(void)",
+          "reference_label": "AIThink_AIThink",
+          "cxx_symbol": "_ZN7AIThinkC2Ev",
+          "retail_name": "AIThink::AIThink(void)",
+          "address": "0x004D6C34",
+          "size": 88,
+          "reference_assembly": "asm/retail/fn_004D6C34.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 9
+    },
+    {
       "name": "AIThink_GetDeployFreeMoveFlag",
       "slug": "AIThink_GetDeployFreeMoveFlag",
       "state": "implemented",
@@ -527,26 +700,6 @@
           "address": "0x004D24D4",
           "size": 68,
           "reference_assembly": "asm/retail/fn_004D24D4.s"
-        }
-      ],
-      "function_count": 1
-    },
-    {
-      "name": "AIThink_IsAllowIdleMutation",
-      "slug": "AIThink_IsAllowIdleMutation",
-      "state": "implemented",
-      "source": "src/AIThink_IsAllowIdleMutation.cpp",
-      "headers": [],
-      "functions": [
-        {
-          "label": "fn_004D0AC0",
-          "source_name": "AIThink::IsAllowIdleMutation(void)",
-          "reference_label": "AIThink_IsAllowIdleMutation",
-          "cxx_symbol": "_ZN7AIThink19IsAllowIdleMutationEv",
-          "retail_name": "AIThink::IsAllowIdleMutation(void)",
-          "address": "0x004D0AC0",
-          "size": 28,
-          "reference_assembly": "asm/retail/fn_004D0AC0.s"
         }
       ],
       "function_count": 1
@@ -574,26 +727,6 @@
       "function_count": 1
     },
     {
-      "name": "AIThink_IsClever",
-      "slug": "AIThink_IsClever",
-      "state": "implemented",
-      "source": "src/AIThink_IsClever.cpp",
-      "headers": [],
-      "functions": [
-        {
-          "label": "fn_004D61E4",
-          "source_name": "AIThink::IsClever(void)",
-          "reference_label": "AIThink_IsClever",
-          "cxx_symbol": "_ZN7AIThink8IsCleverEv",
-          "retail_name": "AIThink::IsClever(void)",
-          "address": "0x004D61E4",
-          "size": 32,
-          "reference_assembly": "asm/retail/fn_004D61E4.s"
-        }
-      ],
-      "function_count": 1
-    },
-    {
       "name": "AIThink_IsHealRodPermission",
       "slug": "AIThink_IsHealRodPermission",
       "state": "implemented",
@@ -611,26 +744,6 @@
           "address": "0x004D0ADC",
           "size": 32,
           "reference_assembly": "asm/retail/fn_004D0ADC.s"
-        }
-      ],
-      "function_count": 1
-    },
-    {
-      "name": "AIThink_IsMoveOver",
-      "slug": "AIThink_IsMoveOver",
-      "state": "implemented",
-      "source": "src/AIThink_IsMoveOver.cpp",
-      "headers": [],
-      "functions": [
-        {
-          "label": "fn_004C8584",
-          "source_name": "AIThink::IsMoveOver(void)",
-          "reference_label": "AIThink_IsMoveOver",
-          "cxx_symbol": "_ZN7AIThink10IsMoveOverEv",
-          "retail_name": "AIThink::IsMoveOver(void)",
-          "address": "0x004C8584",
-          "size": 32,
-          "reference_assembly": "asm/retail/fn_004C8584.s"
         }
       ],
       "function_count": 1
@@ -2840,6 +2953,77 @@
           "reference_assembly": "asm/retail/fn_003BAE44.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "AutoTurnEnd_GetName",
+      "slug": "AutoTurnEnd_GetName",
+      "state": "implemented",
+      "source": "src/AutoTurnEnd_GetName.cpp",
+      "headers": [
+        "include/Mess.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BAE4C",
+          "source_name": "AutoTurnEnd::GetName",
+          "reference_label": "fn_003BAE4C",
+          "cxx_symbol": "_ZN47_GLOBAL__N__23_AutoTurnEnd_GetName_cpp_0000000011AutoTurnEnd7GetNameEv",
+          "retail_name": "anonymous_namespace::AutoTurnEnd::GetName(void)",
+          "address": "0x003BAE4C",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_003BAE4C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "AutoTurnEnd_GetValueHelp",
+      "slug": "AutoTurnEnd_GetValueHelp",
+      "state": "implemented",
+      "source": "src/AutoTurnEnd_GetValueHelp.cpp",
+      "headers": [
+        "include/Mess.h",
+        "include/ConfigOptionKeys.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BADF4",
+          "source_name": "AutoTurnEnd::GetValueHelp",
+          "reference_label": "fn_003BADF4",
+          "cxx_symbol": "_ZN52_GLOBAL__N__28_AutoTurnEnd_GetValueHelp_cpp_0000000011AutoTurnEnd12GetValueHelpEi",
+          "retail_name": "anonymous_namespace::AutoTurnEnd::GetValueHelp(int)",
+          "address": "0x003BADF4",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_003BADF4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "AutoTurnEnd_GetValueName",
+      "slug": "AutoTurnEnd_GetValueName",
+      "state": "implemented",
+      "source": "src/AutoTurnEnd_GetValueName.cpp",
+      "headers": [
+        "include/Mess.h",
+        "include/ConfigOptionKeys.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BAE1C",
+          "source_name": "AutoTurnEnd::GetValueName",
+          "reference_label": "fn_003BAE1C",
+          "cxx_symbol": "_ZN52_GLOBAL__N__28_AutoTurnEnd_GetValueName_cpp_0000000011AutoTurnEnd12GetValueNameEi",
+          "retail_name": "anonymous_namespace::AutoTurnEnd::GetValueName(int)",
+          "address": "0x003BAE1C",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_003BAE1C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -7623,6 +7807,54 @@
       "function_count": 1
     },
     {
+      "name": "ConfigGaugeItem_GetNum",
+      "slug": "ConfigGaugeItem_GetNum",
+      "state": "implemented",
+      "source": "src/ConfigGaugeItem_GetNum.cpp",
+      "headers": [
+        "include/ConfigMenuItems.h",
+        "include/GameConfigData.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BB740",
+          "source_name": "ConfigGaugeItem::GetNum",
+          "reference_label": "fn_003BB740",
+          "cxx_symbol": "_ZN50_GLOBAL__N__26_ConfigGaugeItem_GetNum_cpp_0000000015ConfigGaugeItem6GetNumEv",
+          "retail_name": "anonymous_namespace::ConfigGaugeItem::GetNum(void)",
+          "address": "0x003BB740",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_003BB740.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ConfigGaugeItem_XCall",
+      "slug": "ConfigGaugeItem_XCall",
+      "state": "implemented",
+      "source": "src/ConfigGaugeItem_XCall.cpp",
+      "headers": [
+        "include/ConfigMenuItems.h",
+        "include/GameConfigData.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BB728",
+          "source_name": "ConfigGaugeItem::XCall",
+          "reference_label": "fn_003BB728",
+          "cxx_symbol": "_ZN49_GLOBAL__N__25_ConfigGaugeItem_XCall_cpp_0000000015ConfigGaugeItem5XCallEv",
+          "retail_name": "anonymous_namespace::ConfigGaugeItem::XCall(void)",
+          "address": "0x003BB728",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_003BB728.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "ConfigItem_BuildW",
       "slug": "ConfigItem_BuildW",
       "state": "implemented",
@@ -7642,6 +7874,30 @@
           "reference_assembly": "asm/retail/fn_003BA6C4.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "ConfigItem_GetHelp",
+      "slug": "ConfigItem_GetHelp",
+      "state": "implemented",
+      "source": "src/ConfigItem_GetHelp.cpp",
+      "headers": [
+        "include/ConfigMenuItems.h",
+        "include/GameConfigData.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BA6D4",
+          "source_name": "ConfigItem::GetHelp",
+          "reference_label": "fn_003BA6D4",
+          "cxx_symbol": "_ZN46_GLOBAL__N__22_ConfigItem_GetHelp_cpp_0000000010ConfigItem7GetHelpEv",
+          "retail_name": "anonymous_namespace::ConfigItem::GetHelp(void)",
+          "address": "0x003BA6D4",
+          "size": 48,
+          "reference_assembly": "asm/retail/fn_003BA6D4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -7707,6 +7963,53 @@
       "function_count": 1
     },
     {
+      "name": "ConfigItem_GetSplitWindowType",
+      "slug": "ConfigItem_GetSplitWindowType",
+      "state": "implemented",
+      "source": "src/ConfigItem_GetSplitWindowType.cpp",
+      "headers": [
+        "include/Mess.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BA670",
+          "source_name": "ConfigItem::GetSplitWindowType",
+          "reference_label": "fn_003BA670",
+          "cxx_symbol": "_ZN57_GLOBAL__N__33_ConfigItem_GetSplitWindowType_cpp_0000000010ConfigItem18GetSplitWindowTypeEv",
+          "retail_name": "anonymous_namespace::ConfigItem::GetSplitWindowType(void)",
+          "address": "0x003BA670",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_003BA670.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ConfigItem_GetValue",
+      "slug": "ConfigItem_GetValue",
+      "state": "implemented",
+      "source": "src/ConfigItem_GetValue.cpp",
+      "headers": [
+        "include/ConfigMenuItems.h",
+        "include/GameConfigData.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BA88C",
+          "source_name": "ConfigItem::GetValue",
+          "reference_label": "fn_003BA88C",
+          "cxx_symbol": "_ZN47_GLOBAL__N__23_ConfigItem_GetValue_cpp_0000000010ConfigItem8GetValueEv",
+          "retail_name": "anonymous_namespace::ConfigItem::GetValue(void)",
+          "address": "0x003BA88C",
+          "size": 44,
+          "reference_assembly": "asm/retail/fn_003BA88C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "ConfigItem_GetValueHelp",
       "slug": "ConfigItem_GetValueHelp",
       "state": "implemented",
@@ -7724,6 +8027,54 @@
           "reference_assembly": "asm/retail/fn_003BA640.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "ConfigItem_GetValueName",
+      "slug": "ConfigItem_GetValueName",
+      "state": "implemented",
+      "source": "src/ConfigItem_GetValueName.cpp",
+      "headers": [
+        "include/Mess.h",
+        "include/ConfigOptionKeys.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BA648",
+          "source_name": "ConfigItem::GetValueName",
+          "reference_label": "fn_003BA648",
+          "cxx_symbol": "_ZN51_GLOBAL__N__27_ConfigItem_GetValueName_cpp_0000000010ConfigItem12GetValueNameEi",
+          "retail_name": "anonymous_namespace::ConfigItem::GetValueName(int)",
+          "address": "0x003BA648",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_003BA648.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ConfigItem_GetValuePositionOffset",
+      "slug": "ConfigItem_GetValuePositionOffset",
+      "state": "implemented",
+      "source": "src/ConfigItem_GetValuePositionOffset.cpp",
+      "headers": [
+        "include/Mess.h",
+        "include/gamefont.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BA680",
+          "source_name": "ConfigItem::GetValuePositionOffset",
+          "reference_label": "fn_003BA680",
+          "cxx_symbol": "_ZN61_GLOBAL__N__37_ConfigItem_GetValuePositionOffset_cpp_0000000010ConfigItem22GetValuePositionOffsetEv",
+          "retail_name": "anonymous_namespace::ConfigItem::GetValuePositionOffset(void)",
+          "address": "0x003BA680",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_003BA680.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -8317,6 +8668,29 @@
       "function_count": 1
     },
     {
+      "name": "DangerPanel_GetName",
+      "slug": "DangerPanel_GetName",
+      "state": "implemented",
+      "source": "src/DangerPanel_GetName.cpp",
+      "headers": [
+        "include/Mess.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BAED0",
+          "source_name": "DangerPanel::GetName",
+          "reference_label": "fn_003BAED0",
+          "cxx_symbol": "_ZN47_GLOBAL__N__23_DangerPanel_GetName_cpp_0000000011DangerPanel7GetNameEv",
+          "retail_name": "anonymous_namespace::DangerPanel::GetName(void)",
+          "address": "0x003BAED0",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_003BAED0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "DangerPanel_GetNum",
       "slug": "DangerPanel_GetNum",
       "state": "implemented",
@@ -8334,6 +8708,104 @@
           "reference_assembly": "asm/retail/fn_003BAEC8.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "DangerPanel_GetValue",
+      "slug": "DangerPanel_GetValue",
+      "state": "implemented",
+      "source": "src/DangerPanel_GetValue.cpp",
+      "headers": [
+        "include/ConfigMenuItems.h",
+        "include/GameConfigData.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BAEEC",
+          "source_name": "DangerPanel::GetValue",
+          "reference_label": "fn_003BAEEC",
+          "cxx_symbol": "_ZN48_GLOBAL__N__24_DangerPanel_GetValue_cpp_0000000011DangerPanel8GetValueEv",
+          "retail_name": "anonymous_namespace::DangerPanel::GetValue(void)",
+          "address": "0x003BAEEC",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_003BAEEC.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "DangerPanel_GetValueHelp",
+      "slug": "DangerPanel_GetValueHelp",
+      "state": "implemented",
+      "source": "src/DangerPanel_GetValueHelp.cpp",
+      "headers": [
+        "include/Mess.h",
+        "include/ConfigOptionKeys.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BAE78",
+          "source_name": "DangerPanel::GetValueHelp",
+          "reference_label": "fn_003BAE78",
+          "cxx_symbol": "_ZN52_GLOBAL__N__28_DangerPanel_GetValueHelp_cpp_0000000011DangerPanel12GetValueHelpEi",
+          "retail_name": "anonymous_namespace::DangerPanel::GetValueHelp(int)",
+          "address": "0x003BAE78",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_003BAE78.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "DangerPanel_GetValueName",
+      "slug": "DangerPanel_GetValueName",
+      "state": "implemented",
+      "source": "src/DangerPanel_GetValueName.cpp",
+      "headers": [
+        "include/Mess.h",
+        "include/ConfigOptionKeys.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BAEA0",
+          "source_name": "DangerPanel::GetValueName",
+          "reference_label": "fn_003BAEA0",
+          "cxx_symbol": "_ZN52_GLOBAL__N__28_DangerPanel_GetValueName_cpp_0000000011DangerPanel12GetValueNameEi",
+          "retail_name": "anonymous_namespace::DangerPanel::GetValueName(int)",
+          "address": "0x003BAEA0",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_003BAEA0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "DangerPanel_SetValue",
+      "slug": "DangerPanel_SetValue",
+      "state": "implemented",
+      "source": "src/DangerPanel_SetValue.cpp",
+      "headers": [
+        "include/ConfigMenuItems.h",
+        "include/GameConfigData.h",
+        "include/Map.h",
+        "include/map_Image.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BAF00",
+          "source_name": "DangerPanel::SetValue",
+          "reference_label": "fn_003BAF00",
+          "cxx_symbol": "_ZN48_GLOBAL__N__24_DangerPanel_SetValue_cpp_0000000011DangerPanel8SetValueEi",
+          "retail_name": "anonymous_namespace::DangerPanel::SetValue(int)",
+          "address": "0x003BAF00",
+          "size": 64,
+          "reference_assembly": "asm/retail/fn_003BAF00.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -8947,6 +9419,101 @@
       "function_count": 1
     },
     {
+      "name": "EasyEntrustAI_GetName",
+      "slug": "EasyEntrustAI_GetName",
+      "state": "implemented",
+      "source": "src/EasyEntrustAI_GetName.cpp",
+      "headers": [
+        "include/Mess.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BB25C",
+          "source_name": "EasyEntrustAI::GetName",
+          "reference_label": "fn_003BB25C",
+          "cxx_symbol": "_ZN49_GLOBAL__N__25_EasyEntrustAI_GetName_cpp_0000000013EasyEntrustAI7GetNameEv",
+          "retail_name": "anonymous_namespace::EasyEntrustAI::GetName(void)",
+          "address": "0x003BB25C",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_003BB25C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "EasyEntrustAI_GetValue",
+      "slug": "EasyEntrustAI_GetValue",
+      "state": "implemented",
+      "source": "src/EasyEntrustAI_GetValue.cpp",
+      "headers": [
+        "include/ConfigMenuItems.h",
+        "include/GameConfigData.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BB280",
+          "source_name": "EasyEntrustAI::GetValue",
+          "reference_label": "fn_003BB280",
+          "cxx_symbol": "_ZN50_GLOBAL__N__26_EasyEntrustAI_GetValue_cpp_0000000013EasyEntrustAI8GetValueEv",
+          "retail_name": "anonymous_namespace::EasyEntrustAI::GetValue(void)",
+          "address": "0x003BB280",
+          "size": 48,
+          "reference_assembly": "asm/retail/fn_003BB280.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "EasyEntrustAI_GetValueHelp",
+      "slug": "EasyEntrustAI_GetValueHelp",
+      "state": "implemented",
+      "source": "src/EasyEntrustAI_GetValueHelp.cpp",
+      "headers": [
+        "include/Mess.h",
+        "include/ConfigOptionKeys.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BB204",
+          "source_name": "EasyEntrustAI::GetValueHelp",
+          "reference_label": "fn_003BB204",
+          "cxx_symbol": "_ZN54_GLOBAL__N__30_EasyEntrustAI_GetValueHelp_cpp_0000000013EasyEntrustAI12GetValueHelpEi",
+          "retail_name": "anonymous_namespace::EasyEntrustAI::GetValueHelp(int)",
+          "address": "0x003BB204",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_003BB204.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "EasyEntrustAI_GetValueName",
+      "slug": "EasyEntrustAI_GetValueName",
+      "state": "implemented",
+      "source": "src/EasyEntrustAI_GetValueName.cpp",
+      "headers": [
+        "include/Mess.h",
+        "include/ConfigOptionKeys.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BB22C",
+          "source_name": "EasyEntrustAI::GetValueName",
+          "reference_label": "fn_003BB22C",
+          "cxx_symbol": "_ZN54_GLOBAL__N__30_EasyEntrustAI_GetValueName_cpp_0000000013EasyEntrustAI12GetValueNameEi",
+          "retail_name": "anonymous_namespace::EasyEntrustAI::GetValueName(int)",
+          "address": "0x003BB22C",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_003BB22C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "EasyUI_GetMask",
       "slug": "EasyUI_GetMask",
       "state": "implemented",
@@ -9269,6 +9836,29 @@
       "function_count": 1
     },
     {
+      "name": "EncountBGM_GetName",
+      "slug": "EncountBGM_GetName",
+      "state": "implemented",
+      "source": "src/EncountBGM_GetName.cpp",
+      "headers": [
+        "include/Mess.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BAD04",
+          "source_name": "EncountBGM::GetName",
+          "reference_label": "fn_003BAD04",
+          "cxx_symbol": "_ZN46_GLOBAL__N__22_EncountBGM_GetName_cpp_0000000010EncountBGM7GetNameEv",
+          "retail_name": "anonymous_namespace::EncountBGM::GetName(void)",
+          "address": "0x003BAD04",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_003BAD04.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "EncountBGM_GetNum",
       "slug": "EncountBGM_GetNum",
       "state": "implemented",
@@ -9286,6 +9876,58 @@
           "reference_assembly": "asm/retail/fn_003BACFC.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "EncountBGM_GetValueHelp",
+      "slug": "EncountBGM_GetValueHelp",
+      "state": "implemented",
+      "source": "src/EncountBGM_GetValueHelp.cpp",
+      "headers": [
+        "include/ConfigMenuItems.h",
+        "include/GameConfigData.h",
+        "include/Mess.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BAA40",
+          "source_name": "EncountBGM::GetValueHelp",
+          "reference_label": "fn_003BAA40",
+          "cxx_symbol": "_ZN51_GLOBAL__N__27_EncountBGM_GetValueHelp_cpp_0000000010EncountBGM12GetValueHelpEi",
+          "retail_name": "anonymous_namespace::EncountBGM::GetValueHelp(int)",
+          "address": "0x003BAA40",
+          "size": 60,
+          "reference_assembly": "asm/retail/fn_003BAA40.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "EncountBGM_SetValue",
+      "slug": "EncountBGM_SetValue",
+      "state": "implemented",
+      "source": "src/EncountBGM_SetValue.cpp",
+      "headers": [
+        "include/ConfigMenuItems.h",
+        "include/GameConfigData.h",
+        "include/Map.h",
+        "include/map_sound.h",
+        "include/map_sound_Bgm_decls.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BAD64",
+          "source_name": "EncountBGM::SetValue",
+          "reference_label": "fn_003BAD64",
+          "cxx_symbol": "_ZN47_GLOBAL__N__23_EncountBGM_SetValue_cpp_0000000010EncountBGM8SetValueEi",
+          "retail_name": "anonymous_namespace::EncountBGM::SetValue(int)",
+          "address": "0x003BAD64",
+          "size": 88,
+          "reference_assembly": "asm/retail/fn_003BAD64.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -9373,6 +10015,77 @@
           "reference_assembly": "asm/retail/fn_003BB34C.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "EntrustConfirm_GetName",
+      "slug": "EntrustConfirm_GetName",
+      "state": "implemented",
+      "source": "src/EntrustConfirm_GetName.cpp",
+      "headers": [
+        "include/Mess.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BB354",
+          "source_name": "EntrustConfirm::GetName",
+          "reference_label": "fn_003BB354",
+          "cxx_symbol": "_ZN50_GLOBAL__N__26_EntrustConfirm_GetName_cpp_0000000014EntrustConfirm7GetNameEv",
+          "retail_name": "anonymous_namespace::EntrustConfirm::GetName(void)",
+          "address": "0x003BB354",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_003BB354.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "EntrustConfirm_GetValueHelp",
+      "slug": "EntrustConfirm_GetValueHelp",
+      "state": "implemented",
+      "source": "src/EntrustConfirm_GetValueHelp.cpp",
+      "headers": [
+        "include/Mess.h",
+        "include/ConfigOptionKeys.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BB2FC",
+          "source_name": "EntrustConfirm::GetValueHelp",
+          "reference_label": "fn_003BB2FC",
+          "cxx_symbol": "_ZN55_GLOBAL__N__31_EntrustConfirm_GetValueHelp_cpp_0000000014EntrustConfirm12GetValueHelpEi",
+          "retail_name": "anonymous_namespace::EntrustConfirm::GetValueHelp(int)",
+          "address": "0x003BB2FC",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_003BB2FC.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "EntrustConfirm_GetValueName",
+      "slug": "EntrustConfirm_GetValueName",
+      "state": "implemented",
+      "source": "src/EntrustConfirm_GetValueName.cpp",
+      "headers": [
+        "include/Mess.h",
+        "include/ConfigOptionKeys.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BB324",
+          "source_name": "EntrustConfirm::GetValueName",
+          "reference_label": "fn_003BB324",
+          "cxx_symbol": "_ZN55_GLOBAL__N__31_EntrustConfirm_GetValueName_cpp_0000000014EntrustConfirm12GetValueNameEi",
+          "retail_name": "anonymous_namespace::EntrustConfirm::GetValueName(int)",
+          "address": "0x003BB324",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_003BB324.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -10315,6 +11028,55 @@
       "function_count": 1
     },
     {
+      "name": "FaceInstance_ChangeExpression",
+      "slug": "FaceInstance_ChangeExpression",
+      "state": "implemented",
+      "source": "src/FaceInstance_ChangeExpression.cpp",
+      "headers": [
+        "include/FaceInstance.h",
+        "include/FaceInstance_decls.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001AFA5C",
+          "source_name": "FaceInstance::ChangeExpression",
+          "reference_label": "fn_001AFA5C",
+          "cxx_symbol": "_ZN12FaceInstance16ChangeExpressionEPKcb",
+          "retail_name": "FaceInstance::ChangeExpression(const char*,bool)",
+          "address": "0x001AFA5C",
+          "size": 92,
+          "reference_assembly": "asm/retail/fn_001AFA5C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "FaceInstance_ChangeHairStyle",
+      "slug": "FaceInstance_ChangeHairStyle",
+      "state": "implemented",
+      "source": "src/FaceInstance_ChangeHairStyle.cpp",
+      "headers": [
+        "include/FaceInstance.h",
+        "include/FaceInstance_decls.h",
+        "include/TexFile.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001AF800",
+          "source_name": "FaceInstance::ChangeHairStyle",
+          "reference_label": "fn_001AF800",
+          "cxx_symbol": "_ZN12FaceInstance15ChangeHairStyleEi",
+          "retail_name": "FaceInstance::ChangeHairStyle(int)",
+          "address": "0x001AF800",
+          "size": 176,
+          "reference_assembly": "asm/retail/fn_001AF800.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "FaceInstance_FadeOut",
       "slug": "FaceInstance_FadeOut",
       "state": "implemented",
@@ -10337,6 +11099,30 @@
       "function_count": 1
     },
     {
+      "name": "FaceInstance_GetMessName",
+      "slug": "FaceInstance_GetMessName",
+      "state": "implemented",
+      "source": "src/FaceInstance_GetMessName.cpp",
+      "headers": [
+        "include/FaceInstance.h",
+        "include/FaceInstance_decls.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001AE8D4",
+          "source_name": "FaceInstance::GetMessName",
+          "reference_label": "fn_001AE8D4",
+          "cxx_symbol": "_ZN12FaceInstance11GetMessNameEv",
+          "retail_name": "FaceInstance::GetMessName(void)",
+          "address": "0x001AE8D4",
+          "size": 44,
+          "reference_assembly": "asm/retail/fn_001AE8D4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "FaceInstance_GetTextureAccessory1",
       "slug": "FaceInstance_GetTextureAccessory1",
       "state": "implemented",
@@ -10356,6 +11142,53 @@
           "reference_assembly": "asm/retail/fn_001B060C.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "FaceInstance_GetTextureNow",
+      "slug": "FaceInstance_GetTextureNow",
+      "state": "implemented",
+      "source": "src/FaceInstance_GetTextureNow.cpp",
+      "headers": [
+        "include/FaceInstance.h",
+        "include/FaceInstance_decls.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001AF040",
+          "source_name": "FaceInstance::GetTextureNow",
+          "reference_label": "fn_001AF040",
+          "cxx_symbol": "_ZN12FaceInstance13GetTextureNowEv",
+          "retail_name": "FaceInstance::GetTextureNow(void)",
+          "address": "0x001AF040",
+          "size": 108,
+          "reference_assembly": "asm/retail/fn_001AF040.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "FaceInstance_IsLoadDone",
+      "slug": "FaceInstance_IsLoadDone",
+      "state": "implemented",
+      "source": "src/FaceInstance_IsLoadDone.cpp",
+      "headers": [
+        "include/FaceInstance.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001AE688",
+          "source_name": "FaceInstance::IsLoadDone",
+          "reference_label": "fn_001AE688",
+          "cxx_symbol": "_ZN12FaceInstance10IsLoadDoneEv",
+          "retail_name": "FaceInstance::IsLoadDone(void)",
+          "address": "0x001AE688",
+          "size": 168,
+          "reference_assembly": "asm/retail/fn_001AE688.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -10400,6 +11233,102 @@
           "reference_assembly": "asm/retail/fn_001AE900.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "FaceInstance_SetDirection",
+      "slug": "FaceInstance_SetDirection",
+      "state": "implemented",
+      "source": "src/FaceInstance_SetDirection.cpp",
+      "headers": [
+        "include/FaceInstance.h",
+        "include/FaceInstance_decls.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001AEC00",
+          "source_name": "FaceInstance::SetDirection",
+          "reference_label": "fn_001AEC00",
+          "cxx_symbol": "_ZN12FaceInstance12SetDirectionEb",
+          "retail_name": "FaceInstance::SetDirection(bool)",
+          "address": "0x001AEC00",
+          "size": 100,
+          "reference_assembly": "asm/retail/fn_001AEC00.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "FaceInstance_SetExpression",
+      "slug": "FaceInstance_SetExpression",
+      "state": "implemented",
+      "source": "src/FaceInstance_SetExpression.cpp",
+      "headers": [
+        "include/FaceInstance.h",
+        "include/FaceInstance_decls.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001AF11C",
+          "source_name": "FaceInstance::SetExpression",
+          "reference_label": "fn_001AF11C",
+          "cxx_symbol": "_ZN12FaceInstance13SetExpressionEPKc",
+          "retail_name": "FaceInstance::SetExpression(const char*)",
+          "address": "0x001AF11C",
+          "size": 72,
+          "reference_assembly": "asm/retail/fn_001AF11C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "FaceInstance_SetExpressionCommon",
+      "slug": "FaceInstance_SetExpressionCommon",
+      "state": "implemented",
+      "source": "src/FaceInstance_SetExpressionCommon.cpp",
+      "headers": [
+        "include/FaceInstance.h",
+        "include/FaceInstance_decls.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001B0454",
+          "source_name": "FaceInstance::SetExpressionCommon",
+          "reference_label": "fn_001B0454",
+          "cxx_symbol": "_ZN12FaceInstance19SetExpressionCommonEPKc",
+          "retail_name": "FaceInstance::SetExpressionCommon(const char*)",
+          "address": "0x001B0454",
+          "size": 304,
+          "reference_assembly": "asm/retail/fn_001B0454.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "FaceInstance_SetExpressionHpNormal",
+      "slug": "FaceInstance_SetExpressionHpNormal",
+      "state": "implemented",
+      "source": "src/FaceInstance_SetExpressionHpNormal.cpp",
+      "headers": [
+        "include/FaceInstance.h",
+        "include/FaceInstance_decls.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001B0A38",
+          "source_name": "FaceInstance::SetExpressionHpNormal",
+          "reference_label": "fn_001B0A38",
+          "cxx_symbol": "_ZN12FaceInstance21SetExpressionHpNormalEv",
+          "retail_name": "FaceInstance::SetExpressionHpNormal(void)",
+          "address": "0x001B0A38",
+          "size": 80,
+          "reference_assembly": "asm/retail/fn_001B0A38.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -12558,6 +13487,32 @@
       "function_count": 1
     },
     {
+      "name": "GameConfigData_Deserialize",
+      "slug": "GameConfigData_Deserialize",
+      "state": "implemented",
+      "source": "src/GameConfigData_Deserialize.cpp",
+      "headers": [
+        "include/GameConfigData.h",
+        "include/Stream.h",
+        "include/SoundPrivate.h",
+        "include/GameUserGlobalData.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001D0374",
+          "source_name": "GameConfigData::Deserialize",
+          "reference_label": "fn_001D0374",
+          "cxx_symbol": "_ZN14GameConfigData11DeserializeEP6Stream",
+          "retail_name": "GameConfigData::Deserialize(Stream*)",
+          "address": "0x001D0374",
+          "size": 288,
+          "reference_assembly": "asm/retail/fn_001D0374.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "GameConfigData_GetInfoCapability",
       "slug": "GameConfigData_GetInfoCapability",
       "state": "implemented",
@@ -12615,6 +13570,169 @@
           "reference_assembly": "asm/retail/fn_0050AA68.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "GameConfigData_Serialize",
+      "slug": "GameConfigData_Serialize",
+      "state": "implemented",
+      "source": "src/GameConfigData_Serialize.cpp",
+      "headers": [
+        "include/GameConfigData.h",
+        "include/Stream.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0050AEA0",
+          "source_name": "GameConfigData::Serialize",
+          "reference_label": "fn_0050AEA0",
+          "cxx_symbol": "_ZNK14GameConfigData9SerializeEP6Stream",
+          "retail_name": "GameConfigData::Serialize(Stream*) const",
+          "address": "0x0050AEA0",
+          "size": 220,
+          "reference_assembly": "asm/retail/fn_0050AEA0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "GameConfigData_SetInfoCapability",
+      "slug": "GameConfigData_SetInfoCapability",
+      "state": "implemented",
+      "source": "src/GameConfigData_SetInfoCapability.cpp",
+      "headers": [
+        "include/GameConfigData.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001D05E4",
+          "source_name": "GameConfigData::SetInfoCapability",
+          "reference_label": "fn_001D05E4",
+          "cxx_symbol": "_ZN14GameConfigData17SetInfoCapabilityENS_14InfoCapability4TypeE",
+          "retail_name": "GameConfigData::SetInfoCapability(GameConfigData::InfoCapability::Type)",
+          "address": "0x001D05E4",
+          "size": 52,
+          "reference_assembly": "asm/retail/fn_001D05E4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "GameConfigData_SetVolumeBGM",
+      "slug": "GameConfigData_SetVolumeBGM",
+      "state": "implemented",
+      "source": "src/GameConfigData_SetVolumeBGM.cpp",
+      "headers": [
+        "include/GameConfigData.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0041F5E8",
+          "source_name": "GameConfigData::SetVolumeBGM",
+          "reference_label": "fn_0041F5E8",
+          "cxx_symbol": "_ZN14GameConfigData12SetVolumeBGMEh",
+          "retail_name": "GameConfigData::SetVolumeBGM(unsigned char)",
+          "address": "0x0041F5E8",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_0041F5E8.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "GameConfigData_SetVolumeSE",
+      "slug": "GameConfigData_SetVolumeSE",
+      "state": "implemented",
+      "source": "src/GameConfigData_SetVolumeSE.cpp",
+      "headers": [
+        "include/GameConfigData.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0041F490",
+          "source_name": "GameConfigData::SetVolumeSE",
+          "reference_label": "fn_0041F490",
+          "cxx_symbol": "_ZN14GameConfigData11SetVolumeSEEh",
+          "retail_name": "GameConfigData::SetVolumeSE(unsigned char)",
+          "address": "0x0041F490",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_0041F490.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "GameConfigData_SetVolumeSysSE",
+      "slug": "GameConfigData_SetVolumeSysSE",
+      "state": "implemented",
+      "source": "src/GameConfigData_SetVolumeSysSE.cpp",
+      "headers": [
+        "include/GameConfigData.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0041F874",
+          "source_name": "GameConfigData::SetVolumeSysSE",
+          "reference_label": "fn_0041F874",
+          "cxx_symbol": "_ZN14GameConfigData14SetVolumeSysSEEh",
+          "retail_name": "GameConfigData::SetVolumeSysSE(unsigned char)",
+          "address": "0x0041F874",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_0041F874.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "GameConfigData_SetVolumeVoice",
+      "slug": "GameConfigData_SetVolumeVoice",
+      "state": "implemented",
+      "source": "src/GameConfigData_SetVolumeVoice.cpp",
+      "headers": [
+        "include/GameConfigData.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0041F92C",
+          "source_name": "GameConfigData::SetVolumeVoice",
+          "reference_label": "fn_0041F92C",
+          "cxx_symbol": "_ZN14GameConfigData14SetVolumeVoiceEh",
+          "retail_name": "GameConfigData::SetVolumeVoice(unsigned char)",
+          "address": "0x0041F92C",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_0041F92C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "GameConfigData_StartFromBeginning",
+      "slug": "GameConfigData_StartFromBeginning",
+      "state": "implemented",
+      "source": "src/GameConfigData_StartFromBeginning.cpp",
+      "headers": [
+        "include/GameConfigData.h",
+        "include/GameUserData.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001D0618",
+          "source_name": "GameConfigData::StartFromBeginning",
+          "reference_label": "fn_001D0618",
+          "cxx_symbol": "_ZN14GameConfigData18StartFromBeginningEv",
+          "retail_name": "GameConfigData::StartFromBeginning(void)",
+          "address": "0x001D0618",
+          "size": 148,
+          "reference_assembly": "asm/retail/fn_001D0618.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -13443,6 +14561,54 @@
       "function_count": 1
     },
     {
+      "name": "GameFileMenuItem_BuildAttribute",
+      "slug": "GameFileMenuItem_BuildAttribute",
+      "state": "implemented",
+      "source": "src/GameFileMenuItem_BuildAttribute.cpp",
+      "headers": [
+        "include/GameFileMenuItem.h",
+        "include/Mess.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001ED05C",
+          "source_name": "GameFileMenuItem::BuildAttribute",
+          "reference_label": "fn_001ED05C",
+          "cxx_symbol": "_ZN16GameFileMenuItem14BuildAttributeEv",
+          "retail_name": "GameFileMenuItem::BuildAttribute(void)",
+          "address": "0x001ED05C",
+          "size": 132,
+          "reference_assembly": "asm/retail/fn_001ED05C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "GameFileMenuItem_DeleteHeader",
+      "slug": "GameFileMenuItem_DeleteHeader",
+      "state": "implemented",
+      "source": "src/GameFileMenuItem_DeleteHeader.cpp",
+      "headers": [
+        "include/GameFileMenuItem.h",
+        "include/Mess.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001ED00C",
+          "source_name": "GameFileMenuItem::DeleteHeader",
+          "reference_label": "fn_001ED00C",
+          "cxx_symbol": "_ZN16GameFileMenuItem12DeleteHeaderEv",
+          "retail_name": "GameFileMenuItem::DeleteHeader(void)",
+          "address": "0x001ED00C",
+          "size": 80,
+          "reference_assembly": "asm/retail/fn_001ED00C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "GameFileMenuItem_GetName",
       "slug": "GameFileMenuItem_GetName",
       "state": "implemented",
@@ -13462,6 +14628,31 @@
           "reference_assembly": "asm/retail/fn_001ED350.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "GameFileMenuItem_OnSelect",
+      "slug": "GameFileMenuItem_OnSelect",
+      "state": "implemented",
+      "source": "src/GameFileMenuItem_OnSelect.cpp",
+      "headers": [
+        "include/GameFileMenuItem.h",
+        "include/GameUserGlobalData.h",
+        "include/SaveMenuState.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001ED358",
+          "source_name": "GameFileMenuItem::OnSelect",
+          "reference_label": "fn_001ED358",
+          "cxx_symbol": "_ZN16GameFileMenuItem8OnSelectEv",
+          "retail_name": "GameFileMenuItem::OnSelect(void)",
+          "address": "0x001ED358",
+          "size": 128,
+          "reference_assembly": "asm/retail/fn_001ED358.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -13579,7 +14770,9 @@
       "slug": "GameFont_GetMaxHeight",
       "state": "implemented",
       "source": "src/GameFont_GetMaxHeight.cpp",
-      "headers": [],
+      "headers": [
+        "include/gamefont.h"
+      ],
       "functions": [
         {
           "label": "fn_004E6BBC",
@@ -26119,6 +27312,126 @@
       "function_count": 1
     },
     {
+      "name": "ResAcc_Delete",
+      "slug": "ResAcc_Delete",
+      "state": "implemented",
+      "source": "src/ResAcc_Delete.cpp",
+      "headers": [
+        "include/ResAccessories.h",
+        "include/FileBase.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0044B478",
+          "source_name": "ResAcc::Delete",
+          "reference_label": "fn_0044B478",
+          "cxx_symbol": "_ZN6ResAcc6DeleteEv",
+          "retail_name": "ResAcc::Delete(void)",
+          "address": "0x0044B478",
+          "size": 68,
+          "reference_assembly": "asm/retail/fn_0044B478.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ResAccessories_FindShopAcc",
+      "slug": "ResAccessories_FindShopAcc",
+      "state": "implemented",
+      "source": "src/ResAccessories_FindShopAcc.cpp",
+      "headers": [
+        "include/ResAccessories.h",
+        "include/FileBase.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0050B34C",
+          "source_name": "ResAccessories::FindShopAcc",
+          "reference_label": "fn_0050B34C",
+          "cxx_symbol": "_ZNK14ResAccessories11FindShopAccEPKcS1_",
+          "retail_name": "ResAccessories::FindShopAcc(const char*,const char*) const",
+          "address": "0x0050B34C",
+          "size": 120,
+          "reference_assembly": "asm/retail/fn_0050B34C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ResAccessories_IsLoading",
+      "slug": "ResAccessories_IsLoading",
+      "state": "implemented",
+      "source": "src/ResAccessories_IsLoading.cpp",
+      "headers": [
+        "include/ResAccessories.h",
+        "include/FileBase.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001D4F90",
+          "source_name": "ResAccessories::IsLoading",
+          "reference_label": "fn_001D4F90",
+          "cxx_symbol": "_ZN14ResAccessories9IsLoadingEv",
+          "retail_name": "ResAccessories::IsLoading(void)",
+          "address": "0x001D4F90",
+          "size": 212,
+          "reference_assembly": "asm/retail/fn_001D4F90.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ResAccessories_LoadAsync",
+      "slug": "ResAccessories_LoadAsync",
+      "state": "implemented",
+      "source": "src/ResAccessories_LoadAsync.cpp",
+      "headers": [
+        "include/ResAccessories.h",
+        "include/FileBase.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001D5064",
+          "source_name": "ResAccessories::LoadAsync",
+          "reference_label": "fn_001D5064",
+          "cxx_symbol": "_ZN14ResAccessories9LoadAsyncEv",
+          "retail_name": "ResAccessories::LoadAsync(void)",
+          "address": "0x001D5064",
+          "size": 68,
+          "reference_assembly": "asm/retail/fn_001D5064.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ResAccessories_Remove",
+      "slug": "ResAccessories_Remove",
+      "state": "implemented",
+      "source": "src/ResAccessories_Remove.cpp",
+      "headers": [
+        "include/ResAccessories.h",
+        "include/FileBase.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001D4E24",
+          "source_name": "ResAccessories::Remove",
+          "reference_label": "fn_001D4E24",
+          "cxx_symbol": "_ZN14ResAccessories6RemoveEi",
+          "retail_name": "ResAccessories::Remove(int)",
+          "address": "0x001D4E24",
+          "size": 88,
+          "reference_assembly": "asm/retail/fn_001D4E24.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "ResObject_GetAlign",
       "slug": "ResObject_GetAlign",
       "state": "implemented",
@@ -27035,6 +28348,77 @@
           "reference_assembly": "asm/retail/fn_003BAF94.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "SpeakerMode_GetName",
+      "slug": "SpeakerMode_GetName",
+      "state": "implemented",
+      "source": "src/SpeakerMode_GetName.cpp",
+      "headers": [
+        "include/Mess.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BAF9C",
+          "source_name": "SpeakerMode::GetName",
+          "reference_label": "fn_003BAF9C",
+          "cxx_symbol": "_ZN47_GLOBAL__N__23_SpeakerMode_GetName_cpp_0000000011SpeakerMode7GetNameEv",
+          "retail_name": "anonymous_namespace::SpeakerMode::GetName(void)",
+          "address": "0x003BAF9C",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_003BAF9C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "SpeakerMode_GetValueHelp",
+      "slug": "SpeakerMode_GetValueHelp",
+      "state": "implemented",
+      "source": "src/SpeakerMode_GetValueHelp.cpp",
+      "headers": [
+        "include/Mess.h",
+        "include/ConfigOptionKeys.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BAF44",
+          "source_name": "SpeakerMode::GetValueHelp",
+          "reference_label": "fn_003BAF44",
+          "cxx_symbol": "_ZN52_GLOBAL__N__28_SpeakerMode_GetValueHelp_cpp_0000000011SpeakerMode12GetValueHelpEi",
+          "retail_name": "anonymous_namespace::SpeakerMode::GetValueHelp(int)",
+          "address": "0x003BAF44",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_003BAF44.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "SpeakerMode_GetValueName",
+      "slug": "SpeakerMode_GetValueName",
+      "state": "implemented",
+      "source": "src/SpeakerMode_GetValueName.cpp",
+      "headers": [
+        "include/Mess.h",
+        "include/ConfigOptionKeys.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BAF6C",
+          "source_name": "SpeakerMode::GetValueName",
+          "reference_label": "fn_003BAF6C",
+          "cxx_symbol": "_ZN52_GLOBAL__N__28_SpeakerMode_GetValueName_cpp_0000000011SpeakerMode12GetValueNameEi",
+          "retail_name": "anonymous_namespace::SpeakerMode::GetValueName(int)",
+          "address": "0x003BAF6C",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_003BAF6C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -28949,6 +30333,77 @@
       "function_count": 1
     },
     {
+      "name": "TurnEndConfirm_GetName",
+      "slug": "TurnEndConfirm_GetName",
+      "state": "implemented",
+      "source": "src/TurnEndConfirm_GetName.cpp",
+      "headers": [
+        "include/Mess.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BB3D0",
+          "source_name": "TurnEndConfirm::GetName",
+          "reference_label": "fn_003BB3D0",
+          "cxx_symbol": "_ZN50_GLOBAL__N__26_TurnEndConfirm_GetName_cpp_0000000014TurnEndConfirm7GetNameEv",
+          "retail_name": "anonymous_namespace::TurnEndConfirm::GetName(void)",
+          "address": "0x003BB3D0",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_003BB3D0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "TurnEndConfirm_GetValueHelp",
+      "slug": "TurnEndConfirm_GetValueHelp",
+      "state": "implemented",
+      "source": "src/TurnEndConfirm_GetValueHelp.cpp",
+      "headers": [
+        "include/Mess.h",
+        "include/ConfigOptionKeys.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BB378",
+          "source_name": "TurnEndConfirm::GetValueHelp",
+          "reference_label": "fn_003BB378",
+          "cxx_symbol": "_ZN55_GLOBAL__N__31_TurnEndConfirm_GetValueHelp_cpp_0000000014TurnEndConfirm12GetValueHelpEi",
+          "retail_name": "anonymous_namespace::TurnEndConfirm::GetValueHelp(int)",
+          "address": "0x003BB378",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_003BB378.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "TurnEndConfirm_GetValueName",
+      "slug": "TurnEndConfirm_GetValueName",
+      "state": "implemented",
+      "source": "src/TurnEndConfirm_GetValueName.cpp",
+      "headers": [
+        "include/Mess.h",
+        "include/ConfigOptionKeys.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BB3A0",
+          "source_name": "TurnEndConfirm::GetValueName",
+          "reference_label": "fn_003BB3A0",
+          "cxx_symbol": "_ZN55_GLOBAL__N__31_TurnEndConfirm_GetValueName_cpp_0000000014TurnEndConfirm12GetValueNameEi",
+          "retail_name": "anonymous_namespace::TurnEndConfirm::GetValueName(int)",
+          "address": "0x003BB3A0",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_003BB3A0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "TutorialMenu_ManualYes_ACall",
       "slug": "TutorialMenu_ManualYes_ACall",
       "state": "implemented",
@@ -30830,6 +32285,242 @@
           "reference_assembly": "asm/retail/fn_003BB3F8.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "VolumeSysSE_GetName",
+      "slug": "VolumeSysSE_GetName",
+      "state": "implemented",
+      "source": "src/VolumeSysSE_GetName.cpp",
+      "headers": [
+        "include/Mess.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BB058",
+          "source_name": "VolumeSysSE::GetName",
+          "reference_label": "fn_003BB058",
+          "cxx_symbol": "_ZN47_GLOBAL__N__23_VolumeSysSE_GetName_cpp_0000000011VolumeSysSE7GetNameEv",
+          "retail_name": "anonymous_namespace::VolumeSysSE::GetName(void)",
+          "address": "0x003BB058",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_003BB058.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "VolumeSysSE_GetValue",
+      "slug": "VolumeSysSE_GetValue",
+      "state": "implemented",
+      "source": "src/VolumeSysSE_GetValue.cpp",
+      "headers": [
+        "include/ConfigMenuItems.h",
+        "include/GameConfigData.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BB078",
+          "source_name": "VolumeSysSE::GetValue",
+          "reference_label": "fn_003BB078",
+          "cxx_symbol": "_ZN48_GLOBAL__N__24_VolumeSysSE_GetValue_cpp_0000000011VolumeSysSE8GetValueEv",
+          "retail_name": "anonymous_namespace::VolumeSysSE::GetValue(void)",
+          "address": "0x003BB078",
+          "size": 84,
+          "reference_assembly": "asm/retail/fn_003BB078.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "VolumeSysSE_GetValueHelp",
+      "slug": "VolumeSysSE_GetValueHelp",
+      "state": "implemented",
+      "source": "src/VolumeSysSE_GetValueHelp.cpp",
+      "headers": [
+        "include/Mess.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BB038",
+          "source_name": "VolumeSysSE::GetValueHelp",
+          "reference_label": "fn_003BB038",
+          "cxx_symbol": "_ZN52_GLOBAL__N__28_VolumeSysSE_GetValueHelp_cpp_0000000011VolumeSysSE12GetValueHelpEi",
+          "retail_name": "anonymous_namespace::VolumeSysSE::GetValueHelp(int)",
+          "address": "0x003BB038",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_003BB038.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "VolumeSysSE_ResetValue",
+      "slug": "VolumeSysSE_ResetValue",
+      "state": "implemented",
+      "source": "src/VolumeSysSE_ResetValue.cpp",
+      "headers": [
+        "include/ConfigMenuItems.h",
+        "include/GameConfigData.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BB024",
+          "source_name": "VolumeSysSE::ResetValue",
+          "reference_label": "fn_003BB024",
+          "cxx_symbol": "_ZN50_GLOBAL__N__26_VolumeSysSE_ResetValue_cpp_0000000011VolumeSysSE10ResetValueEv",
+          "retail_name": "anonymous_namespace::VolumeSysSE::ResetValue(void)",
+          "address": "0x003BB024",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_003BB024.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "VolumeSysSE_SetValue",
+      "slug": "VolumeSysSE_SetValue",
+      "state": "implemented",
+      "source": "src/VolumeSysSE_SetValue.cpp",
+      "headers": [
+        "include/ConfigMenuItems.h",
+        "include/GameConfigData.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BB0CC",
+          "source_name": "VolumeSysSE::SetValue",
+          "reference_label": "fn_003BB0CC",
+          "cxx_symbol": "_ZN48_GLOBAL__N__24_VolumeSysSE_SetValue_cpp_0000000011VolumeSysSE8SetValueEi",
+          "retail_name": "anonymous_namespace::VolumeSysSE::SetValue(int)",
+          "address": "0x003BB0CC",
+          "size": 68,
+          "reference_assembly": "asm/retail/fn_003BB0CC.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "VolumeVoice_GetName",
+      "slug": "VolumeVoice_GetName",
+      "state": "implemented",
+      "source": "src/VolumeVoice_GetName.cpp",
+      "headers": [
+        "include/Mess.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BB148",
+          "source_name": "VolumeVoice::GetName",
+          "reference_label": "fn_003BB148",
+          "cxx_symbol": "_ZN47_GLOBAL__N__23_VolumeVoice_GetName_cpp_0000000011VolumeVoice7GetNameEv",
+          "retail_name": "anonymous_namespace::VolumeVoice::GetName(void)",
+          "address": "0x003BB148",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_003BB148.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "VolumeVoice_GetValue",
+      "slug": "VolumeVoice_GetValue",
+      "state": "implemented",
+      "source": "src/VolumeVoice_GetValue.cpp",
+      "headers": [
+        "include/ConfigMenuItems.h",
+        "include/GameConfigData.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BB168",
+          "source_name": "VolumeVoice::GetValue",
+          "reference_label": "fn_003BB168",
+          "cxx_symbol": "_ZN48_GLOBAL__N__24_VolumeVoice_GetValue_cpp_0000000011VolumeVoice8GetValueEv",
+          "retail_name": "anonymous_namespace::VolumeVoice::GetValue(void)",
+          "address": "0x003BB168",
+          "size": 84,
+          "reference_assembly": "asm/retail/fn_003BB168.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "VolumeVoice_GetValueHelp",
+      "slug": "VolumeVoice_GetValueHelp",
+      "state": "implemented",
+      "source": "src/VolumeVoice_GetValueHelp.cpp",
+      "headers": [
+        "include/Mess.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BB128",
+          "source_name": "VolumeVoice::GetValueHelp",
+          "reference_label": "fn_003BB128",
+          "cxx_symbol": "_ZN52_GLOBAL__N__28_VolumeVoice_GetValueHelp_cpp_0000000011VolumeVoice12GetValueHelpEi",
+          "retail_name": "anonymous_namespace::VolumeVoice::GetValueHelp(int)",
+          "address": "0x003BB128",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_003BB128.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "VolumeVoice_ResetValue",
+      "slug": "VolumeVoice_ResetValue",
+      "state": "implemented",
+      "source": "src/VolumeVoice_ResetValue.cpp",
+      "headers": [
+        "include/ConfigMenuItems.h",
+        "include/GameConfigData.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BB114",
+          "source_name": "VolumeVoice::ResetValue",
+          "reference_label": "fn_003BB114",
+          "cxx_symbol": "_ZN50_GLOBAL__N__26_VolumeVoice_ResetValue_cpp_0000000011VolumeVoice10ResetValueEv",
+          "retail_name": "anonymous_namespace::VolumeVoice::ResetValue(void)",
+          "address": "0x003BB114",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_003BB114.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "VolumeVoice_SetValue",
+      "slug": "VolumeVoice_SetValue",
+      "state": "implemented",
+      "source": "src/VolumeVoice_SetValue.cpp",
+      "headers": [
+        "include/ConfigMenuItems.h",
+        "include/GameConfigData.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BB1BC",
+          "source_name": "VolumeVoice::SetValue",
+          "reference_label": "fn_003BB1BC",
+          "cxx_symbol": "_ZN48_GLOBAL__N__24_VolumeVoice_SetValue_cpp_0000000011VolumeVoice8SetValueEi",
+          "retail_name": "anonymous_namespace::VolumeVoice::SetValue(int)",
+          "address": "0x003BB1BC",
+          "size": 68,
+          "reference_assembly": "asm/retail/fn_003BB1BC.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -36368,13 +38059,151 @@
       "state": "implemented",
       "source": "src/files/AIOrder.cpp",
       "headers": [
-        "include/GameColors.h"
+        "include/GameColors.h",
+        "include/AICannon.h",
+        "include/AIOrder.h",
+        "include/AIState.h",
+        "include/AIThink.h",
+        "include/Force.h",
+        "include/GameUserData.h",
+        "include/UnitPool.h",
+        "include/map_Situation.h"
       ],
       "functions": [
         {
+          "label": "fn_004C6954",
+          "source_name": "AIOrder::AttackHigh(void)",
+          "reference_label": "AIOrder_AttackHigh",
+          "cxx_symbol": "_ZN7AIOrder10AttackHighEv",
+          "retail_name": "AIOrder::AttackHigh(void)",
+          "address": "0x004C6954",
+          "size": 152,
+          "reference_assembly": "asm/retail/fn_004C6954.s"
+        },
+        {
+          "label": "fn_004C6B34",
+          "source_name": "AIOrder::EntrustHeal(void)",
+          "reference_label": "AIOrder_EntrustHeal",
+          "cxx_symbol": "_ZN7AIOrder11EntrustHealEv",
+          "retail_name": "AIOrder::EntrustHeal(void)",
+          "address": "0x004C6B34",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_004C6B34.s"
+        },
+        {
+          "label": "fn_004C6B58",
+          "source_name": "AIOrder::EntrustMove(void)",
+          "reference_label": "AIOrder_EntrustMove",
+          "cxx_symbol": "_ZN7AIOrder11EntrustMoveEv",
+          "retail_name": "AIOrder::EntrustMove(void)",
+          "address": "0x004C6B58",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_004C6B58.s"
+        },
+        {
+          "label": "fn_004C72C8",
+          "source_name": "AIOrder::AttackMiddle(void)",
+          "reference_label": "AIOrder_AttackMiddle",
+          "cxx_symbol": "_ZN7AIOrder12AttackMiddleEv",
+          "retail_name": "AIOrder::AttackMiddle(void)",
+          "address": "0x004C72C8",
+          "size": 152,
+          "reference_assembly": "asm/retail/fn_004C72C8.s"
+        },
+        {
+          "label": "fn_004C7360",
+          "source_name": "AIOrder::UpdateTarget(void)",
+          "reference_label": "AIOrder_UpdateTarget",
+          "cxx_symbol": "_ZN7AIOrder12UpdateTargetEv",
+          "retail_name": "AIOrder::UpdateTarget(void)",
+          "address": "0x004C7360",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_004C7360.s"
+        },
+        {
+          "label": "fn_004C7388",
+          "source_name": "AIOrder::EntrustAttack(void)",
+          "reference_label": "AIOrder_EntrustAttack",
+          "cxx_symbol": "_ZN7AIOrder13EntrustAttackEv",
+          "retail_name": "AIOrder::EntrustAttack(void)",
+          "address": "0x004C7388",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_004C7388.s"
+        },
+        {
+          "label": "fn_004C752C",
+          "source_name": "AIOrder::AttackCrossfire(void)",
+          "reference_label": "AIOrder_AttackCrossfire",
+          "cxx_symbol": "_ZN7AIOrder15AttackCrossfireEv",
+          "retail_name": "AIOrder::AttackCrossfire(void)",
+          "address": "0x004C752C",
+          "size": 52,
+          "reference_assembly": "asm/retail/fn_004C752C.s"
+        },
+        {
+          "label": "fn_004C7560",
+          "source_name": "AIOrder::AttackLongRange(void)",
+          "reference_label": "AIOrder_AttackLongRange",
+          "cxx_symbol": "_ZN7AIOrder15AttackLongRangeEv",
+          "retail_name": "AIOrder::AttackLongRange(void)",
+          "address": "0x004C7560",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_004C7560.s"
+        },
+        {
+          "label": "fn_004C77F8",
+          "source_name": "AIOrder::AttackInterference(void)",
+          "reference_label": "AIOrder_AttackInterference",
+          "cxx_symbol": "_ZN7AIOrder18AttackInterferenceEv",
+          "retail_name": "AIOrder::AttackInterference(void)",
+          "address": "0x004C77F8",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_004C77F8.s"
+        },
+        {
+          "label": "fn_004C7E6C",
+          "source_name": "AIOrder::Move(void)",
+          "reference_label": "AIOrder_Move",
+          "cxx_symbol": "_ZN7AIOrder4MoveEv",
+          "retail_name": "AIOrder::Move(void)",
+          "address": "0x004C7E6C",
+          "size": 152,
+          "reference_assembly": "asm/retail/fn_004C7E6C.s"
+        },
+        {
+          "label": "fn_004C7F04",
+          "source_name": "AIOrder::Next(void)",
+          "reference_label": "AIOrder_Next",
+          "cxx_symbol": "_ZN7AIOrder4NextEv",
+          "retail_name": "AIOrder::Next(void)",
+          "address": "0x004C7F04",
+          "size": 80,
+          "reference_assembly": "asm/retail/fn_004C7F04.s"
+        },
+        {
+          "label": "fn_004C7FE8",
+          "source_name": "AIOrder::GetUnit(void)",
+          "reference_label": "AIOrder_GetUnit",
+          "cxx_symbol": "_ZN7AIOrder7GetUnitEv",
+          "retail_name": "AIOrder::GetUnit(void)",
+          "address": "0x004C7FE8",
+          "size": 52,
+          "reference_assembly": "asm/retail/fn_004C7FE8.s"
+        },
+        {
+          "label": "fn_004C80FC",
+          "source_name": "AIOrder::AttackLow(void)",
+          "reference_label": "AIOrder_AttackLow",
+          "cxx_symbol": "_ZN7AIOrder9AttackLowEv",
+          "retail_name": "AIOrder::AttackLow(void)",
+          "address": "0x004C80FC",
+          "size": 152,
+          "reference_assembly": "asm/retail/fn_004C80FC.s"
+        },
+        {
           "label": "fn_0054F834",
           "source_name": "__sti___11_AIOrder_cpp",
-          "reference_label": "files_AIOrder",
+          "reference_label": "__sti___11_AIOrder_cpp",
           "cxx_symbol": "__sti___11_AIOrder_cpp",
           "retail_name": "__sti___11_AIOrder_cpp",
           "address": "0x0054F834",
@@ -36382,8 +38211,8 @@
           "reference_assembly": "asm/retail/fn_0054F834.s"
         }
       ],
-      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
-      "function_count": 1
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 14
     },
     {
       "name": "files/AIThink",
@@ -40056,6 +41885,65 @@
         }
       ],
       "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "files/ChapterSequence",
+      "slug": "files_ChapterSequence",
+      "state": "implemented",
+      "source": "src/files/ChapterSequence.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/Mess.h",
+        "include/Person.h",
+        "include/StructData.h",
+        "include/ChapterTitleSequence.h",
+        "include/Fade.h",
+        "include/File.h",
+        "include/GameUserData.h",
+        "include/Proc.h",
+        "include/ProcInst.h",
+        "include/UnitIconManager.h",
+        "include/event_AfterSortie.h",
+        "include/event_Ending.h",
+        "include/event_MapFree.h",
+        "include/event_MapLoad.h",
+        "include/event_Opening.h",
+        "include/map_Draw.h",
+        "include/map_SequenceHelper_functions.h",
+        "include/sortie_Sequence.h",
+        "include/map_Situation.h",
+        "include/versus_Config.h",
+        "include/StateMethods.h",
+        "include/UnitPool.h",
+        "include/ItemSubKind.h",
+        "include/map_Image.h",
+        "include/map_Dispos.h",
+        "include/map_SortiePosition.h",
+        "include/castle_SortiePositions.h",
+        "include/castle_Lilith.h",
+        "include/NextConstructorMethods.h",
+        "include/unit_AI.h",
+        "include/Belong.h",
+        "include/Random.h",
+        "include/Chapter.h",
+        "include/misc_accessors.h",
+        "include/castle_misc_accessors.h",
+        "include/std_nothrow.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_005883A0",
+          "source_name": "__sti___19_ChapterSequence_cpp",
+          "reference_label": "__sti___19_ChapterSequence_cpp",
+          "cxx_symbol": "__sti___19_ChapterSequence_cpp",
+          "retail_name": "__sti___19_ChapterSequence_cpp",
+          "address": "0x005883A0",
+          "size": 2532,
+          "reference_assembly": "asm/retail/fn_005883A0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -46647,6 +48535,41 @@
       "function_count": 1
     },
     {
+      "name": "files/LinkEcPurchaseRouteSequence",
+      "slug": "files_LinkEcPurchaseRouteSequence",
+      "state": "implemented",
+      "source": "src/files/LinkEcPurchaseRouteSequence.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/BasicMenuPosition.h",
+        "include/Fade.h",
+        "include/ProcInst.h",
+        "include/castle_DataStoreFinalizeSequence.h",
+        "include/tiny_methods_2.h",
+        "include/constructors.h",
+        "include/system_accessors.h",
+        "include/sound_pia_setters.h",
+        "include/ContentsUtil.h",
+        "include/Graphics.h",
+        "include/link_ec_sescmn_EcErrorHandling.h",
+        "include/nn_ec_CTR_EcApplet.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_005B6DE0",
+          "source_name": "__sti___31_LinkEcPurchaseRouteSequence_cpp",
+          "reference_label": "__sti___31_LinkEcPurchaseRouteSequence_cpp",
+          "cxx_symbol": "__sti___31_LinkEcPurchaseRouteSequence_cpp",
+          "retail_name": "__sti___31_LinkEcPurchaseRouteSequence_cpp",
+          "address": "0x005B6DE0",
+          "size": 2096,
+          "reference_assembly": "asm/retail/fn_005B6DE0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "files/LinkEcPurchaseSdEjectedSequence",
       "slug": "files_LinkEcPurchaseSdEjectedSequence",
       "state": "implemented",
@@ -48796,6 +50719,65 @@
       ],
       "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
       "function_count": 1
+    },
+    {
+      "name": "files/MapSequenceHuman",
+      "slug": "files_MapSequenceHuman",
+      "state": "implemented",
+      "source": "src/files/MapSequenceHuman.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/UnitSharedConstants.h",
+        "include/Fade.h",
+        "include/ProcInst.h",
+        "include/TutorialMenu.h",
+        "include/event_UnitCommand.h",
+        "include/map_Binder_decls.h",
+        "include/map_SequenceFixed.h",
+        "include/map_SequenceMind.h",
+        "include/map_SequenceTargetSelect.h",
+        "include/map_SequenceTemporarySave.h",
+        "include/map_TerrainInfo.h",
+        "include/map_functions.h",
+        "include/map_sound_Bgm_decls.h",
+        "include/map_sound_Se.h",
+        "include/GameUserData.h",
+        "include/EquipSkill.h",
+        "include/Unit.h",
+        "include/Force.h",
+        "include/Item.h",
+        "include/ItemSubKind.h",
+        "include/unit_Item.h",
+        "include/JobCategory.h",
+        "include/ItemSkill.h",
+        "include/map_World.h",
+        "include/map_Image.h",
+        "include/map_Actor.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00350D84",
+          "source_name": "map::SequenceHuman::SetJobIntroTrigger(void)",
+          "reference_label": "map_SequenceHuman_SetJobIntroTrigger",
+          "cxx_symbol": "_ZN3map13SequenceHuman18SetJobIntroTriggerEv",
+          "retail_name": "map::SequenceHuman::SetJobIntroTrigger(void)",
+          "address": "0x00350D84",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_00350D84.s"
+        },
+        {
+          "label": "fn_00594CF4",
+          "source_name": "__sti___20_MapSequenceHuman_cpp",
+          "reference_label": "__sti___20_MapSequenceHuman_cpp",
+          "cxx_symbol": "__sti___20_MapSequenceHuman_cpp",
+          "retail_name": "__sti___20_MapSequenceHuman_cpp",
+          "address": "0x00594CF4",
+          "size": 4264,
+          "reference_assembly": "asm/retail/fn_00594CF4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 2
     },
     {
       "name": "files/MapSequenceInformal",
@@ -52920,6 +54902,88 @@
       ],
       "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
       "function_count": 1
+    },
+    {
+      "name": "files/SpotSelectSequence",
+      "slug": "files_SpotSelectSequence",
+      "state": "implemented",
+      "source": "src/files/SpotSelectSequence.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/ContentsMenu.h",
+        "include/Fade.h",
+        "include/Proc.h",
+        "include/ProcInst.h",
+        "include/castle_ProcMoveSpot.h",
+        "include/GameHandle.h",
+        "include/Singleton.h",
+        "include/std_nothrow.h",
+        "include/GameSoundArchive.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0045C69C",
+          "source_name": "castle::SpotSelectSequence::AroundBind(ProcInst*,const spot::Data*)",
+          "reference_label": "castle_SpotSelectSequence_AroundBind",
+          "cxx_symbol": "_ZN6castle18SpotSelectSequence10AroundBindEP8ProcInstPKN4spot4DataE",
+          "retail_name": "castle::SpotSelectSequence::AroundBind(ProcInst*,const spot::Data*)",
+          "address": "0x0045C69C",
+          "size": 328,
+          "reference_assembly": "asm/retail/fn_0045C69C.s"
+        },
+        {
+          "label": "fn_0045CBE4",
+          "source_name": "castle::SpotSelectSequence::DecideSpot(const spot::Data*)",
+          "reference_label": "castle_SpotSelectSequence_DecideSpot",
+          "cxx_symbol": "_ZN6castle18SpotSelectSequence10DecideSpotEPKN4spot4DataE",
+          "retail_name": "castle::SpotSelectSequence::DecideSpot(const spot::Data*)",
+          "address": "0x0045CBE4",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_0045CBE4.s"
+        },
+        {
+          "label": "fn_0045CFA0",
+          "source_name": "castle::SpotSelectSequence::SelectDLC(void)",
+          "reference_label": "castle_SpotSelectSequence_SelectDLC",
+          "cxx_symbol": "_ZN6castle18SpotSelectSequence9SelectDLCEv",
+          "retail_name": "castle::SpotSelectSequence::SelectDLC(void)",
+          "address": "0x0045CFA0",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_0045CFA0.s"
+        },
+        {
+          "label": "fn_004803F8",
+          "source_name": "castle::anonymous_namespace::ProcDecide::Create(ProcInst*)",
+          "reference_label": "castle_anonymous_namespace_ProcDecide_Create",
+          "cxx_symbol": "_ZN6castle46_GLOBAL__N__22_SpotSelectSequence_cpp_0000000010ProcDecide6CreateEP8ProcInst",
+          "retail_name": "castle::anonymous_namespace::ProcDecide::Create(ProcInst*)",
+          "address": "0x004803F8",
+          "size": 320,
+          "reference_assembly": "asm/retail/fn_004803F8.s"
+        },
+        {
+          "label": "fn_004806A0",
+          "source_name": "castle::anonymous_namespace::ProcDecide::~ProcDecide(void)",
+          "reference_label": "castle_anonymous_namespace_ProcDecide_ProcDecide",
+          "cxx_symbol": "_ZN6castle46_GLOBAL__N__22_SpotSelectSequence_cpp_0000000010ProcDecideD0Ev",
+          "retail_name": "castle::anonymous_namespace::ProcDecide::~ProcDecide(void)",
+          "address": "0x004806A0",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_004806A0.s"
+        },
+        {
+          "label": "fn_005A1EB0",
+          "source_name": "__sti___22_SpotSelectSequence_cpp",
+          "reference_label": "__sti___22_SpotSelectSequence_cpp",
+          "cxx_symbol": "__sti___22_SpotSelectSequence_cpp",
+          "retail_name": "__sti___22_SpotSelectSequence_cpp",
+          "address": "0x005A1EB0",
+          "size": 1876,
+          "reference_assembly": "asm/retail/fn_005A1EB0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 6
     },
     {
       "name": "files/StaffRollSequence",
@@ -75174,6 +77238,30 @@
       "function_count": 1
     },
     {
+      "name": "prim/Context_ReserveVertex",
+      "slug": "prim_Context_ReserveVertex",
+      "state": "implemented",
+      "source": "src/prim/Context_ReserveVertex.cpp",
+      "headers": [
+        "include/prim_Context.h",
+        "include/prim_State.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00416184",
+          "source_name": "prim::Context::ReserveVertex",
+          "reference_label": "fn_00416184",
+          "cxx_symbol": "_ZN4prim7Context13ReserveVertexEi",
+          "retail_name": "prim::Context::ReserveVertex(int)",
+          "address": "0x00416184",
+          "size": 116,
+          "reference_assembly": "asm/retail/fn_00416184.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include --split_sections",
+      "function_count": 1
+    },
+    {
       "name": "prim/Context_SetColorMode",
       "slug": "prim_Context_SetColorMode",
       "state": "implemented",
@@ -75221,6 +77309,52 @@
       "function_count": 1
     },
     {
+      "name": "prim/State_CloseVertex",
+      "slug": "prim_State_CloseVertex",
+      "state": "implemented",
+      "source": "src/prim/State_CloseVertex.cpp",
+      "headers": [
+        "include/prim_State.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00415890",
+          "source_name": "prim::State::CloseVertex",
+          "reference_label": "fn_00415890",
+          "cxx_symbol": "_ZN4prim5State11CloseVertexEi",
+          "retail_name": "prim::State::CloseVertex(int)",
+          "address": "0x00415890",
+          "size": 44,
+          "reference_assembly": "asm/retail/fn_00415890.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include --split_sections",
+      "function_count": 1
+    },
+    {
+      "name": "prim/State_ReserveVertex",
+      "slug": "prim_State_ReserveVertex",
+      "state": "implemented",
+      "source": "src/prim/State_ReserveVertex.cpp",
+      "headers": [
+        "include/prim_State.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004158BC",
+          "source_name": "prim::State::ReserveVertex",
+          "reference_label": "fn_004158BC",
+          "cxx_symbol": "_ZN4prim5State13ReserveVertexEi",
+          "retail_name": "prim::State::ReserveVertex(int)",
+          "address": "0x004158BC",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_004158BC.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include --split_sections",
+      "function_count": 1
+    },
+    {
       "name": "prim/State_SortComp",
       "slug": "prim_State_SortComp",
       "state": "implemented",
@@ -75240,6 +77374,29 @@
           "reference_assembly": "asm/retail/fn_0011BCC0.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "prim/State_TransferVertex",
+      "slug": "prim_State_TransferVertex",
+      "state": "implemented",
+      "source": "src/prim/State_TransferVertex.cpp",
+      "headers": [
+        "include/prim_State.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004158DC",
+          "source_name": "prim::State::TransferVertex",
+          "reference_label": "fn_004158DC",
+          "cxx_symbol": "_ZN4prim5State14TransferVertexEPS0_",
+          "retail_name": "prim::State::TransferVertex(prim::State*)",
+          "address": "0x004158DC",
+          "size": 72,
+          "reference_assembly": "asm/retail/fn_004158DC.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include --split_sections",
       "function_count": 1
     },
     {
@@ -80384,35 +82541,22 @@
       "name": "AIOrder",
       "slug": "AIOrder",
       "state": "inventory",
-      "function_count": 28,
+      "function_count": 15,
       "function_labels": [
-        "fn_004C6954",
         "fn_004C69EC",
         "fn_004C6A8C",
-        "fn_004C6B34",
-        "fn_004C6B58",
         "fn_004C6B7C",
         "fn_004C721C",
-        "fn_004C72C8",
-        "fn_004C7360",
-        "fn_004C7388",
         "fn_004C73AC",
-        "fn_004C752C",
-        "fn_004C7560",
         "fn_004C7584",
         "fn_004C7780",
-        "fn_004C77F8",
         "fn_004C781C",
         "fn_004C7924",
         "fn_004C79CC",
         "fn_004C7B7C",
         "fn_004C7DD8",
-        "fn_004C7E6C",
-        "fn_004C7F04",
         "fn_004C7F54",
-        "fn_004C7FE8",
         "fn_004C8034",
-        "fn_004C80FC",
         "fn_004C8194"
       ]
     },
@@ -80420,17 +82564,14 @@
       "name": "AIThink",
       "slug": "AIThink",
       "state": "inventory",
-      "function_count": 104,
+      "function_count": 93,
       "function_labels": [
         "fn_004C829C",
         "fn_004C83F4",
-        "fn_004C8544",
         "fn_004C85A4",
         "fn_004C882C",
         "fn_004C8A80",
-        "fn_004C8DCC",
         "fn_004C8E10",
-        "fn_004C8EA0",
         "fn_004C8EF4",
         "fn_004C92A8",
         "fn_004C96B8",
@@ -80440,16 +82581,13 @@
         "fn_004C9F38",
         "fn_004CA140",
         "fn_004CA380",
-        "fn_004CA67C",
         "fn_004CA6D0",
         "fn_004CA8A4",
-        "fn_004CAB08",
         "fn_004CAB2C",
         "fn_004CAD94",
         "fn_004CAEFC",
         "fn_004CB124",
         "fn_004CB280",
-        "fn_004CB2D0",
         "fn_004CB328",
         "fn_004CB820",
         "fn_004CBB48",
@@ -80458,12 +82596,10 @@
         "fn_004CC0CC",
         "fn_004CC400",
         "fn_004CC684",
-        "fn_004CC818",
         "fn_004CC870",
         "fn_004CC978",
         "fn_004CCA98",
         "fn_004CCE34",
-        "fn_004CCFF4",
         "fn_004CD03C",
         "fn_004CD350",
         "fn_004CD6FC",
@@ -80496,7 +82632,6 @@
         "fn_004D1678",
         "fn_004D17A0",
         "fn_004D1908",
-        "fn_004D1C30",
         "fn_004D1C80",
         "fn_004D1F60",
         "fn_004D1FC4",
@@ -80512,7 +82647,6 @@
         "fn_004D3700",
         "fn_004D3748",
         "fn_004D397C",
-        "fn_004D4054",
         "fn_004D40B0",
         "fn_004D4430",
         "fn_004D4770",
@@ -80524,8 +82658,7 @@
         "fn_004D5A9C",
         "fn_004D6204",
         "fn_004D6208",
-        "fn_004D682C",
-        "fn_004D6C34"
+        "fn_004D682C"
       ]
     },
     {
@@ -83850,26 +85983,19 @@
       "name": "FaceInstance",
       "slug": "FaceInstance",
       "state": "inventory",
-      "function_count": 50,
+      "function_count": 41,
       "function_labels": [
         "fn_001AE05C",
         "fn_001AE290",
-        "fn_001AE688",
         "fn_001AE730",
-        "fn_001AE8D4",
         "fn_001AE90C",
         "fn_001AE958",
-        "fn_001AEC00",
         "fn_001AEC64",
         "fn_001AEE10",
-        "fn_001AF040",
-        "fn_001AF11C",
         "fn_001AF164",
         "fn_001AF3B4",
         "fn_001AF6F4",
-        "fn_001AF800",
         "fn_001AF8B0",
-        "fn_001AFA5C",
         "fn_001AFAB8",
         "fn_001AFB6C",
         "fn_001AFC00",
@@ -83877,12 +86003,10 @@
         "fn_001B014C",
         "fn_001B0338",
         "fn_001B03C0",
-        "fn_001B0454",
         "fn_001B0584",
         "fn_001B063C",
         "fn_001B0704",
         "fn_001B07D4",
-        "fn_001B0A38",
         "fn_001B0A88",
         "fn_001B0BEC",
         "fn_001B0C9C",
@@ -84798,22 +86922,14 @@
       "name": "GameConfigData",
       "slug": "GameConfigData",
       "state": "inventory",
-      "function_count": 14,
+      "function_count": 6,
       "function_labels": [
-        "fn_001D0374",
         "fn_001D0494",
         "fn_001D0548",
-        "fn_001D05E4",
-        "fn_001D0618",
         "fn_001D06DC",
         "fn_001D0778",
-        "fn_0041F490",
-        "fn_0041F5E8",
-        "fn_0041F874",
-        "fn_0041F92C",
         "fn_0050AAA0",
-        "fn_0050AC04",
-        "fn_0050AEA0"
+        "fn_0050AC04"
       ]
     },
     {
@@ -84987,15 +87103,12 @@
       "name": "GameFileMenuItem",
       "slug": "GameFileMenuItem",
       "state": "inventory",
-      "function_count": 8,
+      "function_count": 5,
       "function_labels": [
         "fn_001EC86C",
         "fn_001EC9DC",
-        "fn_001ED00C",
-        "fn_001ED05C",
         "fn_001ED0E0",
         "fn_001ED288",
-        "fn_001ED358",
         "fn_001ED3D8"
       ]
     },
@@ -89978,9 +92091,8 @@
       "name": "ResAcc",
       "slug": "ResAcc",
       "state": "inventory",
-      "function_count": 5,
+      "function_count": 4,
       "function_labels": [
-        "fn_0044B478",
         "fn_0044B4BC",
         "fn_0044B618",
         "fn_0044B8DC",
@@ -89991,18 +92103,14 @@
       "name": "ResAccessories",
       "slug": "ResAccessories",
       "state": "inventory",
-      "function_count": 11,
+      "function_count": 7,
       "function_labels": [
         "fn_001D4BD8",
         "fn_001D4C4C",
         "fn_001D4D18",
         "fn_001D4DD0",
-        "fn_001D4E24",
         "fn_001D4E7C",
-        "fn_001D4F90",
-        "fn_001D5064",
         "fn_001D50A8",
-        "fn_0050B34C",
         "fn_0050B3C4"
       ]
     },
@@ -92849,7 +94957,7 @@
       "name": "anonymous_namespace",
       "slug": "anonymous_namespace",
       "state": "inventory",
-      "function_count": 1269,
+      "function_count": 1228,
       "function_labels": [
         "fn_001040E8_alias4",
         "fn_00107FE8",
@@ -93624,71 +95732,30 @@
         "fn_003BA3B8",
         "fn_003BA408",
         "fn_003BA410",
-        "fn_003BA648",
-        "fn_003BA670",
-        "fn_003BA680",
         "fn_003BA698",
-        "fn_003BA6D4",
         "fn_003BA714",
         "fn_003BA848",
-        "fn_003BA88C",
         "fn_003BA8B8",
         "fn_003BA944",
         "fn_003BA98C",
         "fn_003BA9B8",
         "fn_003BA9C4",
-        "fn_003BAA40",
         "fn_003BAA7C",
         "fn_003BAAC0",
-        "fn_003BAD04",
         "fn_003BAD1C",
-        "fn_003BAD64",
         "fn_003BADBC",
-        "fn_003BADF4",
-        "fn_003BAE1C",
-        "fn_003BAE4C",
         "fn_003BAE74",
-        "fn_003BAE78",
-        "fn_003BAEA0",
-        "fn_003BAED0",
-        "fn_003BAEEC",
-        "fn_003BAF00",
         "fn_003BAF40",
-        "fn_003BAF44",
-        "fn_003BAF6C",
-        "fn_003BAF9C",
         "fn_003BAFC0",
         "fn_003BB020",
-        "fn_003BB024",
-        "fn_003BB038",
-        "fn_003BB058",
-        "fn_003BB078",
-        "fn_003BB0CC",
         "fn_003BB110",
-        "fn_003BB114",
-        "fn_003BB128",
-        "fn_003BB148",
-        "fn_003BB168",
-        "fn_003BB1BC",
         "fn_003BB200",
-        "fn_003BB204",
-        "fn_003BB22C",
-        "fn_003BB25C",
-        "fn_003BB280",
         "fn_003BB2B0",
         "fn_003BB2F8",
-        "fn_003BB2FC",
-        "fn_003BB324",
-        "fn_003BB354",
         "fn_003BB374",
-        "fn_003BB378",
-        "fn_003BB3A0",
-        "fn_003BB3D0",
         "fn_003BB3F4",
         "fn_003BB400",
         "fn_003BB444",
-        "fn_003BB728",
-        "fn_003BB740",
         "fn_003BB758",
         "fn_003BB810",
         "fn_003BBFBC",
@@ -94152,7 +96219,7 @@
       "name": "castle",
       "slug": "castle_36e473c8",
       "state": "inventory",
-      "function_count": 2381,
+      "function_count": 2376,
       "function_labels": [
         "fn_00105020",
         "fn_00108960",
@@ -94577,16 +96644,13 @@
         "fn_0045C4B0",
         "fn_0045C51C",
         "fn_0045C5DC",
-        "fn_0045C69C",
         "fn_0045C7E4",
-        "fn_0045CBE4",
         "fn_0045CBF8",
         "fn_0045CC00",
         "fn_0045CC34",
         "fn_0045CC3C",
         "fn_0045CCB8",
         "fn_0045CE0C",
-        "fn_0045CFA0",
         "fn_0045CFC0",
         "fn_0045D414",
         "fn_0045D438",
@@ -95670,10 +97734,8 @@
         "fn_00480270",
         "fn_0048031C",
         "fn_004803E8",
-        "fn_004803F8",
         "fn_00480538",
         "fn_004805F8",
-        "fn_004806A0",
         "fn_004806C0",
         "fn_004806D0",
         "fn_00480880",
@@ -99633,7 +101695,7 @@
       "name": "map",
       "slug": "map_37745ed7",
       "state": "inventory",
-      "function_count": 1488,
+      "function_count": 1487,
       "function_labels": [
         "fn_00176E20",
         "fn_0017AB50",
@@ -99774,7 +101836,6 @@
         "fn_003509A0",
         "fn_00350CA4",
         "fn_00350D08",
-        "fn_00350D84",
         "fn_00350DA0",
         "fn_00350E8C",
         "fn_00351810",
@@ -107906,7 +109967,7 @@
       "name": "prim",
       "slug": "prim",
       "state": "inventory",
-      "function_count": 97,
+      "function_count": 93,
       "function_labels": [
         "fn_00108BE4",
         "fn_00108DF8",
@@ -107955,9 +110016,6 @@
         "fn_00415864",
         "fn_00415878",
         "fn_00415888",
-        "fn_00415890",
-        "fn_004158BC",
-        "fn_004158DC",
         "fn_00415924",
         "fn_004159A4",
         "fn_00415C58",
@@ -107969,7 +110027,6 @@
         "fn_00415F84",
         "fn_00416014",
         "fn_004160DC",
-        "fn_00416184",
         "fn_004161F8",
         "fn_00416284",
         "fn_00416320",
@@ -108011,7 +110068,7 @@
       "name": "runtime",
       "slug": "runtime",
       "state": "inventory",
-      "function_count": 1007,
+      "function_count": 1003,
       "function_labels": [
         "fn_00100048",
         "fn_001002EC",
@@ -108501,7 +110558,6 @@
         "fn_005875E8",
         "fn_005875FC",
         "fn_00587780",
-        "fn_005883A0",
         "fn_00588D84",
         "fn_0058A048",
         "fn_0058D308",
@@ -108523,7 +110579,6 @@
         "fn_0058F400",
         "fn_005940BC",
         "fn_00594368",
-        "fn_00594CF4",
         "fn_00596734",
         "fn_00596C38",
         "fn_00596DA0",
@@ -108558,7 +110613,6 @@
         "fn_0059EA0C",
         "fn_0059EB18",
         "fn_005A0544",
-        "fn_005A1EB0",
         "fn_005A29A0",
         "fn_005A29D8",
         "fn_005A2A10",
@@ -108670,7 +110724,6 @@
         "fn_005B6774",
         "fn_005B67AC",
         "fn_005B67E4",
-        "fn_005B6DE0",
         "fn_005B7610",
         "fn_005B7648",
         "fn_005B7680",

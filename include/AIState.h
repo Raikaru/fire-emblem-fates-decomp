@@ -6,9 +6,7 @@ struct AIOrder;
 struct AIThink;
 
 struct AIStateRoot {
-    unsigned char pad00[8];
-    unsigned char unk08;   // 0x08: 1 for the simpler behaviour, see IsClever
-    unsigned char pad09[7];
+    unsigned char pad00[0x10];
     AIOrder *order;        // 0x10
     AIThink *think;        // 0x14
     int *unk18;            // 0x18

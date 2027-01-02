@@ -164,6 +164,117 @@ def separate_type_information(path: Path) -> None:
     path.write_bytes(data)
 
 
+def separate_vtables(path: Path) -> None:
+    """Give the vtables at the end of ``.constdata`` sections of their own.
+
+    ARMCC puts the vtables of classes in an anonymous namespace after the
+    constants of the file. In a file that is not complete yet, the constants of
+    the missing functions lie between the two in retail, so they have to be
+    placed separately. The names are the ones ARMCC gives shared classes.
+    """
+    data = bytearray(path.read_bytes())
+    table = struct.unpack_from("<I", data, 32)[0]
+    count, names_index = struct.unpack_from("<HH", data, 48)
+    headers = [
+        list(struct.unpack_from("<10I", data, table + 40 * index))
+        for index in range(count)
+    ]
+
+    def text_at(section: int, offset: int) -> bytes:
+        start = headers[section][4] + offset
+        return bytes(data[start : data.index(b"\0", start)])
+
+    symtab = next(index for index, header in enumerate(headers) if header[1] == 2)
+    symbols = [
+        struct.unpack_from("<IIIBBH", data, headers[symtab][4] + 16 * index)
+        for index in range(headers[symtab][5] // 16)
+    ]
+    # (start, size, symbol index, name) of each vtable, by section
+    vtables: dict[int, list[tuple[int, int, int, bytes]]] = {}
+    for index, (name, value, size, _, _, section) in enumerate(symbols):
+        symbol = text_at(headers[symtab][6], name)
+        if (
+            symbol.startswith(b"_ZTV")
+            and 0 < section < count
+            and text_at(names_index, headers[section][0]) == b".constdata"
+        ):
+            vtables.setdefault(section, []).append((value, size, index, symbol))
+
+    strings = bytearray(
+        data[headers[names_index][4] : headers[names_index][4] + headers[names_index][5]]
+    )
+    moved: dict[int, list[tuple[int, int, int]]] = {}
+    for section, entries in vtables.items():
+        end = headers[section][5]
+        for start, size, index, symbol in sorted(entries, reverse=True):
+            if start + size != end or start == 0:
+                break
+            end = start
+            moved.setdefault(section, []).append((start, size, index))
+            content = data[headers[section][4] + start :][:size]
+            data += bytes(-len(data) % 4)
+            target = len(headers)
+            header = list(headers[section])
+            header[0], header[4], header[5] = len(strings), len(data), size
+            strings += b".constdata_" + symbol + b"\0"
+            headers.append(header)
+            data += content
+            struct.pack_into(
+                "<I", data, headers[symtab][4] + 16 * index + 4, 0
+            )
+            struct.pack_into(
+                "<H", data, headers[symtab][4] + 16 * index + 14, target
+            )
+            for relocations in [h for h in headers if h[1] == 9 and h[7] == section]:
+                first = relocations[4]
+                entries_all = [
+                    struct.unpack_from("<II", data, first + offset)
+                    for offset in range(0, relocations[5], 8)
+                ]
+                keep = [e for e in entries_all if not start <= e[0] < start + size]
+                take = [e for e in entries_all if start <= e[0] < start + size]
+                for position, entry in enumerate(keep):
+                    struct.pack_into("<II", data, first + 8 * position, *entry)
+                relocations[5] = 8 * len(keep)
+                if take:
+                    header = list(relocations)
+                    header[0], header[4], header[5], header[7] = (
+                        len(strings),
+                        len(data),
+                        8 * len(take),
+                        target,
+                    )
+                    strings += b".rel.constdata_" + symbol + b"\0"
+                    for offset, info in take:
+                        data += struct.pack("<II", offset - start, info)
+                    headers.append(header)
+        headers[section][5] = end
+    if not moved:
+        return
+    # ARMCC refers to a vtable as the section plus an offset.
+    for relocations in [h for h in headers if h[1] == 9]:
+        for position in range(relocations[4], relocations[4] + relocations[5], 8):
+            offset, info = struct.unpack_from("<II", data, position)
+            _, value, _, kind, _, section = symbols[info >> 8]
+            if kind & 15 != 3 or section not in moved or info & 255 != 2:
+                continue
+            place = headers[relocations[7]][4] + offset
+            addend = struct.unpack_from("<I", data, place)[0]
+            for start, size, index in moved[section]:
+                if start <= addend < start + size:
+                    struct.pack_into("<I", data, place, addend - start)
+                    struct.pack_into("<I", data, position + 4, index << 8 | 2)
+    data += bytes(-len(data) % 4)
+    headers[names_index][4], headers[names_index][5] = len(data), len(strings)
+    data += strings
+    data += bytes(-len(data) % 4)
+    struct.pack_into("<I", data, 32, len(data))
+    struct.pack_into("<H", data, 48, len(headers))
+    for header in headers:
+        data += struct.pack("<10I", *header)
+    path.write_bytes(data)
+
+
 def merge_function_sections(path: Path) -> None:
     """Join the per-function sections of a ``--split_sections`` object.
 
@@ -175,6 +286,7 @@ def merge_function_sections(path: Path) -> None:
     if not re.search(rb"(?:\0|\.rel)i\.\w", path.read_bytes()):
         return
     separate_type_information(path)
+    separate_vtables(path)
     linker = shutil.which("arm-none-eabi-ld")
     if linker is None:
         raise RuntimeError("arm-none-eabi-ld is required for --split_sections units")
