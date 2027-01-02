@@ -9,6 +9,7 @@ struct UnitPool {
     static Unit *GetDirect(int index);
     static Force *GetForce(int type);
     static Unit *GetPlayer(void);
+    static Unit *GetFromPerson(const Person *person);
 };
 
 struct UnitPoolState {

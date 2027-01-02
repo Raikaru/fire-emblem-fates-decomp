@@ -133,6 +133,8 @@ struct Unit {
     bool IsDontAttack(const Unit *unit, bool check) const;
     bool IsEquipSkill(short index) const;
     bool IsInvisible(void) const;
+    int GetRelianceLevel(const Unit *unit) const;
+    int GetRelianceScoreForUnitStatus(const Unit *unit) const;
 };
 
 // UnitPool::Get (0x004F6174) steps by 0x140 bytes per unit.

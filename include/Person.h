@@ -4,9 +4,13 @@
 struct Stream;
 
 struct Person {
-    unsigned char pad00[0x24];
+    unsigned char pad00[0x08];
+    char *unk08;       // 0x08: identifier text at unk08 + 4
+    unsigned char pad0C[0x24 - 0x0C];
     unsigned short id;  // 0x24
 
+    bool IsDownload(void) const;
+    bool IsPlayer(void) const;
 
     static Person *Get(const char *pid);
     static Person *Get(unsigned short id);

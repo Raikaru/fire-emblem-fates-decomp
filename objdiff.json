@@ -14814,6 +14814,15 @@
       "base_path": "build/tu-base/files_Arena.o"
     },
     {
+      "name": "files/ArenaSequence",
+      "target_path": "build/tu-targets/files_ArenaSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_ArenaSequence.o"
+    },
+    {
       "name": "files/Article",
       "target_path": "build/tu-targets/files_Article.o",
       "metadata": {
@@ -15606,6 +15615,15 @@
       "base_path": "build/tu-base/files_CastleInformal.o"
     },
     {
+      "name": "files/CastleLinkAppBonusMenu",
+      "target_path": "build/tu-targets/files_CastleLinkAppBonusMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CastleLinkAppBonusMenu.o"
+    },
+    {
       "name": "files/CastleLinkButlerMenu",
       "target_path": "build/tu-targets/files_CastleLinkButlerMenu.o",
       "metadata": {
@@ -15624,6 +15642,24 @@
       "base_path": "build/tu-base/files_CastleLinkConfigMenu.o"
     },
     {
+      "name": "files/CastleLinkMyTeamMenu",
+      "target_path": "build/tu-targets/files_CastleLinkMyTeamMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CastleLinkMyTeamMenu.o"
+    },
+    {
+      "name": "files/CastleLinkRecvBoxMenu",
+      "target_path": "build/tu-targets/files_CastleLinkRecvBoxMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CastleLinkRecvBoxMenu.o"
+    },
+    {
       "name": "files/CastleLowerDrawer",
       "target_path": "build/tu-targets/files_CastleLowerDrawer.o",
       "metadata": {
@@ -15631,6 +15667,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/files_CastleLowerDrawer.o"
+    },
+    {
+      "name": "files/CastleMainSeq",
+      "target_path": "build/tu-targets/files_CastleMainSeq.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CastleMainSeq.o"
     },
     {
       "name": "files/CastleMainSeqDrawer",
@@ -15813,6 +15858,15 @@
       "base_path": "build/tu-base/files_CastleUtilEvent.o"
     },
     {
+      "name": "files/CastleUtilLink",
+      "target_path": "build/tu-targets/files_CastleUtilLink.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CastleUtilLink.o"
+    },
+    {
       "name": "files/CastleUtilLower",
       "target_path": "build/tu-targets/files_CastleUtilLower.o",
       "metadata": {
@@ -15892,6 +15946,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/files_ChapterTitleSequence.o"
+    },
+    {
+      "name": "files/ClassChangeSequence",
+      "target_path": "build/tu-targets/files_ClassChangeSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_ClassChangeSequence.o"
     },
     {
       "name": "files/Clone",
@@ -16272,6 +16335,15 @@
       "base_path": "build/tu-base/files_DualSupportCalculator.o"
     },
     {
+      "name": "files/EditCardMenu",
+      "target_path": "build/tu-targets/files_EditCardMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_EditCardMenu.o"
+    },
+    {
       "name": "files/EditMenu",
       "target_path": "build/tu-targets/files_EditMenu.o",
       "metadata": {
@@ -16279,6 +16351,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/files_EditMenu.o"
+    },
+    {
+      "name": "files/EditMessageMenu",
+      "target_path": "build/tu-targets/files_EditMessageMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_EditMessageMenu.o"
     },
     {
       "name": "files/EditingGrid",
@@ -16983,6 +17064,15 @@
       "base_path": "build/tu-base/files_GameAlarm.o"
     },
     {
+      "name": "files/GameBackup",
+      "target_path": "build/tu-targets/files_GameBackup.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GameBackup.o"
+    },
+    {
       "name": "files/GameBackupHeader",
       "target_path": "build/tu-targets/files_GameBackupHeader.o",
       "metadata": {
@@ -17595,6 +17685,15 @@
       "base_path": "build/tu-base/files_GroupMenu.o"
     },
     {
+      "name": "files/GrowSequence",
+      "target_path": "build/tu-targets/files_GrowSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_GrowSequence.o"
+    },
+    {
       "name": "files/GrowWindow",
       "target_path": "build/tu-targets/files_GrowWindow.o",
       "metadata": {
@@ -17802,6 +17901,15 @@
       "base_path": "build/tu-base/files_JoinSequence.o"
     },
     {
+      "name": "files/JukeBox",
+      "target_path": "build/tu-targets/files_JukeBox.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_JukeBox.o"
+    },
+    {
       "name": "files/Kaneko",
       "target_path": "build/tu-targets/files_Kaneko.o",
       "metadata": {
@@ -17935,6 +18043,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/files_LinkCastleDataHolder.o"
+    },
+    {
+      "name": "files/LinkCastleDataStore",
+      "target_path": "build/tu-targets/files_LinkCastleDataStore.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkCastleDataStore.o"
     },
     {
       "name": "files/LinkCastleDataStoreCache",
@@ -18081,6 +18198,15 @@
       "base_path": "build/tu-base/files_LinkCecSeq.o"
     },
     {
+      "name": "files/LinkContentsMenu",
+      "target_path": "build/tu-targets/files_LinkContentsMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkContentsMenu.o"
+    },
+    {
       "name": "files/LinkEcManagementAppData",
       "target_path": "build/tu-targets/files_LinkEcManagementAppData.o",
       "metadata": {
@@ -18124,6 +18250,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/files_LinkEcManagementRedownloadSequence.o"
+    },
+    {
+      "name": "files/LinkEcManagementSequence",
+      "target_path": "build/tu-targets/files_LinkEcManagementSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkEcManagementSequence.o"
     },
     {
       "name": "files/LinkEcPlayContentsMenu",
@@ -18612,6 +18747,15 @@
       "base_path": "build/tu-base/files_Lottery.o"
     },
     {
+      "name": "files/LotterySequence",
+      "target_path": "build/tu-targets/files_LotterySequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LotterySequence.o"
+    },
+    {
       "name": "files/MagicCardShopSequence",
       "target_path": "build/tu-targets/files_MagicCardShopSequence.o",
       "metadata": {
@@ -18646,6 +18790,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/files_Map.o"
+    },
+    {
+      "name": "files/MapActor",
+      "target_path": "build/tu-targets/files_MapActor.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapActor.o"
     },
     {
       "name": "files/MapBattleCalculator",
@@ -19042,6 +19195,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/files_MapSequenceFixed.o"
+    },
+    {
+      "name": "files/MapSequenceHelper",
+      "target_path": "build/tu-targets/files_MapSequenceHelper.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapSequenceHelper.o"
     },
     {
       "name": "files/MapSequenceInformal",
@@ -20887,6 +21049,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/files_UnitFamily.o"
+    },
+    {
+      "name": "files/UnitIconViewer",
+      "target_path": "build/tu-targets/files_UnitIconViewer.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_UnitIconViewer.o"
     },
     {
       "name": "files/UnitIdentifier",

@@ -1,11 +1,19 @@
 #ifndef FATES_CASTLE_MISC_ACCESSORS_H
 #define FATES_CASTLE_MISC_ACCESSORS_H
 
+struct Person;
+
+namespace castle {
+struct People;
+}
+
 struct Castle {
     struct Data {
         unsigned char padding;
         unsigned char type;              // 0x01
-        unsigned char pad02[0x159 - 2];
+        unsigned char pad02[0x0c - 2];
+        castle::People *people;          // 0x0c
+        unsigned char pad10[0x159 - 0x10];
         unsigned char unk159;            // 0x159: how a guest's visit went
     };
 

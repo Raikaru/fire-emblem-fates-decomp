@@ -74455,6 +74455,545 @@
         }
       ],
       "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "files/ArenaSequence",
+      "slug": "files_ArenaSequence",
+      "state": "implemented",
+      "source": "src/files/ArenaSequence.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/GameSoundArchive.h",
+        "include/StructData.h",
+        "include/CastleSound.h",
+        "include/Fade.h",
+        "include/Proc.h",
+        "include/ProcInst.h",
+        "include/battle_dialog.h",
+        "include/castle_cut_functions.h",
+        "include/map_sound_functions.h",
+        "include/Unit.h",
+        "include/Person.h",
+        "include/UnitPool.h",
+        "include/CounterScene.h",
+        "include/castle_CastleTalkFactory.h",
+        "include/castle_misc_accessors.h",
+        "include/NextLayoutMethods3.h",
+        "include/PackageFile.h",
+        "include/TalkUtil.h",
+        "include/std_nothrow.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003B6B4C",
+          "source_name": "anonymous_namespace::ProcArenaSequence::CreateOtherMess(void)",
+          "reference_label": "anonymous_namespace_ProcArenaSequence_CreateOtherMess",
+          "cxx_symbol": "_ZN41_GLOBAL__N__17_ArenaSequence_cpp_0000000017ProcArenaSequence15CreateOtherMessEv",
+          "retail_name": "anonymous_namespace::ProcArenaSequence::CreateOtherMess(void)",
+          "address": "0x003B6B4C",
+          "size": 228,
+          "reference_assembly": "asm/retail/fn_003B6B4C.s"
+        },
+        {
+          "label": "fn_00575AAC",
+          "source_name": "__sti___17_ArenaSequence_cpp",
+          "reference_label": "__sti___17_ArenaSequence_cpp",
+          "cxx_symbol": "__sti___17_ArenaSequence_cpp",
+          "retail_name": "__sti___17_ArenaSequence_cpp",
+          "address": "0x00575AAC",
+          "size": 2972,
+          "reference_assembly": "asm/retail/fn_00575AAC.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "files/LotterySequence",
+      "slug": "files_LotterySequence",
+      "state": "implemented",
+      "source": "src/files/LotterySequence.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/GameSoundArchive.h",
+        "include/StructData.h",
+        "include/CastleSound.h",
+        "include/Fade.h",
+        "include/ProcInst.h",
+        "include/Unit.h",
+        "include/Person.h",
+        "include/UnitPool.h",
+        "include/castle_cut_functions.h",
+        "include/castle_CastleTalkFactory.h",
+        "include/castle_misc_accessors.h",
+        "include/NextLayoutMethods3.h",
+        "include/PackageFile.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003C61B0",
+          "source_name": "anonymous_namespace::ProcSequence::Initialize(void)",
+          "reference_label": "anonymous_namespace_ProcSequence_Initialize",
+          "cxx_symbol": "_ZN43_GLOBAL__N__19_LotterySequence_cpp_0000000012ProcSequence10InitializeEv",
+          "retail_name": "anonymous_namespace::ProcSequence::Initialize(void)",
+          "address": "0x003C61B0",
+          "size": 220,
+          "reference_assembly": "asm/retail/fn_003C61B0.s"
+        },
+        {
+          "label": "fn_0058AF04",
+          "source_name": "__sti___19_LotterySequence_cpp",
+          "reference_label": "__sti___19_LotterySequence_cpp",
+          "cxx_symbol": "__sti___19_LotterySequence_cpp",
+          "retail_name": "__sti___19_LotterySequence_cpp",
+          "address": "0x0058AF04",
+          "size": 1388,
+          "reference_assembly": "asm/retail/fn_0058AF04.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "files/JukeBox",
+      "slug": "files_JukeBox",
+      "state": "implemented",
+      "source": "src/files/JukeBox.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/GameSoundArchive.h",
+        "include/StructData.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00550958",
+          "source_name": "__sti___11_JukeBox_cpp",
+          "reference_label": "__sti___11_JukeBox_cpp",
+          "cxx_symbol": "__sti___11_JukeBox_cpp",
+          "retail_name": "__sti___11_JukeBox_cpp",
+          "address": "0x00550958",
+          "size": 512,
+          "reference_assembly": "asm/retail/fn_00550958.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "files/MapActor",
+      "slug": "files_MapActor",
+      "state": "implemented",
+      "source": "src/files/MapActor.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/GameSoundArchive.h",
+        "include/ProcInst.h",
+        "include/Vec3.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00554FA0",
+          "source_name": "__sti___12_MapActor_cpp",
+          "reference_label": "__sti___12_MapActor_cpp",
+          "cxx_symbol": "__sti___12_MapActor_cpp",
+          "retail_name": "__sti___12_MapActor_cpp",
+          "address": "0x00554FA0",
+          "size": 816,
+          "reference_assembly": "asm/retail/fn_00554FA0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "files/GameBackup",
+      "slug": "files_GameBackup",
+      "state": "implemented",
+      "source": "src/files/GameBackup.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/GameSoundArchive.h",
+        "include/Backup_functions.h",
+        "include/ProcInst.h",
+        "include/SystemMessageCaller.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0055EEC0",
+          "source_name": "__sti___14_GameBackup_cpp",
+          "reference_label": "__sti___14_GameBackup_cpp",
+          "cxx_symbol": "__sti___14_GameBackup_cpp",
+          "retail_name": "__sti___14_GameBackup_cpp",
+          "address": "0x0055EEC0",
+          "size": 2484,
+          "reference_assembly": "asm/retail/fn_0055EEC0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "files/EditCardMenu",
+      "slug": "files_EditCardMenu",
+      "state": "implemented",
+      "source": "src/files/EditCardMenu.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/StructData.h",
+        "include/BasicMenuPosition.h",
+        "include/ProcInst.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0056FA3C",
+          "source_name": "__sti___16_EditCardMenu_cpp",
+          "reference_label": "__sti___16_EditCardMenu_cpp",
+          "cxx_symbol": "__sti___16_EditCardMenu_cpp",
+          "retail_name": "__sti___16_EditCardMenu_cpp",
+          "address": "0x0056FA3C",
+          "size": 584,
+          "reference_assembly": "asm/retail/fn_0056FA3C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "files/GrowSequence",
+      "slug": "files_GrowSequence",
+      "state": "implemented",
+      "source": "src/files/GrowSequence.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/UnitSharedConstants.h",
+        "include/GameSoundArchive.h",
+        "include/GameSkipSequenceHelper.h",
+        "include/GrowSequence.h",
+        "include/ProcBattleInfo.h",
+        "include/ProcInst.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00570F64",
+          "source_name": "__sti___16_GrowSequence_cpp",
+          "reference_label": "__sti___16_GrowSequence_cpp",
+          "cxx_symbol": "__sti___16_GrowSequence_cpp",
+          "retail_name": "__sti___16_GrowSequence_cpp",
+          "address": "0x00570F64",
+          "size": 1316,
+          "reference_assembly": "asm/retail/fn_00570F64.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "files/CastleMainSeq",
+      "slug": "files_CastleMainSeq",
+      "state": "implemented",
+      "source": "src/files/CastleMainSeq.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/GameSoundArchive.h",
+        "include/nn_math_VEC2.h",
+        "include/StructData.h",
+        "include/ProcInst.h",
+        "include/Fade.h",
+        "include/Proc.h",
+        "include/CastleSound.h",
+        "include/castle_CastleSeq.h",
+        "include/castle_MainSeqDrawer.h",
+        "include/castle_DataStoreFinalizeSequence.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00576E80",
+          "source_name": "__sti___17_CastleMainSeq_cpp",
+          "reference_label": "__sti___17_CastleMainSeq_cpp",
+          "cxx_symbol": "__sti___17_CastleMainSeq_cpp",
+          "retail_name": "__sti___17_CastleMainSeq_cpp",
+          "address": "0x00576E80",
+          "size": 4448,
+          "reference_assembly": "asm/retail/fn_00576E80.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "files/CastleUtilLink",
+      "slug": "files_CastleUtilLink",
+      "state": "implemented",
+      "source": "src/files/CastleUtilLink.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/StructData.h",
+        "include/ProcInst.h",
+        "include/castle_DataStoreFinalizeSequence.h",
+        "include/castle_SeqCheckProfanity.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0057F7D0",
+          "source_name": "__sti___18_CastleUtilLink_cpp",
+          "reference_label": "__sti___18_CastleUtilLink_cpp",
+          "cxx_symbol": "__sti___18_CastleUtilLink_cpp",
+          "retail_name": "__sti___18_CastleUtilLink_cpp",
+          "address": "0x0057F7D0",
+          "size": 568,
+          "reference_assembly": "asm/retail/fn_0057F7D0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "files/UnitIconViewer",
+      "slug": "files_UnitIconViewer",
+      "state": "implemented",
+      "source": "src/files/UnitIconViewer.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/Fade.h",
+        "include/ProcInst.h",
+        "include/UnitIconViewer.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00586AC8",
+          "source_name": "__sti___18_UnitIconViewer_cpp",
+          "reference_label": "__sti___18_UnitIconViewer_cpp",
+          "cxx_symbol": "__sti___18_UnitIconViewer_cpp",
+          "retail_name": "__sti___18_UnitIconViewer_cpp",
+          "address": "0x00586AC8",
+          "size": 672,
+          "reference_assembly": "asm/retail/fn_00586AC8.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "files/EditMessageMenu",
+      "slug": "files_EditMessageMenu",
+      "state": "implemented",
+      "source": "src/files/EditMessageMenu.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/StructData.h",
+        "include/BasicMenuPosition.h",
+        "include/ProcInst.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0058909C",
+          "source_name": "__sti___19_EditMessageMenu_cpp",
+          "reference_label": "__sti___19_EditMessageMenu_cpp",
+          "cxx_symbol": "__sti___19_EditMessageMenu_cpp",
+          "retail_name": "__sti___19_EditMessageMenu_cpp",
+          "address": "0x0058909C",
+          "size": 604,
+          "reference_assembly": "asm/retail/fn_0058909C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "files/LinkContentsMenu",
+      "slug": "files_LinkContentsMenu",
+      "state": "implemented",
+      "source": "src/files/LinkContentsMenu.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/GameSoundArchive.h",
+        "include/BasicMenuPosition.h",
+        "include/Fade.h",
+        "include/ProcInst.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00593988",
+          "source_name": "__sti___20_LinkContentsMenu_cpp",
+          "reference_label": "__sti___20_LinkContentsMenu_cpp",
+          "cxx_symbol": "__sti___20_LinkContentsMenu_cpp",
+          "retail_name": "__sti___20_LinkContentsMenu_cpp",
+          "address": "0x00593988",
+          "size": 1228,
+          "reference_assembly": "asm/retail/fn_00593988.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "files/MapSequenceHelper",
+      "slug": "files_MapSequenceHelper",
+      "state": "implemented",
+      "source": "src/files/MapSequenceHelper.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/StructData.h",
+        "include/GameSkipSequenceHelper.h",
+        "include/ProcInst.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0059D7F8",
+          "source_name": "__sti___21_MapSequenceHelper_cpp",
+          "reference_label": "__sti___21_MapSequenceHelper_cpp",
+          "cxx_symbol": "__sti___21_MapSequenceHelper_cpp",
+          "retail_name": "__sti___21_MapSequenceHelper_cpp",
+          "address": "0x0059D7F8",
+          "size": 1312,
+          "reference_assembly": "asm/retail/fn_0059D7F8.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "files/ClassChangeSequence",
+      "slug": "files_ClassChangeSequence",
+      "state": "implemented",
+      "source": "src/files/ClassChangeSequence.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/UnitSharedConstants.h",
+        "include/GameSoundArchive.h",
+        "include/BattleUtil.h",
+        "include/CutSceneController.h",
+        "include/Fade.h",
+        "include/Proc.h",
+        "include/ProcInst.h",
+        "include/Sound.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_005A382C",
+          "source_name": "__sti___23_ClassChangeSequence_cpp",
+          "reference_label": "__sti___23_ClassChangeSequence_cpp",
+          "cxx_symbol": "__sti___23_ClassChangeSequence_cpp",
+          "retail_name": "__sti___23_ClassChangeSequence_cpp",
+          "address": "0x005A382C",
+          "size": 1280,
+          "reference_assembly": "asm/retail/fn_005A382C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "files/LinkCastleDataStore",
+      "slug": "files_LinkCastleDataStore",
+      "state": "implemented",
+      "source": "src/files/LinkCastleDataStore.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/nn_fnd_TimeSpan.h",
+        "include/ProcInst.h",
+        "include/link_AutoConnect.h",
+        "include/link_NexDataStore.h",
+        "include/link_NexGameServer.h",
+        "include/link_NexPiaErrorHandling.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_005A4598",
+          "source_name": "__sti___23_LinkCastleDataStore_cpp",
+          "reference_label": "__sti___23_LinkCastleDataStore_cpp",
+          "cxx_symbol": "__sti___23_LinkCastleDataStore_cpp",
+          "retail_name": "__sti___23_LinkCastleDataStore_cpp",
+          "address": "0x005A4598",
+          "size": 3008,
+          "reference_assembly": "asm/retail/fn_005A4598.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "files/CastleLinkMyTeamMenu",
+      "slug": "files_CastleLinkMyTeamMenu",
+      "state": "implemented",
+      "source": "src/files/CastleLinkMyTeamMenu.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/StructData.h",
+        "include/BasicMenuPosition.h",
+        "include/Fade.h",
+        "include/ProcInst.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_005A6D7C",
+          "source_name": "__sti___24_CastleLinkMyTeamMenu_cpp",
+          "reference_label": "__sti___24_CastleLinkMyTeamMenu_cpp",
+          "cxx_symbol": "__sti___24_CastleLinkMyTeamMenu_cpp",
+          "retail_name": "__sti___24_CastleLinkMyTeamMenu_cpp",
+          "address": "0x005A6D7C",
+          "size": 596,
+          "reference_assembly": "asm/retail/fn_005A6D7C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "files/CastleLinkRecvBoxMenu",
+      "slug": "files_CastleLinkRecvBoxMenu",
+      "state": "implemented",
+      "source": "src/files/CastleLinkRecvBoxMenu.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/StructData.h",
+        "include/BasicMenuPosition.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_005AA0A4",
+          "source_name": "__sti___25_CastleLinkRecvBoxMenu_cpp",
+          "reference_label": "__sti___25_CastleLinkRecvBoxMenu_cpp",
+          "cxx_symbol": "__sti___25_CastleLinkRecvBoxMenu_cpp",
+          "retail_name": "__sti___25_CastleLinkRecvBoxMenu_cpp",
+          "address": "0x005AA0A4",
+          "size": 400,
+          "reference_assembly": "asm/retail/fn_005AA0A4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "files/CastleLinkAppBonusMenu",
+      "slug": "files_CastleLinkAppBonusMenu",
+      "state": "implemented",
+      "source": "src/files/CastleLinkAppBonusMenu.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/StructData.h",
+        "include/BasicMenuPosition.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_005AE60C",
+          "source_name": "__sti___26_CastleLinkAppBonusMenu_cpp",
+          "reference_label": "__sti___26_CastleLinkAppBonusMenu_cpp",
+          "cxx_symbol": "__sti___26_CastleLinkAppBonusMenu_cpp",
+          "retail_name": "__sti___26_CastleLinkAppBonusMenu_cpp",
+          "address": "0x005AE60C",
+          "size": 400,
+          "reference_assembly": "asm/retail/fn_005AE60C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "files/LinkEcManagementSequence",
+      "slug": "files_LinkEcManagementSequence",
+      "state": "implemented",
+      "source": "src/files/LinkEcManagementSequence.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/BasicMenuPosition.h",
+        "include/ProcInst.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_005B3ED0",
+          "source_name": "__sti___28_LinkEcManagementSequence_cpp",
+          "reference_label": "__sti___28_LinkEcManagementSequence_cpp",
+          "cxx_symbol": "__sti___28_LinkEcManagementSequence_cpp",
+          "retail_name": "__sti___28_LinkEcManagementSequence_cpp",
+          "address": "0x005B3ED0",
+          "size": 1224,
+          "reference_assembly": "asm/retail/fn_005B3ED0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
     }
   ]
 }

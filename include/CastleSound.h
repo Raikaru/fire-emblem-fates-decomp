@@ -9,6 +9,7 @@ struct CastleSound {
     static const char *GetEnvName(void);
     static void Play(void);
     static void Stop(void);
+    static void StopMainBGM(void);
 };
 }
 

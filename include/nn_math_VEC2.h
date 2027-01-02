@@ -10,6 +10,11 @@ struct VEC2 {
 
     VEC2(void) {}
     VEC2(float x_, float y_) : x(x_), y(y_) {}
+
+    static const VEC2 &Zero(void) {
+        static const VEC2 zero(0.0f, 0.0f);
+        return zero;
+    }
 };
 
 }  // namespace math
