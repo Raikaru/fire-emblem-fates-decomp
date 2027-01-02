@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 3881,
-  "translation_unit_count": 4675,
+  "implemented_function_count": 3982,
+  "translation_unit_count": 4759,
   "translation_units": [
     {
       "name": "AABB_Add",
@@ -796,14 +796,15 @@
       "state": "implemented",
       "source": "src/AIValue_GetJob.cpp",
       "headers": [
-        "include/ai_AIValue.h"
+        "include/AIValue.h",
+        "include/Job.h"
       ],
       "functions": [
         {
           "label": "fn_00543E3C",
-          "source_name": "ai::AIValue::GetJob",
+          "source_name": "AIValue::GetJob",
           "reference_label": "fn_00543E3C",
-          "cxx_symbol": "_ZNK2ai7AIValue6GetJobEv",
+          "cxx_symbol": "_ZNK7AIValue6GetJobEv",
           "retail_name": "AIValue::GetJob(void) const",
           "address": "0x00543E3C",
           "size": 8,
@@ -3809,6 +3810,29 @@
       "function_count": 1
     },
     {
+      "name": "BasicMenu_DrawText",
+      "slug": "BasicMenu_DrawText",
+      "state": "implemented",
+      "source": "src/BasicMenu_DrawText.cpp",
+      "headers": [
+        "include/BasicMenu.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004FB000",
+          "source_name": "BasicMenu::DrawText",
+          "reference_label": "fn_004FB000",
+          "cxx_symbol": "_ZN9BasicMenu8DrawTextEv",
+          "retail_name": "BasicMenu::DrawText(void)",
+          "address": "0x004FB000",
+          "size": 72,
+          "reference_assembly": "asm/retail/fn_004FB000.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "BasicMenu_FadeIn",
       "slug": "BasicMenu_FadeIn",
       "state": "implemented",
@@ -3874,6 +3898,30 @@
           "reference_assembly": "asm/retail/fn_00547950.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "BasicMenu_IsFadeWait",
+      "slug": "BasicMenu_IsFadeWait",
+      "state": "implemented",
+      "source": "src/BasicMenu_IsFadeWait.cpp",
+      "headers": [
+        "include/BasicMenu.h",
+        "include/Fade.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004F8694",
+          "source_name": "BasicMenu::IsFadeWait",
+          "reference_label": "fn_004F8694",
+          "cxx_symbol": "_ZN9BasicMenu10IsFadeWaitEv",
+          "retail_name": "BasicMenu::IsFadeWait(void)",
+          "address": "0x004F8694",
+          "size": 88,
+          "reference_assembly": "asm/retail/fn_004F8694.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -4032,6 +4080,30 @@
           "reference_assembly": "asm/retail/fn_004F9A30.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "BasicMenu_PoseUpdateItem",
+      "slug": "BasicMenu_PoseUpdateItem",
+      "state": "implemented",
+      "source": "src/BasicMenu_PoseUpdateItem.cpp",
+      "headers": [
+        "include/BasicMenu.h",
+        "include/BasicMenuItem.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004F8FB0",
+          "source_name": "BasicMenu::PoseUpdateItem",
+          "reference_label": "fn_004F8FB0",
+          "cxx_symbol": "_ZN9BasicMenu14PoseUpdateItemEv",
+          "retail_name": "BasicMenu::PoseUpdateItem(void)",
+          "address": "0x004F8FB0",
+          "size": 408,
+          "reference_assembly": "asm/retail/fn_004F8FB0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -4282,6 +4354,30 @@
           "reference_assembly": "asm/retail/fn_004F960C.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "BasicMenu_SetText",
+      "slug": "BasicMenu_SetText",
+      "state": "implemented",
+      "source": "src/BasicMenu_SetText.cpp",
+      "headers": [
+        "include/BasicMenu.h",
+        "include/std_nothrow.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004FAFAC",
+          "source_name": "BasicMenu::SetText",
+          "reference_label": "fn_004FAFAC",
+          "cxx_symbol": "_ZN9BasicMenu7SetTextEPKw",
+          "retail_name": "BasicMenu::SetText(const wchar_t*)",
+          "address": "0x004FAFAC",
+          "size": 80,
+          "reference_assembly": "asm/retail/fn_004FAFAC.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -7877,6 +7973,53 @@
       "function_count": 1
     },
     {
+      "name": "Chapter_DeserializePointer",
+      "slug": "Chapter_DeserializePointer",
+      "state": "implemented",
+      "source": "src/Chapter_DeserializePointer.cpp",
+      "headers": [
+        "include/Chapter.h",
+        "include/Stream.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004D955C",
+          "source_name": "Chapter::DeserializePointer",
+          "reference_label": "fn_004D955C",
+          "cxx_symbol": "_ZN7Chapter18DeserializePointerEP6Stream",
+          "retail_name": "Chapter::DeserializePointer(Stream*)",
+          "address": "0x004D955C",
+          "size": 52,
+          "reference_assembly": "asm/retail/fn_004D955C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "Chapter_Finalize",
+      "slug": "Chapter_Finalize",
+      "state": "implemented",
+      "source": "src/Chapter_Finalize.cpp",
+      "headers": [
+        "include/Chapter.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004D9604",
+          "source_name": "Chapter::Finalize",
+          "reference_label": "fn_004D9604",
+          "cxx_symbol": "_ZN7Chapter8FinalizeEv",
+          "retail_name": "Chapter::Finalize(void)",
+          "address": "0x004D9604",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_004D9604.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "Chapter_Get",
       "slug": "Chapter_Get",
       "state": "implemented",
@@ -7937,6 +8080,54 @@
       "function_count": 1
     },
     {
+      "name": "Chapter_GetDragonVeinHelp",
+      "slug": "Chapter_GetDragonVeinHelp",
+      "state": "implemented",
+      "source": "src/Chapter_GetDragonVeinHelp.cpp",
+      "headers": [
+        "include/Chapter.h",
+        "include/Mess.h",
+        "include/GameUserData.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00544324",
+          "source_name": "Chapter::GetDragonVeinHelp",
+          "reference_label": "fn_00544324",
+          "cxx_symbol": "_ZNK7Chapter17GetDragonVeinHelpEv",
+          "retail_name": "Chapter::GetDragonVeinHelp(void) const",
+          "address": "0x00544324",
+          "size": 200,
+          "reference_assembly": "asm/retail/fn_00544324.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "Chapter_GetEncountCid",
+      "slug": "Chapter_GetEncountCid",
+      "state": "implemented",
+      "source": "src/Chapter_GetEncountCid.cpp",
+      "headers": [
+        "include/Chapter.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00544234",
+          "source_name": "Chapter::GetEncountCid",
+          "reference_label": "fn_00544234",
+          "cxx_symbol": "_ZNK7Chapter13GetEncountCidEv",
+          "retail_name": "Chapter::GetEncountCid(void) const",
+          "address": "0x00544234",
+          "size": 52,
+          "reference_assembly": "asm/retail/fn_00544234.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "Chapter_GetNum",
       "slug": "Chapter_GetNum",
       "state": "implemented",
@@ -7954,6 +8145,30 @@
           "reference_assembly": "asm/retail/fn_004D95F4.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "Chapter_GetTerrainName",
+      "slug": "Chapter_GetTerrainName",
+      "state": "implemented",
+      "source": "src/Chapter_GetTerrainName.cpp",
+      "headers": [
+        "include/Chapter.h",
+        "include/Mess.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00544274",
+          "source_name": "Chapter::GetTerrainName",
+          "reference_label": "fn_00544274",
+          "cxx_symbol": "_ZNK7Chapter14GetTerrainNameEv",
+          "retail_name": "Chapter::GetTerrainName(void) const",
+          "address": "0x00544274",
+          "size": 80,
+          "reference_assembly": "asm/retail/fn_00544274.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -7977,6 +8192,77 @@
       "function_count": 1
     },
     {
+      "name": "Chapter_GetTitleName",
+      "slug": "Chapter_GetTitleName",
+      "state": "implemented",
+      "source": "src/Chapter_GetTitleName.cpp",
+      "headers": [
+        "include/Chapter.h",
+        "include/Mess.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_005441B4",
+          "source_name": "Chapter::GetTitleName",
+          "reference_label": "fn_005441B4",
+          "cxx_symbol": "_ZNK7Chapter12GetTitleNameEv",
+          "retail_name": "Chapter::GetTitleName(void) const",
+          "address": "0x005441B4",
+          "size": 76,
+          "reference_assembly": "asm/retail/fn_005441B4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "Chapter_GetTitlePrefix",
+      "slug": "Chapter_GetTitlePrefix",
+      "state": "implemented",
+      "source": "src/Chapter_GetTitlePrefix.cpp",
+      "headers": [
+        "include/Chapter.h",
+        "include/Mess.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_005442D0",
+          "source_name": "Chapter::GetTitlePrefix",
+          "reference_label": "fn_005442D0",
+          "cxx_symbol": "_ZNK7Chapter14GetTitlePrefixEv",
+          "retail_name": "Chapter::GetTitlePrefix(void) const",
+          "address": "0x005442D0",
+          "size": 84,
+          "reference_assembly": "asm/retail/fn_005442D0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "Chapter_GetVersusCid",
+      "slug": "Chapter_GetVersusCid",
+      "state": "implemented",
+      "source": "src/Chapter_GetVersusCid.cpp",
+      "headers": [
+        "include/Chapter.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00544200",
+          "source_name": "Chapter::GetVersusCid",
+          "reference_label": "fn_00544200",
+          "cxx_symbol": "_ZNK7Chapter12GetVersusCidEv",
+          "retail_name": "Chapter::GetVersusCid(void) const",
+          "address": "0x00544200",
+          "size": 52,
+          "reference_assembly": "asm/retail/fn_00544200.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "Chapter_GetVersusPrefix",
       "slug": "Chapter_GetVersusPrefix",
       "state": "implemented",
@@ -7994,6 +8280,31 @@
           "reference_assembly": "asm/retail/fn_004D94EC.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "Chapter_GetWinRule",
+      "slug": "Chapter_GetWinRule",
+      "state": "implemented",
+      "source": "src/Chapter_GetWinRule.cpp",
+      "headers": [
+        "include/Chapter.h",
+        "include/Mess.h",
+        "include/GameUserData.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00543ED4",
+          "source_name": "Chapter::GetWinRule",
+          "reference_label": "fn_00543ED4",
+          "cxx_symbol": "_ZNK7Chapter10GetWinRuleEbi",
+          "retail_name": "Chapter::GetWinRule(bool,int) const",
+          "address": "0x00543ED4",
+          "size": 736,
+          "reference_assembly": "asm/retail/fn_00543ED4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -8074,6 +8385,53 @@
           "reference_assembly": "asm/retail/fn_004D95DC.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "Chapter_Initialize",
+      "slug": "Chapter_Initialize",
+      "state": "implemented",
+      "source": "src/Chapter_Initialize.cpp",
+      "headers": [
+        "include/Chapter.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004D94AC",
+          "source_name": "Chapter::Initialize",
+          "reference_label": "fn_004D94AC",
+          "cxx_symbol": "_ZN7Chapter10InitializeEPKvi",
+          "retail_name": "Chapter::Initialize(const void*,int)",
+          "address": "0x004D94AC",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_004D94AC.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "Chapter_SerializePointer",
+      "slug": "Chapter_SerializePointer",
+      "state": "implemented",
+      "source": "src/Chapter_SerializePointer.cpp",
+      "headers": [
+        "include/Chapter.h",
+        "include/Stream.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004D9528",
+          "source_name": "Chapter::SerializePointer",
+          "reference_label": "fn_004D9528",
+          "cxx_symbol": "_ZN7Chapter16SerializePointerEP6StreamPKS_",
+          "retail_name": "Chapter::SerializePointer(Stream*,const Chapter*)",
+          "address": "0x004D9528",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_004D9528.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -10178,7 +10536,9 @@
       "slug": "EffectData_HasBBox",
       "state": "implemented",
       "source": "src/EffectData_HasBBox.cpp",
-      "headers": [],
+      "headers": [
+        "include/EffectData.h"
+      ],
       "functions": [
         {
           "label": "fn_00505E48",
@@ -10279,6 +10639,30 @@
           "reference_assembly": "asm/retail/fn_00175018.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "EffectNode_SetIdling",
+      "slug": "EffectNode_SetIdling",
+      "state": "implemented",
+      "source": "src/EffectNode_SetIdling.cpp",
+      "headers": [
+        "include/EffectNode.h",
+        "include/Color8.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001756BC",
+          "source_name": "EffectNode::SetIdling",
+          "reference_label": "fn_001756BC",
+          "cxx_symbol": "_ZN10EffectNode9SetIdlingEi",
+          "retail_name": "EffectNode::SetIdling(int)",
+          "address": "0x001756BC",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_001756BC.s"
+        }
+      ],
+      "flags": "-O2 -Ospace --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -15084,6 +15468,33 @@
       "function_count": 1
     },
     {
+      "name": "GameEffect_IsSeparated",
+      "slug": "GameEffect_IsSeparated",
+      "state": "implemented",
+      "source": "src/GameEffect_IsSeparated.cpp",
+      "headers": [
+        "include/GameEffect.h",
+        "include/ObjectManager.h",
+        "include/EffectData.h",
+        "include/EffectNode.h",
+        "include/MTX.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_005066A4",
+          "source_name": "GameEffect::IsSeparated",
+          "reference_label": "fn_005066A4",
+          "cxx_symbol": "_ZNK10GameEffect11IsSeparatedEv",
+          "retail_name": "GameEffect::IsSeparated(void) const",
+          "address": "0x005066A4",
+          "size": 64,
+          "reference_assembly": "asm/retail/fn_005066A4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "GameEffect_SetColor",
       "slug": "GameEffect_SetColor",
       "state": "implemented",
@@ -15274,6 +15685,60 @@
       "function_count": 1
     },
     {
+      "name": "GameEffect_SetRotateY",
+      "slug": "GameEffect_SetRotateY",
+      "state": "implemented",
+      "source": "src/GameEffect_SetRotateY.cpp",
+      "headers": [
+        "include/GameEffect.h",
+        "include/ObjectManager.h",
+        "include/EffectData.h",
+        "include/EffectNode.h",
+        "include/MTX.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0017A8A0",
+          "source_name": "GameEffect::SetRotateY",
+          "reference_label": "fn_0017A8A0",
+          "cxx_symbol": "_ZN10GameEffect10SetRotateYEf",
+          "retail_name": "GameEffect::SetRotateY(float)",
+          "address": "0x0017A8A0",
+          "size": 132,
+          "reference_assembly": "asm/retail/fn_0017A8A0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "GameEffect_SetScreenPosition",
+      "slug": "GameEffect_SetScreenPosition",
+      "state": "implemented",
+      "source": "src/GameEffect_SetScreenPosition.cpp",
+      "headers": [
+        "include/GameEffect.h",
+        "include/ObjectManager.h",
+        "include/EffectData.h",
+        "include/EffectNode.h",
+        "include/MTX.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0017B400",
+          "source_name": "GameEffect::SetScreenPosition",
+          "reference_label": "fn_0017B400",
+          "cxx_symbol": "_ZN10GameEffect17SetScreenPositionEfff",
+          "retail_name": "GameEffect::SetScreenPosition(float,float,float)",
+          "address": "0x0017B400",
+          "size": 164,
+          "reference_assembly": "asm/retail/fn_0017B400.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "GameEffect_SetStatus",
       "slug": "GameEffect_SetStatus",
       "state": "implemented",
@@ -15343,6 +15808,33 @@
         }
       ],
       "flags": "-O2 -Ospace --cpp --arm --cpu MPCore",
+      "function_count": 1
+    },
+    {
+      "name": "GameEffect_SetTranslateXYZ",
+      "slug": "GameEffect_SetTranslateXYZ",
+      "state": "implemented",
+      "source": "src/GameEffect_SetTranslateXYZ.cpp",
+      "headers": [
+        "include/GameEffect.h",
+        "include/ObjectManager.h",
+        "include/EffectData.h",
+        "include/EffectNode.h",
+        "include/MTX.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0017B014",
+          "source_name": "GameEffect::SetTranslate",
+          "reference_label": "fn_0017B014",
+          "cxx_symbol": "_ZN10GameEffect12SetTranslateEfff",
+          "retail_name": "GameEffect::SetTranslate(float,float,float)",
+          "address": "0x0017B014",
+          "size": 88,
+          "reference_assembly": "asm/retail/fn_0017B014.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -18813,11 +19305,220 @@
       "function_count": 1
     },
     {
+      "name": "Item_FreeArchive",
+      "slug": "Item_FreeArchive",
+      "state": "implemented",
+      "source": "src/Item_FreeArchive.cpp",
+      "headers": [
+        "include/Item.h",
+        "include/ItemArchive.h",
+        "include/IdentHash.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003D0D84",
+          "source_name": "Item::FreeArchive",
+          "reference_label": "fn_003D0D84",
+          "cxx_symbol": "_ZN4Item11FreeArchiveEPKc",
+          "retail_name": "Item::FreeArchive(const char*)",
+          "address": "0x003D0D84",
+          "size": 100,
+          "reference_assembly": "asm/retail/fn_003D0D84.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "Item_GetArchive",
+      "slug": "Item_GetArchive",
+      "state": "implemented",
+      "source": "src/Item_GetArchive.cpp",
+      "headers": [
+        "include/Item.h",
+        "include/ItemArchive.h",
+        "include/IdentHash.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003D0CE8",
+          "source_name": "Item::GetArchive",
+          "reference_label": "fn_003D0CE8",
+          "cxx_symbol": "_ZN4Item10GetArchiveEPcit",
+          "retail_name": "Item::GetArchive(char*,int,unsigned short)",
+          "address": "0x003D0CE8",
+          "size": 108,
+          "reference_assembly": "asm/retail/fn_003D0CE8.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "Item_GetFromNoPrefix",
+      "slug": "Item_GetFromNoPrefix",
+      "state": "implemented",
+      "source": "src/Item_GetFromNoPrefix.cpp",
+      "headers": [
+        "include/Item.h",
+        "include/ItemArchive.h",
+        "include/IdentHash.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003D0E48",
+          "source_name": "Item::GetFromNoPrefix",
+          "reference_label": "fn_003D0E48",
+          "cxx_symbol": "_ZN4Item15GetFromNoPrefixEPKc",
+          "retail_name": "Item::GetFromNoPrefix(const char*)",
+          "address": "0x003D0E48",
+          "size": 72,
+          "reference_assembly": "asm/retail/fn_003D0E48.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "Item_GetHelp",
+      "slug": "Item_GetHelp",
+      "state": "implemented",
+      "source": "src/Item_GetHelp.cpp",
+      "headers": [
+        "include/Item.h",
+        "include/ItemArchive.h",
+        "include/IdentHash.h",
+        "include/PackageFile.h",
+        "include/Mess.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00528FD0",
+          "source_name": "Item::GetHelp",
+          "reference_label": "fn_00528FD0",
+          "cxx_symbol": "_ZNK4Item7GetHelpEv",
+          "retail_name": "Item::GetHelp(void) const",
+          "address": "0x00528FD0",
+          "size": 128,
+          "reference_assembly": "asm/retail/fn_00528FD0.s"
+        }
+      ],
+      "flags": "-O2 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "Item_GetId",
+      "slug": "Item_GetId",
+      "state": "implemented",
+      "source": "src/Item_GetId.cpp",
+      "headers": [
+        "include/Item.h",
+        "include/ItemArchive.h",
+        "include/IdentHash.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003D0EAC",
+          "source_name": "Item::Get",
+          "reference_label": "fn_003D0EAC",
+          "cxx_symbol": "_ZN4Item3GetEt",
+          "retail_name": "Item::Get(unsigned short)",
+          "address": "0x003D0EAC",
+          "size": 112,
+          "reference_assembly": "asm/retail/fn_003D0EAC.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "Item_GetIdName",
+      "slug": "Item_GetIdName",
+      "state": "implemented",
+      "source": "src/Item_GetIdName.cpp",
+      "headers": [
+        "include/Item.h",
+        "include/ItemArchive.h",
+        "include/IdentHash.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003D0E90",
+          "source_name": "Item::Get",
+          "reference_label": "fn_003D0E90",
+          "cxx_symbol": "_ZN4Item3GetEPKc",
+          "retail_name": "Item::Get(const char*)",
+          "address": "0x003D0E90",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_003D0E90.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "Item_GetName",
+      "slug": "Item_GetName",
+      "state": "implemented",
+      "source": "src/Item_GetName.cpp",
+      "headers": [
+        "include/Item.h",
+        "include/ItemArchive.h",
+        "include/IdentHash.h",
+        "include/PackageFile.h",
+        "include/Mess.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00529050",
+          "source_name": "Item::GetName",
+          "reference_label": "fn_00529050",
+          "cxx_symbol": "_ZNK4Item7GetNameEv",
+          "retail_name": "Item::GetName(void) const",
+          "address": "0x00529050",
+          "size": 104,
+          "reference_assembly": "asm/retail/fn_00529050.s"
+        }
+      ],
+      "flags": "-O2 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "Item_Initialize",
+      "slug": "Item_Initialize",
+      "state": "implemented",
+      "source": "src/Item_Initialize.cpp",
+      "headers": [
+        "include/Item.h",
+        "include/ItemArchive.h",
+        "include/IdentHash.h",
+        "include/std_nothrow.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003D0D54",
+          "source_name": "Item::Initialize",
+          "reference_label": "fn_003D0D54",
+          "cxx_symbol": "_ZN4Item10InitializeEPKv",
+          "retail_name": "Item::Initialize(const void*)",
+          "address": "0x003D0D54",
+          "size": 48,
+          "reference_assembly": "asm/retail/fn_003D0D54.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "Item_IsDownload",
       "slug": "Item_IsDownload",
       "state": "implemented",
       "source": "src/Item_IsDownload.cpp",
-      "headers": [],
+      "headers": [
+        "include/Item.h",
+        "include/ItemArchive.h",
+        "include/IdentHash.h"
+      ],
       "functions": [
         {
           "label": "fn_00528E68",
@@ -18830,6 +19531,82 @@
           "reference_assembly": "asm/retail/fn_00528E68.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "Item_IsExistId",
+      "slug": "Item_IsExistId",
+      "state": "implemented",
+      "source": "src/Item_IsExistId.cpp",
+      "headers": [
+        "include/Item.h",
+        "include/ItemArchive.h",
+        "include/IdentHash.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003D1170",
+          "source_name": "Item::IsExist",
+          "reference_label": "fn_003D1170",
+          "cxx_symbol": "_ZN4Item7IsExistEt",
+          "retail_name": "Item::IsExist(unsigned short)",
+          "address": "0x003D1170",
+          "size": 112,
+          "reference_assembly": "asm/retail/fn_003D1170.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "Item_IsExistName",
+      "slug": "Item_IsExistName",
+      "state": "implemented",
+      "source": "src/Item_IsExistName.cpp",
+      "headers": [
+        "include/Item.h",
+        "include/ItemArchive.h",
+        "include/IdentHash.h",
+        "include/PackageFile.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003D1108",
+          "source_name": "Item::IsExist",
+          "reference_label": "fn_003D1108",
+          "cxx_symbol": "_ZN4Item7IsExistEPKc",
+          "retail_name": "Item::IsExist(const char*)",
+          "address": "0x003D1108",
+          "size": 48,
+          "reference_assembly": "asm/retail/fn_003D1108.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "Item_IsLoad",
+      "slug": "Item_IsLoad",
+      "state": "implemented",
+      "source": "src/Item_IsLoad.cpp",
+      "headers": [
+        "include/Item.h",
+        "include/ItemArchive.h",
+        "include/IdentHash.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003D104C",
+          "source_name": "Item::IsLoad",
+          "reference_label": "fn_003D104C",
+          "cxx_symbol": "_ZN4Item6IsLoadEPKc",
+          "retail_name": "Item::IsLoad(const char*)",
+          "address": "0x003D104C",
+          "size": 84,
+          "reference_assembly": "asm/retail/fn_003D104C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -18850,6 +19627,31 @@
           "reference_assembly": "asm/retail/fn_00529164.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "Item_TryGetId",
+      "slug": "Item_TryGetId",
+      "state": "implemented",
+      "source": "src/Item_TryGetId.cpp",
+      "headers": [
+        "include/Item.h",
+        "include/ItemArchive.h",
+        "include/IdentHash.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003D10A0",
+          "source_name": "Item::TryGet",
+          "reference_label": "fn_003D10A0",
+          "cxx_symbol": "_ZN4Item6TryGetEt",
+          "retail_name": "Item::TryGet(unsigned short)",
+          "address": "0x003D10A0",
+          "size": 104,
+          "reference_assembly": "asm/retail/fn_003D10A0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -19136,6 +19938,387 @@
           "reference_assembly": "asm/retail/fn_0020CC40.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "Job_FreeArchive",
+      "slug": "Job_FreeArchive",
+      "state": "implemented",
+      "source": "src/Job_FreeArchive.cpp",
+      "headers": [
+        "include/Job.h",
+        "include/JobArchive.h",
+        "include/IdentHash.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0034182C",
+          "source_name": "Job::FreeArchive",
+          "reference_label": "fn_0034182C",
+          "cxx_symbol": "_ZN3Job11FreeArchiveEPKc",
+          "retail_name": "Job::FreeArchive(const char*)",
+          "address": "0x0034182C",
+          "size": 100,
+          "reference_assembly": "asm/retail/fn_0034182C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "Job_GetArchive",
+      "slug": "Job_GetArchive",
+      "state": "implemented",
+      "source": "src/Job_GetArchive.cpp",
+      "headers": [
+        "include/Job.h",
+        "include/JobArchive.h",
+        "include/IdentHash.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00341790",
+          "source_name": "Job::GetArchive",
+          "reference_label": "fn_00341790",
+          "cxx_symbol": "_ZN3Job10GetArchiveEPcit",
+          "retail_name": "Job::GetArchive(char*,int,unsigned short)",
+          "address": "0x00341790",
+          "size": 108,
+          "reference_assembly": "asm/retail/fn_00341790.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "Job_GetFromNoPrefix",
+      "slug": "Job_GetFromNoPrefix",
+      "state": "implemented",
+      "source": "src/Job_GetFromNoPrefix.cpp",
+      "headers": [
+        "include/Job.h",
+        "include/JobArchive.h",
+        "include/IdentHash.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003418E8",
+          "source_name": "Job::GetFromNoPrefix",
+          "reference_label": "fn_003418E8",
+          "cxx_symbol": "_ZN3Job15GetFromNoPrefixEPKc",
+          "retail_name": "Job::GetFromNoPrefix(const char*)",
+          "address": "0x003418E8",
+          "size": 72,
+          "reference_assembly": "asm/retail/fn_003418E8.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "Job_GetHelp",
+      "slug": "Job_GetHelp",
+      "state": "implemented",
+      "source": "src/Job_GetHelp.cpp",
+      "headers": [
+        "include/JobArchive.h",
+        "include/Job.h",
+        "include/Mess.h",
+        "include/PackageFile.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00524888",
+          "source_name": "Job::GetHelp",
+          "reference_label": "fn_00524888",
+          "cxx_symbol": "_ZNK3Job7GetHelpEv",
+          "retail_name": "Job::GetHelp(void) const",
+          "address": "0x00524888",
+          "size": 128,
+          "reference_assembly": "asm/retail/fn_00524888.s"
+        }
+      ],
+      "flags": "-O2 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "Job_GetId",
+      "slug": "Job_GetId",
+      "state": "implemented",
+      "source": "src/Job_GetId.cpp",
+      "headers": [
+        "include/Job.h",
+        "include/JobArchive.h",
+        "include/IdentHash.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00341AA4",
+          "source_name": "Job::Get",
+          "reference_label": "fn_00341AA4",
+          "cxx_symbol": "_ZN3Job3GetEt",
+          "retail_name": "Job::Get(unsigned short)",
+          "address": "0x00341AA4",
+          "size": 104,
+          "reference_assembly": "asm/retail/fn_00341AA4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "Job_GetName",
+      "slug": "Job_GetName",
+      "state": "implemented",
+      "source": "src/Job_GetName.cpp",
+      "headers": [
+        "include/JobArchive.h",
+        "include/Job.h",
+        "include/Mess.h",
+        "include/PackageFile.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00524910",
+          "source_name": "Job::GetName",
+          "reference_label": "fn_00524910",
+          "cxx_symbol": "_ZNK3Job7GetNameEv",
+          "retail_name": "Job::GetName(void) const",
+          "address": "0x00524910",
+          "size": 112,
+          "reference_assembly": "asm/retail/fn_00524910.s"
+        }
+      ],
+      "flags": "-O2 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "Job_GetWeaponIcon",
+      "slug": "Job_GetWeaponIcon",
+      "state": "implemented",
+      "source": "src/Job_GetWeaponIcon.cpp",
+      "headers": [
+        "include/Job.h",
+        "include/ItemKind.h",
+        "include/ItemSubKind.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_005243D4",
+          "source_name": "Job::GetWeaponIcon",
+          "reference_label": "fn_005243D4",
+          "cxx_symbol": "_ZNK3Job13GetWeaponIconEN8ItemKind4TypeE",
+          "retail_name": "Job::GetWeaponIcon(ItemKind::Type) const",
+          "address": "0x005243D4",
+          "size": 76,
+          "reference_assembly": "asm/retail/fn_005243D4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "Job_Initialize",
+      "slug": "Job_Initialize",
+      "state": "implemented",
+      "source": "src/Job_Initialize.cpp",
+      "headers": [
+        "include/Job.h",
+        "include/JobArchive.h",
+        "include/IdentHash.h",
+        "include/std_nothrow.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003417FC",
+          "source_name": "Job::Initialize",
+          "reference_label": "fn_003417FC",
+          "cxx_symbol": "_ZN3Job10InitializeEPKv",
+          "retail_name": "Job::Initialize(const void*)",
+          "address": "0x003417FC",
+          "size": 48,
+          "reference_assembly": "asm/retail/fn_003417FC.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "Job_IsDownload",
+      "slug": "Job_IsDownload",
+      "state": "implemented",
+      "source": "src/Job_IsDownload.cpp",
+      "headers": [
+        "include/Job.h",
+        "include/JobArchive.h",
+        "include/IdentHash.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00524118",
+          "source_name": "Job::IsDownload",
+          "reference_label": "fn_00524118",
+          "cxx_symbol": "_ZNK3Job10IsDownloadEv",
+          "retail_name": "Job::IsDownload(void) const",
+          "address": "0x00524118",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_00524118.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "Job_IsExistId",
+      "slug": "Job_IsExistId",
+      "state": "implemented",
+      "source": "src/Job_IsExistId.cpp",
+      "headers": [
+        "include/Job.h",
+        "include/JobArchive.h",
+        "include/IdentHash.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00341D44",
+          "source_name": "Job::IsExist",
+          "reference_label": "fn_00341D44",
+          "cxx_symbol": "_ZN3Job7IsExistEt",
+          "retail_name": "Job::IsExist(unsigned short)",
+          "address": "0x00341D44",
+          "size": 104,
+          "reference_assembly": "asm/retail/fn_00341D44.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "Job_IsExistName",
+      "slug": "Job_IsExistName",
+      "state": "implemented",
+      "source": "src/Job_IsExistName.cpp",
+      "headers": [
+        "include/Job.h",
+        "include/JobArchive.h",
+        "include/IdentHash.h",
+        "include/PackageFile.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00341D14",
+          "source_name": "Job::IsExist",
+          "reference_label": "fn_00341D14",
+          "cxx_symbol": "_ZN3Job7IsExistEPKc",
+          "retail_name": "Job::IsExist(const char*)",
+          "address": "0x00341D14",
+          "size": 48,
+          "reference_assembly": "asm/retail/fn_00341D14.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "Job_IsLoad",
+      "slug": "Job_IsLoad",
+      "state": "implemented",
+      "source": "src/Job_IsLoad.cpp",
+      "headers": [
+        "include/Job.h",
+        "include/JobArchive.h",
+        "include/IdentHash.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00341C3C",
+          "source_name": "Job::IsLoad",
+          "reference_label": "fn_00341C3C",
+          "cxx_symbol": "_ZN3Job6IsLoadEPKc",
+          "retail_name": "Job::IsLoad(const char*)",
+          "address": "0x00341C3C",
+          "size": 84,
+          "reference_assembly": "asm/retail/fn_00341C3C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "Job_SerializePointer",
+      "slug": "Job_SerializePointer",
+      "state": "implemented",
+      "source": "src/Job_SerializePointer.cpp",
+      "headers": [
+        "include/Job.h",
+        "include/JobArchive.h",
+        "include/IdentHash.h",
+        "include/Stream.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00341930",
+          "source_name": "Job::SerializePointer",
+          "reference_label": "fn_00341930",
+          "cxx_symbol": "_ZN3Job16SerializePointerEP6StreamPKS_",
+          "retail_name": "Job::SerializePointer(Stream*,const Job*)",
+          "address": "0x00341930",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_00341930.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "Job_TryGetId",
+      "slug": "Job_TryGetId",
+      "state": "implemented",
+      "source": "src/Job_TryGetId.cpp",
+      "headers": [
+        "include/Job.h",
+        "include/JobArchive.h",
+        "include/IdentHash.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00341CB4",
+          "source_name": "Job::TryGet",
+          "reference_label": "fn_00341CB4",
+          "cxx_symbol": "_ZN3Job6TryGetEt",
+          "retail_name": "Job::TryGet(unsigned short)",
+          "address": "0x00341CB4",
+          "size": 96,
+          "reference_assembly": "asm/retail/fn_00341CB4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "Job_TryGetName",
+      "slug": "Job_TryGetName",
+      "state": "implemented",
+      "source": "src/Job_TryGetName.cpp",
+      "headers": [
+        "include/Job.h",
+        "include/JobArchive.h",
+        "include/IdentHash.h",
+        "include/PackageFile.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00341C90",
+          "source_name": "Job::TryGet",
+          "reference_label": "fn_00341C90",
+          "cxx_symbol": "_ZN3Job6TryGetEPKc",
+          "retail_name": "Job::TryGet(const char*)",
+          "address": "0x00341C90",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_00341C90.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -24084,6 +25267,362 @@
       "function_count": 1
     },
     {
+      "name": "Person_FreeArchive",
+      "slug": "Person_FreeArchive",
+      "state": "implemented",
+      "source": "src/Person_FreeArchive.cpp",
+      "headers": [
+        "include/Person.h",
+        "include/PersonArchive.h",
+        "include/IdentHash.h",
+        "include/Reliance.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0044A314",
+          "source_name": "Person::FreeArchive",
+          "reference_label": "fn_0044A314",
+          "cxx_symbol": "_ZN6Person11FreeArchiveEPKc",
+          "retail_name": "Person::FreeArchive(const char*)",
+          "address": "0x0044A314",
+          "size": 116,
+          "reference_assembly": "asm/retail/fn_0044A314.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "Person_GetArchive",
+      "slug": "Person_GetArchive",
+      "state": "implemented",
+      "source": "src/Person_GetArchive.cpp",
+      "headers": [
+        "include/Person.h",
+        "include/PersonArchive.h",
+        "include/IdentHash.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00449F4C",
+          "source_name": "Person::GetArchive",
+          "reference_label": "fn_00449F4C",
+          "cxx_symbol": "_ZN6Person10GetArchiveEPcit",
+          "retail_name": "Person::GetArchive(char*,int,unsigned short)",
+          "address": "0x00449F4C",
+          "size": 108,
+          "reference_assembly": "asm/retail/fn_00449F4C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "Person_GetFromFid",
+      "slug": "Person_GetFromFid",
+      "state": "implemented",
+      "source": "src/Person_GetFromFid.cpp",
+      "headers": [
+        "include/Person.h",
+        "include/PersonArchive.h",
+        "include/IdentHash.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00449FB8",
+          "source_name": "Person::GetFromFid",
+          "reference_label": "fn_00449FB8",
+          "cxx_symbol": "_ZN6Person10GetFromFidEPKc",
+          "retail_name": "Person::GetFromFid(const char*)",
+          "address": "0x00449FB8",
+          "size": 148,
+          "reference_assembly": "asm/retail/fn_00449FB8.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "Person_GetFromNoPrefix",
+      "slug": "Person_GetFromNoPrefix",
+      "state": "implemented",
+      "source": "src/Person_GetFromNoPrefix.cpp",
+      "headers": [
+        "include/Person.h",
+        "include/PersonArchive.h",
+        "include/IdentHash.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0044A4BC",
+          "source_name": "Person::GetFromNoPrefix",
+          "reference_label": "fn_0044A4BC",
+          "cxx_symbol": "_ZN6Person15GetFromNoPrefixEPKc",
+          "retail_name": "Person::GetFromNoPrefix(const char*)",
+          "address": "0x0044A4BC",
+          "size": 72,
+          "reference_assembly": "asm/retail/fn_0044A4BC.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "Person_GetId",
+      "slug": "Person_GetId",
+      "state": "implemented",
+      "source": "src/Person_GetId.cpp",
+      "headers": [
+        "include/Person.h",
+        "include/PersonArchive.h",
+        "include/IdentHash.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0044A6F8",
+          "source_name": "Person::Get",
+          "reference_label": "fn_0044A6F8",
+          "cxx_symbol": "_ZN6Person3GetEt",
+          "retail_name": "Person::Get(unsigned short)",
+          "address": "0x0044A6F8",
+          "size": 112,
+          "reference_assembly": "asm/retail/fn_0044A6F8.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "Person_Initialize",
+      "slug": "Person_Initialize",
+      "state": "implemented",
+      "source": "src/Person_Initialize.cpp",
+      "headers": [
+        "include/Person.h",
+        "include/PersonArchive.h",
+        "include/IdentHash.h",
+        "include/Reliance.h",
+        "include/std_nothrow.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0044A04C",
+          "source_name": "Person::Initialize",
+          "reference_label": "fn_0044A04C",
+          "cxx_symbol": "_ZN6Person10InitializeEPKv",
+          "retail_name": "Person::Initialize(const void*)",
+          "address": "0x0044A04C",
+          "size": 80,
+          "reference_assembly": "asm/retail/fn_0044A04C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "Person_IsExistId",
+      "slug": "Person_IsExistId",
+      "state": "implemented",
+      "source": "src/Person_IsExistId.cpp",
+      "headers": [
+        "include/Person.h",
+        "include/PersonArchive.h",
+        "include/IdentHash.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0044A9FC",
+          "source_name": "Person::IsExist",
+          "reference_label": "fn_0044A9FC",
+          "cxx_symbol": "_ZN6Person7IsExistEt",
+          "retail_name": "Person::IsExist(unsigned short)",
+          "address": "0x0044A9FC",
+          "size": 112,
+          "reference_assembly": "asm/retail/fn_0044A9FC.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "Person_IsExistName",
+      "slug": "Person_IsExistName",
+      "state": "implemented",
+      "source": "src/Person_IsExistName.cpp",
+      "headers": [
+        "include/Person.h",
+        "include/PersonArchive.h",
+        "include/IdentHash.h",
+        "include/PackageFile.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0044A9CC",
+          "source_name": "Person::IsExist",
+          "reference_label": "fn_0044A9CC",
+          "cxx_symbol": "_ZN6Person7IsExistEPKc",
+          "retail_name": "Person::IsExist(const char*)",
+          "address": "0x0044A9CC",
+          "size": 48,
+          "reference_assembly": "asm/retail/fn_0044A9CC.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "Person_IsLoad",
+      "slug": "Person_IsLoad",
+      "state": "implemented",
+      "source": "src/Person_IsLoad.cpp",
+      "headers": [
+        "include/Person.h",
+        "include/PersonArchive.h",
+        "include/IdentHash.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0044A8EC",
+          "source_name": "Person::IsLoad",
+          "reference_label": "fn_0044A8EC",
+          "cxx_symbol": "_ZN6Person6IsLoadEPKc",
+          "retail_name": "Person::IsLoad(const char*)",
+          "address": "0x0044A8EC",
+          "size": 84,
+          "reference_assembly": "asm/retail/fn_0044A8EC.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "Person_IsResident",
+      "slug": "Person_IsResident",
+      "state": "implemented",
+      "source": "src/Person_IsResident.cpp",
+      "headers": [
+        "include/Person.h",
+        "include/PersonArchive.h",
+        "include/IdentHash.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0044A09C",
+          "source_name": "Person::IsResident",
+          "reference_label": "fn_0044A09C",
+          "cxx_symbol": "_ZN6Person10IsResidentEPKS_",
+          "retail_name": "Person::IsResident(const Person*)",
+          "address": "0x0044A09C",
+          "size": 96,
+          "reference_assembly": "asm/retail/fn_0044A09C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "Person_IsResidentFirst",
+      "slug": "Person_IsResidentFirst",
+      "state": "implemented",
+      "source": "src/Person_IsResidentFirst.cpp",
+      "headers": [
+        "include/Person.h",
+        "include/PersonArchive.h",
+        "include/IdentHash.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0044A504",
+          "source_name": "Person::IsResidentFirst",
+          "reference_label": "fn_0044A504",
+          "cxx_symbol": "_ZN6Person15IsResidentFirstEPKS_",
+          "retail_name": "Person::IsResidentFirst(const Person*)",
+          "address": "0x0044A504",
+          "size": 72,
+          "reference_assembly": "asm/retail/fn_0044A504.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "Person_Serialize",
+      "slug": "Person_Serialize",
+      "state": "implemented",
+      "source": "src/Person_Serialize.cpp",
+      "headers": [
+        "include/Person.h",
+        "include/PersonArchive.h",
+        "include/IdentHash.h",
+        "include/Stream.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0044AB60",
+          "source_name": "Person::Serialize",
+          "reference_label": "fn_0044AB60",
+          "cxx_symbol": "_ZN6Person9SerializeEP6Stream",
+          "retail_name": "Person::Serialize(Stream*)",
+          "address": "0x0044AB60",
+          "size": 100,
+          "reference_assembly": "asm/retail/fn_0044AB60.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "Person_TryGetId",
+      "slug": "Person_TryGetId",
+      "state": "implemented",
+      "source": "src/Person_TryGetId.cpp",
+      "headers": [
+        "include/Person.h",
+        "include/PersonArchive.h",
+        "include/IdentHash.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0044A964",
+          "source_name": "Person::TryGet",
+          "reference_label": "fn_0044A964",
+          "cxx_symbol": "_ZN6Person6TryGetEt",
+          "retail_name": "Person::TryGet(unsigned short)",
+          "address": "0x0044A964",
+          "size": 104,
+          "reference_assembly": "asm/retail/fn_0044A964.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "Person_TryGetName",
+      "slug": "Person_TryGetName",
+      "state": "implemented",
+      "source": "src/Person_TryGetName.cpp",
+      "headers": [
+        "include/Person.h",
+        "include/PersonArchive.h",
+        "include/IdentHash.h",
+        "include/PackageFile.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0044A940",
+          "source_name": "Person::TryGet",
+          "reference_label": "fn_0044A940",
+          "cxx_symbol": "_ZN6Person6TryGetEPKc",
+          "retail_name": "Person::TryGet(const char*)",
+          "address": "0x0044A940",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_0044A940.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "Personality_Get",
       "slug": "Personality_Get",
       "state": "implemented",
@@ -28161,6 +29700,166 @@
       "function_count": 1
     },
     {
+      "name": "ProcTalkManager_ActivateCurrentWindow",
+      "slug": "ProcTalkManager_ActivateCurrentWindow",
+      "state": "implemented",
+      "source": "src/ProcTalkManager_ActivateCurrentWindow.cpp",
+      "headers": [
+        "include/ProcTalkManager.h",
+        "include/Sound.h",
+        "include/TalkWindow.h",
+        "include/TalkConst.h",
+        "include/TalkString.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E57B8",
+          "source_name": "ProcTalkManager::ActivateCurrentWindow",
+          "reference_label": "fn_001E57B8",
+          "cxx_symbol": "_ZN15ProcTalkManager21ActivateCurrentWindowEv",
+          "retail_name": "ProcTalkManager::ActivateCurrentWindow(void)",
+          "address": "0x001E57B8",
+          "size": 136,
+          "reference_assembly": "asm/retail/fn_001E57B8.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcTalkManager_CloseTalkWindow",
+      "slug": "ProcTalkManager_CloseTalkWindow",
+      "state": "implemented",
+      "source": "src/ProcTalkManager_CloseTalkWindow.cpp",
+      "headers": [
+        "include/ProcTalkManager.h",
+        "include/GameSkipControl.h",
+        "include/TalkWindow.h",
+        "include/TalkConst.h",
+        "include/TalkString.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E5030",
+          "source_name": "ProcTalkManager::CloseTalkWindow",
+          "reference_label": "fn_001E5030",
+          "cxx_symbol": "_ZN15ProcTalkManager15CloseTalkWindowEv",
+          "retail_name": "ProcTalkManager::CloseTalkWindow(void)",
+          "address": "0x001E5030",
+          "size": 116,
+          "reference_assembly": "asm/retail/fn_001E5030.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcTalkManager_Cont",
+      "slug": "ProcTalkManager_Cont",
+      "state": "implemented",
+      "source": "src/ProcTalkManager_Cont.cpp",
+      "headers": [
+        "include/ProcTalkManager.h",
+        "include/TalkWindow.h",
+        "include/TalkConst.h",
+        "include/TalkString.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E5898",
+          "source_name": "ProcTalkManager::Cont",
+          "reference_label": "fn_001E5898",
+          "cxx_symbol": "_ZN15ProcTalkManager4ContEv",
+          "retail_name": "ProcTalkManager::Cont(void)",
+          "address": "0x001E5898",
+          "size": 52,
+          "reference_assembly": "asm/retail/fn_001E5898.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcTalkManager_DisableSkip",
+      "slug": "ProcTalkManager_DisableSkip",
+      "state": "implemented",
+      "source": "src/ProcTalkManager_DisableSkip.cpp",
+      "headers": [
+        "include/ProcTalkManager.h",
+        "include/GameSkipControl.h",
+        "include/TalkWindow.h",
+        "include/TalkConst.h",
+        "include/TalkString.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E4B3C",
+          "source_name": "ProcTalkManager::DisableSkip",
+          "reference_label": "fn_001E4B3C",
+          "cxx_symbol": "_ZN15ProcTalkManager11DisableSkipEv",
+          "retail_name": "ProcTalkManager::DisableSkip(void)",
+          "address": "0x001E4B3C",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_001E4B3C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcTalkManager_EndFadeForce",
+      "slug": "ProcTalkManager_EndFadeForce",
+      "state": "implemented",
+      "source": "src/ProcTalkManager_EndFadeForce.cpp",
+      "headers": [
+        "include/ProcTalkManager.h",
+        "include/TalkWindow.h",
+        "include/TalkConst.h",
+        "include/TalkString.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E5D9C",
+          "source_name": "ProcTalkManager::EndFadeForce",
+          "reference_label": "fn_001E5D9C",
+          "cxx_symbol": "_ZN15ProcTalkManager12EndFadeForceEv",
+          "retail_name": "ProcTalkManager::EndFadeForce(void)",
+          "address": "0x001E5D9C",
+          "size": 8,
+          "reference_assembly": "asm/retail/fn_001E5D9C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcTalkManager_GetFaceFadeTime",
+      "slug": "ProcTalkManager_GetFaceFadeTime",
+      "state": "implemented",
+      "source": "src/ProcTalkManager_GetFaceFadeTime.cpp",
+      "headers": [
+        "include/ProcTalkManager.h",
+        "include/Fade.h",
+        "include/TalkWindow.h",
+        "include/TalkConst.h",
+        "include/TalkString.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E50A4",
+          "source_name": "ProcTalkManager::GetFaceFadeTime",
+          "reference_label": "fn_001E50A4",
+          "cxx_symbol": "_ZN15ProcTalkManager15GetFaceFadeTimeEv",
+          "retail_name": "ProcTalkManager::GetFaceFadeTime(void)",
+          "address": "0x001E50A4",
+          "size": 56,
+          "reference_assembly": "asm/retail/fn_001E50A4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "ProcTalkManager_GetMaxPriority",
       "slug": "ProcTalkManager_GetMaxPriority",
       "state": "implemented",
@@ -28180,6 +29879,59 @@
           "reference_assembly": "asm/retail/fn_001E4E70.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "ProcTalkManager_GetTalkWindow",
+      "slug": "ProcTalkManager_GetTalkWindow",
+      "state": "implemented",
+      "source": "src/ProcTalkManager_GetTalkWindow.cpp",
+      "headers": [
+        "include/ProcTalkManager.h",
+        "include/GameSkipControl.h",
+        "include/TalkWindow.h",
+        "include/TalkConst.h",
+        "include/TalkString.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E4D48",
+          "source_name": "ProcTalkManager::GetTalkWindow",
+          "reference_label": "fn_001E4D48",
+          "cxx_symbol": "_ZN15ProcTalkManager13GetTalkWindowEPKcb",
+          "retail_name": "ProcTalkManager::GetTalkWindow(const char*,bool)",
+          "address": "0x001E4D48",
+          "size": 120,
+          "reference_assembly": "asm/retail/fn_001E4D48.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcTalkManager_GetTalkWindowForCulcWidth",
+      "slug": "ProcTalkManager_GetTalkWindowForCulcWidth",
+      "state": "implemented",
+      "source": "src/ProcTalkManager_GetTalkWindowForCulcWidth.cpp",
+      "headers": [
+        "include/ProcTalkManager.h",
+        "include/TalkWindow.h",
+        "include/TalkConst.h",
+        "include/TalkString.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E5840",
+          "source_name": "ProcTalkManager::GetTalkWindowForCulcWidth",
+          "reference_label": "fn_001E5840",
+          "cxx_symbol": "_ZN15ProcTalkManager25GetTalkWindowForCulcWidthEPc",
+          "retail_name": "ProcTalkManager::GetTalkWindowForCulcWidth(char*)",
+          "address": "0x001E5840",
+          "size": 88,
+          "reference_assembly": "asm/retail/fn_001E5840.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -28249,6 +30001,85 @@
       "function_count": 1
     },
     {
+      "name": "ProcTalkManager_Load",
+      "slug": "ProcTalkManager_Load",
+      "state": "implemented",
+      "source": "src/ProcTalkManager_Load.cpp",
+      "headers": [
+        "include/ProcTalkManager.h",
+        "include/talk_viewer.h",
+        "include/TalkWindow.h",
+        "include/TalkConst.h",
+        "include/TalkString.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E58CC",
+          "source_name": "ProcTalkManager::Load",
+          "reference_label": "fn_001E58CC",
+          "cxx_symbol": "_ZN15ProcTalkManager4LoadEv",
+          "retail_name": "ProcTalkManager::Load(void)",
+          "address": "0x001E58CC",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_001E58CC.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcTalkManager_SetTalkType",
+      "slug": "ProcTalkManager_SetTalkType",
+      "state": "implemented",
+      "source": "src/ProcTalkManager_SetTalkType.cpp",
+      "headers": [
+        "include/ProcTalkManager.h",
+        "include/TalkWindow.h",
+        "include/TalkConst.h",
+        "include/TalkString.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E4B60",
+          "source_name": "ProcTalkManager::SetTalkType",
+          "reference_label": "fn_001E4B60",
+          "cxx_symbol": "_ZN15ProcTalkManager11SetTalkTypeEN9TalkConst8TalkTypeE",
+          "retail_name": "ProcTalkManager::SetTalkType(TalkConst::TalkType)",
+          "address": "0x001E4B60",
+          "size": 164,
+          "reference_assembly": "asm/retail/fn_001E4B60.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcTalkManager_SetVisibleForCastle",
+      "slug": "ProcTalkManager_SetVisibleForCastle",
+      "state": "implemented",
+      "source": "src/ProcTalkManager_SetVisibleForCastle.cpp",
+      "headers": [
+        "include/ProcTalkManager.h",
+        "include/TalkWindow.h",
+        "include/TalkConst.h",
+        "include/TalkString.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0018F3AC",
+          "source_name": "ProcTalkManager::SetVisibleForCastle",
+          "reference_label": "fn_0018F3AC",
+          "cxx_symbol": "_ZN15ProcTalkManager19SetVisibleForCastleEb",
+          "retail_name": "ProcTalkManager::SetVisibleForCastle(bool)",
+          "address": "0x0018F3AC",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_0018F3AC.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "ProcTalkManager_StartSkip",
       "slug": "ProcTalkManager_StartSkip",
       "state": "implemented",
@@ -28268,6 +30099,33 @@
           "reference_assembly": "asm/retail/fn_001E62D8.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "ProcTalkManager_WaitLoadAsync",
+      "slug": "ProcTalkManager_WaitLoadAsync",
+      "state": "implemented",
+      "source": "src/ProcTalkManager_WaitLoadAsync.cpp",
+      "headers": [
+        "include/ProcTalkManager.h",
+        "include/talk_viewer.h",
+        "include/TalkWindow.h",
+        "include/TalkConst.h",
+        "include/TalkString.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E4E20",
+          "source_name": "ProcTalkManager::WaitLoadAsync",
+          "reference_label": "fn_001E4E20",
+          "cxx_symbol": "_ZN15ProcTalkManager13WaitLoadAsyncEv",
+          "retail_name": "ProcTalkManager::WaitLoadAsync(void)",
+          "address": "0x001E4E20",
+          "size": 80,
+          "reference_assembly": "asm/retail/fn_001E4E20.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -40456,9 +42314,35 @@
       "state": "implemented",
       "source": "src/files/AICause.cpp",
       "headers": [
-        "include/GameColors.h"
+        "include/GameColors.h",
+        "include/AIThink.h",
+        "include/Force.h",
+        "include/map_Deploy.h",
+        "include/map_Image.h",
+        "include/map_Mind.h",
+        "include/map_Situation.h"
       ],
       "functions": [
+        {
+          "label": "fn_004D0B8C",
+          "source_name": "AIThink::ActiveCauseAreaEnemy(int,AIValue*,AIValue*)",
+          "reference_label": "AIThink_ActiveCauseAreaEnemy",
+          "cxx_symbol": "_ZN7AIThink20ActiveCauseAreaEnemyEiP7AIValueS1_",
+          "retail_name": "AIThink::ActiveCauseAreaEnemy(int,AIValue*,AIValue*)",
+          "address": "0x004D0B8C",
+          "size": 196,
+          "reference_assembly": "asm/retail/fn_004D0B8C.s"
+        },
+        {
+          "label": "fn_004D25F8",
+          "source_name": "AIThink::ActiveCauseAttackRange(int,AIValue*,AIValue*)",
+          "reference_label": "AIThink_ActiveCauseAttackRange",
+          "cxx_symbol": "_ZN7AIThink22ActiveCauseAttackRangeEiP7AIValueS1_",
+          "retail_name": "AIThink::ActiveCauseAttackRange(int,AIValue*,AIValue*)",
+          "address": "0x004D25F8",
+          "size": 212,
+          "reference_assembly": "asm/retail/fn_004D25F8.s"
+        },
         {
           "label": "fn_0054F5CC",
           "source_name": "__sti___11_AICause_cpp",
@@ -40470,8 +42354,8 @@
           "reference_assembly": "asm/retail/fn_0054F5CC.s"
         }
       ],
-      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
-      "function_count": 1
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 3
     },
     {
       "name": "files/AICheer",
@@ -40502,9 +42386,45 @@
       "state": "implemented",
       "source": "src/files/AICommon.cpp",
       "headers": [
-        "include/GameColors.h"
+        "include/GameColors.h",
+        "include/AIThink.h",
+        "include/map_Situation.h",
+        "include/Force.h",
+        "include/map_Deploy.h",
+        "include/map_trick_Enumerator.h",
+        "include/map_trick_Data.h"
       ],
       "functions": [
+        {
+          "label": "fn_004CC870",
+          "source_name": "AIThink::HasActiveCommand(AIValue::Order::Type,Unit*)",
+          "reference_label": "AIThink_HasActiveCommand",
+          "cxx_symbol": "_ZN7AIThink16HasActiveCommandEN7AIValue5Order4TypeEP4Unit",
+          "retail_name": "AIThink::HasActiveCommand(AIValue::Order::Type,Unit*)",
+          "address": "0x004CC870",
+          "size": 264,
+          "reference_assembly": "asm/retail/fn_004CC870.s"
+        },
+        {
+          "label": "fn_004CF5B4",
+          "source_name": "AIThink::GetTrickFromAccess(int,int,map::trick::Type)",
+          "reference_label": "AIThink_GetTrickFromAccess",
+          "cxx_symbol": "_ZN7AIThink18GetTrickFromAccessEiiN3map5trick4TypeE",
+          "retail_name": "AIThink::GetTrickFromAccess(int,int,map::trick::Type)",
+          "address": "0x004CF5B4",
+          "size": 112,
+          "reference_assembly": "asm/retail/fn_004CF5B4.s"
+        },
+        {
+          "label": "fn_004D0AFC",
+          "source_name": "AIThink::UpdateHealCondition(Unit*,int)",
+          "reference_label": "AIThink_UpdateHealCondition",
+          "cxx_symbol": "_ZN7AIThink19UpdateHealConditionEP4Uniti",
+          "retail_name": "AIThink::UpdateHealCondition(Unit*,int)",
+          "address": "0x004D0AFC",
+          "size": 144,
+          "reference_assembly": "asm/retail/fn_004D0AFC.s"
+        },
         {
           "label": "fn_00552344",
           "source_name": "__sti___12_AICommon_cpp",
@@ -40516,8 +42436,8 @@
           "reference_assembly": "asm/retail/fn_00552344.s"
         }
       ],
-      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
-      "function_count": 1
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 4
     },
     {
       "name": "files/AICrossfire",
@@ -40571,9 +42491,23 @@
       "state": "implemented",
       "source": "src/files/AIDual.cpp",
       "headers": [
-        "include/GameColors.h"
+        "include/GameColors.h",
+        "include/AIThink.h",
+        "include/map_BattleDualUnitEnumerator.h",
+        "include/Force.h",
+        "include/map_Image.h"
       ],
       "functions": [
+        {
+          "label": "fn_004C8E10",
+          "source_name": "AIThink::GetDualScore(Unit*,int,int)",
+          "reference_label": "AIThink_GetDualScore",
+          "cxx_symbol": "_ZN7AIThink12GetDualScoreEP4Unitii",
+          "retail_name": "AIThink::GetDualScore(Unit*,int,int)",
+          "address": "0x004C8E10",
+          "size": 144,
+          "reference_assembly": "asm/retail/fn_004C8E10.s"
+        },
         {
           "label": "fn_0054C1D0",
           "source_name": "__sti___10_AIDual_cpp",
@@ -40585,8 +42519,8 @@
           "reference_assembly": "asm/retail/fn_0054C1D0.s"
         }
       ],
-      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
-      "function_count": 1
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 2
     },
     {
       "name": "files/AIEntrust",
@@ -40594,9 +42528,21 @@
       "state": "implemented",
       "source": "src/files/AIEntrust.cpp",
       "headers": [
-        "include/GameColors.h"
+        "include/GameColors.h",
+        "include/AIThink.h",
+        "include/map_Mind.h"
       ],
       "functions": [
+        {
+          "label": "fn_004CE0D0",
+          "source_name": "AIThink::ProcessingEntrust(void)",
+          "reference_label": "AIThink_ProcessingEntrust",
+          "cxx_symbol": "_ZN7AIThink17ProcessingEntrustEv",
+          "retail_name": "AIThink::ProcessingEntrust(void)",
+          "address": "0x004CE0D0",
+          "size": 208,
+          "reference_assembly": "asm/retail/fn_004CE0D0.s"
+        },
         {
           "label": "fn_0055768C",
           "source_name": "__sti___13_AIEntrust_cpp",
@@ -40608,8 +42554,8 @@
           "reference_assembly": "asm/retail/fn_0055768C.s"
         }
       ],
-      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
-      "function_count": 1
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 2
     },
     {
       "name": "files/AIInterferenceSimulator",
@@ -40640,9 +42586,23 @@
       "state": "implemented",
       "source": "src/files/AIMind.cpp",
       "headers": [
-        "include/GameColors.h"
+        "include/GameColors.h",
+        "include/AIThink.h",
+        "include/map_Deploy.h",
+        "include/map_Image.h",
+        "include/map_Mind.h"
       ],
       "functions": [
+        {
+          "label": "fn_004D09C4",
+          "source_name": "AIThink::HealMindToVulnerary(void)",
+          "reference_label": "AIThink_HealMindToVulnerary",
+          "cxx_symbol": "_ZN7AIThink19HealMindToVulneraryEv",
+          "retail_name": "AIThink::HealMindToVulnerary(void)",
+          "address": "0x004D09C4",
+          "size": 252,
+          "reference_assembly": "asm/retail/fn_004D09C4.s"
+        },
         {
           "label": "fn_0054C304",
           "source_name": "__sti___10_AIMind_cpp",
@@ -40654,8 +42614,8 @@
           "reference_assembly": "asm/retail/fn_0054C304.s"
         }
       ],
-      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
-      "function_count": 1
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 2
     },
     {
       "name": "files/AIMove",
@@ -40706,6 +42666,16 @@
           "address": "0x004C6954",
           "size": 152,
           "reference_assembly": "asm/retail/fn_004C6954.s"
+        },
+        {
+          "label": "fn_004C6A8C",
+          "source_name": "AIOrder::CheerNoMove(void)",
+          "reference_label": "AIOrder_CheerNoMove",
+          "cxx_symbol": "_ZN7AIOrder11CheerNoMoveEv",
+          "retail_name": "AIOrder::CheerNoMove(void)",
+          "address": "0x004C6A8C",
+          "size": 168,
+          "reference_assembly": "asm/retail/fn_004C6A8C.s"
         },
         {
           "label": "fn_004C6B34",
@@ -40778,6 +42748,16 @@
           "reference_assembly": "asm/retail/fn_004C7560.s"
         },
         {
+          "label": "fn_004C7780",
+          "source_name": "AIOrder::EntrustUpdateIdle(void)",
+          "reference_label": "AIOrder_EntrustUpdateIdle",
+          "cxx_symbol": "_ZN7AIOrder17EntrustUpdateIdleEv",
+          "retail_name": "AIOrder::EntrustUpdateIdle(void)",
+          "address": "0x004C7780",
+          "size": 120,
+          "reference_assembly": "asm/retail/fn_004C7780.s"
+        },
+        {
           "label": "fn_004C77F8",
           "source_name": "AIOrder::AttackInterference(void)",
           "reference_label": "AIOrder_AttackInterference",
@@ -40786,6 +42766,26 @@
           "address": "0x004C77F8",
           "size": 36,
           "reference_assembly": "asm/retail/fn_004C77F8.s"
+        },
+        {
+          "label": "fn_004C7924",
+          "source_name": "AIOrder::CheerInsteadOfAttack(void)",
+          "reference_label": "AIOrder_CheerInsteadOfAttack",
+          "cxx_symbol": "_ZN7AIOrder20CheerInsteadOfAttackEv",
+          "retail_name": "AIOrder::CheerInsteadOfAttack(void)",
+          "address": "0x004C7924",
+          "size": 168,
+          "reference_assembly": "asm/retail/fn_004C7924.s"
+        },
+        {
+          "label": "fn_004C7DD8",
+          "source_name": "AIOrder::Mind(void)",
+          "reference_label": "AIOrder_Mind",
+          "cxx_symbol": "_ZN7AIOrder4MindEv",
+          "retail_name": "AIOrder::Mind(void)",
+          "address": "0x004C7DD8",
+          "size": 148,
+          "reference_assembly": "asm/retail/fn_004C7DD8.s"
         },
         {
           "label": "fn_004C7E6C",
@@ -40808,6 +42808,16 @@
           "reference_assembly": "asm/retail/fn_004C7F04.s"
         },
         {
+          "label": "fn_004C7F54",
+          "source_name": "AIOrder::Cause(void)",
+          "reference_label": "AIOrder_Cause",
+          "cxx_symbol": "_ZN7AIOrder5CauseEv",
+          "retail_name": "AIOrder::Cause(void)",
+          "address": "0x004C7F54",
+          "size": 148,
+          "reference_assembly": "asm/retail/fn_004C7F54.s"
+        },
+        {
           "label": "fn_004C7FE8",
           "source_name": "AIOrder::GetUnit(void)",
           "reference_label": "AIOrder_GetUnit",
@@ -40818,6 +42828,16 @@
           "reference_assembly": "asm/retail/fn_004C7FE8.s"
         },
         {
+          "label": "fn_004C8034",
+          "source_name": "AIOrder::Priority(void)",
+          "reference_label": "AIOrder_Priority",
+          "cxx_symbol": "_ZN7AIOrder8PriorityEv",
+          "retail_name": "AIOrder::Priority(void)",
+          "address": "0x004C8034",
+          "size": 188,
+          "reference_assembly": "asm/retail/fn_004C8034.s"
+        },
+        {
           "label": "fn_004C80FC",
           "source_name": "AIOrder::AttackLow(void)",
           "reference_label": "AIOrder_AttackLow",
@@ -40826,6 +42846,16 @@
           "address": "0x004C80FC",
           "size": 152,
           "reference_assembly": "asm/retail/fn_004C80FC.s"
+        },
+        {
+          "label": "fn_004C8194",
+          "source_name": "AIOrder::CheerMove(void)",
+          "reference_label": "AIOrder_CheerMove",
+          "cxx_symbol": "_ZN7AIOrder9CheerMoveEv",
+          "retail_name": "AIOrder::CheerMove(void)",
+          "address": "0x004C8194",
+          "size": 208,
+          "reference_assembly": "asm/retail/fn_004C8194.s"
         },
         {
           "label": "fn_0054F834",
@@ -40839,7 +42869,7 @@
         }
       ],
       "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
-      "function_count": 14
+      "function_count": 21
     },
     {
       "name": "files/AIThink",
@@ -51576,6 +53606,92 @@
       "function_count": 1
     },
     {
+      "name": "files/LinkMatchGame",
+      "slug": "files_LinkMatchGame",
+      "state": "implemented",
+      "source": "src/files/LinkMatchGame.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/ProcInst.h",
+        "include/LinkMatchCommon.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00579E78",
+          "source_name": "__sti___17_LinkMatchGame_cpp",
+          "reference_label": "__sti___17_LinkMatchGame_cpp",
+          "cxx_symbol": "__sti___17_LinkMatchGame_cpp",
+          "retail_name": "__sti___17_LinkMatchGame_cpp",
+          "address": "0x00579E78",
+          "size": 556,
+          "reference_assembly": "asm/retail/fn_00579E78.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "files/LinkMatchLocalSequence",
+      "slug": "files_LinkMatchLocalSequence",
+      "state": "implemented",
+      "source": "src/files/LinkMatchLocalSequence.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/LinkMatchCommon.h",
+        "include/Fade.h",
+        "include/ProcInst.h",
+        "include/link_match_Local.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_005AFC78",
+          "source_name": "__sti___26_LinkMatchLocalSequence_cpp",
+          "reference_label": "__sti___26_LinkMatchLocalSequence_cpp",
+          "cxx_symbol": "__sti___26_LinkMatchLocalSequence_cpp",
+          "retail_name": "__sti___26_LinkMatchLocalSequence_cpp",
+          "address": "0x005AFC78",
+          "size": 2060,
+          "reference_assembly": "asm/retail/fn_005AFC78.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "files/LinkMatchWiFi",
+      "slug": "files_LinkMatchWiFi",
+      "state": "implemented",
+      "source": "src/files/LinkMatchWiFi.cpp",
+      "headers": [
+        "include/LinkMatchCommon.h",
+        "include/GameColors.h",
+        "include/ProcInst.h",
+        "include/link_AutoConnect.h",
+        "include/link_NexGameServer.h",
+        "include/link_NexMatchmake.h",
+        "include/link_NexPiaErrorHandling.h",
+        "include/link_PiaCommon.h",
+        "include/link_PiaInet.h",
+        "include/link_PiaSession.h",
+        "include/link_PiaTransport.h",
+        "include/link_match_WiFi.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0057A0A4",
+          "source_name": "__sti___17_LinkMatchWiFi_cpp",
+          "reference_label": "__sti___17_LinkMatchWiFi_cpp",
+          "cxx_symbol": "__sti___17_LinkMatchWiFi_cpp",
+          "retail_name": "__sti___17_LinkMatchWiFi_cpp",
+          "address": "0x0057A0A4",
+          "size": 4972,
+          "reference_assembly": "asm/retail/fn_0057A0A4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "files/LinkMatchWiFiSequence",
       "slug": "files_LinkMatchWiFiSequence",
       "state": "implemented",
@@ -52194,6 +54310,36 @@
         }
       ],
       "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "files/MainMenu",
+      "slug": "files_MainMenu",
+      "state": "implemented",
+      "source": "src/files/MainMenu.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/GameSoundArchive.h",
+        "include/Fade.h",
+        "include/ProcInst.h",
+        "include/title_ProcTitle.h",
+        "include/title_TopMenu.h",
+        "include/title_BaseMenuItem.h",
+        "include/direct_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00554AD8",
+          "source_name": "__sti___12_MainMenu_cpp",
+          "reference_label": "__sti___12_MainMenu_cpp",
+          "cxx_symbol": "__sti___12_MainMenu_cpp",
+          "retail_name": "__sti___12_MainMenu_cpp",
+          "address": "0x00554AD8",
+          "size": 1224,
+          "reference_assembly": "asm/retail/fn_00554AD8.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -82683,19 +84829,7 @@
           "address": "0x00432E6C",
           "size": 8,
           "reference_assembly": "asm/retail/fn_00432E6C.s"
-        }
-      ],
-      "function_count": 1
-    },
-    {
-      "name": "title/BaseMenuItem_Destructor",
-      "slug": "title_BaseMenuItem_Destructor",
-      "state": "implemented",
-      "source": "src/title/BaseMenuItem_Destructor.cpp",
-      "headers": [
-        "include/title_BaseMenuItem.h"
-      ],
-      "functions": [
+        },
         {
           "label": "fn_00432E7C",
           "source_name": "title::BaseMenuItem::~BaseMenuItem",
@@ -82707,7 +84841,7 @@
           "reference_assembly": "asm/retail/fn_00432E7C.s"
         }
       ],
-      "function_count": 1
+      "function_count": 2
     },
     {
       "name": "title/BaseMenuItem_GetItemSize",
@@ -83786,12 +85920,189 @@
       "function_count": 1
     },
     {
+      "name": "title/ProcMyUnitEdit_AfterNameEdit",
+      "slug": "title_ProcMyUnitEdit_AfterNameEdit",
+      "state": "implemented",
+      "source": "src/title/ProcMyUnitEdit_AfterNameEdit.cpp",
+      "headers": [
+        "include/title_ProcMyUnitEdit.h",
+        "include/TextEditor.h",
+        "include/unit_Edit.h",
+        "include/FaceInstance.h",
+        "include/util_Carrier.h",
+        "include/nn_math_VEC3.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00436214",
+          "source_name": "title::ProcMyUnitEdit::AfterNameEdit",
+          "reference_label": "fn_00436214",
+          "cxx_symbol": "_ZN5title14ProcMyUnitEdit13AfterNameEditEv",
+          "retail_name": "title::ProcMyUnitEdit::AfterNameEdit(void)",
+          "address": "0x00436214",
+          "size": 72,
+          "reference_assembly": "asm/retail/fn_00436214.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "title/ProcMyUnitEdit_Branch",
+      "slug": "title_ProcMyUnitEdit_Branch",
+      "state": "implemented",
+      "source": "src/title/ProcMyUnitEdit_Branch.cpp",
+      "headers": [
+        "include/title_ProcMyUnitEdit.h",
+        "include/unit_Edit.h",
+        "include/FaceInstance.h",
+        "include/util_Carrier.h",
+        "include/nn_math_VEC3.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0043AA20",
+          "source_name": "title::ProcMyUnitEdit::Branch",
+          "reference_label": "fn_0043AA20",
+          "cxx_symbol": "_ZN5title14ProcMyUnitEdit6BranchEv",
+          "retail_name": "title::ProcMyUnitEdit::Branch(void)",
+          "address": "0x0043AA20",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_0043AA20.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "title/ProcMyUnitEdit_CreateNameEdit",
+      "slug": "title_ProcMyUnitEdit_CreateNameEdit",
+      "state": "implemented",
+      "source": "src/title/ProcMyUnitEdit_CreateNameEdit.cpp",
+      "headers": [
+        "include/title_ProcMyUnitEdit.h",
+        "include/TextEditor.h",
+        "include/unit_Edit.h",
+        "include/FaceInstance.h",
+        "include/util_Carrier.h",
+        "include/nn_math_VEC3.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00436C64",
+          "source_name": "title::ProcMyUnitEdit::CreateNameEdit",
+          "reference_label": "fn_00436C64",
+          "cxx_symbol": "_ZN5title14ProcMyUnitEdit14CreateNameEditEv",
+          "retail_name": "title::ProcMyUnitEdit::CreateNameEdit(void)",
+          "address": "0x00436C64",
+          "size": 60,
+          "reference_assembly": "asm/retail/fn_00436C64.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "title/ProcMyUnitEdit_LookMenuPersistent",
+      "slug": "title_ProcMyUnitEdit_LookMenuPersistent",
+      "state": "implemented",
+      "source": "src/title/ProcMyUnitEdit_LookMenuPersistent.cpp",
+      "headers": [
+        "include/title_ProcMyUnitEdit.h",
+        "include/prim.h",
+        "include/Darkness.h",
+        "include/unit_Edit.h",
+        "include/FaceInstance.h",
+        "include/util_Carrier.h",
+        "include/nn_math_VEC3.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0043A1C4",
+          "source_name": "title::ProcMyUnitEdit::LookMenuPersistent",
+          "reference_label": "fn_0043A1C4",
+          "cxx_symbol": "_ZN5title14ProcMyUnitEdit18LookMenuPersistentEv",
+          "retail_name": "title::ProcMyUnitEdit::LookMenuPersistent(void)",
+          "address": "0x0043A1C4",
+          "size": 196,
+          "reference_assembly": "asm/retail/fn_0043A1C4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "title/ProcMyUnitEdit_MyRoomComplete",
+      "slug": "title_ProcMyUnitEdit_MyRoomComplete",
+      "state": "implemented",
+      "source": "src/title/ProcMyUnitEdit_MyRoomComplete.cpp",
+      "headers": [
+        "include/title_ProcMyUnitEdit.h",
+        "include/UnitPool.h",
+        "include/unit_Edit.h",
+        "include/FaceInstance.h",
+        "include/util_Carrier.h",
+        "include/nn_math_VEC3.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003D6078",
+          "source_name": "title::ProcMyUnitEdit::MyRoomComplete",
+          "reference_label": "fn_003D6078",
+          "cxx_symbol": "_ZN5title14ProcMyUnitEdit14MyRoomCompleteEv",
+          "retail_name": "title::ProcMyUnitEdit::MyRoomComplete(void)",
+          "address": "0x003D6078",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_003D6078.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "title/ProcMyUnitEdit_NamePersistent",
+      "slug": "title_ProcMyUnitEdit_NamePersistent",
+      "state": "implemented",
+      "source": "src/title/ProcMyUnitEdit_NamePersistent.cpp",
+      "headers": [
+        "include/title_ProcMyUnitEdit.h",
+        "include/prim.h",
+        "include/Darkness.h",
+        "include/GameHelp.h",
+        "include/gamefont.h",
+        "include/Color8.h",
+        "include/Mess.h",
+        "include/unit_Edit.h",
+        "include/FaceInstance.h",
+        "include/util_Carrier.h",
+        "include/nn_math_VEC3.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004375F8",
+          "source_name": "title::ProcMyUnitEdit::NamePersistent",
+          "reference_label": "fn_004375F8",
+          "cxx_symbol": "_ZN5title14ProcMyUnitEdit14NamePersistentEv",
+          "retail_name": "title::ProcMyUnitEdit::NamePersistent(void)",
+          "address": "0x004375F8",
+          "size": 148,
+          "reference_assembly": "asm/retail/fn_004375F8.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "title/ProcMyUnitEdit_NormalCameraTick",
       "slug": "title_ProcMyUnitEdit_NormalCameraTick",
       "state": "implemented",
       "source": "src/title/ProcMyUnitEdit_NormalCameraTick.cpp",
       "headers": [
-        "include/title_ProcMyUnitEdit.h"
+        "include/title_ProcMyUnitEdit.h",
+        "include/unit_Edit.h",
+        "include/FaceInstance.h",
+        "include/util_Carrier.h",
+        "include/nn_math_VEC3.h"
       ],
       "functions": [
         {
@@ -83805,6 +86116,116 @@
           "reference_assembly": "asm/retail/fn_00439160.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "title/ProcMyUnitEdit_ReloadFace",
+      "slug": "title_ProcMyUnitEdit_ReloadFace",
+      "state": "implemented",
+      "source": "src/title/ProcMyUnitEdit_ReloadFace.cpp",
+      "headers": [
+        "include/title_ProcMyUnitEdit.h",
+        "include/unit_Edit.h",
+        "include/FaceInstance.h",
+        "include/util_Carrier.h",
+        "include/nn_math_VEC3.h",
+        "include/Vec3.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004356A8",
+          "source_name": "title::ProcMyUnitEdit::ReloadFace",
+          "reference_label": "fn_004356A8",
+          "cxx_symbol": "_ZN5title14ProcMyUnitEdit10ReloadFaceEv",
+          "retail_name": "title::ProcMyUnitEdit::ReloadFace(void)",
+          "address": "0x004356A8",
+          "size": 108,
+          "reference_assembly": "asm/retail/fn_004356A8.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "title/ProcMyUnitEdit_UpdateGraph",
+      "slug": "title_ProcMyUnitEdit_UpdateGraph",
+      "state": "implemented",
+      "source": "src/title/ProcMyUnitEdit_UpdateGraph.cpp",
+      "headers": [
+        "include/title_ProcMyUnitEdit.h",
+        "include/unit_Edit.h",
+        "include/FaceInstance.h",
+        "include/util_Carrier.h",
+        "include/nn_math_VEC3.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00435A68",
+          "source_name": "title::ProcMyUnitEdit::UpdateGraph",
+          "reference_label": "fn_00435A68",
+          "cxx_symbol": "_ZN5title14ProcMyUnitEdit11UpdateGraphEv",
+          "retail_name": "title::ProcMyUnitEdit::UpdateGraph(void)",
+          "address": "0x00435A68",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_00435A68.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "title/ProcMyUnitEdit_WaitGraphAnim",
+      "slug": "title_ProcMyUnitEdit_WaitGraphAnim",
+      "state": "implemented",
+      "source": "src/title/ProcMyUnitEdit_WaitGraphAnim.cpp",
+      "headers": [
+        "include/title_ProcMyUnitEdit.h",
+        "include/unit_Edit.h",
+        "include/FaceInstance.h",
+        "include/util_Carrier.h",
+        "include/nn_math_VEC3.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00436C04",
+          "source_name": "title::ProcMyUnitEdit::WaitGraphAnim",
+          "reference_label": "fn_00436C04",
+          "cxx_symbol": "_ZN5title14ProcMyUnitEdit13WaitGraphAnimEv",
+          "retail_name": "title::ProcMyUnitEdit::WaitGraphAnim(void)",
+          "address": "0x00436C04",
+          "size": 64,
+          "reference_assembly": "asm/retail/fn_00436C04.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "title/ProcMyUnitEdit_WaitSetAcceTick",
+      "slug": "title_ProcMyUnitEdit_WaitSetAcceTick",
+      "state": "implemented",
+      "source": "src/title/ProcMyUnitEdit_WaitSetAcceTick.cpp",
+      "headers": [
+        "include/title_ProcMyUnitEdit.h",
+        "include/BattleUnit.h",
+        "include/unit_Edit.h",
+        "include/FaceInstance.h",
+        "include/util_Carrier.h",
+        "include/nn_math_VEC3.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00439148",
+          "source_name": "title::ProcMyUnitEdit::WaitSetAcceTick",
+          "reference_label": "fn_00439148",
+          "cxx_symbol": "_ZN5title14ProcMyUnitEdit15WaitSetAcceTickEv",
+          "retail_name": "title::ProcMyUnitEdit::WaitSetAcceTick(void)",
+          "address": "0x00439148",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_00439148.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -84347,28 +86768,6 @@
           "address": "0x0043D740",
           "size": 4,
           "reference_assembly": "asm/retail/fn_0043D740.s"
-        }
-      ],
-      "function_count": 1
-    },
-    {
-      "name": "title/TopMenuItem_Destructor",
-      "slug": "title_TopMenuItem_Destructor",
-      "state": "implemented",
-      "source": "src/title/TopMenuItem_Destructor.cpp",
-      "headers": [
-        "include/title_TopMenuItem.h"
-      ],
-      "functions": [
-        {
-          "label": "fn_00432CAC",
-          "source_name": "title::TopMenuItem::~TopMenuItem",
-          "reference_label": "title_TopMenuItem_Destructor",
-          "cxx_symbol": "_ZN5title11TopMenuItemD0Ev",
-          "retail_name": "title::TopMenuItem::~TopMenuItem(void)",
-          "address": "0x00432CAC",
-          "size": 4,
-          "reference_assembly": "asm/retail/fn_00432CAC.s"
         }
       ],
       "function_count": 1
@@ -85819,37 +88218,29 @@
       "name": "AIOrder",
       "slug": "AIOrder",
       "state": "inventory",
-      "function_count": 15,
+      "function_count": 8,
       "function_labels": [
         "fn_004C69EC",
-        "fn_004C6A8C",
         "fn_004C6B7C",
         "fn_004C721C",
         "fn_004C73AC",
         "fn_004C7584",
-        "fn_004C7780",
         "fn_004C781C",
-        "fn_004C7924",
         "fn_004C79CC",
-        "fn_004C7B7C",
-        "fn_004C7DD8",
-        "fn_004C7F54",
-        "fn_004C8034",
-        "fn_004C8194"
+        "fn_004C7B7C"
       ]
     },
     {
       "name": "AIThink",
       "slug": "AIThink",
       "state": "inventory",
-      "function_count": 93,
+      "function_count": 85,
       "function_labels": [
         "fn_004C829C",
         "fn_004C83F4",
         "fn_004C85A4",
         "fn_004C882C",
         "fn_004C8A80",
-        "fn_004C8E10",
         "fn_004C8EF4",
         "fn_004C92A8",
         "fn_004C96B8",
@@ -85874,7 +88265,6 @@
         "fn_004CC0CC",
         "fn_004CC400",
         "fn_004CC684",
-        "fn_004CC870",
         "fn_004CC978",
         "fn_004CCA98",
         "fn_004CCE34",
@@ -85883,7 +88273,6 @@
         "fn_004CD6FC",
         "fn_004CDCA4",
         "fn_004CDF40",
-        "fn_004CE0D0",
         "fn_004CE1A0",
         "fn_004CE270",
         "fn_004CE520",
@@ -85891,7 +88280,6 @@
         "fn_004CEA9C",
         "fn_004CEF04",
         "fn_004CF360",
-        "fn_004CF5B4",
         "fn_004CF658",
         "fn_004CF694",
         "fn_004CFD8C",
@@ -85901,9 +88289,6 @@
         "fn_004D03A0",
         "fn_004D06E4",
         "fn_004D0820",
-        "fn_004D09C4",
-        "fn_004D0AFC",
-        "fn_004D0B8C",
         "fn_004D0C50",
         "fn_004D0F54",
         "fn_004D10FC",
@@ -85915,7 +88300,6 @@
         "fn_004D1FC4",
         "fn_004D2358",
         "fn_004D2518",
-        "fn_004D25F8",
         "fn_004D26CC",
         "fn_004D29F8",
         "fn_004D2C1C",
@@ -86947,11 +89331,10 @@
       "name": "BasicMenu",
       "slug": "BasicMenu",
       "state": "inventory",
-      "function_count": 44,
+      "function_count": 40,
       "function_labels": [
         "fn_004F84CC",
         "fn_004F8630",
-        "fn_004F8694",
         "fn_004F8708",
         "fn_004F886C",
         "fn_004F89B8",
@@ -86962,7 +89345,6 @@
         "fn_004F8DF0",
         "fn_004F8EE0",
         "fn_004F8F24",
-        "fn_004F8FB0",
         "fn_004F9218",
         "fn_004F92A8",
         "fn_004F932C",
@@ -86981,8 +89363,6 @@
         "fn_004FAA64",
         "fn_004FABAC",
         "fn_004FAE64",
-        "fn_004FAFAC",
-        "fn_004FB000",
         "fn_004FB0DC",
         "fn_004FB314",
         "fn_004FB46C",
@@ -87901,25 +90281,6 @@
         "fn_001CCC74",
         "fn_0050A5A8",
         "fn_0050A5C4"
-      ]
-    },
-    {
-      "name": "Chapter",
-      "slug": "Chapter",
-      "state": "inventory",
-      "function_count": 11,
-      "function_labels": [
-        "fn_004D94AC",
-        "fn_004D9528",
-        "fn_004D955C",
-        "fn_004D9604",
-        "fn_00543ED4",
-        "fn_005441B4",
-        "fn_00544200",
-        "fn_00544234",
-        "fn_00544274",
-        "fn_005442D0",
-        "fn_00544324"
       ]
     },
     {
@@ -88849,7 +91210,7 @@
       "name": "EffectNode",
       "slug": "EffectNode",
       "state": "inventory",
-      "function_count": 17,
+      "function_count": 16,
       "function_labels": [
         "fn_00174F40",
         "fn_00174FC4",
@@ -88860,7 +91221,6 @@
         "fn_0017558C",
         "fn_001755B4",
         "fn_0017563C",
-        "fn_001756BC",
         "fn_001756DC",
         "fn_001757C4",
         "fn_00505E78",
@@ -90243,11 +92603,10 @@
       "name": "GameEffect",
       "slug": "GameEffect",
       "state": "inventory",
-      "function_count": 32,
+      "function_count": 28,
       "function_labels": [
         "fn_0017A584",
         "fn_0017A6E0",
-        "fn_0017A8A0",
         "fn_0017A924",
         "fn_0017A968",
         "fn_0017AA58",
@@ -90261,12 +92620,10 @@
         "fn_0017AF00",
         "fn_0017AF6C",
         "fn_0017AFC0",
-        "fn_0017B014",
         "fn_0017B06C",
         "fn_0017B168",
         "fn_0017B228",
         "fn_0017B2DC",
-        "fn_0017B400",
         "fn_0017B4A4",
         "fn_0017B510",
         "fn_0017B734",
@@ -90275,8 +92632,7 @@
         "fn_0017B984",
         "fn_0017B9D4",
         "fn_0017BC00",
-        "fn_0017BCDC",
-        "fn_005066A4"
+        "fn_0017BCDC"
       ]
     },
     {
@@ -91459,26 +93815,14 @@
       "name": "Item",
       "slug": "Item",
       "state": "inventory",
-      "function_count": 19,
+      "function_count": 7,
       "function_labels": [
-        "fn_003D0CE8",
-        "fn_003D0D54",
-        "fn_003D0D84",
         "fn_003D0DE8",
-        "fn_003D0E48",
-        "fn_003D0E90",
-        "fn_003D0EAC",
         "fn_003D0F1C",
         "fn_003D0F9C",
-        "fn_003D104C",
-        "fn_003D10A0",
-        "fn_003D1108",
-        "fn_003D1170",
         "fn_003D11E0",
         "fn_00528E90",
         "fn_00528F3C",
-        "fn_00528FD0",
-        "fn_00529050",
         "fn_005290B8"
       ]
     },
@@ -91544,36 +93888,21 @@
       "name": "Job",
       "slug": "Job",
       "state": "inventory",
-      "function_count": 32,
+      "function_count": 17,
       "function_labels": [
-        "fn_00341790",
-        "fn_003417FC",
-        "fn_0034182C",
         "fn_00341890",
-        "fn_003418E8",
-        "fn_00341930",
         "fn_0034194C",
         "fn_00341A3C",
-        "fn_00341AA4",
         "fn_00341B0C",
         "fn_00341B8C",
-        "fn_00341C3C",
-        "fn_00341C90",
-        "fn_00341CB4",
-        "fn_00341D14",
-        "fn_00341D44",
         "fn_00341DAC",
-        "fn_00524118",
         "fn_00524140",
         "fn_005241C4",
         "fn_00524224",
         "fn_005242F0",
-        "fn_005243D4",
         "fn_00524420",
         "fn_005246D8",
         "fn_00524804",
-        "fn_00524888",
-        "fn_00524910",
         "fn_00524980",
         "fn_005249F8",
         "fn_00524A7C",
@@ -93647,32 +95976,18 @@
       "name": "Person",
       "slug": "Person",
       "state": "inventory",
-      "function_count": 37,
+      "function_count": 23,
       "function_labels": [
-        "fn_00449F4C",
-        "fn_00449FB8",
-        "fn_0044A04C",
-        "fn_0044A09C",
         "fn_0044A0FC",
-        "fn_0044A314",
         "fn_0044A388",
         "fn_0044A3F0",
-        "fn_0044A4BC",
-        "fn_0044A504",
         "fn_0044A54C",
         "fn_0044A568",
         "fn_0044A62C",
         "fn_0044A6DC",
-        "fn_0044A6F8",
         "fn_0044A770",
         "fn_0044A808",
-        "fn_0044A8EC",
-        "fn_0044A940",
-        "fn_0044A964",
-        "fn_0044A9CC",
-        "fn_0044A9FC",
         "fn_0044AA6C",
-        "fn_0044AB60",
         "fn_0053DFEC",
         "fn_0053E0F4",
         "fn_0053E198",
@@ -94837,36 +97152,24 @@
       "name": "ProcTalkManager",
       "slug": "ProcTalkManager",
       "state": "inventory",
-      "function_count": 36,
+      "function_count": 24,
       "function_labels": [
-        "fn_0018F3AC",
         "fn_001E4830",
         "fn_001E4938",
-        "fn_001E4B3C",
-        "fn_001E4B60",
         "fn_001E4C04",
         "fn_001E4C5C",
-        "fn_001E4D48",
         "fn_001E4DC0",
-        "fn_001E4E20",
         "fn_001E4E88",
-        "fn_001E5030",
-        "fn_001E50A4",
         "fn_001E50DC",
         "fn_001E52E0",
         "fn_001E5474",
         "fn_001E5624",
         "fn_001E56A0",
         "fn_001E5788",
-        "fn_001E57B8",
-        "fn_001E5840",
-        "fn_001E5898",
-        "fn_001E58CC",
         "fn_001E58EC",
         "fn_001E5A88",
         "fn_001E5C5C",
         "fn_001E5D04",
-        "fn_001E5D9C",
         "fn_001E5DA4",
         "fn_001E5FF0",
         "fn_001E6120",
@@ -113203,7 +115506,7 @@
       "name": "runtime",
       "slug": "runtime",
       "state": "inventory",
-      "function_count": 1002,
+      "function_count": 998,
       "function_labels": [
         "fn_00100048",
         "fn_001002EC",
@@ -113584,7 +115887,6 @@
         "fn_00552E54",
         "fn_00553E68",
         "fn_0055476C",
-        "fn_00554AD8",
         "fn_00555538",
         "fn_00556C94",
         "fn_00557254",
@@ -113659,8 +115961,6 @@
         "fn_005783C8",
         "fn_00578AB8",
         "fn_00579A50",
-        "fn_00579E78",
-        "fn_0057A0A4",
         "fn_0057B678",
         "fn_0057B7F0",
         "fn_0057B804",
@@ -113790,7 +116090,6 @@
         "fn_005AE264",
         "fn_005AE278",
         "fn_005AF09C",
-        "fn_005AFC78",
         "fn_005B05B8",
         "fn_005B1580",
         "fn_005B15B8",
@@ -114701,11 +117000,10 @@
       "name": "title",
       "slug": "title_3c6de1b7",
       "state": "inventory",
-      "function_count": 246,
+      "function_count": 237,
       "function_labels": [
         "fn_0016EEC8",
         "fn_001C06F4",
-        "fn_003D6078",
         "fn_00432814",
         "fn_00432834",
         "fn_00432854",
@@ -114729,6 +117027,7 @@
         "fn_00432C04",
         "fn_00432C2C",
         "fn_00432C64",
+        "fn_00432CAC",
         "fn_00432CB0",
         "fn_00432E80",
         "fn_00432EB4",
@@ -114759,38 +117058,29 @@
         "fn_00434BFC",
         "fn_00434CE0",
         "fn_004351C4",
-        "fn_004356A8",
         "fn_00435714",
         "fn_004358AC",
         "fn_00435A14",
-        "fn_00435A68",
         "fn_00435A8C",
         "fn_00435CF4",
         "fn_00435F54",
-        "fn_00436214",
         "fn_0043625C",
         "fn_004366A8",
-        "fn_00436C04",
         "fn_00436C44",
-        "fn_00436C64",
         "fn_00436CA0",
         "fn_004373E8",
-        "fn_004375F8",
         "fn_0043768C",
         "fn_00437928",
         "fn_004380B0",
         "fn_00438798",
-        "fn_00439148",
         "fn_00439164",
         "fn_0043994C",
         "fn_00439C80",
         "fn_0043A00C",
-        "fn_0043A1C4",
         "fn_0043A288",
         "fn_0043A43C",
         "fn_0043A634",
         "fn_0043A82C",
-        "fn_0043AA20",
         "fn_0043AA38",
         "fn_0043AA70",
         "fn_0043B2E8",
