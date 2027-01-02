@@ -1,10 +1,5 @@
 #pragma Otime
-#include "unit_Item.h"
-struct BattleUnitParams {
-    unsigned char pad[4];
-    unit::Item *weapon;
-    const void *GetWeaponData(void) const __attribute__((noinline,used));
-};
+#include "BattleUnitParams.h"
 const void *BattleUnitParams::GetWeaponData(void) const {
     unit::Item *value = weapon;
     if (value == 0) {

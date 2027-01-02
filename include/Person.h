@@ -6,7 +6,9 @@ struct Stream;
 struct Person {
     unsigned char pad00[0x08];
     char *unk08;       // 0x08: identifier text at unk08 + 4
-    unsigned char pad0C[0x24 - 0x0C];
+    unsigned char pad0C[4];
+    const char *battleName; // +0x10: string starts at +4
+    unsigned char pad14[0x24 - 0x14];
     unsigned short id;  // 0x24
 
     bool IsDownload(void) const;

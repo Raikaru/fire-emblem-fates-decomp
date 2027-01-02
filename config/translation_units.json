@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 3736,
-  "translation_unit_count": 4572,
+  "implemented_function_count": 3753,
+  "translation_unit_count": 4589,
   "translation_units": [
     {
       "name": "AABB_Add",
@@ -2655,6 +2655,29 @@
       "function_count": 1
     },
     {
+      "name": "AssetTallType_GetHeightOffset",
+      "slug": "AssetTallType_GetHeightOffset",
+      "state": "implemented",
+      "source": "src/AssetTallType_GetHeightOffset.cpp",
+      "headers": [
+        "include/AssetTallType.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0050A1C0",
+          "source_name": "AssetTallType::GetHeightOffset",
+          "reference_label": "fn_0050A1C0",
+          "cxx_symbol": "_ZNK13AssetTallType15GetHeightOffsetEv",
+          "retail_name": "AssetTallType::GetHeightOffset(void) const",
+          "address": "0x0050A1C0",
+          "size": 112,
+          "reference_assembly": "asm/retail/fn_0050A1C0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "AttachmentCallback_OnWorld",
       "slug": "AttachmentCallback_OnWorld",
       "state": "implemented",
@@ -4874,7 +4897,10 @@
       "state": "implemented",
       "source": "src/BattleUnitParams_GetWeaponData.cpp",
       "headers": [
-        "include/unit_Item.h"
+        "include/unit_Item.h",
+        "include/BattleUnitParams.h",
+        "include/BattleUnitResName.h",
+        "include/AssetTallType.h"
       ],
       "functions": [
         {
@@ -4963,7 +4989,14 @@
       "slug": "BattleUnit_ChangeMagicTargetSide",
       "state": "implemented",
       "source": "src/BattleUnit_ChangeMagicTargetSide.cpp",
-      "headers": [],
+      "headers": [
+        "include/AnimCtrl.h",
+        "include/AnimConst.h",
+        "include/TimeSpace.h",
+        "include/nn_math_VEC3.h",
+        "include/Model.h",
+        "include/nn_math_VEC2.h"
+      ],
       "functions": [
         {
           "label": "fn_0016F810",
@@ -4979,11 +5012,135 @@
       "function_count": 1
     },
     {
+      "name": "BattleUnit_DeleteBodyColliders",
+      "slug": "BattleUnit_DeleteBodyColliders",
+      "state": "implemented",
+      "source": "src/BattleUnit_DeleteBodyColliders.cpp",
+      "headers": [
+        "include/BattleUnit.h",
+        "include/AnimCtrl.h",
+        "include/AnimConst.h",
+        "include/TimeSpace.h",
+        "include/nn_math_VEC3.h",
+        "include/Model.h",
+        "include/nn_math_VEC2.h",
+        "include/BodyCollider.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0016EEA0",
+          "source_name": "BattleUnit::DeleteBodyColliders",
+          "reference_label": "fn_0016EEA0",
+          "cxx_symbol": "_ZN10BattleUnit19DeleteBodyCollidersEv",
+          "retail_name": "BattleUnit::DeleteBodyColliders(void)",
+          "address": "0x0016EEA0",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_0016EEA0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "BattleUnit_DeleteClothSimulation",
+      "slug": "BattleUnit_DeleteClothSimulation",
+      "state": "implemented",
+      "source": "src/BattleUnit_DeleteClothSimulation.cpp",
+      "headers": [
+        "include/BattleUnit.h",
+        "include/AnimCtrl.h",
+        "include/AnimConst.h",
+        "include/TimeSpace.h",
+        "include/nn_math_VEC3.h",
+        "include/Model.h",
+        "include/nn_math_VEC2.h",
+        "include/BodyCollider.h",
+        "include/ClothGroup.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0016F930",
+          "source_name": "BattleUnit::DeleteClothSimulation",
+          "reference_label": "fn_0016F930",
+          "cxx_symbol": "_ZN10BattleUnit21DeleteClothSimulationEv",
+          "retail_name": "BattleUnit::DeleteClothSimulation(void)",
+          "address": "0x0016F930",
+          "size": 76,
+          "reference_assembly": "asm/retail/fn_0016F930.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "BattleUnit_GetDeathLevel",
+      "slug": "BattleUnit_GetDeathLevel",
+      "state": "implemented",
+      "source": "src/BattleUnit_GetDeathLevel.cpp",
+      "headers": [
+        "include/BattleUnit.h",
+        "include/AnimCtrl.h",
+        "include/AnimConst.h",
+        "include/TimeSpace.h",
+        "include/nn_math_VEC3.h",
+        "include/BattleUnitParams.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0050532C",
+          "source_name": "BattleUnit::GetDeathLevel",
+          "reference_label": "fn_0050532C",
+          "cxx_symbol": "_ZNK10BattleUnit13GetDeathLevelEv",
+          "retail_name": "BattleUnit::GetDeathLevel(void) const",
+          "address": "0x0050532C",
+          "size": 68,
+          "reference_assembly": "asm/retail/fn_0050532C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "BattleUnit_GetFocusPos",
+      "slug": "BattleUnit_GetFocusPos",
+      "state": "implemented",
+      "source": "src/BattleUnit_GetFocusPos.cpp",
+      "headers": [
+        "include/BattleUnit.h",
+        "include/AnimCtrl.h",
+        "include/AnimConst.h",
+        "include/TimeSpace.h",
+        "include/nn_math_VEC3.h",
+        "include/BattleUnitParams.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0050520C",
+          "source_name": "BattleUnit::GetFocusPos",
+          "reference_label": "fn_0050520C",
+          "cxx_symbol": "_ZNK10BattleUnit11GetFocusPosEv",
+          "retail_name": "BattleUnit::GetFocusPos(void) const",
+          "address": "0x0050520C",
+          "size": 112,
+          "reference_assembly": "asm/retail/fn_0050520C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "BattleUnit_GetMaterialOpacity",
       "slug": "BattleUnit_GetMaterialOpacity",
       "state": "implemented",
       "source": "src/BattleUnit_GetMaterialOpacity.cpp",
-      "headers": [],
+      "headers": [
+        "include/AnimCtrl.h",
+        "include/AnimConst.h",
+        "include/TimeSpace.h",
+        "include/nn_math_VEC3.h",
+        "include/Model.h",
+        "include/nn_math_VEC2.h"
+      ],
       "functions": [
         {
           "label": "fn_005055CC",
@@ -4999,12 +5156,129 @@
       "function_count": 1
     },
     {
+      "name": "BattleUnit_GetName",
+      "slug": "BattleUnit_GetName",
+      "state": "implemented",
+      "source": "src/BattleUnit_GetName.cpp",
+      "headers": [
+        "include/BattleUnit.h",
+        "include/AnimCtrl.h",
+        "include/AnimConst.h",
+        "include/TimeSpace.h",
+        "include/nn_math_VEC3.h",
+        "include/Unit.h",
+        "include/Person.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00505998",
+          "source_name": "BattleUnit::GetName",
+          "reference_label": "fn_00505998",
+          "cxx_symbol": "_ZNK10BattleUnit7GetNameEv",
+          "retail_name": "BattleUnit::GetName(void) const",
+          "address": "0x00505998",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_00505998.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "BattleUnit_GetPrimaryAnimObj",
+      "slug": "BattleUnit_GetPrimaryAnimObj",
+      "state": "implemented",
+      "source": "src/BattleUnit_GetPrimaryAnimObj.cpp",
+      "headers": [
+        "include/BattleUnit.h",
+        "include/AnimCtrl.h",
+        "include/AnimConst.h",
+        "include/TimeSpace.h",
+        "include/nn_math_VEC3.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0016E334",
+          "source_name": "BattleUnit::GetPrimaryAnimObj",
+          "reference_label": "fn_0016E334",
+          "cxx_symbol": "_ZN10BattleUnit17GetPrimaryAnimObjEv",
+          "retail_name": "BattleUnit::GetPrimaryAnimObj(void)",
+          "address": "0x0016E334",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_0016E334.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "BattleUnit_GetPrimaryRideAnimObj",
+      "slug": "BattleUnit_GetPrimaryRideAnimObj",
+      "state": "implemented",
+      "source": "src/BattleUnit_GetPrimaryRideAnimObj.cpp",
+      "headers": [
+        "include/BattleUnit.h",
+        "include/AnimCtrl.h",
+        "include/AnimConst.h",
+        "include/TimeSpace.h",
+        "include/nn_math_VEC3.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0016F97C",
+          "source_name": "BattleUnit::GetPrimaryRideAnimObj",
+          "reference_label": "fn_0016F97C",
+          "cxx_symbol": "_ZN10BattleUnit21GetPrimaryRideAnimObjEv",
+          "retail_name": "BattleUnit::GetPrimaryRideAnimObj(void)",
+          "address": "0x0016F97C",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_0016F97C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "BattleUnit_GetResName",
+      "slug": "BattleUnit_GetResName",
+      "state": "implemented",
+      "source": "src/BattleUnit_GetResName.cpp",
+      "headers": [
+        "include/BattleUnit.h",
+        "include/AnimCtrl.h",
+        "include/AnimConst.h",
+        "include/TimeSpace.h",
+        "include/nn_math_VEC3.h",
+        "include/BattleUnitParams.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_005051C8",
+          "source_name": "BattleUnit::GetResName",
+          "reference_label": "fn_005051C8",
+          "cxx_symbol": "_ZNK10BattleUnit10GetResNameEv",
+          "retail_name": "BattleUnit::GetResName(void) const",
+          "address": "0x005051C8",
+          "size": 68,
+          "reference_assembly": "asm/retail/fn_005051C8.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "BattleUnit_GetTimeRate",
       "slug": "BattleUnit_GetTimeRate",
       "state": "implemented",
       "source": "src/BattleUnit_GetTimeRate.cpp",
       "headers": [
-        "include/battle_accessors.h"
+        "include/battle_accessors.h",
+        "include/AnimCtrl.h",
+        "include/AnimConst.h",
+        "include/TimeSpace.h",
+        "include/nn_math_VEC3.h",
+        "include/Model.h",
+        "include/nn_math_VEC2.h"
       ],
       "functions": [
         {
@@ -5021,11 +5295,103 @@
       "function_count": 1
     },
     {
+      "name": "BattleUnit_GetUnitParams",
+      "slug": "BattleUnit_GetUnitParams",
+      "state": "implemented",
+      "source": "src/BattleUnit_GetUnitParams.cpp",
+      "headers": [
+        "include/BattleUnit.h",
+        "include/AnimCtrl.h",
+        "include/AnimConst.h",
+        "include/TimeSpace.h",
+        "include/nn_math_VEC3.h",
+        "include/BattleUnitParams.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00505370",
+          "source_name": "BattleUnit::GetUnitParams",
+          "reference_label": "fn_00505370",
+          "cxx_symbol": "_ZNK10BattleUnit13GetUnitParamsEv",
+          "retail_name": "BattleUnit::GetUnitParams(void) const",
+          "address": "0x00505370",
+          "size": 60,
+          "reference_assembly": "asm/retail/fn_00505370.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "BattleUnit_IsAnimFinished",
+      "slug": "BattleUnit_IsAnimFinished",
+      "state": "implemented",
+      "source": "src/BattleUnit_IsAnimFinished.cpp",
+      "headers": [
+        "include/BattleUnit.h",
+        "include/AnimCtrl.h",
+        "include/AnimConst.h",
+        "include/TimeSpace.h",
+        "include/nn_math_VEC3.h",
+        "include/AnimObj.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_005053AC",
+          "source_name": "BattleUnit::IsAnimFinished",
+          "reference_label": "fn_005053AC",
+          "cxx_symbol": "_ZNK10BattleUnit14IsAnimFinishedEv",
+          "retail_name": "BattleUnit::IsAnimFinished(void) const",
+          "address": "0x005053AC",
+          "size": 52,
+          "reference_assembly": "asm/retail/fn_005053AC.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "BattleUnit_IsNamed",
+      "slug": "BattleUnit_IsNamed",
+      "state": "implemented",
+      "source": "src/BattleUnit_IsNamed.cpp",
+      "headers": [
+        "include/BattleUnit.h",
+        "include/AnimCtrl.h",
+        "include/AnimConst.h",
+        "include/TimeSpace.h",
+        "include/nn_math_VEC3.h",
+        "include/Unit.h",
+        "include/Person.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_005059B4",
+          "source_name": "BattleUnit::IsNamed",
+          "reference_label": "fn_005059B4",
+          "cxx_symbol": "_ZNK10BattleUnit7IsNamedEPKc",
+          "retail_name": "BattleUnit::IsNamed(const char*) const",
+          "address": "0x005059B4",
+          "size": 60,
+          "reference_assembly": "asm/retail/fn_005059B4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "BattleUnit_IsStealth",
       "slug": "BattleUnit_IsStealth",
       "state": "implemented",
       "source": "src/BattleUnit_IsStealth.cpp",
-      "headers": [],
+      "headers": [
+        "include/AnimCtrl.h",
+        "include/AnimConst.h",
+        "include/TimeSpace.h",
+        "include/nn_math_VEC3.h",
+        "include/Model.h",
+        "include/nn_math_VEC2.h"
+      ],
       "functions": [
         {
           "label": "fn_00505E30",
@@ -5041,11 +5407,46 @@
       "function_count": 1
     },
     {
+      "name": "BattleUnit_SetLocalTimeRate",
+      "slug": "BattleUnit_SetLocalTimeRate",
+      "state": "implemented",
+      "source": "src/BattleUnit_SetLocalTimeRate.cpp",
+      "headers": [
+        "include/BattleUnit.h",
+        "include/AnimCtrl.h",
+        "include/AnimConst.h",
+        "include/TimeSpace.h",
+        "include/nn_math_VEC3.h",
+        "include/AnimObj.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0016E160",
+          "source_name": "BattleUnit::SetLocalTimeRate",
+          "reference_label": "fn_0016E160",
+          "cxx_symbol": "_ZN10BattleUnit16SetLocalTimeRateEf",
+          "retail_name": "BattleUnit::SetLocalTimeRate(float)",
+          "address": "0x0016E160",
+          "size": 100,
+          "reference_assembly": "asm/retail/fn_0016E160.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "BattleUnit_SetMagicMissed",
       "slug": "BattleUnit_SetMagicMissed",
       "state": "implemented",
       "source": "src/BattleUnit_SetMagicMissed.cpp",
-      "headers": [],
+      "headers": [
+        "include/AnimCtrl.h",
+        "include/AnimConst.h",
+        "include/TimeSpace.h",
+        "include/nn_math_VEC3.h",
+        "include/Model.h",
+        "include/nn_math_VEC2.h"
+      ],
       "functions": [
         {
           "label": "fn_0016D31C",
@@ -5061,11 +5462,134 @@
       "function_count": 1
     },
     {
+      "name": "BattleUnit_SetMaterialEyePosition",
+      "slug": "BattleUnit_SetMaterialEyePosition",
+      "state": "implemented",
+      "source": "src/BattleUnit_SetMaterialEyePosition.cpp",
+      "headers": [
+        "include/BattleUnit.h",
+        "include/AnimCtrl.h",
+        "include/AnimConst.h",
+        "include/TimeSpace.h",
+        "include/nn_math_VEC3.h",
+        "include/Model.h",
+        "include/nn_math_VEC2.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0016FF50",
+          "source_name": "BattleUnit::SetMaterialEyePosition",
+          "reference_label": "fn_0016FF50",
+          "cxx_symbol": "_ZN10BattleUnit22SetMaterialEyePositionERKN2nn4math4VEC2E",
+          "retail_name": "BattleUnit::SetMaterialEyePosition(const nn::math::VEC2&)",
+          "address": "0x0016FF50",
+          "size": 108,
+          "reference_assembly": "asm/retail/fn_0016FF50.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "BattleUnit_SetOpMatVisibility",
+      "slug": "BattleUnit_SetOpMatVisibility",
+      "state": "implemented",
+      "source": "src/BattleUnit_SetOpMatVisibility.cpp",
+      "headers": [
+        "include/BattleUnit.h",
+        "include/AnimCtrl.h",
+        "include/AnimConst.h",
+        "include/TimeSpace.h",
+        "include/nn_math_VEC3.h",
+        "include/Model.h",
+        "include/nn_math_VEC2.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0016E660",
+          "source_name": "BattleUnit::SetOpMatVisibility",
+          "reference_label": "fn_0016E660",
+          "cxx_symbol": "_ZN10BattleUnit18SetOpMatVisibilityEb",
+          "retail_name": "BattleUnit::SetOpMatVisibility(bool)",
+          "address": "0x0016E660",
+          "size": 128,
+          "reference_assembly": "asm/retail/fn_0016E660.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "BattleUnit_SetTimeSpace",
+      "slug": "BattleUnit_SetTimeSpace",
+      "state": "implemented",
+      "source": "src/BattleUnit_SetTimeSpace.cpp",
+      "headers": [
+        "include/BattleUnit.h",
+        "include/AnimCtrl.h",
+        "include/AnimConst.h",
+        "include/TimeSpace.h",
+        "include/nn_math_VEC3.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0016D044",
+          "source_name": "BattleUnit::SetTimeSpace",
+          "reference_label": "fn_0016D044",
+          "cxx_symbol": "_ZN10BattleUnit12SetTimeSpaceEN9TimeSpace4TypeE",
+          "retail_name": "BattleUnit::SetTimeSpace(TimeSpace::Type)",
+          "address": "0x0016D044",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_0016D044.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "BattleUnit_SetWeaponVisibility",
+      "slug": "BattleUnit_SetWeaponVisibility",
+      "state": "implemented",
+      "source": "src/BattleUnit_SetWeaponVisibility.cpp",
+      "headers": [
+        "include/BattleUnit.h",
+        "include/AnimCtrl.h",
+        "include/AnimConst.h",
+        "include/TimeSpace.h",
+        "include/nn_math_VEC3.h",
+        "include/Model.h",
+        "include/nn_math_VEC2.h",
+        "include/WeaponActor.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0016F464",
+          "source_name": "BattleUnit::SetWeaponVisibility",
+          "reference_label": "fn_0016F464",
+          "cxx_symbol": "_ZN10BattleUnit19SetWeaponVisibilityEb",
+          "retail_name": "BattleUnit::SetWeaponVisibility(bool)",
+          "address": "0x0016F464",
+          "size": 92,
+          "reference_assembly": "asm/retail/fn_0016F464.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "BattleUnit_Stabilize",
       "slug": "BattleUnit_Stabilize",
       "state": "implemented",
       "source": "src/BattleUnit_Stabilize.cpp",
-      "headers": [],
+      "headers": [
+        "include/AnimCtrl.h",
+        "include/AnimConst.h",
+        "include/TimeSpace.h",
+        "include/nn_math_VEC3.h",
+        "include/Model.h",
+        "include/nn_math_VEC2.h",
+        "include/ClothGroup.h"
+      ],
       "functions": [
         {
           "label": "fn_00171E44",
@@ -32618,7 +33142,9 @@
       "state": "implemented",
       "source": "src/WeaponActor_GetMagicName.cpp",
       "headers": [
-        "include/WeaponActor.h"
+        "include/WeaponActor.h",
+        "include/SceneNode.h",
+        "include/AABB.h"
       ],
       "functions": [
         {
@@ -83551,11 +84077,10 @@
       "name": "AssetTallType",
       "slug": "AssetTallType",
       "state": "inventory",
-      "function_count": 4,
+      "function_count": 3,
       "function_labels": [
         "fn_001C6678",
         "fn_001C67D8",
-        "fn_0050A1C0",
         "fn_0050A230"
       ]
     },
@@ -83873,7 +84398,7 @@
       "name": "BattleUnit",
       "slug": "BattleUnit",
       "state": "inventory",
-      "function_count": 93,
+      "function_count": 77,
       "function_labels": [
         "fn_0016C688",
         "fn_0016C6B8",
@@ -83887,7 +84412,6 @@
         "fn_0016CEF4",
         "fn_0016CF68",
         "fn_0016CFEC",
-        "fn_0016D044",
         "fn_0016D060",
         "fn_0016D0E0",
         "fn_0016D14C",
@@ -83898,34 +84422,26 @@
         "fn_0016DC64",
         "fn_0016DEE8",
         "fn_0016E02C",
-        "fn_0016E160",
         "fn_0016E1C4",
         "fn_0016E258",
-        "fn_0016E334",
         "fn_0016E350",
         "fn_0016E3F8",
         "fn_0016E4D8",
         "fn_0016E5E0",
-        "fn_0016E660",
         "fn_0016E6E0",
         "fn_0016E7A4",
         "fn_0016ED30",
-        "fn_0016EEA0",
         "fn_0016EFEC",
         "fn_0016F1C0",
         "fn_0016F284",
-        "fn_0016F464",
         "fn_0016F4C0",
         "fn_0016F594",
         "fn_0016F638",
         "fn_0016F6A0",
         "fn_0016F748",
         "fn_0016F82C",
-        "fn_0016F930",
-        "fn_0016F97C",
         "fn_0016F998",
         "fn_0016FE18",
-        "fn_0016FF50",
         "fn_0016FFBC",
         "fn_001700BC",
         "fn_0017011C",
@@ -83947,12 +84463,7 @@
         "fn_0017213C",
         "fn_00172494",
         "fn_001724A4",
-        "fn_005051C8",
-        "fn_0050520C",
         "fn_005052B8",
-        "fn_0050532C",
-        "fn_00505370",
-        "fn_005053AC",
         "fn_005053E0",
         "fn_00505430",
         "fn_0050554C",
@@ -83961,8 +84472,6 @@
         "fn_00505720",
         "fn_005057C4",
         "fn_005058F4",
-        "fn_00505998",
-        "fn_005059B4",
         "fn_005059F0",
         "fn_00505A40",
         "fn_00505C68",

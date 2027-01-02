@@ -1,9 +1,7 @@
 #pragma Otime
 #include "BattleUnit.h"
 
-struct ClothGroup {
-    void Stabilize(void) __attribute__((noinline));
-};
+#include "ClothGroup.h"
 
 // Retail symbol: BattleUnit::Stabilize(void)
 void BattleUnit::Stabilize(void) {

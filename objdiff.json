@@ -999,6 +999,15 @@
       "base_path": "build/tu-base/ArchiveFileList_Destructor.o"
     },
     {
+      "name": "AssetTallType_GetHeightOffset",
+      "target_path": "build/tu-targets/AssetTallType_GetHeightOffset.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/AssetTallType_GetHeightOffset.o"
+    },
+    {
       "name": "AttachmentCallback_OnWorld",
       "target_path": "build/tu-targets/AttachmentCallback_OnWorld.o",
       "metadata": {
@@ -1926,6 +1935,42 @@
       "base_path": "build/tu-base/BattleUnit_ChangeMagicTargetSide.o"
     },
     {
+      "name": "BattleUnit_DeleteBodyColliders",
+      "target_path": "build/tu-targets/BattleUnit_DeleteBodyColliders.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/BattleUnit_DeleteBodyColliders.o"
+    },
+    {
+      "name": "BattleUnit_DeleteClothSimulation",
+      "target_path": "build/tu-targets/BattleUnit_DeleteClothSimulation.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/BattleUnit_DeleteClothSimulation.o"
+    },
+    {
+      "name": "BattleUnit_GetDeathLevel",
+      "target_path": "build/tu-targets/BattleUnit_GetDeathLevel.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/BattleUnit_GetDeathLevel.o"
+    },
+    {
+      "name": "BattleUnit_GetFocusPos",
+      "target_path": "build/tu-targets/BattleUnit_GetFocusPos.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/BattleUnit_GetFocusPos.o"
+    },
+    {
       "name": "BattleUnit_GetMaterialOpacity",
       "target_path": "build/tu-targets/BattleUnit_GetMaterialOpacity.o",
       "metadata": {
@@ -1933,6 +1978,42 @@
         "complete": false
       },
       "base_path": "build/tu-base/BattleUnit_GetMaterialOpacity.o"
+    },
+    {
+      "name": "BattleUnit_GetName",
+      "target_path": "build/tu-targets/BattleUnit_GetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/BattleUnit_GetName.o"
+    },
+    {
+      "name": "BattleUnit_GetPrimaryAnimObj",
+      "target_path": "build/tu-targets/BattleUnit_GetPrimaryAnimObj.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/BattleUnit_GetPrimaryAnimObj.o"
+    },
+    {
+      "name": "BattleUnit_GetPrimaryRideAnimObj",
+      "target_path": "build/tu-targets/BattleUnit_GetPrimaryRideAnimObj.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/BattleUnit_GetPrimaryRideAnimObj.o"
+    },
+    {
+      "name": "BattleUnit_GetResName",
+      "target_path": "build/tu-targets/BattleUnit_GetResName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/BattleUnit_GetResName.o"
     },
     {
       "name": "BattleUnit_GetTimeRate",
@@ -1944,6 +2025,33 @@
       "base_path": "build/tu-base/BattleUnit_GetTimeRate.o"
     },
     {
+      "name": "BattleUnit_GetUnitParams",
+      "target_path": "build/tu-targets/BattleUnit_GetUnitParams.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/BattleUnit_GetUnitParams.o"
+    },
+    {
+      "name": "BattleUnit_IsAnimFinished",
+      "target_path": "build/tu-targets/BattleUnit_IsAnimFinished.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/BattleUnit_IsAnimFinished.o"
+    },
+    {
+      "name": "BattleUnit_IsNamed",
+      "target_path": "build/tu-targets/BattleUnit_IsNamed.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/BattleUnit_IsNamed.o"
+    },
+    {
       "name": "BattleUnit_IsStealth",
       "target_path": "build/tu-targets/BattleUnit_IsStealth.o",
       "metadata": {
@@ -1953,6 +2061,15 @@
       "base_path": "build/tu-base/BattleUnit_IsStealth.o"
     },
     {
+      "name": "BattleUnit_SetLocalTimeRate",
+      "target_path": "build/tu-targets/BattleUnit_SetLocalTimeRate.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/BattleUnit_SetLocalTimeRate.o"
+    },
+    {
       "name": "BattleUnit_SetMagicMissed",
       "target_path": "build/tu-targets/BattleUnit_SetMagicMissed.o",
       "metadata": {
@@ -1960,6 +2077,42 @@
         "complete": false
       },
       "base_path": "build/tu-base/BattleUnit_SetMagicMissed.o"
+    },
+    {
+      "name": "BattleUnit_SetMaterialEyePosition",
+      "target_path": "build/tu-targets/BattleUnit_SetMaterialEyePosition.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/BattleUnit_SetMaterialEyePosition.o"
+    },
+    {
+      "name": "BattleUnit_SetOpMatVisibility",
+      "target_path": "build/tu-targets/BattleUnit_SetOpMatVisibility.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/BattleUnit_SetOpMatVisibility.o"
+    },
+    {
+      "name": "BattleUnit_SetTimeSpace",
+      "target_path": "build/tu-targets/BattleUnit_SetTimeSpace.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/BattleUnit_SetTimeSpace.o"
+    },
+    {
+      "name": "BattleUnit_SetWeaponVisibility",
+      "target_path": "build/tu-targets/BattleUnit_SetWeaponVisibility.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/BattleUnit_SetWeaponVisibility.o"
     },
     {
       "name": "BattleUnit_Stabilize",
