@@ -1,3 +1,4 @@
+// Retail symbol: GameEffect::GameEffect(void)
 #pragma Otime
 #include "map_ProcSequenceBattleCommon.h"
 

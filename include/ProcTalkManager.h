@@ -26,6 +26,8 @@ struct ProcTalkManager : ProcInst {
     void Skip(void);
     void EndFadeForce(void);
     void Release(void);
+    static ProcTalkManager *CreateInstanceBind(ProcInst *);
+    void InitializeDirect(const wchar_t *);
 };
 
 #endif

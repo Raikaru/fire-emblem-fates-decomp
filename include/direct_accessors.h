@@ -4,6 +4,7 @@
 #pragma Otime
 
 #include "FieldWorld.h"
+#include "Font.h"
 #include "WeaponLevel.h"
 #include "GameDialog.h"
 
@@ -12,10 +13,6 @@ struct HomeButton {
 
     static void SleepBind(void);
     static void SleepUnbind(void);
-};
-
-struct Font {
-    static int GetCurrent(void) __attribute__((noinline,used));
 };
 
 extern unsigned char g_WeaponLevel[];

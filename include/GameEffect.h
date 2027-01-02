@@ -28,8 +28,9 @@ struct GameEffectObject {
 struct GameEffect {
     GameHandle handle; // 0x00; setters return a copy of this handle
 
-    GameEffect(void);
+    GameEffect(void) {}
     static GameEffect FindByHandle(const GameHandle &);
+    static GameEffect FindByLabel(const char *label);
     void Delete(void);
     GameEffect SetEternal(bool);
     bool IsSeparated(void) const;

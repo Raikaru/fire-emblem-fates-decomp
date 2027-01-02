@@ -1,6 +1,9 @@
 #ifndef FATES_BATTLEUNIT_H
 #define FATES_BATTLEUNIT_H
 
+#include "CEmotionController.h"
+#include "nw_ut_Color8.h"
+
 struct ClothGroup;
 struct MagicTarget;
 struct SceneSystem;
@@ -18,7 +21,9 @@ struct BattleUnit {
     void *state;  // 0x7C
     unsigned char pad80[0x8];
     ClothGroup *group;  // 0x88
-    unsigned char pad8C[0xB8];
+    unsigned char pad8C[0x38];
+    CEmotionController emotion;  // 0xC4
+    unsigned char padD8[0x6C];
     unsigned char gazeLocked;  // 0x144
     unsigned char pad145[0x4F];
     unsigned char stable;  // 0x194
@@ -29,6 +34,8 @@ struct BattleUnit {
     int IsStealth(void) const __attribute__((noinline, used));
     void SetMagicMissed(void);
     void Stabilize(void) __attribute__((noinline, used));
+    void SetMaterialAddColor(const nw::ut::Color8 &color);
+    void WaitLoading(void);
 };
 
 #endif

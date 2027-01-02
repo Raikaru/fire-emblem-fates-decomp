@@ -2,5 +2,5 @@
 #include "ProcSpa.h"
 
 void ProcSpa::AddTogetherRelianceSTalk(void) {
-    if (this->unk2E8 != -1) this->AddTogetherClerkTalk(this->unk2E8);
+    if (this->clerkType != anonymous_namespace::UnitType::UnitType_None) this->AddTogetherClerkTalk(this->clerkType);
 }

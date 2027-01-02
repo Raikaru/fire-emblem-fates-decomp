@@ -11,6 +11,7 @@ struct Fade {
     static void BlackOut(int, Fade::Target);
     static void WhiteOut(int, Fade::Target);
     static void WhiteIn(int, Fade::Target);
+    static bool IsBlackOutAll(void);
     static void FadeIn(int, Target, Type) __attribute__((noinline));
     static void FadeOut(int, Target, Type) __attribute__((noinline));
 };

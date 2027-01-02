@@ -2,5 +2,5 @@
 #include "ProcSpa.h"
 
 void ProcSpa::SurpriseClerk1stUnit(void) {
-    this->SurpriseUnit(1);
+    this->SurpriseUnit(anonymous_namespace::UnitType::UnitType_1);
 }

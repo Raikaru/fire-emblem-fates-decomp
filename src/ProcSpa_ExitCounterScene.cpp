@@ -2,9 +2,8 @@
 #include "ProcSpa.h"
 
 void ProcSpa::ExitCounterScene(void) {
-    SpaExitCounterScene *scene = this->exitCounterScene;
-    if (scene != 0) {
-        scene->Tick();
+    if (this->exitCounterScene != 0) {
+        delete this->exitCounterScene;
         this->exitCounterScene = 0;
     }
 }

@@ -14,6 +14,7 @@ struct Job {
     static void SerializePointer(Stream *stream, const Job *job);
     int GetLimitLevel(void) const;
     bool IsHigh(void) const;
+    bool IsFemale(void) const;
 };
 
 #endif

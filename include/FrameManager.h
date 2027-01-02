@@ -35,6 +35,7 @@ struct FrameManager {
         IconType_10 = 10,
         IconType_11 = 11,
         IconType_12 = 12,
+        IconType_14 = 14,
     };
 
     struct Layout {

@@ -6,7 +6,9 @@ struct Stream;
 namespace unit {
 
 struct Edit {
-    unsigned char pad[0x2a];
+    unsigned char pad[0x20];
+    unsigned char gender;  // 0x20
+    unsigned char pad21[9];
     signed char voiceType;
     unsigned char pad2B[5];
 

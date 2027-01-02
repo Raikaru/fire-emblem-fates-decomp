@@ -5,6 +5,8 @@
 
 namespace sut {
 int snprintf(char*, unsigned int, const char*, ...);
+int strncat(char*, const char*, unsigned int);
+wchar_t *SJISToUTF16(wchar_t*, int, const char*);
 }
 
 struct PackageEntry {

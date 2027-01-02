@@ -61358,9 +61358,263 @@
         "include/Fade.h",
         "include/Proc.h",
         "include/ProcInst.h",
-        "include/ProcSpa.h"
+        "include/ProcSpa.h",
+        "include/BattleUnit.h",
+        "include/castle_cut_functions.h",
+        "include/CEmotionController.h",
+        "include/CutSceneController.h",
+        "include/Font.h",
+        "include/GameConfigData.h",
+        "include/GameEffect.h",
+        "include/GameHandle.h",
+        "include/GameMessage.h",
+        "include/Job.h",
+        "include/Mess.h",
+        "include/NextDirectMethods3.h",
+        "include/NextTinyMethods4.h",
+        "include/PackageFile.h",
+        "include/Person.h",
+        "include/prim.h",
+        "include/ProcTalkManager.h",
+        "include/Random.h",
+        "include/Sound.h",
+        "include/std_nothrow.h",
+        "include/TalkCodeFactory.h",
+        "include/TalkUtil.h",
+        "include/Unit.h",
+        "include/unit_Edit.h"
       ],
       "functions": [
+        {
+          "label": "fn_004DC6A0",
+          "source_name": "ProcSpa::AddEndTalk(void)",
+          "reference_label": "ProcSpa_AddEndTalk",
+          "cxx_symbol": "_ZN7ProcSpa10AddEndTalkEv",
+          "retail_name": "ProcSpa::AddEndTalk(void)",
+          "address": "0x004DC6A0",
+          "size": 152,
+          "reference_assembly": "asm/retail/fn_004DC6A0.s"
+        },
+        {
+          "label": "fn_004DC738",
+          "source_name": "ProcSpa::Persistent(void)",
+          "reference_label": "ProcSpa_Persistent",
+          "cxx_symbol": "_ZN7ProcSpa10PersistentEv",
+          "retail_name": "ProcSpa::Persistent(void)",
+          "address": "0x004DC738",
+          "size": 236,
+          "reference_assembly": "asm/retail/fn_004DC738.s"
+        },
+        {
+          "label": "fn_004DC970",
+          "source_name": "ProcSpa::ExtraDialog(void)",
+          "reference_label": "ProcSpa_ExtraDialog",
+          "cxx_symbol": "_ZN7ProcSpa11ExtraDialogEv",
+          "retail_name": "ProcSpa::ExtraDialog(void)",
+          "address": "0x004DC970",
+          "size": 88,
+          "reference_assembly": "asm/retail/fn_004DC970.s"
+        },
+        {
+          "label": "fn_004DCA10",
+          "source_name": "ProcSpa::SetExitMess(void)",
+          "reference_label": "ProcSpa_SetExitMess",
+          "cxx_symbol": "_ZN7ProcSpa11SetExitMessEv",
+          "retail_name": "ProcSpa::SetExitMess(void)",
+          "address": "0x004DCA10",
+          "size": 96,
+          "reference_assembly": "asm/retail/fn_004DCA10.s"
+        },
+        {
+          "label": "fn_004DCAE0",
+          "source_name": "ProcSpa::AddAloneTalk(void)",
+          "reference_label": "ProcSpa_AddAloneTalk",
+          "cxx_symbol": "_ZN7ProcSpa12AddAloneTalkEv",
+          "retail_name": "ProcSpa::AddAloneTalk(void)",
+          "address": "0x004DCAE0",
+          "size": 100,
+          "reference_assembly": "asm/retail/fn_004DCAE0.s"
+        },
+        {
+          "label": "fn_004DCB44",
+          "source_name": "ProcSpa::AddSorryTalk(void)",
+          "reference_label": "ProcSpa_AddSorryTalk",
+          "cxx_symbol": "_ZN7ProcSpa12AddSorryTalkEv",
+          "retail_name": "ProcSpa::AddSorryTalk(void)",
+          "address": "0x004DCB44",
+          "size": 144,
+          "reference_assembly": "asm/retail/fn_004DCB44.s"
+        },
+        {
+          "label": "fn_004DDAA0",
+          "source_name": "ProcSpa::DeleteExtraUnit(void)",
+          "reference_label": "ProcSpa_DeleteExtraUnit",
+          "cxx_symbol": "_ZN7ProcSpa15DeleteExtraUnitEv",
+          "retail_name": "ProcSpa::DeleteExtraUnit(void)",
+          "address": "0x004DDAA0",
+          "size": 52,
+          "reference_assembly": "asm/retail/fn_004DDAA0.s"
+        },
+        {
+          "label": "fn_004DE05C",
+          "source_name": "ProcSpa::ChangeCameraExit(void)",
+          "reference_label": "ProcSpa_ChangeCameraExit",
+          "cxx_symbol": "_ZN7ProcSpa16ChangeCameraExitEv",
+          "retail_name": "ProcSpa::ChangeCameraExit(void)",
+          "address": "0x004DE05C",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_004DE05C.s"
+        },
+        {
+          "label": "fn_004DE074",
+          "source_name": "ProcSpa::DeleteClerkUnits(void)",
+          "reference_label": "ProcSpa_DeleteClerkUnits",
+          "cxx_symbol": "_ZN7ProcSpa16DeleteClerkUnitsEv",
+          "retail_name": "ProcSpa::DeleteClerkUnits(void)",
+          "address": "0x004DE074",
+          "size": 124,
+          "reference_assembly": "asm/retail/fn_004DE074.s"
+        },
+        {
+          "label": "fn_004DE368",
+          "source_name": "ProcSpa::Persistent_TopMenu(void)",
+          "reference_label": "ProcSpa_Persistent_TopMenu",
+          "cxx_symbol": "_ZN7ProcSpa18Persistent_TopMenuEv",
+          "retail_name": "ProcSpa::Persistent_TopMenu(void)",
+          "address": "0x004DE368",
+          "size": 96,
+          "reference_assembly": "asm/retail/fn_004DE368.s"
+        },
+        {
+          "label": "fn_004DE3C8",
+          "source_name": "ProcSpa::SetupBathSceneUnit(anonymous_namespace::UnitType::Value,const char*,const char*)",
+          "reference_label": "ProcSpa_SetupBathSceneUnit",
+          "cxx_symbol": "_ZN7ProcSpa18SetupBathSceneUnitEN19anonymous_namespace8UnitType5ValueEPKcS4_",
+          "retail_name": "ProcSpa::SetupBathSceneUnit(anonymous_namespace::UnitType::Value,const char*,const char*)",
+          "address": "0x004DE3C8",
+          "size": 80,
+          "reference_assembly": "asm/retail/fn_004DE3C8.s"
+        },
+        {
+          "label": "fn_004DE708",
+          "source_name": "ProcSpa::SetupAloneBathScene(void)",
+          "reference_label": "ProcSpa_SetupAloneBathScene",
+          "cxx_symbol": "_ZN7ProcSpa19SetupAloneBathSceneEv",
+          "retail_name": "ProcSpa::SetupAloneBathScene(void)",
+          "address": "0x004DE708",
+          "size": 100,
+          "reference_assembly": "asm/retail/fn_004DE708.s"
+        },
+        {
+          "label": "fn_004DE848",
+          "source_name": "ProcSpa::AddClerkGreetingTalk(void)",
+          "reference_label": "ProcSpa_AddClerkGreetingTalk",
+          "cxx_symbol": "_ZN7ProcSpa20AddClerkGreetingTalkEv",
+          "retail_name": "ProcSpa::AddClerkGreetingTalk(void)",
+          "address": "0x004DE848",
+          "size": 168,
+          "reference_assembly": "asm/retail/fn_004DE848.s"
+        },
+        {
+          "label": "fn_004DE8F8",
+          "source_name": "ProcSpa::AddTogetherClerkTalk(anonymous_namespace::UnitType::Value)",
+          "reference_label": "ProcSpa_AddTogetherClerkTalk",
+          "cxx_symbol": "_ZN7ProcSpa20AddTogetherClerkTalkEN19anonymous_namespace8UnitType5ValueE",
+          "retail_name": "ProcSpa::AddTogetherClerkTalk(anonymous_namespace::UnitType::Value)",
+          "address": "0x004DE8F8",
+          "size": 168,
+          "reference_assembly": "asm/retail/fn_004DE8F8.s"
+        },
+        {
+          "label": "fn_004DEA34",
+          "source_name": "ProcSpa::Persistent_BathEvent(void)",
+          "reference_label": "ProcSpa_Persistent_BathEvent",
+          "cxx_symbol": "_ZN7ProcSpa20Persistent_BathEventEv",
+          "retail_name": "ProcSpa::Persistent_BathEvent(void)",
+          "address": "0x004DEA34",
+          "size": 64,
+          "reference_assembly": "asm/retail/fn_004DEA34.s"
+        },
+        {
+          "label": "fn_004DEA74",
+          "source_name": "ProcSpa::Persistent_TalkEvent(void)",
+          "reference_label": "ProcSpa_Persistent_TalkEvent",
+          "cxx_symbol": "_ZN7ProcSpa20Persistent_TalkEventEv",
+          "retail_name": "ProcSpa::Persistent_TalkEvent(void)",
+          "address": "0x004DEA74",
+          "size": 76,
+          "reference_assembly": "asm/retail/fn_004DEA74.s"
+        },
+        {
+          "label": "fn_004DEC64",
+          "source_name": "ProcSpa::TalkCodeFactory_Flush(void)",
+          "reference_label": "ProcSpa_TalkCodeFactory_Flush",
+          "cxx_symbol": "_ZN7ProcSpa21TalkCodeFactory_FlushEv",
+          "retail_name": "ProcSpa::TalkCodeFactory_Flush(void)",
+          "address": "0x004DEC64",
+          "size": 128,
+          "reference_assembly": "asm/retail/fn_004DEC64.s"
+        },
+        {
+          "label": "fn_004DECE4",
+          "source_name": "ProcSpa::TalkCodeFactory_Reset(void)",
+          "reference_label": "ProcSpa_TalkCodeFactory_Reset",
+          "cxx_symbol": "_ZN7ProcSpa21TalkCodeFactory_ResetEv",
+          "retail_name": "ProcSpa::TalkCodeFactory_Reset(void)",
+          "address": "0x004DECE4",
+          "size": 112,
+          "reference_assembly": "asm/retail/fn_004DECE4.s"
+        },
+        {
+          "label": "fn_004DEE14",
+          "source_name": "ProcSpa::AddTogetherMyUnitTalk2(void)",
+          "reference_label": "ProcSpa_AddTogetherMyUnitTalk2",
+          "cxx_symbol": "_ZN7ProcSpa22AddTogetherMyUnitTalk2Ev",
+          "retail_name": "ProcSpa::AddTogetherMyUnitTalk2(void)",
+          "address": "0x004DEE14",
+          "size": 116,
+          "reference_assembly": "asm/retail/fn_004DEE14.s"
+        },
+        {
+          "label": "fn_004DEEF8",
+          "source_name": "ProcSpa::Persistent_CameraEvent(void)",
+          "reference_label": "ProcSpa_Persistent_CameraEvent",
+          "cxx_symbol": "_ZN7ProcSpa22Persistent_CameraEventEv",
+          "retail_name": "ProcSpa::Persistent_CameraEvent(void)",
+          "address": "0x004DEEF8",
+          "size": 260,
+          "reference_assembly": "asm/retail/fn_004DEEF8.s"
+        },
+        {
+          "label": "fn_004DEFFC",
+          "source_name": "ProcSpa::SetupEnterCounterScene(void)",
+          "reference_label": "ProcSpa_SetupEnterCounterScene",
+          "cxx_symbol": "_ZN7ProcSpa22SetupEnterCounterSceneEv",
+          "retail_name": "ProcSpa::SetupEnterCounterScene(void)",
+          "address": "0x004DEFFC",
+          "size": 96,
+          "reference_assembly": "asm/retail/fn_004DEFFC.s"
+        },
+        {
+          "label": "fn_004DF0A8",
+          "source_name": "ProcSpa::TickUnitViewerCameraSeq(void)",
+          "reference_label": "ProcSpa_TickUnitViewerCameraSeq",
+          "cxx_symbol": "_ZN7ProcSpa23TickUnitViewerCameraSeqEv",
+          "retail_name": "ProcSpa::TickUnitViewerCameraSeq(void)",
+          "address": "0x004DF0A8",
+          "size": 104,
+          "reference_assembly": "asm/retail/fn_004DF0A8.s"
+        },
+        {
+          "label": "fn_004DF440",
+          "source_name": "ProcSpa::TickUnitViewerCameraSeq_Extra(void)",
+          "reference_label": "ProcSpa_TickUnitViewerCameraSeq_Extra",
+          "cxx_symbol": "_ZN7ProcSpa29TickUnitViewerCameraSeq_ExtraEv",
+          "retail_name": "ProcSpa::TickUnitViewerCameraSeq_Extra(void)",
+          "address": "0x004DF440",
+          "size": 96,
+          "reference_assembly": "asm/retail/fn_004DF440.s"
+        },
         {
           "label": "fn_0056B1D0",
           "source_name": "__sti___15_SpaSequence_cpp",
@@ -61372,7 +61626,31 @@
           "reference_assembly": "asm/retail/fn_0056B1D0.s"
         }
       ],
-      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "ProcSpa_EndUnitViewerCameraSeq",
+      "slug": "ProcSpa_EndUnitViewerCameraSeq",
+      "state": "implemented",
+      "source": "src/ProcSpa_EndUnitViewerCameraSeq.cpp",
+      "headers": [
+        "include/ProcSpa.h",
+        "include/BattleUnit.h",
+        "include/nw_ut_Color8.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004DEE88",
+          "source_name": "ProcSpa::EndUnitViewerCameraSeq(void)",
+          "reference_label": "ProcSpa_EndUnitViewerCameraSeq",
+          "cxx_symbol": "_ZN7ProcSpa22EndUnitViewerCameraSeqEv",
+          "retail_name": "ProcSpa::EndUnitViewerCameraSeq(void)",
+          "address": "0x004DEE88",
+          "size": 112,
+          "reference_assembly": "asm/retail/fn_004DEE88.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
     },
     {
       "name": "files/SpotProduct",
@@ -73392,27 +73670,6 @@
       "flags": "-O2 -Ospace --cpp --arm --cpu MPCore"
     },
     {
-      "name": "GameEffect_GameEffect",
-      "slug": "GameEffect_GameEffect",
-      "state": "implemented",
-      "source": "src/GameEffect_GameEffect.cpp",
-      "headers": [
-        "include/GameEffect.h"
-      ],
-      "functions": [
-        {
-          "label": "fn_0017BDAC",
-          "source_name": "GameEffect::GameEffect(void)",
-          "reference_label": "GameEffect_GameEffect",
-          "cxx_symbol": "_ZN10GameEffectC1Ev",
-          "retail_name": "GameEffect::GameEffect(void)",
-          "address": "0x0017BDAC",
-          "size": 4,
-          "reference_assembly": "asm/retail/fn_0017BDAC.s"
-        }
-      ]
-    },
-    {
       "name": "GameEffect_GetTranslate",
       "slug": "GameEffect_GetTranslate",
       "state": "implemented",
@@ -76279,9 +76536,19 @@
           "address": "0x00372820",
           "size": 112,
           "reference_assembly": "asm/retail/fn_00372820.s"
+        },
+        {
+          "label": "fn_0017BDAC",
+          "source_name": "GameEffect::GameEffect(void)",
+          "reference_label": "fn_0017BDAC",
+          "cxx_symbol": "_ZN10GameEffectC1Ev",
+          "retail_name": "GameEffect::GameEffect(void)",
+          "address": "0x0017BDAC",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_0017BDAC.s"
         }
       ],
-      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
     },
     {
       "name": "files/SortieSequence",
@@ -80048,6 +80315,84 @@
         }
       ],
       "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "files/RecvBoxSequence",
+      "slug": "files_RecvBoxSequence",
+      "state": "implemented",
+      "source": "src/files/RecvBoxSequence.cpp",
+      "headers": [
+        "include/Mess.h",
+        "include/GameColors.h",
+        "include/StructData.h",
+        "include/ProcInst.h",
+        "include/game_menu_SplitMenu.h",
+        "include/game_graphics_SplitWindow.h",
+        "include/link_castle_DataStore.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00473C6C",
+          "source_name": "castle::anonymous_namespace::CommentMenu::Menu::DrawWindow(void)",
+          "reference_label": "castle_anonymous_namespace_CommentMenu_Menu_DrawWindow",
+          "cxx_symbol": "_ZN6castle43_GLOBAL__N__19_RecvBoxSequence_cpp_0000000011CommentMenu4Menu10DrawWindowEv",
+          "retail_name": "castle::anonymous_namespace::CommentMenu::Menu::DrawWindow(void)",
+          "address": "0x00473C6C",
+          "size": 124,
+          "reference_assembly": "asm/retail/fn_00473C6C.s"
+        },
+        {
+          "label": "fn_00474C38",
+          "source_name": "castle::anonymous_namespace::AccessoryMenu::Menu::DrawWindow(void)",
+          "reference_label": "castle_anonymous_namespace_AccessoryMenu_Menu_DrawWindow",
+          "cxx_symbol": "_ZN6castle43_GLOBAL__N__19_RecvBoxSequence_cpp_0000000013AccessoryMenu4Menu10DrawWindowEv",
+          "retail_name": "castle::anonymous_namespace::AccessoryMenu::Menu::DrawWindow(void)",
+          "address": "0x00474C38",
+          "size": 124,
+          "reference_assembly": "asm/retail/fn_00474C38.s"
+        },
+        {
+          "label": "fn_00475128",
+          "source_name": "castle::anonymous_namespace::EvaluationMenu::Menu::DrawWindow(void)",
+          "reference_label": "castle_anonymous_namespace_EvaluationMenu_Menu_DrawWindow",
+          "cxx_symbol": "_ZN6castle43_GLOBAL__N__19_RecvBoxSequence_cpp_0000000014EvaluationMenu4Menu10DrawWindowEv",
+          "retail_name": "castle::anonymous_namespace::EvaluationMenu::Menu::DrawWindow(void)",
+          "address": "0x00475128",
+          "size": 268,
+          "reference_assembly": "asm/retail/fn_00475128.s"
+        },
+        {
+          "label": "fn_00475A38",
+          "source_name": "castle::anonymous_namespace::EstablishmentMenu::Menu::DrawWindow(void)",
+          "reference_label": "castle_anonymous_namespace_EstablishmentMenu_Menu_DrawWindow",
+          "cxx_symbol": "_ZN6castle43_GLOBAL__N__19_RecvBoxSequence_cpp_0000000017EstablishmentMenu4Menu10DrawWindowEv",
+          "retail_name": "castle::anonymous_namespace::EstablishmentMenu::Menu::DrawWindow(void)",
+          "address": "0x00475A38",
+          "size": 124,
+          "reference_assembly": "asm/retail/fn_00475A38.s"
+        },
+        {
+          "label": "fn_00475EE8",
+          "source_name": "castle::anonymous_namespace::AngelMenu::Menu::DrawWindow(void)",
+          "reference_label": "castle_anonymous_namespace_AngelMenu_Menu_DrawWindow",
+          "cxx_symbol": "_ZN6castle43_GLOBAL__N__19_RecvBoxSequence_cpp_000000009AngelMenu4Menu10DrawWindowEv",
+          "retail_name": "castle::anonymous_namespace::AngelMenu::Menu::DrawWindow(void)",
+          "address": "0x00475EE8",
+          "size": 228,
+          "reference_assembly": "asm/retail/fn_00475EE8.s"
+        },
+        {
+          "label": "fn_0058E3D4",
+          "source_name": "__sti___19_RecvBoxSequence_cpp",
+          "reference_label": "__sti___19_RecvBoxSequence_cpp",
+          "cxx_symbol": "__sti___19_RecvBoxSequence_cpp",
+          "retail_name": "__sti___19_RecvBoxSequence_cpp",
+          "address": "0x0058E3D4",
+          "size": 1192,
+          "reference_assembly": "asm/retail/fn_0058E3D4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
     }
   ]
 }

@@ -1,6 +1,7 @@
 #ifndef FATES_CASTLE_CUT_FUNCTIONS_H
 #define FATES_CASTLE_CUT_FUNCTIONS_H
 
+#include "GameColor.h"
 #include "castle_misc_accessors.h"
 #include "NextLayoutMethods3.h"
 
@@ -15,6 +16,8 @@ enum VillagerType {
 
 namespace cut {
 
+struct HelpItem;
+
 bool InOthersCastle();
 
 Unit *GetClerkUnit(int);
@@ -22,6 +25,8 @@ const char *GetMidName(VillagerType);
 const char *GetFid(VillagerType);
 const char *GetMidName(const castle::People::Data *);
 
+void DrawLowerHelp(const wchar_t *);
+void DrawUpperUserGuide(const HelpItem *, int, GameColor::COLOR);
 void ReserveShopEnterVoice(void);
 void CreateBindShopExitVoice(ProcInst*);
 void OnExitFromBuilding(void);

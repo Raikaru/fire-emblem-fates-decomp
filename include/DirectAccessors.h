@@ -1,6 +1,7 @@
 #ifndef FATES_DIRECT_ACCESSORS_H
 #define FATES_DIRECT_ACCESSORS_H
 
+#include "nw_ut_Color8.h"
 #include "nn_snd_CTR_VoiceImpl.h"
 #include "nn_pia_session_ProcessHostMigrationJob.h"
 #include "nn_pia_session_SyncClock.h"
@@ -172,15 +173,6 @@ struct EndPoint {
     EndPoint(void) __attribute__((noinline,used));
 };
 }
-}
-}
-
-namespace nw {
-namespace ut {
-struct Color8 {
-    unsigned int value;
-    Color8(void) __attribute__((noinline,used));
-};
 }
 }
 

@@ -7,6 +7,8 @@
 // (retail ro literal at 0x611488).
 extern const char g_CutSceneMain[];
 
+struct BattleUnit;
+
 struct CutSceneController {
     static void Initialize(void);
     void* GetProc(void);
@@ -18,7 +20,12 @@ struct CutSceneController {
     static void Show(void) __attribute__((noinline));
 
     static void ExitScene(void);
+    static BattleUnit *CreateCast(const char *, int, const char *);
     static void DeleteCast(const char *);
+    static void Disposition(BattleUnit *, const char *, const char *);
+    static void Action(BattleUnit *, const char *);
+    static void ActionEndPose(BattleUnit *, const char *);
+    static void PlayCamera(const char *);
 };
 
 #endif

@@ -2,48 +2,101 @@
 #define FATES_PROC_SPA_H
 
 #include "ActionStateMachine.h"
-#include "ExitCounterScene.h"
+#include "CounterScene.h"
 #include "GameSkipControl.h"
+#include "NextLayoutMethods3.h"
 #include "ProcInst.h"
 
-// The bath's scene object adds virtuals after the shared ones. Only the one at
-// vtable +0x44 is identified; this type's retail name is not known.
-struct SpaExitCounterScene : ExitCounterScene {
-    virtual void V4(void);
-    virtual void V5(void);
-    virtual void V6(void);
-    virtual void V7(void);
-    virtual void V8(void);
-    virtual void V9(void);
-    virtual void V10(void);
-    virtual void V11(void);
-    virtual void V12(void);
-    virtual void V13(void);
-    virtual void V14(void);
-    virtual void V15(void);
-    virtual void V16(void);
-    virtual void SetupCounterToBathScene(void);
+struct Unit;
+struct BattleUnit;
+struct TalkCodeFactory;
+
+namespace castle {
+struct SimpleStandTalkWindow;
+}
+
+// The dressing room, with its counter, at the entrance of the bath.
+struct DressingRoomScene : CounterScene {
+    DressingRoomScene(const char *name, const Unit *a, const Unit *b,
+                      const Unit *c, const Unit *d)
+        : CounterScene(name, a, b, c, d) {}
+    virtual ~DressingRoomScene(void);
+    virtual void SetupEnterScene(void);
+    virtual void SetupExitScene(void);
+    virtual void CreateUnit(UnitType::Value, const char *, const char *);
+    virtual void SetupToBathScene(void);
 };
+
+namespace anonymous_namespace {
+struct UnitType {
+    enum Value {
+        UnitType_None = -1,
+        UnitType_0 = 0,
+        UnitType_1 = 1,
+        UnitType_2 = 2,
+        UnitType_3 = 3,
+        UnitType_4 = 4,
+    };
+};
+}
 
 struct SpaTalkSequence {
     int unk0;
     float unk4;
 };
 
+// One of the five bath units' pose slots. The fields come from the ProcSpa
+// constructor (0x004DFA44) and UnitPose_t::SetupUnit (0x00523CF0).
+struct SpaPoseData {
+    unsigned char pad[4];
+    const char *unk4;   // 0x04
+    const char *unk8;   // 0x08
+    const char *unkC;   // 0x0c
+};
+
+struct UnitPose_t {
+    int unk0;           // 0x00: packed random pose selection
+    int unk4;           // 0x04: pose index
+    SpaPoseData *unk8;  // 0x08: pose name table
+    void SetupUnit(BattleUnit *) const;
+};
+
 struct ProcSpa : ProcInst {
-    unsigned char pad30[0x238 - 0x30];
-    void *clerks[3];                         // 0x238, 0x23C, 0x240
-    unsigned char pad244[0x2e8 - 0x244];
-    signed char unk2E8;                      // 0x2E8, -1 means no clerk
+    struct ClerkTalkType {
+        enum Value {
+            ClerkTalkType_0 = 0,
+            ClerkTalkType_1 = 1,
+            ClerkTalkType_2 = 2,
+            ClerkTalkType_3 = 3,
+            ClerkTalkType_4 = 4,
+        };
+    };
+
+    unsigned char unk30;                     // 0x30
+    unsigned char unk31;                     // 0x31
+    unsigned char unk32;                     // 0x32
+    unsigned char unk33;                     // 0x33
+    unsigned char pad34[0x234 - 0x34];
+    Unit *player;                            // 0x234
+    Unit *clerks[3];                         // 0x238, 0x23C, 0x240
+    Unit *extraUnit;                         // 0x244
+    BattleUnit *casts[5];                    // 0x248..0x258
+    float unk25C[5];                         // 0x25c..0x26c
+    int unk270[5];                           // 0x270..0x280
+    int unk284[5];                           // 0x284..0x294
+    UnitPose_t poses[5];                     // 0x298..0x2d3
+    castle::People::Data *people[5];         // 0x2d4
+    anonymous_namespace::UnitType::Value clerkType;  // 0x2E8
     unsigned char pad2E9[3];
-    SpaExitCounterScene *exitCounterScene;  // 0x2EC
-    unsigned char pad2F0[0x2f4 - 0x2f0];
+    DressingRoomScene *exitCounterScene;    // 0x2EC
+    TalkCodeFactory *talkFactory;           // 0x2F0
     GameSkipControl skip;                   // 0x2F4
-    unsigned char pad300[4];
+    castle::SimpleStandTalkWindow *talkWindow; // 0x300
     SpaTalkSequence talk;                   // 0x304..0x30B
-    unsigned char pad30C[2];
+    unsigned char unk30C;                   // 0x30C
+    unsigned char unk30D;                   // 0x30D
     unsigned char unk30E;                   // 0x30E, enables final exit sound
-    unsigned char pad30F;
+    unsigned char unk30F;                   // 0x30F
     ActionStateMachine clerkCutIn;          // 0x310 (known prefix)
 
     virtual ~ProcSpa(void);
@@ -56,14 +109,14 @@ struct ProcSpa : ProcInst {
     void DisableSkipIfNotSkip(void);
     void WaitSkipEnd(void);
     void WaitBathing(void);
-    void AddTogetherClerkTalk(int type);
-    void AddClerkTalkCore(int unitType, int talkType);
-    bool IsMyUnitGenderSame(int unitType);
+    void AddTogetherClerkTalk(anonymous_namespace::UnitType::Value type);
+    void AddClerkTalkCore(anonymous_namespace::UnitType::Value unitType, ClerkTalkType::Value talkType);
+    bool IsMyUnitGenderSame(anonymous_namespace::UnitType::Value unitType);
     void SetUnitViewerCameraTarget(int target);
     void AddTogetherClerk1stTalk(void);
     void AddTogetherClerk2ndTalk(void);
     void AddTogetherClerk3rdTalk(void);
-    void SurpriseUnit(int type);
+    void SurpriseUnit(anonymous_namespace::UnitType::Value type);
     void SurpriseClerk1stUnit(void);
     void SurpriseClerk2ndUnit(void);
     void SurpriseClerk3rdUnit(void);
@@ -127,6 +180,12 @@ struct ProcSpa : ProcInst {
     void FadeBlackOutFastBoth(void);
     void PlayLastSe(void);
     void ExitScene(void);
+
+    void SetupBathSceneUnit(anonymous_namespace::UnitType::Value unitType, const char *a, const char *b);
+    void Tick_BattleUnit(void);
+    void DrawLower(bool flag);
+    void Tick_AutoCameraCtrl(bool flag);
+    void SetUnitsTransparencyInUnitViewerCamera(void);
 };
 
 #endif

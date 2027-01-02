@@ -7,6 +7,7 @@ struct GameHandle {
     GameHandle(void);
     GameHandle(const GameHandle &other);
     void Release(void);
+    GameHandle &operator=(const GameHandle &rhs);
     int operator==(const GameHandle& rhs) const;
     int operator!=(const GameHandle& rhs) const;
 };

@@ -2,5 +2,5 @@
 #include "ProcSpa.h"
 
 void ProcSpa::AddTogetherClerk3rdTalk(void) {
-    this->AddTogetherClerkTalk(3);
+    this->AddTogetherClerkTalk(anonymous_namespace::UnitType::UnitType_3);
 }
