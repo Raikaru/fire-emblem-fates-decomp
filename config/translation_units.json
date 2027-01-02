@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 3736,
-  "translation_unit_count": 4572,
+  "implemented_function_count": 3746,
+  "translation_unit_count": 4582,
   "translation_units": [
     {
       "name": "AABB_Add",
@@ -11597,12 +11597,159 @@
       "function_count": 1
     },
     {
+      "name": "FieldObject_FadeOut",
+      "slug": "FieldObject_FadeOut",
+      "state": "implemented",
+      "source": "src/FieldObject_FadeOut.cpp",
+      "headers": [
+        "include/FieldObject.h",
+        "include/AABB.h",
+        "include/MapPose.h",
+        "include/SceneNode.h",
+        "include/MapRange.h",
+        "include/FieldEffectList.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00198474",
+          "source_name": "FieldObject::FadeOut",
+          "reference_label": "fn_00198474",
+          "cxx_symbol": "_ZN11FieldObject7FadeOutEv",
+          "retail_name": "FieldObject::FadeOut(void)",
+          "address": "0x00198474",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_00198474.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "FieldObject_GetLocatorIndex",
+      "slug": "FieldObject_GetLocatorIndex",
+      "state": "implemented",
+      "source": "src/FieldObject_GetLocatorIndex.cpp",
+      "headers": [
+        "include/FieldObject.h",
+        "include/AABB.h",
+        "include/MapPose.h",
+        "include/SceneNode.h",
+        "include/MapRange.h",
+        "include/PartsData.h",
+        "include/ReferList.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00508288",
+          "source_name": "FieldObject::GetLocatorIndex",
+          "reference_label": "fn_00508288",
+          "cxx_symbol": "_ZNK11FieldObject15GetLocatorIndexEPKc",
+          "retail_name": "FieldObject::GetLocatorIndex(const char*) const",
+          "address": "0x00508288",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_00508288.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "FieldObject_GetLocatorPosIndex",
+      "slug": "FieldObject_GetLocatorPosIndex",
+      "state": "implemented",
+      "source": "src/FieldObject_GetLocatorPosIndex.cpp",
+      "headers": [
+        "include/FieldObject.h",
+        "include/FieldObjectLocator.h",
+        "include/AABB.h",
+        "include/MapPose.h",
+        "include/MTX.h",
+        "include/SceneNode.h",
+        "include/MapRange.h",
+        "include/PartsData.h",
+        "include/ReferList.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0050821C",
+          "source_name": "FieldObject::GetLocatorPos",
+          "reference_label": "fn_0050821C",
+          "cxx_symbol": "_ZNK11FieldObject13GetLocatorPosEi",
+          "retail_name": "FieldObject::GetLocatorPos(int) const",
+          "address": "0x0050821C",
+          "size": 108,
+          "reference_assembly": "asm/retail/fn_0050821C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "FieldObject_GetRange",
+      "slug": "FieldObject_GetRange",
+      "state": "implemented",
+      "source": "src/FieldObject_GetRange.cpp",
+      "headers": [
+        "include/FieldObject.h",
+        "include/AABB.h",
+        "include/MapPose.h",
+        "include/SceneNode.h",
+        "include/MapRange.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_005082B8",
+          "source_name": "FieldObject::GetRange",
+          "reference_label": "fn_005082B8",
+          "cxx_symbol": "_ZNK11FieldObject8GetRangeEv",
+          "retail_name": "FieldObject::GetRange(void) const",
+          "address": "0x005082B8",
+          "size": 96,
+          "reference_assembly": "asm/retail/fn_005082B8.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "FieldObject_IsInside",
+      "slug": "FieldObject_IsInside",
+      "state": "implemented",
+      "source": "src/FieldObject_IsInside.cpp",
+      "headers": [
+        "include/FieldObject.h",
+        "include/AABB.h",
+        "include/MapPose.h",
+        "include/SceneNode.h",
+        "include/MapRange.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00508318",
+          "source_name": "FieldObject::IsInside",
+          "reference_label": "fn_00508318",
+          "cxx_symbol": "_ZNK11FieldObject8IsInsideEii",
+          "retail_name": "FieldObject::IsInside(int,int) const",
+          "address": "0x00508318",
+          "size": 144,
+          "reference_assembly": "asm/retail/fn_00508318.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "FieldObject_IsPlayingAccess",
       "slug": "FieldObject_IsPlayingAccess",
       "state": "implemented",
       "source": "src/FieldObject_IsPlayingAccess.cpp",
       "headers": [
-        "include/FieldObject.h"
+        "include/FieldObject.h",
+        "include/MapPose.h",
+        "include/AABB.h",
+        "include/SceneNode.h",
+        "include/MapRange.h",
+        "include/MTX.h"
       ],
       "functions": [
         {
@@ -11619,12 +11766,44 @@
       "function_count": 1
     },
     {
+      "name": "FieldObject_IsVisible",
+      "slug": "FieldObject_IsVisible",
+      "state": "implemented",
+      "source": "src/FieldObject_IsVisible.cpp",
+      "headers": [
+        "include/FieldObject.h",
+        "include/AABB.h",
+        "include/MapPose.h",
+        "include/SceneNode.h",
+        "include/MapRange.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00549808",
+          "source_name": "FieldObject::IsVisible",
+          "reference_label": "fn_00549808",
+          "cxx_symbol": "_ZNK11FieldObject9IsVisibleEv",
+          "retail_name": "FieldObject::IsVisible(void) const",
+          "address": "0x00549808",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_00549808.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "FieldObject_SetAlpha",
       "slug": "FieldObject_SetAlpha",
       "state": "implemented",
       "source": "src/FieldObject_SetAlpha.cpp",
       "headers": [
-        "include/FieldObject.h"
+        "include/FieldObject.h",
+        "include/MapPose.h",
+        "include/AABB.h",
+        "include/SceneNode.h",
+        "include/MapRange.h",
+        "include/MTX.h"
       ],
       "functions": [
         {
@@ -11646,7 +11825,12 @@
       "state": "implemented",
       "source": "src/FieldObject_SetColor.cpp",
       "headers": [
-        "include/FieldObject.h"
+        "include/FieldObject.h",
+        "include/MapPose.h",
+        "include/AABB.h",
+        "include/SceneNode.h",
+        "include/MapRange.h",
+        "include/MTX.h"
       ],
       "functions": [
         {
@@ -11660,6 +11844,33 @@
           "reference_assembly": "asm/retail/fn_001984D4.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "FieldObject_SetVisible",
+      "slug": "FieldObject_SetVisible",
+      "state": "implemented",
+      "source": "src/FieldObject_SetVisible.cpp",
+      "headers": [
+        "include/FieldObject.h",
+        "include/AABB.h",
+        "include/MapPose.h",
+        "include/SceneNode.h",
+        "include/MapRange.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00196F8C",
+          "source_name": "FieldObject::SetVisible",
+          "reference_label": "fn_00196F8C",
+          "cxx_symbol": "_ZN11FieldObject10SetVisibleEb",
+          "retail_name": "FieldObject::SetVisible(bool)",
+          "address": "0x00196F8C",
+          "size": 60,
+          "reference_assembly": "asm/retail/fn_00196F8C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -21563,6 +21774,81 @@
           "reference_assembly": "asm/retail/fn_0019F16C.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "MapPose_Copy",
+      "slug": "MapPose_Copy",
+      "state": "implemented",
+      "source": "src/MapPose_Copy.cpp",
+      "headers": [
+        "include/MapPose.h",
+        "include/MTX.h",
+        "include/nn_math_VEC3.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004DC4EC",
+          "source_name": "MapPose::Copy",
+          "reference_label": "fn_004DC4EC",
+          "cxx_symbol": "_ZN7MapPose4CopyERK7MapPose",
+          "retail_name": "MapPose::Copy(const MapPose&)",
+          "address": "0x004DC4EC",
+          "size": 44,
+          "reference_assembly": "asm/retail/fn_004DC4EC.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "MapPose_IsIdentity",
+      "slug": "MapPose_IsIdentity",
+      "state": "implemented",
+      "source": "src/MapPose_IsIdentity.cpp",
+      "headers": [
+        "include/MapPose.h",
+        "include/MTX.h",
+        "include/nn_math_VEC3.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00544828",
+          "source_name": "MapPose::IsIdentity",
+          "reference_label": "fn_00544828",
+          "cxx_symbol": "_ZNK7MapPose10IsIdentityEv",
+          "retail_name": "MapPose::IsIdentity(void) const",
+          "address": "0x00544828",
+          "size": 208,
+          "reference_assembly": "asm/retail/fn_00544828.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "MapPose_Round",
+      "slug": "MapPose_Round",
+      "state": "implemented",
+      "source": "src/MapPose_Round.cpp",
+      "headers": [
+        "include/MapPose.h",
+        "include/MTX.h",
+        "include/nn_math_VEC3.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004DC518",
+          "source_name": "MapPose::Round",
+          "reference_label": "fn_004DC518",
+          "cxx_symbol": "_ZN7MapPose5RoundEv",
+          "retail_name": "MapPose::Round(void)",
+          "address": "0x004DC518",
+          "size": 52,
+          "reference_assembly": "asm/retail/fn_004DC518.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -86179,10 +86465,9 @@
       "name": "FieldObject",
       "slug": "FieldObject",
       "state": "inventory",
-      "function_count": 30,
+      "function_count": 23,
       "function_labels": [
         "fn_00196D60",
-        "fn_00196F8C",
         "fn_00196FC8",
         "fn_001970BC",
         "fn_001971C8",
@@ -86194,7 +86479,6 @@
         "fn_00197B9C",
         "fn_00197D5C",
         "fn_00198074",
-        "fn_00198474",
         "fn_00198488",
         "fn_001984EC",
         "fn_001985D8",
@@ -86205,12 +86489,7 @@
         "fn_00198D44",
         "fn_00508004",
         "fn_00508170",
-        "fn_0050821C",
-        "fn_00508288",
-        "fn_005082B8",
-        "fn_00508318",
-        "fn_005083A8",
-        "fn_00549808"
+        "fn_005083A8"
       ]
     },
     {
@@ -89596,11 +89875,8 @@
       "name": "MapPose",
       "slug": "MapPose",
       "state": "inventory",
-      "function_count": 5,
+      "function_count": 2,
       "function_labels": [
-        "fn_004DC4EC",
-        "fn_004DC518",
-        "fn_00544828",
         "fn_005448F8",
         "fn_00544964"
       ]

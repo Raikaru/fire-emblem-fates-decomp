@@ -24,6 +24,9 @@ struct MTX34 {
     static void SetTranslate(MTX34* mtx, float x, float y, float z);
 };
 
+// Affine multiply: the source and destination may alias.
+void MultiplyAffine(MTX34* out,const MTX34* a,const MTX34* b);
+
 struct MTX44 {
     float m[4][4];
 
@@ -40,5 +43,7 @@ struct MTX44 {
 
 }
 }
+
+namespace VEC { nn::math::VEC3 Round(const nn::math::VEC3&); }
 
 #endif

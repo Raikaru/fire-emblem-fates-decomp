@@ -4653,6 +4653,51 @@
       "base_path": "build/tu-base/FieldData_RemoveData.o"
     },
     {
+      "name": "FieldObject_FadeOut",
+      "target_path": "build/tu-targets/FieldObject_FadeOut.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/FieldObject_FadeOut.o"
+    },
+    {
+      "name": "FieldObject_GetLocatorIndex",
+      "target_path": "build/tu-targets/FieldObject_GetLocatorIndex.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/FieldObject_GetLocatorIndex.o"
+    },
+    {
+      "name": "FieldObject_GetLocatorPosIndex",
+      "target_path": "build/tu-targets/FieldObject_GetLocatorPosIndex.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/FieldObject_GetLocatorPosIndex.o"
+    },
+    {
+      "name": "FieldObject_GetRange",
+      "target_path": "build/tu-targets/FieldObject_GetRange.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/FieldObject_GetRange.o"
+    },
+    {
+      "name": "FieldObject_IsInside",
+      "target_path": "build/tu-targets/FieldObject_IsInside.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/FieldObject_IsInside.o"
+    },
+    {
       "name": "FieldObject_IsPlayingAccess",
       "target_path": "build/tu-targets/FieldObject_IsPlayingAccess.o",
       "metadata": {
@@ -4660,6 +4705,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/FieldObject_IsPlayingAccess.o"
+    },
+    {
+      "name": "FieldObject_IsVisible",
+      "target_path": "build/tu-targets/FieldObject_IsVisible.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/FieldObject_IsVisible.o"
     },
     {
       "name": "FieldObject_SetAlpha",
@@ -4678,6 +4732,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/FieldObject_SetColor.o"
+    },
+    {
+      "name": "FieldObject_SetVisible",
+      "target_path": "build/tu-targets/FieldObject_SetVisible.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/FieldObject_SetVisible.o"
     },
     {
       "name": "FieldPlantCell_FieldPlantCell",
@@ -8692,6 +8755,33 @@
         "complete": false
       },
       "base_path": "build/tu-base/MapFileMenu_DrawWindowDirect.o"
+    },
+    {
+      "name": "MapPose_Copy",
+      "target_path": "build/tu-targets/MapPose_Copy.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/MapPose_Copy.o"
+    },
+    {
+      "name": "MapPose_IsIdentity",
+      "target_path": "build/tu-targets/MapPose_IsIdentity.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/MapPose_IsIdentity.o"
+    },
+    {
+      "name": "MapPose_Round",
+      "target_path": "build/tu-targets/MapPose_Round.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/MapPose_Round.o"
     },
     {
       "name": "MapRange_Reset",
