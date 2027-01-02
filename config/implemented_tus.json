@@ -74994,6 +74994,177 @@
         }
       ],
       "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "ProcAcceShop_CreateCounterScene",
+      "slug": "ProcAcceShop_CreateCounterScene",
+      "state": "implemented",
+      "source": "src/ProcAcceShop_CreateCounterScene.cpp",
+      "headers": [
+        "include/ProcAcceShop.h",
+        "include/AcceShopScene.h",
+        "include/CounterScene.h",
+        "include/BattleWorld.h",
+        "include/UnitPool.h",
+        "include/std_nothrow.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001B984C",
+          "source_name": "ProcAcceShop::CreateCounterScene(void)",
+          "reference_label": "ProcAcceShop_CreateCounterScene",
+          "cxx_symbol": "_ZN12ProcAcceShop18CreateCounterSceneEv",
+          "retail_name": "ProcAcceShop::CreateCounterScene(void)",
+          "address": "0x001B984C",
+          "size": 156,
+          "reference_assembly": "asm/retail/fn_001B984C.s"
+        }
+      ]
+    },
+    {
+      "name": "ProcAcceShop_CreateCounterScene_Back",
+      "slug": "ProcAcceShop_CreateCounterScene_Back",
+      "state": "implemented",
+      "source": "src/ProcAcceShop_CreateCounterScene_Back.cpp",
+      "headers": [
+        "include/ProcAcceShop.h",
+        "include/AcceShopScene.h",
+        "include/CounterScene.h",
+        "include/BattleWorld.h",
+        "include/UnitPool.h",
+        "include/std_nothrow.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001B9DA0",
+          "source_name": "ProcAcceShop::CreateCounterScene_Back(void)",
+          "reference_label": "ProcAcceShop_CreateCounterScene_Back",
+          "cxx_symbol": "_ZN12ProcAcceShop23CreateCounterScene_BackEv",
+          "retail_name": "ProcAcceShop::CreateCounterScene_Back(void)",
+          "address": "0x001B9DA0",
+          "size": 156,
+          "reference_assembly": "asm/retail/fn_001B9DA0.s"
+        }
+      ]
+    },
+    {
+      "name": "ProcAcceShop_CreateViewCounterScene",
+      "slug": "ProcAcceShop_CreateViewCounterScene",
+      "state": "implemented",
+      "source": "src/ProcAcceShop_CreateViewCounterScene.cpp",
+      "headers": [
+        "include/AcceShopScene.h",
+        "include/CounterScene.h",
+        "include/BattleWorld.h",
+        "include/ProcAcceShop.h",
+        "include/CutSceneController.h",
+        "include/std_nothrow.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001B9CF4",
+          "source_name": "ProcAcceShop::CreateViewCounterScene(void)",
+          "reference_label": "ProcAcceShop_CreateViewCounterScene",
+          "cxx_symbol": "_ZN12ProcAcceShop22CreateViewCounterSceneEv",
+          "retail_name": "ProcAcceShop::CreateViewCounterScene(void)",
+          "address": "0x001B9CF4",
+          "size": 172,
+          "reference_assembly": "asm/retail/fn_001B9CF4.s"
+        }
+      ]
+    },
+    {
+      "name": "AcceShopScene_SetupExitScene",
+      "slug": "AcceShopScene_SetupExitScene",
+      "state": "implemented",
+      "source": "src/AcceShopScene_SetupExitScene.cpp",
+      "headers": [
+        "include/AcceShopScene.h",
+        "include/CounterScene.h",
+        "include/BattleWorld.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001C5D48",
+          "source_name": "AcceShopScene::SetupExitScene(void)",
+          "reference_label": "AcceShopScene_SetupExitScene",
+          "cxx_symbol": "_ZN13AcceShopScene14SetupExitSceneEv",
+          "retail_name": "AcceShopScene::SetupExitScene(void)",
+          "address": "0x001C5D48",
+          "size": 48,
+          "reference_assembly": "asm/retail/fn_001C5D48.s"
+        }
+      ]
+    },
+    {
+      "name": "AcceShopScene_SetupEnterScene",
+      "slug": "AcceShopScene_SetupEnterScene",
+      "state": "implemented",
+      "source": "src/AcceShopScene_SetupEnterScene.cpp",
+      "headers": [
+        "include/AcceShopScene.h",
+        "include/CounterScene.h",
+        "include/BattleWorld.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001C5D78",
+          "source_name": "AcceShopScene::SetupEnterScene(void)",
+          "reference_label": "AcceShopScene_SetupEnterScene",
+          "cxx_symbol": "_ZN13AcceShopScene15SetupEnterSceneEv",
+          "retail_name": "AcceShopScene::SetupEnterScene(void)",
+          "address": "0x001C5D78",
+          "size": 80,
+          "reference_assembly": "asm/retail/fn_001C5D78.s"
+        }
+      ]
+    },
+    {
+      "name": "AcceShopScene_SetupEnterScene_Back",
+      "slug": "AcceShopScene_SetupEnterScene_Back",
+      "state": "implemented",
+      "source": "src/AcceShopScene_SetupEnterScene_Back.cpp",
+      "headers": [
+        "include/AcceShopScene.h",
+        "include/CounterScene.h",
+        "include/BattleWorld.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001C5DC8",
+          "source_name": "AcceShopScene::SetupEnterScene_Back(void)",
+          "reference_label": "AcceShopScene_SetupEnterScene_Back",
+          "cxx_symbol": "_ZN13AcceShopScene20SetupEnterScene_BackEv",
+          "retail_name": "AcceShopScene::SetupEnterScene_Back(void)",
+          "address": "0x001C5DC8",
+          "size": 164,
+          "reference_assembly": "asm/retail/fn_001C5DC8.s"
+        }
+      ]
+    },
+    {
+      "name": "AcceShopScene_Destructor",
+      "slug": "AcceShopScene_Destructor",
+      "state": "implemented",
+      "source": "src/AcceShopScene_Destructor.cpp",
+      "headers": [
+        "include/AcceShopScene.h",
+        "include/CutSceneController.h",
+        "include/CounterScene.h",
+        "include/BattleWorld.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001C5E6C",
+          "source_name": "AcceShopScene::~AcceShopScene(void)",
+          "reference_label": "AcceShopScene_Destructor",
+          "cxx_symbol": "_ZN13AcceShopSceneD0Ev",
+          "retail_name": "AcceShopScene::~AcceShopScene(void)",
+          "address": "0x001C5E6C",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_001C5E6C.s"
+        }
+      ]
     }
   ]
 }
