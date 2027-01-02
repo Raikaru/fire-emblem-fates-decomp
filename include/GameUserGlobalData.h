@@ -2,7 +2,8 @@
 #define FATES_GAME_USER_GLOBAL_DATA_H
 
 struct GameUserGlobalData {
-    unsigned char data[0x94];
+    struct SaveSlots { unsigned char pad[4]; int slotType3; int slotType4; };
+    union { unsigned char data[0x94]; SaveSlots saveSlots; };
     GameUserGlobalData(void) __attribute__((noinline));
     static GameUserGlobalData* Get(void);
     void Initialize(void);

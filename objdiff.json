@@ -5445,6 +5445,24 @@
       "base_path": "build/tu-base/GameFileMenuHandler_IsDecide.o"
     },
     {
+      "name": "GameFileMenuItem_BuildAttribute",
+      "target_path": "build/tu-targets/GameFileMenuItem_BuildAttribute.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/GameFileMenuItem_BuildAttribute.o"
+    },
+    {
+      "name": "GameFileMenuItem_DeleteHeader",
+      "target_path": "build/tu-targets/GameFileMenuItem_DeleteHeader.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/GameFileMenuItem_DeleteHeader.o"
+    },
+    {
       "name": "GameFileMenuItem_GetName",
       "target_path": "build/tu-targets/GameFileMenuItem_GetName.o",
       "metadata": {
@@ -5452,6 +5470,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/GameFileMenuItem_GetName.o"
+    },
+    {
+      "name": "GameFileMenuItem_OnSelect",
+      "target_path": "build/tu-targets/GameFileMenuItem_OnSelect.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/GameFileMenuItem_OnSelect.o"
     },
     {
       "name": "GameFileMenu_IsIdle",
