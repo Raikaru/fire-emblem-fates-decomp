@@ -81936,6 +81936,98 @@
         }
       ],
       "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "FaceInstance_ChangeEquipAccessory1",
+      "slug": "FaceInstance_ChangeEquipAccessory1",
+      "state": "implemented",
+      "source": "src/FaceInstance_ChangeEquipAccessory1.cpp",
+      "headers": [
+        "include/FaceInstance.h",
+        "include/FaceInstance_decls.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001B063C",
+          "source_name": "FaceInstance::ChangeEquipAccessory1",
+          "reference_label": "fn_001B063C",
+          "cxx_symbol": "_ZN12FaceInstance21ChangeEquipAccessory1EP17FaceAccessoryData",
+          "retail_name": "FaceInstance::ChangeEquipAccessory1(FaceAccessoryData*)",
+          "address": "0x001B063C",
+          "size": 200,
+          "reference_assembly": "asm/retail/fn_001B063C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "FaceInstance_ChangeEquipAccessory2",
+      "slug": "FaceInstance_ChangeEquipAccessory2",
+      "state": "implemented",
+      "source": "src/FaceInstance_ChangeEquipAccessory2.cpp",
+      "headers": [
+        "include/FaceInstance.h",
+        "include/FaceInstance_decls.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001B0704",
+          "source_name": "FaceInstance::ChangeEquipAccessory2",
+          "reference_label": "fn_001B0704",
+          "cxx_symbol": "_ZN12FaceInstance21ChangeEquipAccessory2EP17FaceAccessoryData",
+          "retail_name": "FaceInstance::ChangeEquipAccessory2(FaceAccessoryData*)",
+          "address": "0x001B0704",
+          "size": 208,
+          "reference_assembly": "asm/retail/fn_001B0704.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "FaceInstance_FadeIn",
+      "slug": "FaceInstance_FadeIn",
+      "state": "implemented",
+      "source": "src/FaceInstance_FadeIn.cpp",
+      "headers": [
+        "include/FaceInstance.h",
+        "include/FaceInstance_decls.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0041BBDC",
+          "source_name": "FaceInstance::FadeIn",
+          "reference_label": "fn_0041BBDC",
+          "cxx_symbol": "_ZN12FaceInstance6FadeInEi",
+          "retail_name": "FaceInstance::FadeIn(int)",
+          "address": "0x0041BBDC",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_0041BBDC.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "FaceInstance_GetTextureHair",
+      "slug": "FaceInstance_GetTextureHair",
+      "state": "implemented",
+      "source": "src/FaceInstance_GetTextureHair.cpp",
+      "headers": [
+        "include/FaceInstance.h",
+        "include/FaceInstance_decls.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004EBBA0",
+          "source_name": "FaceInstance::GetTextureHair",
+          "reference_label": "fn_004EBBA0",
+          "cxx_symbol": "_ZN12FaceInstance14GetTextureHairEv",
+          "retail_name": "FaceInstance::GetTextureHair(void)",
+          "address": "0x004EBBA0",
+          "size": 48,
+          "reference_assembly": "asm/retail/fn_004EBBA0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
     }
   ]
 }

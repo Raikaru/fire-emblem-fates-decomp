@@ -1,9 +1,5 @@
 #include "FaceInstance.h"
 
-struct FaceAccessoryDataManager {
-    static const void *GetAccessoryDataByACID(const char *);
-};
-
 extern const char g_faceNoAccessory1[];
 extern const char g_faceNoAccessory2[];
 
