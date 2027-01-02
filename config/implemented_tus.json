@@ -72132,6 +72132,30 @@
       "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
     },
     {
+      "name": "map/BattleCalculator_InitializeProgress",
+      "slug": "map_BattleCalculator_InitializeProgress",
+      "state": "implemented",
+      "source": "src/map/BattleCalculator_InitializeProgress.cpp",
+      "headers": [
+        "include/map_BattleCalculator.h",
+        "include/map_BattleInfo.h",
+        "include/Unit.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003627FC",
+          "source_name": "map::BattleCalculator::InitializeProgress(void)",
+          "reference_label": "map_BattleCalculator_InitializeProgress",
+          "cxx_symbol": "_ZN3map16BattleCalculator18InitializeProgressEv",
+          "retail_name": "map::BattleCalculator::InitializeProgress(void)",
+          "address": "0x003627FC",
+          "size": 192,
+          "reference_assembly": "asm/retail/fn_003627FC.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
       "name": "map/ExpFactorCalculator_Calculate",
       "slug": "map_ExpFactorCalculator_Calculate",
       "state": "implemented",
