@@ -9,8 +9,6 @@ struct UnitMenuItem : BasicMenuItem {
     UnitMenuItem(void);
     virtual ~UnitMenuItem(void);
 
-    unsigned char pad04[0x30];
-    unsigned int flags;  // 0x34
     Unit* unit;  // 0x38
 
     int GetUnitOffsetX(void);
