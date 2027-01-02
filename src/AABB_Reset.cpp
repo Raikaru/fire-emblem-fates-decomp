@@ -8,10 +8,10 @@
 void AABB::Reset(void) {
     const float positive = 3.402823466e+38F;
     const float negative = -3.402823466e+38F;
-    minX = positive;
-    minY = positive;
-    minZ = positive;
-    maxX = negative;
-    maxY = negative;
-    maxZ = negative;
+    min.x = positive;
+    min.y = positive;
+    min.z = positive;
+    max.x = negative;
+    max.y = negative;
+    max.z = negative;
 }
