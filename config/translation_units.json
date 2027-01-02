@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 3795,
-  "translation_unit_count": 4618,
+  "implemented_function_count": 3807,
+  "translation_unit_count": 4630,
   "translation_units": [
     {
       "name": "AABB_Add",
@@ -18100,11 +18100,220 @@
       "function_count": 1
     },
     {
+      "name": "Item_FreeArchive",
+      "slug": "Item_FreeArchive",
+      "state": "implemented",
+      "source": "src/Item_FreeArchive.cpp",
+      "headers": [
+        "include/Item.h",
+        "include/ItemArchive.h",
+        "include/IdentHash.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003D0D84",
+          "source_name": "Item::FreeArchive",
+          "reference_label": "fn_003D0D84",
+          "cxx_symbol": "_ZN4Item11FreeArchiveEPKc",
+          "retail_name": "Item::FreeArchive(const char*)",
+          "address": "0x003D0D84",
+          "size": 100,
+          "reference_assembly": "asm/retail/fn_003D0D84.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "Item_GetArchive",
+      "slug": "Item_GetArchive",
+      "state": "implemented",
+      "source": "src/Item_GetArchive.cpp",
+      "headers": [
+        "include/Item.h",
+        "include/ItemArchive.h",
+        "include/IdentHash.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003D0CE8",
+          "source_name": "Item::GetArchive",
+          "reference_label": "fn_003D0CE8",
+          "cxx_symbol": "_ZN4Item10GetArchiveEPcit",
+          "retail_name": "Item::GetArchive(char*,int,unsigned short)",
+          "address": "0x003D0CE8",
+          "size": 108,
+          "reference_assembly": "asm/retail/fn_003D0CE8.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "Item_GetFromNoPrefix",
+      "slug": "Item_GetFromNoPrefix",
+      "state": "implemented",
+      "source": "src/Item_GetFromNoPrefix.cpp",
+      "headers": [
+        "include/Item.h",
+        "include/ItemArchive.h",
+        "include/IdentHash.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003D0E48",
+          "source_name": "Item::GetFromNoPrefix",
+          "reference_label": "fn_003D0E48",
+          "cxx_symbol": "_ZN4Item15GetFromNoPrefixEPKc",
+          "retail_name": "Item::GetFromNoPrefix(const char*)",
+          "address": "0x003D0E48",
+          "size": 72,
+          "reference_assembly": "asm/retail/fn_003D0E48.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "Item_GetHelp",
+      "slug": "Item_GetHelp",
+      "state": "implemented",
+      "source": "src/Item_GetHelp.cpp",
+      "headers": [
+        "include/Item.h",
+        "include/ItemArchive.h",
+        "include/IdentHash.h",
+        "include/PackageFile.h",
+        "include/Mess.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00528FD0",
+          "source_name": "Item::GetHelp",
+          "reference_label": "fn_00528FD0",
+          "cxx_symbol": "_ZNK4Item7GetHelpEv",
+          "retail_name": "Item::GetHelp(void) const",
+          "address": "0x00528FD0",
+          "size": 128,
+          "reference_assembly": "asm/retail/fn_00528FD0.s"
+        }
+      ],
+      "flags": "-O2 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "Item_GetId",
+      "slug": "Item_GetId",
+      "state": "implemented",
+      "source": "src/Item_GetId.cpp",
+      "headers": [
+        "include/Item.h",
+        "include/ItemArchive.h",
+        "include/IdentHash.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003D0EAC",
+          "source_name": "Item::Get",
+          "reference_label": "fn_003D0EAC",
+          "cxx_symbol": "_ZN4Item3GetEt",
+          "retail_name": "Item::Get(unsigned short)",
+          "address": "0x003D0EAC",
+          "size": 112,
+          "reference_assembly": "asm/retail/fn_003D0EAC.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "Item_GetIdName",
+      "slug": "Item_GetIdName",
+      "state": "implemented",
+      "source": "src/Item_GetIdName.cpp",
+      "headers": [
+        "include/Item.h",
+        "include/ItemArchive.h",
+        "include/IdentHash.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003D0E90",
+          "source_name": "Item::Get",
+          "reference_label": "fn_003D0E90",
+          "cxx_symbol": "_ZN4Item3GetEPKc",
+          "retail_name": "Item::Get(const char*)",
+          "address": "0x003D0E90",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_003D0E90.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "Item_GetName",
+      "slug": "Item_GetName",
+      "state": "implemented",
+      "source": "src/Item_GetName.cpp",
+      "headers": [
+        "include/Item.h",
+        "include/ItemArchive.h",
+        "include/IdentHash.h",
+        "include/PackageFile.h",
+        "include/Mess.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00529050",
+          "source_name": "Item::GetName",
+          "reference_label": "fn_00529050",
+          "cxx_symbol": "_ZNK4Item7GetNameEv",
+          "retail_name": "Item::GetName(void) const",
+          "address": "0x00529050",
+          "size": 104,
+          "reference_assembly": "asm/retail/fn_00529050.s"
+        }
+      ],
+      "flags": "-O2 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "Item_Initialize",
+      "slug": "Item_Initialize",
+      "state": "implemented",
+      "source": "src/Item_Initialize.cpp",
+      "headers": [
+        "include/Item.h",
+        "include/ItemArchive.h",
+        "include/IdentHash.h",
+        "include/std_nothrow.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003D0D54",
+          "source_name": "Item::Initialize",
+          "reference_label": "fn_003D0D54",
+          "cxx_symbol": "_ZN4Item10InitializeEPKv",
+          "retail_name": "Item::Initialize(const void*)",
+          "address": "0x003D0D54",
+          "size": 48,
+          "reference_assembly": "asm/retail/fn_003D0D54.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "Item_IsDownload",
       "slug": "Item_IsDownload",
       "state": "implemented",
       "source": "src/Item_IsDownload.cpp",
-      "headers": [],
+      "headers": [
+        "include/Item.h",
+        "include/ItemArchive.h",
+        "include/IdentHash.h"
+      ],
       "functions": [
         {
           "label": "fn_00528E68",
@@ -18117,6 +18326,82 @@
           "reference_assembly": "asm/retail/fn_00528E68.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "Item_IsExistId",
+      "slug": "Item_IsExistId",
+      "state": "implemented",
+      "source": "src/Item_IsExistId.cpp",
+      "headers": [
+        "include/Item.h",
+        "include/ItemArchive.h",
+        "include/IdentHash.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003D1170",
+          "source_name": "Item::IsExist",
+          "reference_label": "fn_003D1170",
+          "cxx_symbol": "_ZN4Item7IsExistEt",
+          "retail_name": "Item::IsExist(unsigned short)",
+          "address": "0x003D1170",
+          "size": 112,
+          "reference_assembly": "asm/retail/fn_003D1170.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "Item_IsExistName",
+      "slug": "Item_IsExistName",
+      "state": "implemented",
+      "source": "src/Item_IsExistName.cpp",
+      "headers": [
+        "include/Item.h",
+        "include/ItemArchive.h",
+        "include/IdentHash.h",
+        "include/PackageFile.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003D1108",
+          "source_name": "Item::IsExist",
+          "reference_label": "fn_003D1108",
+          "cxx_symbol": "_ZN4Item7IsExistEPKc",
+          "retail_name": "Item::IsExist(const char*)",
+          "address": "0x003D1108",
+          "size": 48,
+          "reference_assembly": "asm/retail/fn_003D1108.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "Item_IsLoad",
+      "slug": "Item_IsLoad",
+      "state": "implemented",
+      "source": "src/Item_IsLoad.cpp",
+      "headers": [
+        "include/Item.h",
+        "include/ItemArchive.h",
+        "include/IdentHash.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003D104C",
+          "source_name": "Item::IsLoad",
+          "reference_label": "fn_003D104C",
+          "cxx_symbol": "_ZN4Item6IsLoadEPKc",
+          "retail_name": "Item::IsLoad(const char*)",
+          "address": "0x003D104C",
+          "size": 84,
+          "reference_assembly": "asm/retail/fn_003D104C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -18137,6 +18422,31 @@
           "reference_assembly": "asm/retail/fn_00529164.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "Item_TryGetId",
+      "slug": "Item_TryGetId",
+      "state": "implemented",
+      "source": "src/Item_TryGetId.cpp",
+      "headers": [
+        "include/Item.h",
+        "include/ItemArchive.h",
+        "include/IdentHash.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003D10A0",
+          "source_name": "Item::TryGet",
+          "reference_label": "fn_003D10A0",
+          "cxx_symbol": "_ZN4Item6TryGetEt",
+          "retail_name": "Item::TryGet(unsigned short)",
+          "address": "0x003D10A0",
+          "size": 104,
+          "reference_assembly": "asm/retail/fn_003D10A0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -89538,26 +89848,14 @@
       "name": "Item",
       "slug": "Item",
       "state": "inventory",
-      "function_count": 19,
+      "function_count": 7,
       "function_labels": [
-        "fn_003D0CE8",
-        "fn_003D0D54",
-        "fn_003D0D84",
         "fn_003D0DE8",
-        "fn_003D0E48",
-        "fn_003D0E90",
-        "fn_003D0EAC",
         "fn_003D0F1C",
         "fn_003D0F9C",
-        "fn_003D104C",
-        "fn_003D10A0",
-        "fn_003D1108",
-        "fn_003D1170",
         "fn_003D11E0",
         "fn_00528E90",
         "fn_00528F3C",
-        "fn_00528FD0",
-        "fn_00529050",
         "fn_005290B8"
       ]
     },

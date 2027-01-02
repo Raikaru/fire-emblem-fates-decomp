@@ -7290,6 +7290,78 @@
       "base_path": "build/tu-base/ItemUse_Get.o"
     },
     {
+      "name": "Item_FreeArchive",
+      "target_path": "build/tu-targets/Item_FreeArchive.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Item_FreeArchive.o"
+    },
+    {
+      "name": "Item_GetArchive",
+      "target_path": "build/tu-targets/Item_GetArchive.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Item_GetArchive.o"
+    },
+    {
+      "name": "Item_GetFromNoPrefix",
+      "target_path": "build/tu-targets/Item_GetFromNoPrefix.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Item_GetFromNoPrefix.o"
+    },
+    {
+      "name": "Item_GetHelp",
+      "target_path": "build/tu-targets/Item_GetHelp.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Item_GetHelp.o"
+    },
+    {
+      "name": "Item_GetId",
+      "target_path": "build/tu-targets/Item_GetId.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Item_GetId.o"
+    },
+    {
+      "name": "Item_GetIdName",
+      "target_path": "build/tu-targets/Item_GetIdName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Item_GetIdName.o"
+    },
+    {
+      "name": "Item_GetName",
+      "target_path": "build/tu-targets/Item_GetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Item_GetName.o"
+    },
+    {
+      "name": "Item_Initialize",
+      "target_path": "build/tu-targets/Item_Initialize.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Item_Initialize.o"
+    },
+    {
       "name": "Item_IsDownload",
       "target_path": "build/tu-targets/Item_IsDownload.o",
       "metadata": {
@@ -7299,6 +7371,33 @@
       "base_path": "build/tu-base/Item_IsDownload.o"
     },
     {
+      "name": "Item_IsExistId",
+      "target_path": "build/tu-targets/Item_IsExistId.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Item_IsExistId.o"
+    },
+    {
+      "name": "Item_IsExistName",
+      "target_path": "build/tu-targets/Item_IsExistName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Item_IsExistName.o"
+    },
+    {
+      "name": "Item_IsLoad",
+      "target_path": "build/tu-targets/Item_IsLoad.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Item_IsLoad.o"
+    },
+    {
       "name": "Item_IsWeapon",
       "target_path": "build/tu-targets/Item_IsWeapon.o",
       "metadata": {
@@ -7306,6 +7405,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/Item_IsWeapon.o"
+    },
+    {
+      "name": "Item_TryGetId",
+      "target_path": "build/tu-targets/Item_TryGetId.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Item_TryGetId.o"
     },
     {
       "name": "JailCounterScene_Destructor",
