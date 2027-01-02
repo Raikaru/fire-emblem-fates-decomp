@@ -3,7 +3,7 @@
 
 namespace link {
 struct PiaCommon {
-    void Print(void);
+    static void Print(void);
 };
 }
 

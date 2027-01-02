@@ -6,7 +6,7 @@
 namespace title {
 struct ProcMyUnitEdit : ProcInst {
     enum CALL_MODE {
-        // MyUnitEdit::CreateByMyRoom (0x0043ABCC) passes 2
+        // MyUnitEdit::CreateByMyRoom (0x0043280C) passes 2
         CALL_MODE_MyRoom = 2,
     };
 
