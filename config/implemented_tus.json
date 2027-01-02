@@ -76677,6 +76677,95 @@
         }
       ],
       "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "prim/State_CloseVertex",
+      "slug": "prim_State_CloseVertex",
+      "state": "implemented",
+      "source": "src/prim/State_CloseVertex.cpp",
+      "headers": [
+        "include/prim_State.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00415890",
+          "source_name": "prim::State::CloseVertex",
+          "reference_label": "fn_00415890",
+          "cxx_symbol": "_ZN4prim5State11CloseVertexEi",
+          "retail_name": "prim::State::CloseVertex(int)",
+          "address": "0x00415890",
+          "size": 44,
+          "reference_assembly": "asm/retail/fn_00415890.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include --split_sections"
+    },
+    {
+      "name": "prim/State_ReserveVertex",
+      "slug": "prim_State_ReserveVertex",
+      "state": "implemented",
+      "source": "src/prim/State_ReserveVertex.cpp",
+      "headers": [
+        "include/prim_State.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004158BC",
+          "source_name": "prim::State::ReserveVertex",
+          "reference_label": "fn_004158BC",
+          "cxx_symbol": "_ZN4prim5State13ReserveVertexEi",
+          "retail_name": "prim::State::ReserveVertex(int)",
+          "address": "0x004158BC",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_004158BC.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include --split_sections"
+    },
+    {
+      "name": "prim/State_TransferVertex",
+      "slug": "prim_State_TransferVertex",
+      "state": "implemented",
+      "source": "src/prim/State_TransferVertex.cpp",
+      "headers": [
+        "include/prim_State.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004158DC",
+          "source_name": "prim::State::TransferVertex",
+          "reference_label": "fn_004158DC",
+          "cxx_symbol": "_ZN4prim5State14TransferVertexEPS0_",
+          "retail_name": "prim::State::TransferVertex(prim::State*)",
+          "address": "0x004158DC",
+          "size": 72,
+          "reference_assembly": "asm/retail/fn_004158DC.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include --split_sections"
+    },
+    {
+      "name": "prim/Context_ReserveVertex",
+      "slug": "prim_Context_ReserveVertex",
+      "state": "implemented",
+      "source": "src/prim/Context_ReserveVertex.cpp",
+      "headers": [
+        "include/prim_Context.h",
+        "include/prim_State.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00416184",
+          "source_name": "prim::Context::ReserveVertex",
+          "reference_label": "fn_00416184",
+          "cxx_symbol": "_ZN4prim7Context13ReserveVertexEi",
+          "retail_name": "prim::Context::ReserveVertex(int)",
+          "address": "0x00416184",
+          "size": 116,
+          "reference_assembly": "asm/retail/fn_00416184.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include --split_sections"
     }
   ]
 }
