@@ -16,6 +16,8 @@ struct GameEffect {
     bool IsAlive(void) const __attribute__((noinline, used));
     bool IsAsyncLoading(void) const __attribute__((noinline, used));
     bool IsFinished(void) const __attribute__((noinline, used));
+
+    static void SweepCache(void);
 };
 
 #endif

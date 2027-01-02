@@ -14,6 +14,8 @@ struct CutSceneController {
     static void DisableFadeOnDisposeTest(void) __attribute__((noinline));
     static void Hide(void) __attribute__((noinline));
     static void Show(void) __attribute__((noinline));
+
+    static void ExitScene(void);
 };
 
 #endif

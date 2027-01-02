@@ -154,6 +154,14 @@ struct BasicMenu : ProcInst {
     void SetVisible(bool visible);
     void SetSelectFromDetail(int scroll, int column, int row, unsigned int key);
     void SetSelectFromPosition(const BasicMenuPosition *position, unsigned int key);
+
+    void Build(void);
+    void DarknessStart(void);
+    void FadeIn(void);
+    bool IsFadeWait(void);
+    void TickImpl(void);
+    void DarknessStop(void);
+    void FadeOut(void);
 };
 
 #endif

@@ -33,6 +33,8 @@ struct FrameManager {
         void DeleteTitleItems(void) __attribute__((noinline));
         void Show(int, util::Curve::Type) __attribute__((noinline));
     };
+
+    static void Hide(void);
 };
 
 #endif

@@ -11,6 +11,9 @@ struct SystemMessageCaller {
     void MessageClose(void) __attribute__((noinline));
     void FadeIn(void) __attribute__((noinline));
     void FadeOut(void) __attribute__((noinline));
+
+    bool FadeIsWait(void);
+    bool MessageIsWait(void);
 };
 
 #endif

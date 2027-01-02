@@ -7,6 +7,21 @@ struct ProcTitle {
     int GetMainMenuExtraSelectIndex(void);
     int GetMainMenuSelectIndex(void);
     void SetMainMenuSelectIndex(int);
+
+    void Initialize(void);
+    void Branch(void);
+    void CreateTopMenu(void);
+    void CreateSelectSaveTypeMenu(void);
+    void CreateFileMenu(void);
+    void AfterFileMenuBranch(void);
+    void CreateExtraMenu(void);
+    void CreateAllDeleteMessage(void);
+    void CreateDifficultyMenu(void);
+    void CreateModeSelectMenu(void);
+    void JumpMyUnitEdit(void);
+    void JumpFate(void);
+    void PopSaveIndex(void);
+    void Finalize(void);
 };
 
 }  // namespace title

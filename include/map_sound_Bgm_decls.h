@@ -13,6 +13,13 @@ namespace sound {
 struct Bgm {
     static void Play(const char* name);
     static void Stop(int fade);
+
+    static void StopForTurnEnd(int);
+
+    struct Map {
+        static void Play(int);
+        static void Resume(int);
+    };
 };
 }
 }

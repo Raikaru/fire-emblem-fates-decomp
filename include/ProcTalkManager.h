@@ -17,6 +17,15 @@ struct ProcTalkManager : ProcInst {
     static int IsExist(void) __attribute__((noinline));
     int IsFading(void) __attribute__((noinline));
     void StartSkip(void) __attribute__((noinline));
+
+    virtual void TickShadowIn(void);
+    virtual void TickShadowOut(void);
+    void Load(void);
+    void WaitLoadAsync(void);
+    void StartFade(void);
+    void Skip(void);
+    void EndFadeForce(void);
+    void Release(void);
 };
 
 #endif

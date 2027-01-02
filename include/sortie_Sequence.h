@@ -11,6 +11,8 @@ struct Sequence {
     static Sequence *GetInstance(void);
 
     static void Create(ProcInst*);
+
+    static void CreateWithFadeIn(ProcInst*);
 };
 
 }  // namespace sortie

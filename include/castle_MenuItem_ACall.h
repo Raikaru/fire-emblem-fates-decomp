@@ -1,11 +1,15 @@
 #ifndef FATES_CASTLE_MENU_ITEM_ACALL_H
 #define FATES_CASTLE_MENU_ITEM_ACALL_H
 
+struct ProcInst;
+
 #include "ProcInst.h"
 
 namespace link {
 struct BossSeq {
     static void ChangeBind(ProcInst*, int);
+
+    static void EntryBind(ProcInst*);
 };
 }
 

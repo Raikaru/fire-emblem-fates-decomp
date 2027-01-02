@@ -1,0 +1,87 @@
+// Retail symbol: __sti___14_MyUnitEdit_cpp
+// Builds the global data of MyUnitEdit.cpp. The rest of that file is not here yet.
+#include "GameColors.h"
+#include "GameSoundArchive.h"
+#include "StructData.h"
+#include "Fade.h"
+#include "ProcInst.h"
+#include "castle_MenuItem_ACall.h"
+#include "title_ProcMyUnitEdit.h"
+
+struct MyUnitEditData;
+template struct StructData<MyUnitEditData>;
+
+// 0x007357FC
+ProcDesc MyUnitEdit_desc[] = {
+    PROC_CALL_MEMBER(title::ProcMyUnitEdit::Branch),
+    PROC_SET_PERSISTENT(title::ProcMyUnitEdit::LookPersistent),
+    PROC_CALL_ARGS(Fade::BlackIn, 250, 0),
+    PROC_CALL_ARGS(Fade::BlackIn, 250, 1),
+    PROC_CALL_PROC_ARG(Fade::WaitBind, 0),
+    PROC_CALL_PROC_ARG(Fade::WaitBind, 1),
+    PROC_LABEL(0),
+    PROC_SET_PERSISTENT(title::ProcMyUnitEdit::LookPersistent),
+    PROC_UPDATE_MEMBER(title::ProcMyUnitEdit::LookTick),
+    PROC_LABEL(2),
+    PROC_UPDATE_MEMBER(title::ProcMyUnitEdit::WaitGraphAnim),
+    PROC_SET_PERSISTENT(title::ProcMyUnitEdit::LookMenuPersistent),
+    PROC_CALL_MEMBER(title::ProcMyUnitEdit::CreateLooksMenu),
+    PROC_CALL_MEMBER(title::ProcMyUnitEdit::ReturnLooks),
+    PROC_JUMP(0),
+    PROC_LABEL(3),
+    PROC_SET_PERSISTENT(title::ProcMyUnitEdit::LookPersistent),
+    PROC_UPDATE_MEMBER(title::ProcMyUnitEdit::LookOnceTick),
+    PROC_JUMP(2),
+    PROC_LABEL(4),
+    PROC_SET_PERSISTENT(title::ProcMyUnitEdit::ShowPersistent),
+    PROC_UPDATE_MEMBER(title::ProcMyUnitEdit::ShowOnceTick),
+    PROC_LABEL(1),
+    PROC_SET_PERSISTENT(title::ProcMyUnitEdit::ShowPersistent),
+    PROC_UPDATE_MEMBER(title::ProcMyUnitEdit::ShowTick),
+    PROC_LABEL(5),
+    PROC_SET_PERSISTENT(title::ProcMyUnitEdit::NamePersistent),
+    PROC_CALL_MEMBER(title::ProcMyUnitEdit::CreateNameEdit),
+    PROC_CALL_MEMBER(title::ProcMyUnitEdit::AfterNameEdit),
+    PROC_LABEL(6),
+    PROC_SET_PERSISTENT(title::ProcMyUnitEdit::LookMenuPersistent),
+    PROC_CALL_MEMBER(title::ProcMyUnitEdit::CreateCharaMenu),
+    PROC_JUMP(2),
+    PROC_LABEL(7),
+    PROC_CALL(link::BossSeq::EntryBind),
+    PROC_CALL_MEMBER(title::ProcMyUnitEdit::Regist),
+    PROC_JUMP(14),
+    PROC_LABEL(8),
+    PROC_SET_PERSISTENT(title::ProcMyUnitEdit::LookPersistent),
+    PROC_CALL_MEMBER(title::ProcMyUnitEdit::CreateReturnCheckMenu),
+    PROC_JUMP(14),
+    PROC_LABEL(9),
+    PROC_SET_PERSISTENT(title::ProcMyUnitEdit::LookPersistent),
+    PROC_UPDATE_MEMBER(title::ProcMyUnitEdit::WaitModelTick),
+    PROC_CALL_MEMBER(title::ProcMyUnitEdit::UpdateAccessory),
+    PROC_UPDATE_MEMBER(title::ProcMyUnitEdit::WaitSetAcceTick),
+    PROC_CALL_ARGS(Fade::BlackIn, 250, 0),
+    PROC_CALL_ARGS(Fade::BlackIn, 250, 1),
+    PROC_CALL_PROC_ARG(Fade::WaitBind, 0),
+    PROC_CALL_PROC_ARG(Fade::WaitBind, 1),
+    PROC_UPDATE_MEMBER(title::ProcMyUnitEdit::MyRoomLookTick),
+    PROC_LABEL(10),
+    PROC_SET_PERSISTENT(title::ProcMyUnitEdit::LookPersistent),
+    PROC_CALL_MEMBER(title::ProcMyUnitEdit::CreateMyRoomCheckCompleted),
+    PROC_JUMP(9),
+    PROC_LABEL(11),
+    PROC_SET_PERSISTENT(title::ProcMyUnitEdit::LookPersistent),
+    PROC_CALL_MEMBER(title::ProcMyUnitEdit::CreateMyRoomReturnCheckMenu),
+    PROC_JUMP(14),
+    PROC_LABEL(12),
+    PROC_SET_PERSISTENT(title::ProcMyUnitEdit::ShowPersistent),
+    PROC_UPDATE_MEMBER(title::ProcMyUnitEdit::ShowMyRoomTick),
+    PROC_LABEL(13),
+    PROC_CALL_MEMBER(title::ProcMyUnitEdit::MyRoomComplete),
+    PROC_JUMP(14),
+    PROC_LABEL(14),
+    PROC_CALL_ARGS(Fade::BlackOut, 250, 0),
+    PROC_CALL_ARGS(Fade::BlackOut, 250, 1),
+    PROC_CALL_PROC_ARG(Fade::WaitBind, 0),
+    PROC_CALL_PROC_ARG(Fade::WaitBind, 1),
+    PROC_END,
+};

@@ -4,6 +4,10 @@
 struct LeaveMenuSequence {
     void Exit(void);
     void CreateMenu(void);
+
+    void Start(void);
+    void ConfirmRegisterSupport(void);
+    void ExecuteLeaveUnit(void);
 };
 
 #endif

@@ -8,6 +8,8 @@ namespace title {
 // Entry points of the avatar editor, which title::ProcMyUnitEdit runs.
 struct MyUnitEdit {
     static void CreateByMyRoom(ProcInst*);
+
+    static void Create(ProcInst*);
 };
 
 } // namespace title

@@ -23,6 +23,38 @@ struct ProcAcceShop : ProcInst, Singleton<ProcAcceShop> {
     void MyRoomSwimAccePresent(void);
     void PresentBranch(void);
     void SetupExitCounterScene(void);
+
+    void Initialize(void);
+    void CreateCounterScene(void);
+    void ClerkLeave(void);
+    void CreateOtherMess(void);
+    void HideFrameManager(void);
+    void DeleteEquipViewer(void);
+    void LoadClerkFace(void);
+    void FirstAccePresent(void);
+    void MyRoomBangleAccePresent(void);
+    void AwakeAccePresent(void);
+    void BossAccePresent(void);
+    void DeleteHelp(void);
+    void CreateTopMenu(void);
+    void LoadUnitModel(void);
+    void CreateHelpLeft(void);
+    void CreateBuyMenu(void);
+    void CreateRightDialog(void);
+    void ExitCounterScene(void);
+    void CreateViewCounterScene(void);
+    void LeaveCore(void);
+    void ResetPreview(void);
+    void ResetPartsMenuParam(void);
+    void CreateHelpCenter(void);
+    void CreateBuyUnitMenu(void);
+    void DeleteWearUnit(void);
+    void CreateCounterScene_Back(void);
+    void InitializeShowUnit(void);
+    void ShowUnit(void);
+    void FinalizeShowUnit(void);
+    void CreateWearMenu(void);
+    void CreateWearUnitMenu(void);
 };
 
 #endif

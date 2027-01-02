@@ -11,7 +11,34 @@ struct ProcMyUnitEdit : ProcInst {
     };
 
     static void Create(ProcInst*, CALL_MODE);
-    void NormalCameraTick(void);
+
+    virtual void LookTick(void);
+    virtual void LookOnceTick(void);
+    virtual void MyRoomLookTick(void);
+    virtual void NormalCameraTick(void);
+    virtual void ShowTick(void);
+    virtual void ShowOnceTick(void);
+    virtual void ShowMyRoomTick(void);
+    virtual void UpdateGraph(void);
+    virtual void NamePersistent(void);
+    virtual void LookPersistent(void);
+    virtual void LookMenuPersistent(void);
+    virtual void ShowPersistent(void);
+    void Branch(void);
+    void WaitGraphAnim(void);
+    void CreateLooksMenu(void);
+    void ReturnLooks(void);
+    void CreateNameEdit(void);
+    void AfterNameEdit(void);
+    void CreateCharaMenu(void);
+    void Regist(void);
+    void CreateReturnCheckMenu(void);
+    void WaitModelTick(void);
+    void UpdateAccessory(void);
+    void WaitSetAcceTick(void);
+    void CreateMyRoomCheckCompleted(void);
+    void CreateMyRoomReturnCheckMenu(void);
+    void MyRoomComplete(void);
 };
 }
 

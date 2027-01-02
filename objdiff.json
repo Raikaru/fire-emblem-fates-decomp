@@ -13914,6 +13914,15 @@
       "base_path": "build/tu-base/files_AccActor.o"
     },
     {
+      "name": "files/AcceShopSequence",
+      "target_path": "build/tu-targets/files_AcceShopSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_AcceShopSequence.o"
+    },
+    {
       "name": "files/Accessory",
       "target_path": "build/tu-targets/files_Accessory.o",
       "metadata": {
@@ -13923,6 +13932,15 @@
       "base_path": "build/tu-base/files_Accessory.o"
     },
     {
+      "name": "files/AccessoryData",
+      "target_path": "build/tu-targets/files_AccessoryData.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_AccessoryData.o"
+    },
+    {
       "name": "files/AccessoryEnhanceCalculator",
       "target_path": "build/tu-targets/files_AccessoryEnhanceCalculator.o",
       "metadata": {
@@ -13930,6 +13948,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/files_AccessoryEnhanceCalculator.o"
+    },
+    {
+      "name": "files/AccessorySequence",
+      "target_path": "build/tu-targets/files_AccessorySequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_AccessorySequence.o"
     },
     {
       "name": "files/AchieveBonus",
@@ -14166,6 +14193,24 @@
       "base_path": "build/tu-base/files_BMPWriter.o"
     },
     {
+      "name": "files/Backup",
+      "target_path": "build/tu-targets/files_Backup.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Backup.o"
+    },
+    {
+      "name": "files/BasicMenu",
+      "target_path": "build/tu-targets/files_BasicMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_BasicMenu.o"
+    },
+    {
       "name": "files/BattleArgs",
       "target_path": "build/tu-targets/files_BattleArgs.o",
       "metadata": {
@@ -14182,6 +14227,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/files_BattleCamera.o"
+    },
+    {
+      "name": "files/BattleController",
+      "target_path": "build/tu-targets/files_BattleController.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_BattleController.o"
     },
     {
       "name": "files/BattleDebug",
@@ -14463,6 +14517,15 @@
       "base_path": "build/tu-base/files_BuildingMuseum.o"
     },
     {
+      "name": "files/BuildingMyRoom",
+      "target_path": "build/tu-targets/files_BuildingMyRoom.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_BuildingMyRoom.o"
+    },
+    {
       "name": "files/BuildingObject",
       "target_path": "build/tu-targets/files_BuildingObject.o",
       "metadata": {
@@ -14688,6 +14751,15 @@
       "base_path": "build/tu-base/files_CastleAmiibo.o"
     },
     {
+      "name": "files/CastleBgmMenu",
+      "target_path": "build/tu-targets/files_CastleBgmMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CastleBgmMenu.o"
+    },
+    {
       "name": "files/CastleBuilding",
       "target_path": "build/tu-targets/files_CastleBuilding.o",
       "metadata": {
@@ -14706,6 +14778,15 @@
       "base_path": "build/tu-base/files_CastleBuildingDispos.o"
     },
     {
+      "name": "files/CastleButlerChangeMenu",
+      "target_path": "build/tu-targets/files_CastleButlerChangeMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CastleButlerChangeMenu.o"
+    },
+    {
       "name": "files/CastleButlerMenu",
       "target_path": "build/tu-targets/files_CastleButlerMenu.o",
       "metadata": {
@@ -14713,6 +14794,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/files_CastleButlerMenu.o"
+    },
+    {
+      "name": "files/CastleButlerVoice",
+      "target_path": "build/tu-targets/files_CastleButlerVoice.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CastleButlerVoice.o"
     },
     {
       "name": "files/CastleCamera",
@@ -14868,6 +14958,15 @@
       "base_path": "build/tu-base/files_CastleMyRoomData.o"
     },
     {
+      "name": "files/CastleObstacle",
+      "target_path": "build/tu-targets/files_CastleObstacle.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CastleObstacle.o"
+    },
+    {
       "name": "files/CastlePerson",
       "target_path": "build/tu-targets/files_CastlePerson.o",
       "metadata": {
@@ -14875,6 +14974,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/files_CastlePerson.o"
+    },
+    {
+      "name": "files/CastlePosition",
+      "target_path": "build/tu-targets/files_CastlePosition.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CastlePosition.o"
     },
     {
       "name": "files/CastleRearrangeMenu",
@@ -14902,6 +15010,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/files_CastleSeqUtil.o"
+    },
+    {
+      "name": "files/CastleSound",
+      "target_path": "build/tu-targets/files_CastleSound.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CastleSound.o"
     },
     {
       "name": "files/CastleSpotSelectMenu",
@@ -15028,6 +15145,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/files_CastleUtilStatue.o"
+    },
+    {
+      "name": "files/CastleWorld",
+      "target_path": "build/tu-targets/files_CastleWorld.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CastleWorld.o"
     },
     {
       "name": "files/ChangeCastleName",
@@ -15210,6 +15336,15 @@
       "base_path": "build/tu-base/files_ContentsReader.o"
     },
     {
+      "name": "files/ContentsUtil",
+      "target_path": "build/tu-targets/files_ContentsUtil.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_ContentsUtil.o"
+    },
+    {
       "name": "files/CounterScene",
       "target_path": "build/tu-targets/files_CounterScene.o",
       "metadata": {
@@ -15217,6 +15352,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/files_CounterScene.o"
+    },
+    {
+      "name": "files/CreateBuildingSequence",
+      "target_path": "build/tu-targets/files_CreateBuildingSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CreateBuildingSequence.o"
     },
     {
       "name": "files/CriticalDrawer",
@@ -15325,6 +15469,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/files_DecorationText.o"
+    },
+    {
+      "name": "files/DiningSequence",
+      "target_path": "build/tu-targets/files_DiningSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_DiningSequence.o"
     },
     {
       "name": "files/Display",
@@ -15604,6 +15757,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/files_FVMain.o"
+    },
+    {
+      "name": "files/FVMainMenu",
+      "target_path": "build/tu-targets/files_FVMainMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_FVMainMenu.o"
     },
     {
       "name": "files/FVSeqEditItem",
@@ -16009,6 +16171,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/files_FortuneData.o"
+    },
+    {
+      "name": "files/FortuneSequence",
+      "target_path": "build/tu-targets/files_FortuneSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_FortuneSequence.o"
     },
     {
       "name": "files/FrameManager",
@@ -17541,6 +17712,15 @@
       "base_path": "build/tu-base/files_LinkSeqUtil.o"
     },
     {
+      "name": "files/LinkSequence",
+      "target_path": "build/tu-targets/files_LinkSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkSequence.o"
+    },
+    {
       "name": "files/LinkSocket",
       "target_path": "build/tu-targets/files_LinkSocket.o",
       "metadata": {
@@ -17649,6 +17829,15 @@
       "base_path": "build/tu-base/files_Lottery.o"
     },
     {
+      "name": "files/MagicCardShopSequence",
+      "target_path": "build/tu-targets/files_MagicCardShopSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MagicCardShopSequence.o"
+    },
+    {
       "name": "files/Main",
       "target_path": "build/tu-targets/files_Main.o",
       "metadata": {
@@ -17656,6 +17845,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/files_Main.o"
+    },
+    {
+      "name": "files/MainSequence",
+      "target_path": "build/tu-targets/files_MainSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MainSequence.o"
     },
     {
       "name": "files/Map",
@@ -18009,6 +18207,15 @@
       "base_path": "build/tu-base/files_MapSender.o"
     },
     {
+      "name": "files/MapSequenceAI",
+      "target_path": "build/tu-targets/files_MapSequenceAI.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapSequenceAI.o"
+    },
+    {
       "name": "files/MapSequenceBattleCommon",
       "target_path": "build/tu-targets/files_MapSequenceBattleCommon.o",
       "metadata": {
@@ -18072,6 +18279,24 @@
       "base_path": "build/tu-base/files_MapSequenceItem.o"
     },
     {
+      "name": "files/MapSequenceLink",
+      "target_path": "build/tu-targets/files_MapSequenceLink.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapSequenceLink.o"
+    },
+    {
+      "name": "files/MapSequenceMind",
+      "target_path": "build/tu-targets/files_MapSequenceMind.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapSequenceMind.o"
+    },
+    {
       "name": "files/MapSequenceMindHelper",
       "target_path": "build/tu-targets/files_MapSequenceMindHelper.o",
       "metadata": {
@@ -18108,6 +18333,15 @@
       "base_path": "build/tu-base/files_MapSequenceTemporarySave.o"
     },
     {
+      "name": "files/MapSequenceTurnEffect",
+      "target_path": "build/tu-targets/files_MapSequenceTurnEffect.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapSequenceTurnEffect.o"
+    },
+    {
       "name": "files/MapSequenceWinRule",
       "target_path": "build/tu-targets/files_MapSequenceWinRule.o",
       "metadata": {
@@ -18142,6 +18376,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/files_MapSortieEndDialog.o"
+    },
+    {
+      "name": "files/MapSound",
+      "target_path": "build/tu-targets/files_MapSound.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MapSound.o"
     },
     {
       "name": "files/MapSoundMonitor",
@@ -18423,6 +18666,24 @@
       "base_path": "build/tu-base/files_Museum.o"
     },
     {
+      "name": "files/MyRoomData",
+      "target_path": "build/tu-targets/files_MyRoomData.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MyRoomData.o"
+    },
+    {
+      "name": "files/MyUnitEdit",
+      "target_path": "build/tu-targets/files_MyUnitEdit.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MyUnitEdit.o"
+    },
+    {
       "name": "files/MyUnitEditData",
       "target_path": "build/tu-targets/files_MyUnitEditData.o",
       "metadata": {
@@ -18637,6 +18898,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/files_ProcLayout.o"
+    },
+    {
+      "name": "files/ProcTutorialViewer",
+      "target_path": "build/tu-targets/files_ProcTutorialViewer.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_ProcTutorialViewer.o"
     },
     {
       "name": "files/QuadTree",
@@ -19051,6 +19321,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/files_SortiePropertySubMenu.o"
+    },
+    {
+      "name": "files/SortieSequenceProperty",
+      "target_path": "build/tu-targets/files_SortieSequenceProperty.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_SortieSequenceProperty.o"
     },
     {
       "name": "files/SortieSkillMenuCommon",
@@ -19870,6 +20149,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/files_VersusData.o"
+    },
+    {
+      "name": "files/VersusSequence",
+      "target_path": "build/tu-targets/files_VersusSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_VersusSequence.o"
     },
     {
       "name": "files/VersusSequenceMatched",

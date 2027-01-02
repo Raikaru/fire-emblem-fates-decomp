@@ -27,6 +27,9 @@ struct WiFi {
     static void Finalize(void);
     static void CleanupSession(ProcInst*);
     static void ResetError(void);
+
+    static bool IsClient(void);
+    static void LeaveSession(ProcInst*);
 };
 
 }  // namespace match

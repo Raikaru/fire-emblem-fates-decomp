@@ -7,6 +7,8 @@ namespace sound {
 struct Se {
     void AttackDamage(void);
     void AttackNoDamage(void);
+
+    static void WindowOpen(void);
 };
 
 }

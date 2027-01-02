@@ -23,6 +23,27 @@ struct BattleSeq : ProcInst {
     void ShowMapIcon(void);
     void ShowMapUnit(void);
     void ResetInitialLocation(void);
+
+    void Initialize(void);
+    void BeginFadeMapSound(void);
+    void UpdateBattleArea(void);
+    void PlaySeamlessCamera(void);
+    void WaitLoading(void);
+    void WaitCamera(void);
+    void PlayChangeCamera(void);
+    void ChangeSuspend(void);
+    void ChangeLoad(void);
+    void ChangeCamera(void);
+    void PlayArenaCamera(void);
+    void BuildActionStates(void);
+    void MainLoop(void);
+    void ResetOnSkip(void);
+    void EndBranch(void);
+    void ReturnBranch(void);
+    void PlayComebackCamera(void);
+    void ChangeFree(void);
+    void ChangeResume(void);
+    void Finalize(void);
 };
 
 #endif

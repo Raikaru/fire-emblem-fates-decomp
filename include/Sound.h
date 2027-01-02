@@ -13,6 +13,9 @@ struct Sound {
     static void MEPlay(const char*, int);
     static void SEPlay(const char*) __attribute__((noinline));
     static void BGMPlay(const char* name, int fade, nw::snd::SoundStartable* startable);
+
+    static void Initialize(void);
+    static bool IsVoicing(void);
 };
 
 #endif

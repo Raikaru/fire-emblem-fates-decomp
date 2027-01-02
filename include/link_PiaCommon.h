@@ -4,6 +4,9 @@
 namespace link {
 struct PiaCommon {
     static void Print(void);
+
+    static void CreateModule(void);
+    static void DestroyModule(void);
 };
 }
 

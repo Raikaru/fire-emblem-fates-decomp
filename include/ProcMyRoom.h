@@ -38,6 +38,39 @@ struct ProcMyRoom : ProcInst, Singleton<ProcMyRoom> {
     void DamageScene(void);
 
     static int SortCompare(InviteUnit a, InviteUnit b, void *);
+
+    void SceneBranch(void);
+    void SetupEnterCounterScene(void);
+    void EntranceTalk(void);
+    void SetupPresentCounterScene(void);
+    void MarriagePresentBegin(void);
+    void MarriagePresentPresentDialog(void);
+    void MarriagePresentThanks(void);
+    void BirthDayPresentDialog(void);
+    void SetupSleepCounterScene(void);
+    void SleepBegin(void);
+    void EndTalk(void);
+    void ExitCounterScene(void);
+    void SetupEndSleepCounterScene(void);
+    void SleepEnd(void);
+    void SetupSpaCounterScene(void);
+    void SpaBegin(void);
+    void SpaScene(void);
+    void SetupEndSpaCounterScene(void);
+    void SpaEnd(void);
+    void DirtyScene(void);
+    void CreateTopMenu(void);
+    void HideMess(void);
+    void MarriageSkinShip(void);
+    void SetupEndMarrigeCounterScene(void);
+    void SetupVisitCounterScene(void);
+    void NormalUnitGreeting(void);
+    void NormalSkinShip(void);
+    void SetupEndNormalCounterScene(void);
+    void SystemInviteByeBye(void);
+    void AfterInviteBranch(void);
+    void CreateUnitMenu(void);
+    void CreateMyUnitEdit(void);
 };
 
 #endif

@@ -10,6 +10,8 @@ void ReserveShopEnterVoice(void);
 void CreateBindShopExitVoice(ProcInst*);
 void OnExitFromBuilding(void);
 void UpdateTeamPosition(void);
+void OnBuiltOne(ProcInst*);
+void OnBuildingMoved(ProcInst*);
 
 }  // namespace cut
 }  // namespace castle
