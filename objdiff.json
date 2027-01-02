@@ -1134,6 +1134,33 @@
       "base_path": "build/tu-base/AutoTurnEnd_GetMask.o"
     },
     {
+      "name": "AutoTurnEnd_GetName",
+      "target_path": "build/tu-targets/AutoTurnEnd_GetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/AutoTurnEnd_GetName.o"
+    },
+    {
+      "name": "AutoTurnEnd_GetValueHelp",
+      "target_path": "build/tu-targets/AutoTurnEnd_GetValueHelp.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/AutoTurnEnd_GetValueHelp.o"
+    },
+    {
+      "name": "AutoTurnEnd_GetValueName",
+      "target_path": "build/tu-targets/AutoTurnEnd_GetValueName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/AutoTurnEnd_GetValueName.o"
+    },
+    {
       "name": "BasicMenuItem_ACall",
       "target_path": "build/tu-targets/BasicMenuItem_ACall.o",
       "metadata": {
@@ -3114,6 +3141,15 @@
       "base_path": "build/tu-base/ConfigItem_GetNum.o"
     },
     {
+      "name": "ConfigItem_GetSplitWindowType",
+      "target_path": "build/tu-targets/ConfigItem_GetSplitWindowType.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ConfigItem_GetSplitWindowType.o"
+    },
+    {
       "name": "ConfigItem_GetValueHelp",
       "target_path": "build/tu-targets/ConfigItem_GetValueHelp.o",
       "metadata": {
@@ -3121,6 +3157,24 @@
         "complete": false
       },
       "base_path": "build/tu-base/ConfigItem_GetValueHelp.o"
+    },
+    {
+      "name": "ConfigItem_GetValueName",
+      "target_path": "build/tu-targets/ConfigItem_GetValueName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ConfigItem_GetValueName.o"
+    },
+    {
+      "name": "ConfigItem_GetValuePositionOffset",
+      "target_path": "build/tu-targets/ConfigItem_GetValuePositionOffset.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ConfigItem_GetValuePositionOffset.o"
     },
     {
       "name": "ConfigMenu_KeyLeft",
@@ -3366,6 +3420,15 @@
       "base_path": "build/tu-base/CutSceneMain_Tick.o"
     },
     {
+      "name": "DangerPanel_GetName",
+      "target_path": "build/tu-targets/DangerPanel_GetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/DangerPanel_GetName.o"
+    },
+    {
       "name": "DangerPanel_GetNum",
       "target_path": "build/tu-targets/DangerPanel_GetNum.o",
       "metadata": {
@@ -3373,6 +3436,24 @@
         "complete": false
       },
       "base_path": "build/tu-base/DangerPanel_GetNum.o"
+    },
+    {
+      "name": "DangerPanel_GetValueHelp",
+      "target_path": "build/tu-targets/DangerPanel_GetValueHelp.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/DangerPanel_GetValueHelp.o"
+    },
+    {
+      "name": "DangerPanel_GetValueName",
+      "target_path": "build/tu-targets/DangerPanel_GetValueName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/DangerPanel_GetValueName.o"
     },
     {
       "name": "DecideMenuItem_BuildH",
@@ -3627,6 +3708,33 @@
       "base_path": "build/tu-base/EasyEntrustAI_GetMask.o"
     },
     {
+      "name": "EasyEntrustAI_GetName",
+      "target_path": "build/tu-targets/EasyEntrustAI_GetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/EasyEntrustAI_GetName.o"
+    },
+    {
+      "name": "EasyEntrustAI_GetValueHelp",
+      "target_path": "build/tu-targets/EasyEntrustAI_GetValueHelp.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/EasyEntrustAI_GetValueHelp.o"
+    },
+    {
+      "name": "EasyEntrustAI_GetValueName",
+      "target_path": "build/tu-targets/EasyEntrustAI_GetValueName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/EasyEntrustAI_GetValueName.o"
+    },
+    {
       "name": "EasyUI_GetMask",
       "target_path": "build/tu-targets/EasyUI_GetMask.o",
       "metadata": {
@@ -3762,6 +3870,15 @@
       "base_path": "build/tu-base/EffectTracking_Destructor.o"
     },
     {
+      "name": "EncountBGM_GetName",
+      "target_path": "build/tu-targets/EncountBGM_GetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/EncountBGM_GetName.o"
+    },
+    {
       "name": "EncountBGM_GetNum",
       "target_path": "build/tu-targets/EncountBGM_GetNum.o",
       "metadata": {
@@ -3805,6 +3922,33 @@
         "complete": false
       },
       "base_path": "build/tu-base/EntrustConfirm_GetMask.o"
+    },
+    {
+      "name": "EntrustConfirm_GetName",
+      "target_path": "build/tu-targets/EntrustConfirm_GetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/EntrustConfirm_GetName.o"
+    },
+    {
+      "name": "EntrustConfirm_GetValueHelp",
+      "target_path": "build/tu-targets/EntrustConfirm_GetValueHelp.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/EntrustConfirm_GetValueHelp.o"
+    },
+    {
+      "name": "EntrustConfirm_GetValueName",
+      "target_path": "build/tu-targets/EntrustConfirm_GetValueName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/EntrustConfirm_GetValueName.o"
     },
     {
       "name": "Epilogue_IsExist",
@@ -10890,6 +11034,33 @@
       "base_path": "build/tu-base/SpeakerMode_GetMask.o"
     },
     {
+      "name": "SpeakerMode_GetName",
+      "target_path": "build/tu-targets/SpeakerMode_GetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/SpeakerMode_GetName.o"
+    },
+    {
+      "name": "SpeakerMode_GetValueHelp",
+      "target_path": "build/tu-targets/SpeakerMode_GetValueHelp.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/SpeakerMode_GetValueHelp.o"
+    },
+    {
+      "name": "SpeakerMode_GetValueName",
+      "target_path": "build/tu-targets/SpeakerMode_GetValueName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/SpeakerMode_GetValueName.o"
+    },
+    {
       "name": "StateMachine_HasState",
       "target_path": "build/tu-targets/StateMachine_HasState.o",
       "metadata": {
@@ -11682,6 +11853,33 @@
       "base_path": "build/tu-base/TurnEndConfirm_GetMask.o"
     },
     {
+      "name": "TurnEndConfirm_GetName",
+      "target_path": "build/tu-targets/TurnEndConfirm_GetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/TurnEndConfirm_GetName.o"
+    },
+    {
+      "name": "TurnEndConfirm_GetValueHelp",
+      "target_path": "build/tu-targets/TurnEndConfirm_GetValueHelp.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/TurnEndConfirm_GetValueHelp.o"
+    },
+    {
+      "name": "TurnEndConfirm_GetValueName",
+      "target_path": "build/tu-targets/TurnEndConfirm_GetValueName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/TurnEndConfirm_GetValueName.o"
+    },
+    {
       "name": "TutorialMenu_ManualYes_ACall",
       "target_path": "build/tu-targets/TutorialMenu_ManualYes_ACall.o",
       "metadata": {
@@ -12445,6 +12643,42 @@
         "complete": false
       },
       "base_path": "build/tu-base/VolumeItemBase_GetMax.o"
+    },
+    {
+      "name": "VolumeSysSE_GetName",
+      "target_path": "build/tu-targets/VolumeSysSE_GetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/VolumeSysSE_GetName.o"
+    },
+    {
+      "name": "VolumeSysSE_GetValueHelp",
+      "target_path": "build/tu-targets/VolumeSysSE_GetValueHelp.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/VolumeSysSE_GetValueHelp.o"
+    },
+    {
+      "name": "VolumeVoice_GetName",
+      "target_path": "build/tu-targets/VolumeVoice_GetName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/VolumeVoice_GetName.o"
+    },
+    {
+      "name": "VolumeVoice_GetValueHelp",
+      "target_path": "build/tu-targets/VolumeVoice_GetValueHelp.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/VolumeVoice_GetValueHelp.o"
     },
     {
       "name": "WaitingCamera_CanLookAround",
