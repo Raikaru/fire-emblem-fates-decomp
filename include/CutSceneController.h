@@ -8,6 +8,7 @@
 extern const char g_CutSceneMain[];
 
 struct CutSceneController {
+    static void Initialize(void);
     void* GetProc(void);
     static void MessLoad(const char* message);
     static void CameraEnableLookAround(bool enable);

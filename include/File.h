@@ -3,6 +3,7 @@
 
 struct File {
     static void Sweep(void);
+    static bool IsAsyncLoading(void);
 };
 
 #endif

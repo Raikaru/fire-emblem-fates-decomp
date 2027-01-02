@@ -3258,6 +3258,15 @@
       "base_path": "build/tu-base/CutSceneController_Hide.o"
     },
     {
+      "name": "CutSceneController_Initialize",
+      "target_path": "build/tu-targets/CutSceneController_Initialize.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/CutSceneController_Initialize.o"
+    },
+    {
       "name": "CutSceneController_Show",
       "target_path": "build/tu-targets/CutSceneController_Show.o",
       "metadata": {

@@ -74304,6 +74304,30 @@
           "reference_assembly": "asm/retail/fn_0018CF70.s"
         }
       ]
+    },
+    {
+      "name": "CutSceneController_Initialize",
+      "slug": "CutSceneController_Initialize",
+      "state": "implemented",
+      "source": "src/CutSceneController_Initialize.cpp",
+      "headers": [
+        "include/CutSceneController.h",
+        "include/File.h",
+        "include/cmvm.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_002077D4",
+          "source_name": "CutSceneController::Initialize(void)",
+          "reference_label": "CutSceneController_Initialize",
+          "cxx_symbol": "_ZN18CutSceneController10InitializeEv",
+          "retail_name": "CutSceneController::Initialize(void)",
+          "address": "0x002077D4",
+          "size": 7776,
+          "reference_assembly": "asm/retail/fn_002077D4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
     }
   ]
 }

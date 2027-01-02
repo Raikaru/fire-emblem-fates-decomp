@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 3523,
-  "translation_unit_count": 4414,
+  "implemented_function_count": 3524,
+  "translation_unit_count": 4415,
   "translation_units": [
     {
       "name": "AABB_Add",
@@ -8009,6 +8009,31 @@
           "reference_assembly": "asm/retail/fn_0020AE84.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "CutSceneController_Initialize",
+      "slug": "CutSceneController_Initialize",
+      "state": "implemented",
+      "source": "src/CutSceneController_Initialize.cpp",
+      "headers": [
+        "include/CutSceneController.h",
+        "include/File.h",
+        "include/cmvm.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_002077D4",
+          "source_name": "CutSceneController::Initialize(void)",
+          "reference_label": "CutSceneController_Initialize",
+          "cxx_symbol": "_ZN18CutSceneController10InitializeEv",
+          "retail_name": "CutSceneController::Initialize(void)",
+          "address": "0x002077D4",
+          "size": 7776,
+          "reference_assembly": "asm/retail/fn_002077D4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -80652,7 +80677,7 @@
       "name": "CutSceneController",
       "slug": "CutSceneController",
       "state": "inventory",
-      "function_count": 35,
+      "function_count": 34,
       "function_labels": [
         "fn_002075C4",
         "fn_002075E0",
@@ -80660,7 +80685,6 @@
         "fn_002076EC",
         "fn_00207704",
         "fn_00207754",
-        "fn_002077D4",
         "fn_00209634",
         "fn_00209734",
         "fn_002097BC",
