@@ -9,6 +9,7 @@ struct Lilith {
 
     static Lilith* Get(void) __attribute__((noinline,used));
     static void SetPos(int x, int y) __attribute__((noinline,used));
+    void DisposUnit(int forceType, bool flag) const;
 };
 }
 

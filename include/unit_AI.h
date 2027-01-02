@@ -6,6 +6,10 @@ struct Stream;
 namespace unit {
 
 struct AI {
+    struct Castle {
+        enum Type { Type0 = 0 };
+    };
+
     unsigned int flags;           // 0x00
     signed char unk04;            // 0x04
     signed char unk05;            // 0x05
@@ -18,6 +22,9 @@ struct AI {
     short unk16[16];              // 0x16
     unsigned char pad36[2];       // 0x36
 
+    AI &operator=(const AI &other);
+    void SetCastleDefense(Castle::Type type);
+    void SetCastleOffense(void);
     void Deserialize(Stream *stream);
     void Serialize(Stream *stream) const;
 };

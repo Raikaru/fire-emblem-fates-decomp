@@ -7,6 +7,7 @@ struct Random {
     Random(unsigned int seed) { Initialize(seed); }
 
     void Initialize(unsigned int seed);
+    int GetValue(void);
     int GetValue(int max);
 };
 

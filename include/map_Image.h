@@ -23,7 +23,8 @@ struct Image {
 
     struct Danger {
         unsigned char pad000[0x200];
-        unsigned int flags;  // 0x200
+        unsigned int flags;         // 0x200
+        unsigned char bits[0x80];   // 0x204: one bit per tile
 
         void Update(void);
     };

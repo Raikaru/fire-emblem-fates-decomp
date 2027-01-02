@@ -14,6 +14,10 @@ struct Item {
     void Clear(void);
     bool IsIntegrate(const Item *other) const;
     const void *ToData(void) const;
+    bool IsExpend(void) const;
+    int GetCritical(void) const;
+    int GetEndurance(void) const;
+    void SetEndurance(int);
 
     void Serialize(Stream *stream) const;
 };

@@ -15,12 +15,15 @@ struct Situation {
     unsigned short turn;  // 0x0C
     unsigned char pad0E[9];
     unsigned char exp_disabled;  // 0x17
-    unsigned char pad18[0x10];
+    unsigned char pad18[0xC];
+    int unk24;  // 0x24: time limit in frames
     unsigned int restTime;  // 0x28
 
     bool CanGainExp(Force::Type) const __attribute__((noinline, used));
     bool IsValidLinkExchange(void) const;
     void ResetRestTime(void);
+    void SetHumanForceFirst(void);
+    void CalculateCastleEnemyBattleScore(void);
     bool CanDual(Force::Type type) const __attribute__((noinline, used));
     bool CanGainReliance(Force::Type) const __attribute__((noinline, used));
     bool IsCasual(bool value) const __attribute__((noinline, used));

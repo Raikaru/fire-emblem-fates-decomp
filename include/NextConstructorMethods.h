@@ -11,7 +11,11 @@ struct Golem {
         unsigned char value4;
         unsigned char value5;
         Data(void) __attribute__((noinline,used));
+        void DisposUnit(int forceType, bool flag) const;
     };
+
+    static int GetNum(void);
+    static Data *GetData(int index);
 };
 }
 

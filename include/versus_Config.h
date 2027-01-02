@@ -27,6 +27,10 @@ struct Config {
     int dataChild;     // 0xc
     Rule ruleParent;   // 0x10
     Rule ruleChild;    // 0x1c
+    unsigned char pad28[4];
+    unsigned char unk2c;  // 0x2c
+    unsigned char unk2d;  // 0x2d
+    unsigned char unk2e;  // 0x2e
 
     int GetDataChild(void) const;
     const Rule* GetRuleChild(void) const;

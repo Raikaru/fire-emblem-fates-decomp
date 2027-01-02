@@ -77791,6 +77791,122 @@
         }
       ],
       "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "files/MapSequenceHuman",
+      "slug": "files_MapSequenceHuman",
+      "state": "implemented",
+      "source": "src/files/MapSequenceHuman.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/UnitSharedConstants.h",
+        "include/Fade.h",
+        "include/ProcInst.h",
+        "include/TutorialMenu.h",
+        "include/event_UnitCommand.h",
+        "include/map_Binder_decls.h",
+        "include/map_SequenceFixed.h",
+        "include/map_SequenceMind.h",
+        "include/map_SequenceTargetSelect.h",
+        "include/map_SequenceTemporarySave.h",
+        "include/map_TerrainInfo.h",
+        "include/map_functions.h",
+        "include/map_sound_Bgm_decls.h",
+        "include/map_sound_Se.h",
+        "include/GameUserData.h",
+        "include/EquipSkill.h",
+        "include/Unit.h",
+        "include/Force.h",
+        "include/Item.h",
+        "include/ItemSubKind.h",
+        "include/unit_Item.h",
+        "include/JobCategory.h",
+        "include/ItemSkill.h",
+        "include/map_World.h",
+        "include/map_Image.h",
+        "include/map_Actor.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00350D84",
+          "source_name": "map::SequenceHuman::SetJobIntroTrigger(void)",
+          "reference_label": "map_SequenceHuman_SetJobIntroTrigger",
+          "cxx_symbol": "_ZN3map13SequenceHuman18SetJobIntroTriggerEv",
+          "retail_name": "map::SequenceHuman::SetJobIntroTrigger(void)",
+          "address": "0x00350D84",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_00350D84.s"
+        },
+        {
+          "label": "fn_00594CF4",
+          "source_name": "__sti___20_MapSequenceHuman_cpp",
+          "reference_label": "__sti___20_MapSequenceHuman_cpp",
+          "cxx_symbol": "__sti___20_MapSequenceHuman_cpp",
+          "retail_name": "__sti___20_MapSequenceHuman_cpp",
+          "address": "0x00594CF4",
+          "size": 4264,
+          "reference_assembly": "asm/retail/fn_00594CF4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "files/ChapterSequence",
+      "slug": "files_ChapterSequence",
+      "state": "implemented",
+      "source": "src/files/ChapterSequence.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/Mess.h",
+        "include/Person.h",
+        "include/StructData.h",
+        "include/ChapterTitleSequence.h",
+        "include/Fade.h",
+        "include/File.h",
+        "include/GameUserData.h",
+        "include/Proc.h",
+        "include/ProcInst.h",
+        "include/UnitIconManager.h",
+        "include/event_AfterSortie.h",
+        "include/event_Ending.h",
+        "include/event_MapFree.h",
+        "include/event_MapLoad.h",
+        "include/event_Opening.h",
+        "include/map_Draw.h",
+        "include/map_SequenceHelper_functions.h",
+        "include/sortie_Sequence.h",
+        "include/map_Situation.h",
+        "include/versus_Config.h",
+        "include/StateMethods.h",
+        "include/UnitPool.h",
+        "include/ItemSubKind.h",
+        "include/map_Image.h",
+        "include/map_Dispos.h",
+        "include/map_SortiePosition.h",
+        "include/castle_SortiePositions.h",
+        "include/castle_Lilith.h",
+        "include/NextConstructorMethods.h",
+        "include/unit_AI.h",
+        "include/Belong.h",
+        "include/Random.h",
+        "include/Chapter.h",
+        "include/misc_accessors.h",
+        "include/castle_misc_accessors.h",
+        "include/std_nothrow.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_005883A0",
+          "source_name": "__sti___19_ChapterSequence_cpp",
+          "reference_label": "__sti___19_ChapterSequence_cpp",
+          "cxx_symbol": "__sti___19_ChapterSequence_cpp",
+          "retail_name": "__sti___19_ChapterSequence_cpp",
+          "address": "0x005883A0",
+          "size": 2532,
+          "reference_assembly": "asm/retail/fn_005883A0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
     }
   ]
 }

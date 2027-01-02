@@ -18,6 +18,7 @@ struct Chapter {
     const wchar_t *GetWinRuleCastleDefense(void) __attribute__((noinline, used));
     const wchar_t *GetWinRuleCastleOffense(void) __attribute__((noinline, used));
     const wchar_t *GetWinRuleEncount(void) __attribute__((noinline, used));
+    const char *GetVersusCid(void) const;
     static Chapter *Get(unsigned char) __attribute__((noinline, used));
 };
 

@@ -10,6 +10,7 @@ struct Belong {
     unsigned char flags;          // 0x0C: bit 0 is Unit::IsInvisible
 
     static Belong *Get(int index);
+    static int *Get(const char *name);
     const wchar_t *GetName(void) const;
 };
 

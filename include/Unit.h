@@ -9,8 +9,10 @@
 #include "unit_Item.h"
 #include "unit_Record.h"
 #include "Flags64.h"
+#include "Force.h"
+#include "ItemKind.h"
 
-struct Force;
+namespace game { namespace packet { struct ExtendedUnit; } }
 struct Job;
 struct Person;
 struct Stream;
@@ -116,6 +118,11 @@ struct Unit {
     void SetPlayerBelong(void);
     void UpdateClone(void);
     void UpdateCloneHP(void);
+    void CreateFromExtendedPacket(const game::packet::ExtendedUnit *packet, bool flag);
+    void Transfer(Force::Type type, bool flag);
+    void TransferForSortie(Force::Type type, bool flag);
+    void DoubleOn(Unit *unit);
+    bool IsUnique(void) const;
 
     void Serialize(Stream *stream) const;
     void CreateEdit(const unit::Edit *);
@@ -145,6 +152,10 @@ struct Unit {
     int GetShowLevel(void) const;
     bool IsDontAttack(const Unit *unit, bool check) const;
     bool IsEquipSkill(short index) const;
+    int GetWeaponExp(ItemKind::Type kind) const;
+    unit::Item *GetItemEquipped(void) const;
+    unsigned int GetCategory(void) const;
+    bool CanItemEquip(const unit::Item *item, bool a, bool b) const;
     bool IsInvisible(void) const;
     int GetRelianceLevel(const Unit *unit) const;
     int GetRelianceScoreForUnitStatus(const Unit *unit) const;
