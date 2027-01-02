@@ -2511,6 +2511,24 @@
       "base_path": "build/tu-base/CastleLowerDrawer_ActorInfo_Data_Data.o"
     },
     {
+      "name": "CastleLowerDrawer_ActorInfo_Data_SortCompare",
+      "target_path": "build/tu-targets/CastleLowerDrawer_ActorInfo_Data_SortCompare.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/CastleLowerDrawer_ActorInfo_Data_SortCompare.o"
+    },
+    {
+      "name": "CastleLowerDrawer_BalloonInfo_Data_SortCompare",
+      "target_path": "build/tu-targets/CastleLowerDrawer_BalloonInfo_Data_SortCompare.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/CastleLowerDrawer_BalloonInfo_Data_SortCompare.o"
+    },
+    {
       "name": "CastleLowerDrawer_BuildingInfo_Data_Data",
       "target_path": "build/tu-targets/CastleLowerDrawer_BuildingInfo_Data_Data.o",
       "metadata": {
@@ -2520,6 +2538,15 @@
       "base_path": "build/tu-base/CastleLowerDrawer_BuildingInfo_Data_Data.o"
     },
     {
+      "name": "CastleLowerDrawer_BuildingInfo_Data_Data_2",
+      "target_path": "build/tu-targets/CastleLowerDrawer_BuildingInfo_Data_Data_2.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/CastleLowerDrawer_BuildingInfo_Data_Data_2.o"
+    },
+    {
       "name": "CastleLowerDrawer_CardInfo_CardInfo",
       "target_path": "build/tu-targets/CastleLowerDrawer_CardInfo_CardInfo.o",
       "metadata": {
@@ -2527,6 +2554,24 @@
         "complete": false
       },
       "base_path": "build/tu-base/CastleLowerDrawer_CardInfo_CardInfo.o"
+    },
+    {
+      "name": "CastleLowerDrawer_CastleInfo_Destructor",
+      "target_path": "build/tu-targets/CastleLowerDrawer_CastleInfo_Destructor.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/CastleLowerDrawer_CastleInfo_Destructor.o"
+    },
+    {
+      "name": "CastleLowerDrawer_Draw",
+      "target_path": "build/tu-targets/CastleLowerDrawer_Draw.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/CastleLowerDrawer_Draw.o"
     },
     {
       "name": "CastleLowerDrawer_SetupTimeInfo",

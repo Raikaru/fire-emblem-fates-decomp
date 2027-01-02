@@ -1,37 +1,10 @@
-#include "nn_math_VEC2.h"
-
-namespace map {
-namespace MiniMap {
-enum Icon {
-    ICON_0 = 0,
-};
-}
-}
-
-#include "castle_CIcon_BalloonType.h"
-
-namespace CastleLowerDrawer {
-
-struct ActorInfo {
-    struct Data {
-        nn::math::VEC2 pos;
-        unsigned char icon;
-        unsigned char balloon;
-        Data(const nn::math::VEC2& pos, map::MiniMap::Icon icon,
-             castle::CIcon::BalloonType balloon);
-    };
-};
-
-}
-
-namespace CastleLowerDrawer {
+#include "CastleLowerDrawer.h"
 
 __attribute__((used))
-ActorInfo::Data::Data(const nn::math::VEC2& pos, map::MiniMap::Icon icon,
-                      castle::CIcon::BalloonType balloon) {
+CastleLowerDrawer::ActorInfo::Data::Data(const nn::math::VEC2& pos,
+                                      map::MiniMap::Icon icon,
+                                      castle::CIcon::BalloonType balloon) {
     this->pos = pos;
     this->icon = icon;
     this->balloon = balloon;
-}
-
 }
