@@ -513,6 +513,42 @@
       "base_path": "build/tu-base/AccActor_SetBlendConstant.o"
     },
     {
+      "name": "AcceShopScene_Destructor",
+      "target_path": "build/tu-targets/AcceShopScene_Destructor.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/AcceShopScene_Destructor.o"
+    },
+    {
+      "name": "AcceShopScene_SetupEnterScene",
+      "target_path": "build/tu-targets/AcceShopScene_SetupEnterScene.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/AcceShopScene_SetupEnterScene.o"
+    },
+    {
+      "name": "AcceShopScene_SetupEnterScene_Back",
+      "target_path": "build/tu-targets/AcceShopScene_SetupEnterScene_Back.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/AcceShopScene_SetupEnterScene_Back.o"
+    },
+    {
+      "name": "AcceShopScene_SetupExitScene",
+      "target_path": "build/tu-targets/AcceShopScene_SetupExitScene.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/AcceShopScene_SetupExitScene.o"
+    },
+    {
       "name": "AcceShopTopMenuItem_BCall",
       "target_path": "build/tu-targets/AcceShopTopMenuItem_BCall.o",
       "metadata": {
@@ -2511,6 +2547,24 @@
       "base_path": "build/tu-base/CastleLowerDrawer_ActorInfo_Data_Data.o"
     },
     {
+      "name": "CastleLowerDrawer_ActorInfo_Data_SortCompare",
+      "target_path": "build/tu-targets/CastleLowerDrawer_ActorInfo_Data_SortCompare.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/CastleLowerDrawer_ActorInfo_Data_SortCompare.o"
+    },
+    {
+      "name": "CastleLowerDrawer_BalloonInfo_Data_SortCompare",
+      "target_path": "build/tu-targets/CastleLowerDrawer_BalloonInfo_Data_SortCompare.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/CastleLowerDrawer_BalloonInfo_Data_SortCompare.o"
+    },
+    {
       "name": "CastleLowerDrawer_BuildingInfo_Data_Data",
       "target_path": "build/tu-targets/CastleLowerDrawer_BuildingInfo_Data_Data.o",
       "metadata": {
@@ -2520,6 +2574,15 @@
       "base_path": "build/tu-base/CastleLowerDrawer_BuildingInfo_Data_Data.o"
     },
     {
+      "name": "CastleLowerDrawer_BuildingInfo_Data_Data_2",
+      "target_path": "build/tu-targets/CastleLowerDrawer_BuildingInfo_Data_Data_2.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/CastleLowerDrawer_BuildingInfo_Data_Data_2.o"
+    },
+    {
       "name": "CastleLowerDrawer_CardInfo_CardInfo",
       "target_path": "build/tu-targets/CastleLowerDrawer_CardInfo_CardInfo.o",
       "metadata": {
@@ -2527,6 +2590,24 @@
         "complete": false
       },
       "base_path": "build/tu-base/CastleLowerDrawer_CardInfo_CardInfo.o"
+    },
+    {
+      "name": "CastleLowerDrawer_CastleInfo_Destructor",
+      "target_path": "build/tu-targets/CastleLowerDrawer_CastleInfo_Destructor.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/CastleLowerDrawer_CastleInfo_Destructor.o"
+    },
+    {
+      "name": "CastleLowerDrawer_Draw",
+      "target_path": "build/tu-targets/CastleLowerDrawer_Draw.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/CastleLowerDrawer_Draw.o"
     },
     {
       "name": "CastleLowerDrawer_SetupTimeInfo",
@@ -8721,6 +8802,42 @@
       "base_path": "build/tu-base/OneMemberItem_GetUnit.o"
     },
     {
+      "name": "PVtxUt_SetOffsetUV0",
+      "target_path": "build/tu-targets/PVtxUt_SetOffsetUV0.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/PVtxUt_SetOffsetUV0.o"
+    },
+    {
+      "name": "PVtxUt_SetOffsetUV1",
+      "target_path": "build/tu-targets/PVtxUt_SetOffsetUV1.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/PVtxUt_SetOffsetUV1.o"
+    },
+    {
+      "name": "PVtxUt_SetOffsetUV2",
+      "target_path": "build/tu-targets/PVtxUt_SetOffsetUV2.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/PVtxUt_SetOffsetUV2.o"
+    },
+    {
+      "name": "PVtxUt_SetXYWH",
+      "target_path": "build/tu-targets/PVtxUt_SetXYWH.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/PVtxUt_SetXYWH.o"
+    },
+    {
       "name": "PackageFile_Dump",
       "target_path": "build/tu-targets/PackageFile_Dump.o",
       "metadata": {
@@ -8944,6 +9061,33 @@
         "complete": false
       },
       "base_path": "build/tu-base/PrizeViewerItem_GetName.o"
+    },
+    {
+      "name": "ProcAcceShop_CreateCounterScene",
+      "target_path": "build/tu-targets/ProcAcceShop_CreateCounterScene.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcAcceShop_CreateCounterScene.o"
+    },
+    {
+      "name": "ProcAcceShop_CreateCounterScene_Back",
+      "target_path": "build/tu-targets/ProcAcceShop_CreateCounterScene_Back.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcAcceShop_CreateCounterScene_Back.o"
+    },
+    {
+      "name": "ProcAcceShop_CreateViewCounterScene",
+      "target_path": "build/tu-targets/ProcAcceShop_CreateViewCounterScene.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcAcceShop_CreateViewCounterScene.o"
     },
     {
       "name": "ProcAcceShop_MyRoomSwimAccePresent",
@@ -31796,14 +31940,6 @@
     {
       "name": "AccActor",
       "target_path": "build/tu-targets/AccActor.o",
-      "metadata": {
-        "auto_generated": true,
-        "complete": false
-      }
-    },
-    {
-      "name": "AcceShopScene",
-      "target_path": "build/tu-targets/AcceShopScene.o",
       "metadata": {
         "auto_generated": true,
         "complete": false
