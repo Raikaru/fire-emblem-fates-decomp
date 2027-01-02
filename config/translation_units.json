@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 3426,
-  "translation_unit_count": 4317,
+  "implemented_function_count": 3431,
+  "translation_unit_count": 4322,
   "translation_units": [
     {
       "name": "AABB_GetSqRadius",
@@ -10397,6 +10397,28 @@
       "function_count": 1
     },
     {
+      "name": "FieldWorld_ChangeLoad",
+      "slug": "FieldWorld_ChangeLoad",
+      "state": "implemented",
+      "source": "src/FieldWorld_ChangeLoad.cpp",
+      "headers": [
+        "include/FieldWorld.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001779C4",
+          "source_name": "FieldWorld::ChangeLoad(void)",
+          "reference_label": "FieldWorld_ChangeLoad",
+          "cxx_symbol": "_ZN10FieldWorld10ChangeLoadEv",
+          "retail_name": "FieldWorld::ChangeLoad(void)",
+          "address": "0x001779C4",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_001779C4.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "FieldWorld_EntryData",
       "slug": "FieldWorld_EntryData",
       "state": "implemented",
@@ -10434,6 +10456,28 @@
           "address": "0x0017826C",
           "size": 20,
           "reference_assembly": "asm/retail/fn_0017826C.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "FieldWorld_Free",
+      "slug": "FieldWorld_Free",
+      "state": "implemented",
+      "source": "src/FieldWorld_Free.cpp",
+      "headers": [
+        "include/FieldWorld.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001780A8",
+          "source_name": "FieldWorld::Free(void)",
+          "reference_label": "FieldWorld_Free",
+          "cxx_symbol": "_ZN10FieldWorld4FreeEv",
+          "retail_name": "FieldWorld::Free(void)",
+          "address": "0x001780A8",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_001780A8.s"
         }
       ],
       "function_count": 1
@@ -10589,6 +10633,28 @@
       "function_count": 1
     },
     {
+      "name": "FieldWorld_Resume",
+      "slug": "FieldWorld_Resume",
+      "state": "implemented",
+      "source": "src/FieldWorld_Resume.cpp",
+      "headers": [
+        "include/FieldWorld.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001780EC",
+          "source_name": "FieldWorld::Resume(void)",
+          "reference_label": "FieldWorld_Resume",
+          "cxx_symbol": "_ZN10FieldWorld6ResumeEv",
+          "retail_name": "FieldWorld::Resume(void)",
+          "address": "0x001780EC",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_001780EC.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
       "name": "FieldWorld_SetCallback",
       "slug": "FieldWorld_SetCallback",
       "state": "implemented",
@@ -10628,6 +10694,50 @@
           "address": "0x00177BB4",
           "size": 24,
           "reference_assembly": "asm/retail/fn_00177BB4.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "FieldWorld_Tick",
+      "slug": "FieldWorld_Tick",
+      "state": "implemented",
+      "source": "src/FieldWorld_Tick.cpp",
+      "headers": [
+        "include/FieldWorld.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001780DC",
+          "source_name": "FieldWorld::Tick(void)",
+          "reference_label": "FieldWorld_Tick",
+          "cxx_symbol": "_ZN10FieldWorld4TickEv",
+          "retail_name": "FieldWorld::Tick(void)",
+          "address": "0x001780DC",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_001780DC.s"
+        }
+      ],
+      "function_count": 1
+    },
+    {
+      "name": "FieldWorld_UpdateAll",
+      "slug": "FieldWorld_UpdateAll",
+      "state": "implemented",
+      "source": "src/FieldWorld_UpdateAll.cpp",
+      "headers": [
+        "include/FieldWorld.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00178320",
+          "source_name": "FieldWorld::UpdateAll(void)",
+          "reference_label": "FieldWorld_UpdateAll",
+          "cxx_symbol": "_ZN10FieldWorld9UpdateAllEv",
+          "retail_name": "FieldWorld::UpdateAll(void)",
+          "address": "0x00178320",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_00178320.s"
         }
       ],
       "function_count": 1
@@ -79500,10 +79610,9 @@
       "name": "FieldWorld",
       "slug": "FieldWorld",
       "state": "inventory",
-      "function_count": 39,
+      "function_count": 34,
       "function_labels": [
         "fn_0017794C",
-        "fn_001779C4",
         "fn_001779D4",
         "fn_00177A3C",
         "fn_00177A54",
@@ -79527,10 +79636,7 @@
         "fn_00177F4C",
         "fn_00177F7C",
         "fn_00177FB0",
-        "fn_001780A8",
         "fn_001780C4",
-        "fn_001780DC",
-        "fn_001780EC",
         "fn_00178158",
         "fn_00178210",
         "fn_00178238",
@@ -79539,7 +79645,6 @@
         "fn_001782C4",
         "fn_001782F8",
         "fn_0017830C",
-        "fn_00178320",
         "fn_001C9B74"
       ]
     },

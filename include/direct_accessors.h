@@ -22,6 +22,5 @@ extern unsigned char g_WeaponLevel[];
 extern unsigned char g_GameDialog[];
 extern unsigned char g_HomeButton[];
 extern unsigned char g_Font[];
-extern FieldWorld *g_FieldWorld;
 
 #endif

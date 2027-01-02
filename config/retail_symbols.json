@@ -259,7 +259,7 @@
       "address": "0x006BE404",
       "kind": "object",
       "section": "data",
-      "type": "FieldWorld *",
+      "type": "FieldWorldImpl *",
       "evidence": {
         "function": "0x00177BA0",
         "literal_pool": "0x00177BB0"

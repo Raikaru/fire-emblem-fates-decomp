@@ -4257,6 +4257,15 @@
       "base_path": "build/tu-base/FieldWeather_Update.o"
     },
     {
+      "name": "FieldWorld_ChangeLoad",
+      "target_path": "build/tu-targets/FieldWorld_ChangeLoad.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/FieldWorld_ChangeLoad.o"
+    },
+    {
       "name": "FieldWorld_EntryData",
       "target_path": "build/tu-targets/FieldWorld_EntryData.o",
       "metadata": {
@@ -4273,6 +4282,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/FieldWorld_Finalize.o"
+    },
+    {
+      "name": "FieldWorld_Free",
+      "target_path": "build/tu-targets/FieldWorld_Free.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/FieldWorld_Free.o"
     },
     {
       "name": "FieldWorld_GetCollision",
@@ -4338,6 +4356,15 @@
       "base_path": "build/tu-base/FieldWorld_IsLoaded.o"
     },
     {
+      "name": "FieldWorld_Resume",
+      "target_path": "build/tu-targets/FieldWorld_Resume.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/FieldWorld_Resume.o"
+    },
+    {
       "name": "FieldWorld_SetCallback",
       "target_path": "build/tu-targets/FieldWorld_SetCallback.o",
       "metadata": {
@@ -4354,6 +4381,24 @@
         "complete": false
       },
       "base_path": "build/tu-base/FieldWorld_SetKeepTime.o"
+    },
+    {
+      "name": "FieldWorld_Tick",
+      "target_path": "build/tu-targets/FieldWorld_Tick.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/FieldWorld_Tick.o"
+    },
+    {
+      "name": "FieldWorld_UpdateAll",
+      "target_path": "build/tu-targets/FieldWorld_UpdateAll.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/FieldWorld_UpdateAll.o"
     },
     {
       "name": "FileBase_GetFileData",
