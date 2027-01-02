@@ -8,6 +8,7 @@ namespace unit {
 struct Edit {
     unsigned char pad[0x2a];
     signed char voiceType;
+    unsigned char pad2B[5];
 
     void Clear(void);
     void SetVoiceType(int voiceType);

@@ -11466,6 +11466,15 @@
       "base_path": "build/tu-base/Unit_ReplaceActor.o"
     },
     {
+      "name": "Unit_Serialize",
+      "target_path": "build/tu-targets/Unit_Serialize.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Unit_Serialize.o"
+    },
+    {
       "name": "Unit_SetPlayerBelong",
       "target_path": "build/tu-targets/Unit_SetPlayerBelong.o",
       "metadata": {
@@ -13761,6 +13770,15 @@
       "base_path": "build/tu-base/event_SetUnit2.o"
     },
     {
+      "name": "files/AABB",
+      "target_path": "build/tu-targets/files_AABB.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_AABB.o"
+    },
+    {
       "name": "files/AI",
       "target_path": "build/tu-targets/files_AI.o",
       "metadata": {
@@ -14679,6 +14697,15 @@
       "base_path": "build/tu-base/files_CameraProduct.o"
     },
     {
+      "name": "files/CameraService",
+      "target_path": "build/tu-targets/files_CameraService.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CameraService.o"
+    },
+    {
       "name": "files/CameraState",
       "target_path": "build/tu-targets/files_CameraState.o",
       "metadata": {
@@ -14740,6 +14767,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/files_CastleAchieveBonus.o"
+    },
+    {
+      "name": "files/CastleActor",
+      "target_path": "build/tu-targets/files_CastleActor.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_CastleActor.o"
     },
     {
       "name": "files/CastleAmiibo",
@@ -15201,6 +15237,15 @@
       "base_path": "build/tu-base/files_Clone.o"
     },
     {
+      "name": "files/ClothAttachment",
+      "target_path": "build/tu-targets/files_ClothAttachment.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_ClothAttachment.o"
+    },
+    {
       "name": "files/CmArchive",
       "target_path": "build/tu-targets/files_CmArchive.o",
       "metadata": {
@@ -15244,6 +15289,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/files_CmFunction.o"
+    },
+    {
+      "name": "files/Collision",
+      "target_path": "build/tu-targets/files_Collision.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Collision.o"
     },
     {
       "name": "files/Color",
@@ -15912,6 +15966,33 @@
       "base_path": "build/tu-base/files_FieldActor.o"
     },
     {
+      "name": "files/FieldArea",
+      "target_path": "build/tu-targets/files_FieldArea.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_FieldArea.o"
+    },
+    {
+      "name": "files/FieldCamera",
+      "target_path": "build/tu-targets/files_FieldCamera.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_FieldCamera.o"
+    },
+    {
+      "name": "files/FieldCollision",
+      "target_path": "build/tu-targets/files_FieldCollision.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_FieldCollision.o"
+    },
+    {
       "name": "files/FieldConst",
       "target_path": "build/tu-targets/files_FieldConst.o",
       "metadata": {
@@ -15928,6 +16009,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/files_FieldEffect.o"
+    },
+    {
+      "name": "files/FieldHeightMap",
+      "target_path": "build/tu-targets/files_FieldHeightMap.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_FieldHeightMap.o"
     },
     {
       "name": "files/FieldObject",
@@ -15964,6 +16054,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/files_FieldRender.o"
+    },
+    {
+      "name": "files/FieldResource",
+      "target_path": "build/tu-targets/files_FieldResource.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_FieldResource.o"
     },
     {
       "name": "files/FieldScene",
@@ -17073,6 +17172,15 @@
       "base_path": "build/tu-base/files_Layout.o"
     },
     {
+      "name": "files/LeaveMenuSequence",
+      "target_path": "build/tu-targets/files_LeaveMenuSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LeaveMenuSequence.o"
+    },
+    {
       "name": "files/LevelUpSequence",
       "target_path": "build/tu-targets/files_LevelUpSequence.o",
       "metadata": {
@@ -17611,6 +17719,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/files_LinkFriends.o"
+    },
+    {
+      "name": "files/LinkGameCommonDialog",
+      "target_path": "build/tu-targets/files_LinkGameCommonDialog.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_LinkGameCommonDialog.o"
     },
     {
       "name": "files/LinkHttp",
@@ -18504,6 +18621,15 @@
       "base_path": "build/tu-base/files_MapWorld.o"
     },
     {
+      "name": "files/Matrix",
+      "target_path": "build/tu-targets/files_Matrix.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Matrix.o"
+    },
+    {
       "name": "files/MemModMenu",
       "target_path": "build/tu-targets/files_MemModMenu.o",
       "metadata": {
@@ -18846,6 +18972,15 @@
       "base_path": "build/tu-base/files_PlayDataExporter.o"
     },
     {
+      "name": "files/PositionSetter",
+      "target_path": "build/tu-targets/files_PositionSetter.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_PositionSetter.o"
+    },
+    {
       "name": "files/Prim",
       "target_path": "build/tu-targets/files_Prim.o",
       "metadata": {
@@ -18898,6 +19033,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/files_ProcLayout.o"
+    },
+    {
+      "name": "files/ProcTalkManager",
+      "target_path": "build/tu-targets/files_ProcTalkManager.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_ProcTalkManager.o"
     },
     {
       "name": "files/ProcTutorialViewer",
@@ -19087,6 +19231,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/files_SequenceSoundTest.o"
+    },
+    {
+      "name": "files/SequenceTalkViewer",
+      "target_path": "build/tu-targets/files_SequenceTalkViewer.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_SequenceTalkViewer.o"
     },
     {
       "name": "files/Shader",
@@ -19330,6 +19483,24 @@
         "complete": false
       },
       "base_path": "build/tu-base/files_SortieSequenceProperty.o"
+    },
+    {
+      "name": "files/SortieSequencePropertyOne",
+      "target_path": "build/tu-targets/files_SortieSequencePropertyOne.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_SortieSequencePropertyOne.o"
+    },
+    {
+      "name": "files/SortieSequenceSkill",
+      "target_path": "build/tu-targets/files_SortieSequenceSkill.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_SortieSequenceSkill.o"
     },
     {
       "name": "files/SortieSkillMenuCommon",
@@ -20131,6 +20302,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/files_VariableSizeDataManager.o"
+    },
+    {
+      "name": "files/Vector",
+      "target_path": "build/tu-targets/files_Vector.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Vector.o"
     },
     {
       "name": "files/VersusConfig",
@@ -21870,6 +22050,15 @@
       "base_path": "build/tu-base/live2d_Value_toInt.o"
     },
     {
+      "name": "map/AccessoryEnhanceCalculator_Calculate",
+      "target_path": "build/tu-targets/map_AccessoryEnhanceCalculator_Calculate.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/map_AccessoryEnhanceCalculator_Calculate.o"
+    },
+    {
       "name": "map/AccessoryEnhanceCalculator_Clear",
       "target_path": "build/tu-targets/map_AccessoryEnhanceCalculator_Clear.o",
       "metadata": {
@@ -21904,6 +22093,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/map_Actor_GetOverheadPos.o"
+    },
+    {
+      "name": "map/BattleCalculator_CreateNewScene",
+      "target_path": "build/tu-targets/map_BattleCalculator_CreateNewScene.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/map_BattleCalculator_CreateNewScene.o"
     },
     {
       "name": "map/BattleCalculator_Status_Status",
@@ -22093,6 +22291,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/map_Draw_Tick.o"
+    },
+    {
+      "name": "map/ExpFactorCalculator_Calculate",
+      "target_path": "build/tu-targets/map_ExpFactorCalculator_Calculate.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/map_ExpFactorCalculator_Calculate.o"
     },
     {
       "name": "map/ExpFactorCalculator_Clear",
@@ -22903,6 +23110,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/map_Trade2_GetMenu.o"
+    },
+    {
+      "name": "map/TrickEnhanceCalculator_Calculate",
+      "target_path": "build/tu-targets/map_TrickEnhanceCalculator_Calculate.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/map_TrickEnhanceCalculator_Calculate.o"
     },
     {
       "name": "map/Trick_Get",

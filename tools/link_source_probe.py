@@ -61,9 +61,10 @@ def defined_functions(objdump: str, object_path: Path) -> list[int]:
     return sorted(
         int(match.group(1), 16)
         for match in re.finditer(
-            r"(?m)^([0-9A-Fa-f]+)\s+[gl]\s+F\s+\.text\s",
+            r"(?m)^([0-9A-Fa-f]+)\s+[gl]\s+F\s+\.text\s+([0-9A-Fa-f]+)",
             objdump_text(objdump, "-t", object_path),
         )
+        if int(match.group(2), 16)  # jump tables are labels without a size
     )
 
 
@@ -473,7 +474,16 @@ def prepare_objects(
         offsets = defined_functions(objdump, object_path)
         # A source can also emit functions that are not registered, such as the
         # second destructor. Slice those too, so only the registered one links.
-        if len(list(unit.get("functions", []))) == 1 and len(set(offsets)) <= 1:
+        # A class's vtable and inline destructors come in sections of their own.
+        extras = re.search(
+            r"(?m)^\s*\d+ (?:i\.|\.constdata__ZTV)",
+            objdump_text(objdump, "-h", object_path),
+        )
+        if (
+            len(list(unit.get("functions", []))) == 1
+            and len(set(offsets)) <= 1
+            and not extras
+        ):
             prepared.append((unit, function, object_path))
             continue
         if object_path not in text_cache:

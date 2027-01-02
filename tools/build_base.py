@@ -120,7 +120,8 @@ def merge_function_sections(path: Path) -> None:
     ``i.<symbol>``. The other tools expect all code in ``.text``, so link the
     object with itself to lay the functions out one after another there.
     """
-    if b"\0i." not in path.read_bytes():
+    # A section name can also be stored as the end of its relocation section's name.
+    if not re.search(rb"(?:\0|\.rel)i\.\w", path.read_bytes()):
         return
     linker = shutil.which("arm-none-eabi-ld")
     if linker is None:

@@ -1,6 +1,8 @@
 #ifndef FATES_UNIT_AI_H
 #define FATES_UNIT_AI_H
 
+struct Stream;
+
 namespace unit {
 
 struct AI {
@@ -15,6 +17,9 @@ struct AI {
     unsigned char pad15;          // 0x15
     short unk16[16];              // 0x16
     unsigned char pad36[2];       // 0x36
+
+    void Deserialize(Stream *stream);
+    void Serialize(Stream *stream) const;
 };
 
 }

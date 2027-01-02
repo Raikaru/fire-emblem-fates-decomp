@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 3426,
-  "translation_unit_count": 4317,
+  "implemented_function_count": 3450,
+  "translation_unit_count": 4341,
   "translation_units": [
     {
       "name": "AABB_GetSqRadius",
@@ -28041,6 +28041,35 @@
       "function_count": 1
     },
     {
+      "name": "Unit_Serialize",
+      "slug": "Unit_Serialize",
+      "state": "implemented",
+      "source": "src/Unit_Serialize.cpp",
+      "headers": [
+        "include/Unit.h",
+        "include/unit_Edit.h",
+        "include/unit_Family.h",
+        "include/Job.h",
+        "include/Person.h",
+        "include/Stream.h",
+        "include/Force.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_005347C4",
+          "source_name": "Unit::Serialize(Stream*) const",
+          "reference_label": "Unit_Serialize",
+          "cxx_symbol": "_ZNK4Unit9SerializeEP6Stream",
+          "retail_name": "Unit::Serialize(Stream*) const",
+          "address": "0x005347C4",
+          "size": 1024,
+          "reference_assembly": "asm/retail/fn_005347C4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "Unit_SetPlayerBelong",
       "slug": "Unit_SetPlayerBelong",
       "state": "implemented",
@@ -29794,7 +29823,7 @@
       "state": "implemented",
       "source": "src/castle/CastleBuilding_Data_HasHelp.cpp",
       "headers": [
-        "include/NextLayoutMethods4.h"
+        "include/castle_CastleBuilding.h"
       ],
       "functions": [
         {
@@ -29816,7 +29845,7 @@
       "state": "implemented",
       "source": "src/castle/CastleBuilding_Data_IsFood.cpp",
       "headers": [
-        "include/NextLayoutMethods4.h"
+        "include/castle_CastleBuilding.h"
       ],
       "functions": [
         {
@@ -29838,7 +29867,7 @@
       "state": "implemented",
       "source": "src/castle/CastleBuilding_Data_IsGolem.cpp",
       "headers": [
-        "include/NextLayoutMethods4.h"
+        "include/castle_CastleBuilding.h"
       ],
       "functions": [
         {
@@ -29860,7 +29889,7 @@
       "state": "implemented",
       "source": "src/castle/CastleBuilding_Data_IsStatue.cpp",
       "headers": [
-        "include/NextLayoutMethods4.h"
+        "include/castle_CastleBuilding.h"
       ],
       "functions": [
         {
@@ -29904,7 +29933,7 @@
       "state": "implemented",
       "source": "src/castle/CastleBuilding_Data_Predicates.cpp",
       "headers": [
-        "include/NextLayoutMethods4.h"
+        "include/castle_CastleBuilding.h"
       ],
       "functions": [
         {
@@ -33528,6 +33557,30 @@
       "function_count": 1
     },
     {
+      "name": "files/AABB",
+      "slug": "files_AABB",
+      "state": "implemented",
+      "source": "src/files/AABB.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/Vec3Constants.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_005BC088",
+          "source_name": "__sti___8_AABB_cpp",
+          "reference_label": "__sti___8_AABB_cpp",
+          "cxx_symbol": "__sti___8_AABB_cpp",
+          "retail_name": "__sti___8_AABB_cpp",
+          "address": "0x005BC088",
+          "size": 484,
+          "reference_assembly": "asm/retail/fn_005BC088.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "files/AI",
       "slug": "files_AI",
       "state": "implemented",
@@ -35935,6 +35988,31 @@
       "function_count": 1
     },
     {
+      "name": "files/CameraService",
+      "slug": "files_CameraService",
+      "state": "implemented",
+      "source": "src/files/CameraService.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/StructData.h",
+        "include/Vec3Constants.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00576A30",
+          "source_name": "__sti___17_CameraService_cpp",
+          "reference_label": "__sti___17_CameraService_cpp",
+          "cxx_symbol": "__sti___17_CameraService_cpp",
+          "retail_name": "__sti___17_CameraService_cpp",
+          "address": "0x00576A30",
+          "size": 552,
+          "reference_assembly": "asm/retail/fn_00576A30.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "files/CameraState",
       "slug": "files_CameraState",
       "state": "implemented",
@@ -36094,6 +36172,32 @@
         }
       ],
       "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "files/CastleActor",
+      "slug": "files_CastleActor",
+      "state": "implemented",
+      "source": "src/files/CastleActor.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/Vec3Constants.h",
+        "include/nw_snd_RomSoundArchive.h",
+        "include/StructData.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00565BD8",
+          "source_name": "__sti___15_CastleActor_cpp",
+          "reference_label": "__sti___15_CastleActor_cpp",
+          "cxx_symbol": "__sti___15_CastleActor_cpp",
+          "retail_name": "__sti___15_CastleActor_cpp",
+          "address": "0x00565BD8",
+          "size": 588,
+          "reference_assembly": "asm/retail/fn_00565BD8.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -37331,6 +37435,30 @@
       "function_count": 1
     },
     {
+      "name": "files/ClothAttachment",
+      "slug": "files_ClothAttachment",
+      "state": "implemented",
+      "source": "src/files/ClothAttachment.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/Vec3Constants.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00588EB8",
+          "source_name": "__sti___19_ClothAttachment_cpp",
+          "reference_label": "__sti___19_ClothAttachment_cpp",
+          "cxx_symbol": "__sti___19_ClothAttachment_cpp",
+          "retail_name": "__sti___19_ClothAttachment_cpp",
+          "address": "0x00588EB8",
+          "size": 484,
+          "reference_assembly": "asm/retail/fn_00588EB8.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "files/CmArchive",
       "slug": "files_CmArchive",
       "state": "implemented",
@@ -37443,6 +37571,30 @@
         }
       ],
       "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "files/Collision",
+      "slug": "files_Collision",
+      "state": "implemented",
+      "source": "src/files/Collision.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/Vec3Constants.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_005581CC",
+          "source_name": "__sti___13_Collision_cpp",
+          "reference_label": "__sti___13_Collision_cpp",
+          "cxx_symbol": "__sti___13_Collision_cpp",
+          "retail_name": "__sti___13_Collision_cpp",
+          "address": "0x005581CC",
+          "size": 484,
+          "reference_assembly": "asm/retail/fn_005581CC.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -39251,6 +39403,78 @@
       "function_count": 1
     },
     {
+      "name": "files/FieldArea",
+      "slug": "files_FieldArea",
+      "state": "implemented",
+      "source": "src/files/FieldArea.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/Vec3Constants.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00558B2C",
+          "source_name": "__sti___13_FieldArea_cpp",
+          "reference_label": "__sti___13_FieldArea_cpp",
+          "cxx_symbol": "__sti___13_FieldArea_cpp",
+          "retail_name": "__sti___13_FieldArea_cpp",
+          "address": "0x00558B2C",
+          "size": 484,
+          "reference_assembly": "asm/retail/fn_00558B2C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "files/FieldCamera",
+      "slug": "files_FieldCamera",
+      "state": "implemented",
+      "source": "src/files/FieldCamera.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/Vec3Constants.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0056720C",
+          "source_name": "__sti___15_FieldCamera_cpp",
+          "reference_label": "__sti___15_FieldCamera_cpp",
+          "cxx_symbol": "__sti___15_FieldCamera_cpp",
+          "retail_name": "__sti___15_FieldCamera_cpp",
+          "address": "0x0056720C",
+          "size": 484,
+          "reference_assembly": "asm/retail/fn_0056720C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "files/FieldCollision",
+      "slug": "files_FieldCollision",
+      "state": "implemented",
+      "source": "src/files/FieldCollision.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/Vec3Constants.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00580C00",
+          "source_name": "__sti___18_FieldCollision_cpp",
+          "reference_label": "__sti___18_FieldCollision_cpp",
+          "cxx_symbol": "__sti___18_FieldCollision_cpp",
+          "retail_name": "__sti___18_FieldCollision_cpp",
+          "address": "0x00580C00",
+          "size": 484,
+          "reference_assembly": "asm/retail/fn_00580C00.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "files/FieldConst",
       "slug": "files_FieldConst",
       "state": "implemented",
@@ -39294,6 +39518,30 @@
         }
       ],
       "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "files/FieldHeightMap",
+      "slug": "files_FieldHeightMap",
+      "state": "implemented",
+      "source": "src/files/FieldHeightMap.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/Vec3Constants.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00580DE4",
+          "source_name": "__sti___18_FieldHeightMap_cpp",
+          "reference_label": "__sti___18_FieldHeightMap_cpp",
+          "cxx_symbol": "__sti___18_FieldHeightMap_cpp",
+          "retail_name": "__sti___18_FieldHeightMap_cpp",
+          "address": "0x00580DE4",
+          "size": 484,
+          "reference_assembly": "asm/retail/fn_00580DE4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -39387,6 +39635,30 @@
         }
       ],
       "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "files/FieldResource",
+      "slug": "files_FieldResource",
+      "state": "implemented",
+      "source": "src/files/FieldResource.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/Vec3Constants.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_005794D0",
+          "source_name": "__sti___17_FieldResource_cpp",
+          "reference_label": "__sti___17_FieldResource_cpp",
+          "cxx_symbol": "__sti___17_FieldResource_cpp",
+          "retail_name": "__sti___17_FieldResource_cpp",
+          "address": "0x005794D0",
+          "size": 484,
+          "reference_assembly": "asm/retail/fn_005794D0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -42295,6 +42567,34 @@
       "function_count": 1
     },
     {
+      "name": "files/LeaveMenuSequence",
+      "slug": "files_LeaveMenuSequence",
+      "state": "implemented",
+      "source": "src/files/LeaveMenuSequence.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/LeaveMenuSequence.h",
+        "include/ProcInst.h",
+        "include/ReleaseMenuSequence.h",
+        "include/FrameManager.h",
+        "include/ProcGameInfo_decls.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0059A774",
+          "source_name": "__sti___21_LeaveMenuSequence_cpp",
+          "reference_label": "__sti___21_LeaveMenuSequence_cpp",
+          "cxx_symbol": "__sti___21_LeaveMenuSequence_cpp",
+          "retail_name": "__sti___21_LeaveMenuSequence_cpp",
+          "address": "0x0059A774",
+          "size": 524,
+          "reference_assembly": "asm/retail/fn_0059A774.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "files/LevelUpSequence",
       "slug": "files_LevelUpSequence",
       "state": "implemented",
@@ -43712,6 +44012,30 @@
         }
       ],
       "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "files/LinkGameCommonDialog",
+      "slug": "files_LinkGameCommonDialog",
+      "state": "implemented",
+      "source": "src/files/LinkGameCommonDialog.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/ProcInst.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_005A8930",
+          "source_name": "__sti___24_LinkGameCommonDialog_cpp",
+          "reference_label": "__sti___24_LinkGameCommonDialog_cpp",
+          "cxx_symbol": "__sti___24_LinkGameCommonDialog_cpp",
+          "retail_name": "__sti___24_LinkGameCommonDialog_cpp",
+          "address": "0x005A8930",
+          "size": 416,
+          "reference_assembly": "asm/retail/fn_005A8930.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -46078,6 +46402,30 @@
       "function_count": 1
     },
     {
+      "name": "files/Matrix",
+      "slug": "files_Matrix",
+      "state": "implemented",
+      "source": "src/files/Matrix.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/MTX.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0054DC70",
+          "source_name": "__sti___10_Matrix_cpp",
+          "reference_label": "__sti___10_Matrix_cpp",
+          "cxx_symbol": "__sti___10_Matrix_cpp",
+          "retail_name": "__sti___10_Matrix_cpp",
+          "address": "0x0054DC70",
+          "size": 444,
+          "reference_assembly": "asm/retail/fn_0054DC70.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "files/MemModMenu",
       "slug": "files_MemModMenu",
       "state": "implemented",
@@ -46981,6 +47329,32 @@
       "function_count": 1
     },
     {
+      "name": "files/PositionSetter",
+      "slug": "files_PositionSetter",
+      "state": "implemented",
+      "source": "src/files/PositionSetter.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/nn_math_VEC2.h",
+        "include/StructData.h",
+        "include/ProcInst.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_005852D8",
+          "source_name": "__sti___18_PositionSetter_cpp",
+          "reference_label": "__sti___18_PositionSetter_cpp",
+          "cxx_symbol": "__sti___18_PositionSetter_cpp",
+          "retail_name": "__sti___18_PositionSetter_cpp",
+          "address": "0x005852D8",
+          "size": 724,
+          "reference_assembly": "asm/retail/fn_005852D8.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "files/Prim",
       "slug": "files_Prim",
       "state": "implemented",
@@ -47119,6 +47493,34 @@
         }
       ],
       "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "files/ProcTalkManager",
+      "slug": "files_ProcTalkManager",
+      "state": "implemented",
+      "source": "src/files/ProcTalkManager.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/GameSoundArchive.h",
+        "include/Fade.h",
+        "include/Proc.h",
+        "include/ProcInst.h",
+        "include/ProcTalkManager.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0058DFF8",
+          "source_name": "__sti___19_ProcTalkManager_cpp",
+          "reference_label": "__sti___19_ProcTalkManager_cpp",
+          "cxx_symbol": "__sti___19_ProcTalkManager_cpp",
+          "retail_name": "__sti___19_ProcTalkManager_cpp",
+          "address": "0x0058DFF8",
+          "size": 988,
+          "reference_assembly": "asm/retail/fn_0058DFF8.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -47619,6 +48021,33 @@
         }
       ],
       "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "files/SequenceTalkViewer",
+      "slug": "files_SequenceTalkViewer",
+      "state": "implemented",
+      "source": "src/files/SequenceTalkViewer.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/GameSoundArchive.h",
+        "include/Fade.h",
+        "include/ProcInst.h",
+        "include/SequenceTalkViewer.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_005A15BC",
+          "source_name": "__sti___22_SequenceTalkViewer_cpp",
+          "reference_label": "__sti___22_SequenceTalkViewer_cpp",
+          "cxx_symbol": "__sti___22_SequenceTalkViewer_cpp",
+          "retail_name": "__sti___22_SequenceTalkViewer_cpp",
+          "address": "0x005A15BC",
+          "size": 716,
+          "reference_assembly": "asm/retail/fn_005A15BC.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -48262,6 +48691,68 @@
         }
       ],
       "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "files/SortieSequencePropertyOne",
+      "slug": "files_SortieSequencePropertyOne",
+      "state": "implemented",
+      "source": "src/files/SortieSequencePropertyOne.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/UnitSharedConstants.h",
+        "include/Fade.h",
+        "include/ProcInst.h",
+        "include/game_graphics_Wallpaper_Process.h",
+        "include/sortie.h",
+        "include/sortie_graphics_help.h",
+        "include/sortie_sound.h",
+        "include/Mess.h",
+        "include/FrameManager.h",
+        "include/util_Curve_Type.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_005B55F4",
+          "source_name": "__sti___29_SortieSequencePropertyOne_cpp",
+          "reference_label": "__sti___29_SortieSequencePropertyOne_cpp",
+          "cxx_symbol": "__sti___29_SortieSequencePropertyOne_cpp",
+          "retail_name": "__sti___29_SortieSequencePropertyOne_cpp",
+          "address": "0x005B55F4",
+          "size": 1320,
+          "reference_assembly": "asm/retail/fn_005B55F4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "files/SortieSequenceSkill",
+      "slug": "files_SortieSequenceSkill",
+      "state": "implemented",
+      "source": "src/files/SortieSequenceSkill.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/ProcInst.h",
+        "include/sortie.h",
+        "include/sortie_graphics_help.h",
+        "include/sortie_skill.h",
+        "include/FrameManager.h",
+        "include/util_Curve_Type.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_005A5EF0",
+          "source_name": "__sti___23_SortieSequenceSkill_cpp",
+          "reference_label": "__sti___23_SortieSequenceSkill_cpp",
+          "cxx_symbol": "__sti___23_SortieSequenceSkill_cpp",
+          "retail_name": "__sti___23_SortieSequenceSkill_cpp",
+          "address": "0x005A5EF0",
+          "size": 864,
+          "reference_assembly": "asm/retail/fn_005A5EF0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -50353,6 +50844,31 @@
         }
       ],
       "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "files/Vector",
+      "slug": "files_Vector",
+      "state": "implemented",
+      "source": "src/files/Vector.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/nn_math_VEC2.h",
+        "include/Vec3.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0054ED80",
+          "source_name": "__sti___10_Vector_cpp",
+          "reference_label": "__sti___10_Vector_cpp",
+          "cxx_symbol": "__sti___10_Vector_cpp",
+          "retail_name": "__sti___10_Vector_cpp",
+          "address": "0x0054ED80",
+          "size": 516,
+          "reference_assembly": "asm/retail/fn_0054ED80.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -54584,6 +55100,35 @@
       "function_count": 1
     },
     {
+      "name": "map/AccessoryEnhanceCalculator_Calculate",
+      "slug": "map_AccessoryEnhanceCalculator_Calculate",
+      "state": "implemented",
+      "source": "src/map/AccessoryEnhanceCalculator_Calculate.cpp",
+      "headers": [
+        "include/map_AccessoryEnhanceCalculator.h",
+        "include/Unit.h",
+        "include/GameUserData.h",
+        "include/Force.h",
+        "include/map_Situation.h",
+        "include/AccessoryData.h",
+        "include/StructList.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003728D0",
+          "source_name": "map::AccessoryEnhanceCalculator::Calculate(void)",
+          "reference_label": "map_AccessoryEnhanceCalculator_Calculate",
+          "cxx_symbol": "_ZN3map26AccessoryEnhanceCalculator9CalculateEv",
+          "retail_name": "map::AccessoryEnhanceCalculator::Calculate(void)",
+          "address": "0x003728D0",
+          "size": 212,
+          "reference_assembly": "asm/retail/fn_003728D0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "map/AccessoryEnhanceCalculator_Clear",
       "slug": "map_AccessoryEnhanceCalculator_Clear",
       "state": "implemented",
@@ -54663,6 +55208,30 @@
           "reference_assembly": "asm/retail/fn_00526400.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "map/BattleCalculator_CreateNewScene",
+      "slug": "map_BattleCalculator_CreateNewScene",
+      "state": "implemented",
+      "source": "src/map/BattleCalculator_CreateNewScene.cpp",
+      "headers": [
+        "include/map_BattleCalculator.h",
+        "include/std_nothrow.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00361ED8",
+          "source_name": "map::BattleCalculator::CreateNewScene(void)",
+          "reference_label": "map_BattleCalculator_CreateNewScene",
+          "cxx_symbol": "_ZN3map16BattleCalculator14CreateNewSceneEv",
+          "retail_name": "map::BattleCalculator::CreateNewScene(void)",
+          "address": "0x00361ED8",
+          "size": 152,
+          "reference_assembly": "asm/retail/fn_00361ED8.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -54781,7 +55350,8 @@
       "state": "implemented",
       "source": "src/map/Calculator_Clear.cpp",
       "headers": [
-        "include/NextLayoutMethods4.h"
+        "include/map_DualSupportCalculator.h",
+        "include/map_TrickEnhanceCalculator.h"
       ],
       "functions": [
         {
@@ -55125,6 +55695,33 @@
           "reference_assembly": "asm/retail/fn_00388CB0.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "map/ExpFactorCalculator_Calculate",
+      "slug": "map_ExpFactorCalculator_Calculate",
+      "state": "implemented",
+      "source": "src/map/ExpFactorCalculator_Calculate.cpp",
+      "headers": [
+        "include/map_ExpFactorCalculator.h",
+        "include/Unit.h",
+        "include/EquipSkill.h",
+        "include/map_Situation.h",
+        "include/Random.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0036BF98",
+          "source_name": "map::ExpFactorCalculator::Calculate(void)",
+          "reference_label": "map_ExpFactorCalculator_Calculate",
+          "cxx_symbol": "_ZN3map19ExpFactorCalculator9CalculateEv",
+          "retail_name": "map::ExpFactorCalculator::Calculate(void)",
+          "address": "0x0036BF98",
+          "size": 436,
+          "reference_assembly": "asm/retail/fn_0036BF98.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -57069,6 +57666,33 @@
           "reference_assembly": "asm/retail/fn_003764E0.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "map/TrickEnhanceCalculator_Calculate",
+      "slug": "map_TrickEnhanceCalculator_Calculate",
+      "state": "implemented",
+      "source": "src/map/TrickEnhanceCalculator_Calculate.cpp",
+      "headers": [
+        "include/map_TrickEnhanceCalculator.h",
+        "include/Unit.h",
+        "include/Force.h",
+        "include/map_trick_Enumerator.h",
+        "include/map_trick_Data.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00371C70",
+          "source_name": "map::TrickEnhanceCalculator::Calculate(void)",
+          "reference_label": "map_TrickEnhanceCalculator_Calculate",
+          "cxx_symbol": "_ZN3map22TrickEnhanceCalculator9CalculateEv",
+          "retail_name": "map::TrickEnhanceCalculator::Calculate(void)",
+          "address": "0x00371C70",
+          "size": 324,
+          "reference_assembly": "asm/retail/fn_00371C70.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -87169,7 +87793,7 @@
       "name": "Unit",
       "slug": "Unit",
       "state": "inventory",
-      "function_count": 198,
+      "function_count": 197,
       "function_labels": [
         "fn_003D3914",
         "fn_003D3954",
@@ -87367,7 +87991,6 @@
         "fn_00534630",
         "fn_00534644",
         "fn_005346F0",
-        "fn_005347C4",
         "fn_0053ECC8"
       ]
     },
@@ -94985,7 +95608,7 @@
       "name": "map",
       "slug": "map_37745ed7",
       "state": "inventory",
-      "function_count": 1517,
+      "function_count": 1513,
       "function_labels": [
         "fn_00176E20",
         "fn_0017AB50",
@@ -95368,7 +95991,6 @@
         "fn_003617D8",
         "fn_003618A0",
         "fn_00361A80",
-        "fn_00361ED8",
         "fn_00361F70",
         "fn_003627FC",
         "fn_003628BC",
@@ -95425,7 +96047,6 @@
         "fn_0036B918",
         "fn_0036B970",
         "fn_0036BD3C",
-        "fn_0036BF98",
         "fn_0036C14C",
         "fn_0036C1AC",
         "fn_0036C1B8",
@@ -95447,7 +96068,6 @@
         "fn_003718F0",
         "fn_00371928",
         "fn_00371930",
-        "fn_00371C70",
         "fn_00371DB4",
         "fn_00372178",
         "fn_003721B4",
@@ -95464,7 +96084,6 @@
         "fn_00372820",
         "fn_00372890",
         "fn_003728AC",
-        "fn_003728D0",
         "fn_003729A4",
         "fn_00372B0C",
         "fn_00372B54",
@@ -103397,7 +104016,7 @@
       "name": "runtime",
       "slug": "runtime",
       "state": "inventory",
-      "function_count": 1052,
+      "function_count": 1033,
       "function_labels": [
         "fn_00100048",
         "fn_001002EC",
@@ -103756,9 +104375,7 @@
         "fn_0054BF10",
         "fn_0054BF48",
         "fn_0054BF58",
-        "fn_0054DC70",
         "fn_0054EACC",
-        "fn_0054ED80",
         "fn_0054F320",
         "fn_0054F358",
         "fn_0054F464",
@@ -103790,9 +104407,7 @@
         "fn_005575E4",
         "fn_0055761C",
         "fn_00557654",
-        "fn_005581CC",
         "fn_005584E4",
-        "fn_00558B2C",
         "fn_00558F78",
         "fn_00559C64",
         "fn_0055AB44",
@@ -103822,8 +104437,6 @@
         "fn_005647F0",
         "fn_00564830",
         "fn_0056486C",
-        "fn_00565BD8",
-        "fn_0056720C",
         "fn_00567E28",
         "fn_00568BA8",
         "fn_00569680",
@@ -103863,11 +104476,9 @@
         "fn_00575338",
         "fn_00575364",
         "fn_00575AAC",
-        "fn_00576A30",
         "fn_00576E80",
         "fn_005783C8",
         "fn_00578AB8",
-        "fn_005794D0",
         "fn_00579A50",
         "fn_00579E78",
         "fn_0057A0A4",
@@ -103890,15 +104501,12 @@
         "fn_0057D780",
         "fn_0057F16C",
         "fn_0057F7D0",
-        "fn_00580C00",
-        "fn_00580DE4",
         "fn_00581F04",
         "fn_0058208C",
         "fn_00582B2C",
         "fn_0058308C",
         "fn_00583308",
         "fn_00584078",
-        "fn_005852D8",
         "fn_005862A4",
         "fn_00586AC8",
         "fn_005873B4",
@@ -103913,14 +104521,12 @@
         "fn_00587780",
         "fn_005883A0",
         "fn_00588D84",
-        "fn_00588EB8",
         "fn_0058909C",
         "fn_0058A048",
         "fn_0058AF04",
         "fn_0058D308",
         "fn_0058DB58",
         "fn_0058DD54",
-        "fn_0058DFF8",
         "fn_0058E3D4",
         "fn_0058ED70",
         "fn_0058F004",
@@ -103957,7 +104563,6 @@
         "fn_005975C0",
         "fn_00597F58",
         "fn_0059A240",
-        "fn_0059A774",
         "fn_0059A980",
         "fn_0059AADC",
         "fn_0059B108",
@@ -103977,7 +104582,6 @@
         "fn_0059EA0C",
         "fn_0059EB18",
         "fn_005A0544",
-        "fn_005A15BC",
         "fn_005A1EB0",
         "fn_005A29A0",
         "fn_005A29D8",
@@ -103995,7 +104599,6 @@
         "fn_005A33D0",
         "fn_005A382C",
         "fn_005A4598",
-        "fn_005A5EF0",
         "fn_005A64DC",
         "fn_005A6560",
         "fn_005A6598",
@@ -104004,7 +104607,6 @@
         "fn_005A6704",
         "fn_005A6754",
         "fn_005A6D7C",
-        "fn_005A8930",
         "fn_005A8AD0",
         "fn_005A9A28",
         "fn_005A9BC4",
@@ -104073,7 +104675,6 @@
         "fn_005B48F8",
         "fn_005B4B98",
         "fn_005B4D5C",
-        "fn_005B55F4",
         "fn_005B5D84",
         "fn_005B5DBC",
         "fn_005B5DF4",
@@ -104208,7 +104809,6 @@
         "fn_005BB624",
         "fn_005BBF10",
         "fn_005BC06C",
-        "fn_005BC088",
         "fn_005BC50C",
         "fn_005BD470",
         "fn_005BD6E0",

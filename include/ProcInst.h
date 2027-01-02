@@ -161,6 +161,7 @@ struct ProcInst {
     void WaitFrame(int frames);
     void WaitMSec(int msec);
     ProcInst *Create(const char *name, bool flag, ProcInst *parent);
+    ProcInst *Create(ProcDesc *desc, const char *name, bool flag, ProcInst *parent);
     void Delete(void);
     void MarkingDeath(bool self);
     ProcInst *FindNext(bool children);

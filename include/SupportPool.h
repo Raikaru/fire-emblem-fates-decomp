@@ -9,6 +9,7 @@ struct SupportPoolNode {
 struct SupportPool {
     unsigned char padding[8];
     SupportPoolNode* nodes;
+    int GetLockUnitNum(void) const;
     void Dump(void) const __attribute__((noinline,used));
 };
 

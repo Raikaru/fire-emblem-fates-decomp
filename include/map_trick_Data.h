@@ -9,11 +9,9 @@ struct Data {
 
     unsigned char pad[0x0c];  // 0x00 - 0x0B
     unsigned char type;       // 0x0C
+    unsigned char pad0D[2];
+    signed char value;        // 0x0F
     int IsCannon(void) const __attribute__((noinline,used));
-};
-
-struct EnumeratorEnhance {
-    int IsExclusion(const Data *) const;
 };
 
 }

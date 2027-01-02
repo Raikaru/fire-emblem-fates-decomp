@@ -2,6 +2,7 @@
 #define FATES_UNIT_FAMILY_H
 
 struct Person;
+struct Stream;
 struct Unit;
 
 namespace unit {
@@ -34,11 +35,13 @@ struct Family {
 
     ParentSingle parents[2];            // 0x00
     BrotherSingle brother;              // 0x28
+    unsigned char pad2A[0xE];
 
     void ClearChapterReliance(void);
     const Person *GetGrandFather(void) const;
     const Person *GetGrandMother(void) const;
     const ParentSingle *GetParent(const Unit *unit) const;
+    void Serialize(Stream *stream) const;
 };
 
 }

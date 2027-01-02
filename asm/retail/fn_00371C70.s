@@ -1,0 +1,89 @@
+.syntax unified
+.text
+.global fn_00371C70
+.type fn_00371C70, %function
+fn_00371C70:
+    @ StackTrace: map::TrickEnhanceCalculator::Calculate(void)
+    @ map_TrickEnhanceCalculator_Calculate
+    .inst 0xE5D01004    @ 00371C70
+    .inst 0xE3510003    @ 00371C74
+    .inst 0x212FFF1E    @ 00371C78
+    .inst 0xE92D4010    @ 00371C7C
+    .inst 0xE1A04000    @ 00371C80
+    .inst 0xE5900000    @ 00371C84
+    .inst 0xE24DD068    @ 00371C88
+    .inst 0xE59000A4    @ 00371C8C
+    .inst 0xEB0729D2    @ 00371C90
+    .inst 0xE3500000    @ 00371C94
+    .inst 0x0A000042    @ 00371C98
+    .inst 0xE3A01000    @ 00371C9C
+    .inst 0xE3A02001    @ 00371CA0
+    .inst 0xE3E03000    @ 00371CA4
+    .inst 0xE88D0006    @ 00371CA8
+    .inst 0xE28D0008    @ 00371CAC
+    .inst 0xE1A02003    @ 00371CB0
+    .inst 0xEB009FED    @ 00371CB4
+    .inst 0xE59F10F0    @ 00371CB8
+    .inst 0xE5801000    @ 00371CBC
+    .inst 0xE28D0008    @ 00371CC0
+    .inst 0xEB009F79    @ 00371CC4
+    .inst 0xE59D000C    @ 00371CC8
+    .inst 0xE3A01000    @ 00371CCC
+    .inst 0xE3500000    @ 00371CD0
+    .inst 0xC28D3008    @ 00371CD4
+    .inst 0xDA000030    @ 00371CD8
+    .inst 0xE59D0050    @ 00371CDC
+    .inst 0xE3500000    @ 00371CE0
+    .inst 0x17900101    @ 00371CE4
+    .inst 0x00830101    @ 00371CE8
+    .inst 0x05900008    @ 00371CEC
+    .inst 0xE5D0200C    @ 00371CF0
+    .inst 0xE242200F    @ 00371CF4
+    .inst 0xE3520006    @ 00371CF8
+    .inst 0x379FF102    @ 00371CFC
+    .inst 0xEA000022    @ 00371D00
+    .inst 0x00371D1C    @ 00371D04
+    .inst 0x00371D30    @ 00371D08
+    .inst 0x00371D44    @ 00371D0C
+    .inst 0x00371D58    @ 00371D10
+    .inst 0x00371D6C    @ 00371D14
+    .inst 0x00371D80    @ 00371D18
+    .inst 0xE1D4C1B0    @ 00371D1C
+    .inst 0xE1D000DF    @ 00371D20
+    .inst 0xE080000C    @ 00371D24
+    .inst 0xE1C401B0    @ 00371D28
+    .inst 0xEA000017    @ 00371D2C
+    .inst 0xE1D4C1B2    @ 00371D30
+    .inst 0xE1D000DF    @ 00371D34
+    .inst 0xE080000C    @ 00371D38
+    .inst 0xE1C401B2    @ 00371D3C
+    .inst 0xEA000012    @ 00371D40
+    .inst 0xE1D4C1B4    @ 00371D44
+    .inst 0xE1D000DF    @ 00371D48
+    .inst 0xE080000C    @ 00371D4C
+    .inst 0xE1C401B4    @ 00371D50
+    .inst 0xEA00000D    @ 00371D54
+    .inst 0xE1D4C1B6    @ 00371D58
+    .inst 0xE1D000DF    @ 00371D5C
+    .inst 0xE080000C    @ 00371D60
+    .inst 0xE1C401B6    @ 00371D64
+    .inst 0xEA000008    @ 00371D68
+    .inst 0xE1D000DF    @ 00371D6C
+    .inst 0xE5942008    @ 00371D70
+    .inst 0xE0800002    @ 00371D74
+    .inst 0xE5840008    @ 00371D78
+    .inst 0xEA000003    @ 00371D7C
+    .inst 0xE1D000DF    @ 00371D80
+    .inst 0xE594200C    @ 00371D84
+    .inst 0xE0800002    @ 00371D88
+    .inst 0xE584000C    @ 00371D8C
+    .inst 0xE59D000C    @ 00371D90
+    .inst 0xE2811001    @ 00371D94
+    .inst 0xE1500001    @ 00371D98
+    .inst 0xCAFFFFCE    @ 00371D9C
+    .inst 0xE28D0008    @ 00371DA0
+    .inst 0xEB009FBE    @ 00371DA4
+    .inst 0xE28DD068    @ 00371DA8
+    .inst 0xE8BD8010    @ 00371DAC
+    .inst 0x0069C9E0    @ 00371DB0
+.size fn_00371C70, .-fn_00371C70

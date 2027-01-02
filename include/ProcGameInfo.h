@@ -1,6 +1,7 @@
 #ifndef FATES_PROCGAMEINFO_H
 #define FATES_PROCGAMEINFO_H
 
+struct ProcInst;
 struct Unit;
 
 struct ProcGameInfo {
@@ -12,6 +13,8 @@ struct ProcGameInfo {
         };
     };
 
+    static void Create(ProcInst *);
+    static void SetUnit(const Unit *, bool);
     static void ChangeViewer(Info::Type) __attribute__((noinline));
     static void DisableChangeViewer(void) __attribute__((noinline));
     static void SetMapActive(bool) __attribute__((noinline, used));

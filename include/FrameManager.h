@@ -29,12 +29,34 @@ struct FrameManager {
         void SetPositionX(int);
     };
 
+    enum IconType {
+        IconType_6 = 6,
+        IconType_9 = 9,
+        IconType_10 = 10,
+        IconType_11 = 11,
+        IconType_12 = 12,
+    };
+
     struct Layout {
+        unsigned char unk00[0x34];
+
+        void SetTitle(const wchar_t *);
+        void AddButton(IconType, const wchar_t *);
+        void Hide(int, util::Curve::Type);
         void DeleteTitleItems(void) __attribute__((noinline));
         void Show(int, util::Curve::Type) __attribute__((noinline));
     };
 
     static void Hide(void);
 };
+
+// The title bar and the button bar of the menu frame.
+struct FrameManagerState {
+    unsigned char unk00[4];
+    FrameManager::Layout header;  // 0x04
+    FrameManager::Layout footer;  // 0x38
+};
+
+extern FrameManagerState *g_FrameManagerState;
 
 #endif

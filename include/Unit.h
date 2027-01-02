@@ -12,6 +12,7 @@
 struct Force;
 struct Job;
 struct Person;
+struct Stream;
 
 namespace map {
 struct Actor;
@@ -39,8 +40,8 @@ struct Unit {
         enum Type { TYPE_0 = 0 };
     };
 
-    unsigned int privateSkills[2];            // 0x000: 64-bit PrivateSkill mask
-    unsigned int status[2];                   // 0x008: 64-bit state mask
+    unsigned long long privateSkills;         // 0x000: 64-bit PrivateSkill mask
+    unsigned long long status;                // 0x008: 64-bit state mask
     Unit *prev;                               // 0x010: GetPrev
     Unit *next;                               // 0x014: GetNext
     unit::Identifier identifier;              // 0x018
@@ -88,7 +89,7 @@ struct Unit {
     unsigned char unk12C;                     // 0x12C
     unsigned char unk12D;                     // 0x12D
     unsigned char dontAttackForceMask;        // 0x12E: bit per Force::Type
-    unsigned char unk12F;                     // 0x12F
+    signed char unk12F;                       // 0x12F
     unsigned char limitLevelCount;            // 0x130: GetLimitLevel multiplier
     unsigned char belong;                     // 0x131
     unsigned char unk132;                     // 0x132
@@ -99,7 +100,7 @@ struct Unit {
     unsigned char pad137;                     // 0x137
     unsigned short unk138;                    // 0x138
     unsigned short unk13A;                    // 0x13A
-    unsigned int hairColor;                   // 0x13C
+    unsigned char hairColor[4];               // 0x13C
 
     Unit &operator=(const Unit &);
 
@@ -113,9 +114,12 @@ struct Unit {
     void UpdateClone(void);
     void UpdateCloneHP(void);
 
+    void Serialize(Stream *stream) const;
+
     int CanKeyDoor(void) const;
     int GetDoubleMovePower(const Unit *unit) const;
     int GetDualExpDamage(ExpMode::Type mode, const Unit *unit) const;
+    int GetEquipSkillProbability(short index, bool flag) const;
     int GetExpDamage(ExpMode::Type mode, const Unit *unit) const;
     Unit *GetFamilyChild(const Unit *unit) const;
     Unit *GetFamilyChildImpl(const Unit *unit) const;

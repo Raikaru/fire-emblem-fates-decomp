@@ -1,6 +1,7 @@
 #ifndef FATES_AIVALUE_H
 #define FATES_AIVALUE_H
 
+struct Job;
 struct Unit;
 
 struct AIValue {
@@ -21,7 +22,7 @@ struct AIValue {
     bool IsSkip(void) const __attribute__((noinline,used));
     bool IsSignal(void) const __attribute__((noinline,used));
     bool IsDefault(void) const __attribute__((noinline,used));
-    unsigned short GetJob(void) const __attribute__((noinline,used));
+    Job *GetJob(void) const __attribute__((noinline,used));
 };
 
 #endif

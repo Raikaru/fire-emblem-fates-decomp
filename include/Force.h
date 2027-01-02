@@ -10,6 +10,7 @@ struct Force {
     Unit *last;                   // 0x04: Unit::GetPrev
     unsigned char type;           // 0x08
 
+    bool IsAllied(Type type) const;
     void Initialize(Type type);
 };
 

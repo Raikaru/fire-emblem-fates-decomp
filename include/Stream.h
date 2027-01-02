@@ -9,6 +9,7 @@ struct Stream {
     void ReadBlock(void *, unsigned int) __attribute__((noinline));
     void WriteByte(unsigned char byte);
     void WriteLong(unsigned int value);
+    void WriteLongLong(unsigned long long value);
     void WriteBlock(const void* data, unsigned int size);
     void WriteShort(unsigned short);
     unsigned int ReadLong(void);

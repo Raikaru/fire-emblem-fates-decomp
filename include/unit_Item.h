@@ -1,6 +1,8 @@
 #ifndef FATES_UNIT_ITEM_H
 #define FATES_UNIT_ITEM_H
 
+struct Stream;
+
 namespace unit {
 
 struct Item {
@@ -12,6 +14,8 @@ struct Item {
     void Clear(void);
     bool IsIntegrate(const Item *other) const;
     const void *ToData(void) const;
+
+    void Serialize(Stream *stream) const;
 };
 
 }

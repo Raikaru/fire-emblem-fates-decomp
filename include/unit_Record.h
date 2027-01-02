@@ -1,6 +1,8 @@
 #ifndef FATES_UNIT_RECORD_H
 #define FATES_UNIT_RECORD_H
 
+struct Stream;
+
 namespace unit {
 
 struct Record {
@@ -11,6 +13,8 @@ struct Record {
     unsigned char value7;
 
     void Clear(void);
+    void Deserialize(Stream *stream);
+    void Serialize(Stream *stream) const;
 };
 
 }

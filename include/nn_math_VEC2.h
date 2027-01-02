@@ -7,6 +7,9 @@ namespace math {
 struct VEC2 {
     float x;
     float y;
+
+    VEC2(void) {}
+    VEC2(float x_, float y_) : x(x_), y(y_) {}
 };
 
 }  // namespace math

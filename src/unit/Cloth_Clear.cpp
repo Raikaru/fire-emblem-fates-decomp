@@ -2,5 +2,5 @@
 
 void unit::Cloth::Clear(void) {
     this->value0 = 0;
-    this->value4 = 0;
+    reinterpret_cast<unsigned int &>(this->accessories) = 0;
 }

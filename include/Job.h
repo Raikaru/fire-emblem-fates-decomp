@@ -1,11 +1,16 @@
 #ifndef FATES_JOB_H
 #define FATES_JOB_H
 
+struct Stream;
+
 struct Job {
-    unsigned char pad00[0x3C];
+    unsigned char pad00[0x18];
+    unsigned short id;            // 0x18
+    unsigned char pad1A[0x22];
     signed char movePower;        // 0x3C: Unit::GetDoubleMovePower
 
-    static unsigned short Get(unsigned short id);
+    static Job *Get(unsigned short id);
+    static void SerializePointer(Stream *stream, const Job *job);
     int GetLimitLevel(void) const;
     bool IsHigh(void) const;
 };
