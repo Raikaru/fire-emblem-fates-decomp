@@ -14,12 +14,14 @@ source, data, ABI, and section layout.
 from __future__ import annotations
 
 import argparse
+from concurrent.futures import ThreadPoolExecutor
 from functools import lru_cache
 import json
 import os
 from pathlib import Path
 import re
 import shutil
+import struct
 import subprocess
 import tempfile
 from typing import Any
@@ -35,6 +37,7 @@ def load_json(path: Path) -> dict[str, Any]:
     return json.loads(resolve(path).read_text(encoding="utf-8"))
 
 
+@lru_cache(maxsize=None)
 def tool(name: str) -> str:
     found = shutil.which(name) or shutil.which(f"{name}.exe")
     if not found:
@@ -42,18 +45,98 @@ def tool(name: str) -> str:
     return found
 
 
-@lru_cache(maxsize=None)
-def _objdump_text(objdump: str, option: str, path: str, modified: int) -> str:
-    return subprocess.run(
-        [objdump, option, path], check=True, capture_output=True, text=True
-    ).stdout
+_listings: dict[tuple[str, str, int], str] = {}
 
 
 def objdump_text(objdump: str, option: str, object_path: Path) -> str:
     """Run objdump once per object and option; the probe asks repeatedly."""
-    return _objdump_text(
-        objdump, option, str(object_path), object_path.stat().st_mtime_ns
-    )
+    key = (option, str(object_path), object_path.stat().st_mtime_ns)
+    if key not in _listings:
+        _listings[key] = subprocess.run(
+            [objdump, option, str(object_path)],
+            check=True,
+            capture_output=True,
+            text=True,
+        ).stdout
+    return _listings[key]
+
+
+def preload_listings(objdump: str, object_paths: list[Path]) -> None:
+    """List many objects per objdump run; one process each is slow on Windows."""
+    paths = [
+        path
+        for path in sorted(set(object_paths))
+        if ("-h", str(path), path.stat().st_mtime_ns) not in _listings
+    ]
+    chunks = [paths[start : start + 100] for start in range(0, len(paths), 100)]
+
+    def load(option: str, chunk: list[Path]) -> None:
+        names = [str(path) for path in chunk]
+        times = [path.stat().st_mtime_ns for path in chunk]
+        output = subprocess.run(
+            [objdump, option, *names], check=True, capture_output=True, text=True
+        ).stdout
+        starts = [
+            output.find(f"\n{name}:     file format ") for name in names
+        ] + [len(output)]
+        if -1 in starts or starts != sorted(starts):
+            return  # unexpected layout: objdump_text lists them one by one
+        for index, name in enumerate(names):
+            _listings[(option, name, times[index])] = output[
+                starts[index] : starts[index + 1]
+            ]
+
+    with ThreadPoolExecutor(max_workers=8) as executor:
+        jobs = [
+            executor.submit(load, option, chunk)
+            for option in ("-t", "-r", "-h")
+            for chunk in chunks
+        ]
+        for job in jobs:
+            job.result()
+
+
+@lru_cache(maxsize=1)
+def _elf_sections(
+    path: str, modified: int
+) -> tuple[bytes, dict[str, list[tuple[int, int, int]]]]:
+    data = Path(path).read_bytes()
+    if data[:6] != b"\x7fELF\x01\x01":
+        raise ValueError(f"{path} is not a 32-bit little-endian ELF file")
+    table, = struct.unpack_from("<I", data, 0x20)
+    entry_size, count, names_index = struct.unpack_from("<HHH", data, 0x2E)
+    if count == 0:  # more than 0xFF00 sections
+        count, = struct.unpack_from("<I", data, table + 0x14)
+    if names_index == 0xFFFF:
+        names_index, = struct.unpack_from("<I", data, table + 0x18)
+    names_at, = struct.unpack_from("<I", data, table + entry_size * names_index + 0x10)
+    sections: dict[str, list[tuple[int, int, int]]] = {}
+    for index in range(count):
+        name, kind, _, _, offset, size = struct.unpack_from(
+            "<6I", data, table + entry_size * index
+        )
+        start = names_at + name
+        label = data[start : data.index(b"\0", start)].decode("utf-8", "replace")
+        sections.setdefault(label, []).append((kind, offset, size))
+    return data, sections
+
+
+def section_contents(objcopy: str, path: Path, section: str) -> bytes:
+    """Return the bytes `objcopy -O binary -j section` would write."""
+    data, sections = _elf_sections(str(path), path.stat().st_mtime_ns)
+    found = sections.get(section, [])
+    if len(found) == 1 and found[0][0] == 1:  # SHT_PROGBITS
+        _, offset, size = found[0]
+        return data[offset : offset + size]
+    with tempfile.TemporaryDirectory(prefix="fates-section-") as directory:
+        binary = Path(directory) / "section.bin"
+        subprocess.run(
+            [objcopy, "-O", "binary", "-j", section, str(path), str(binary)],
+            check=True,
+            capture_output=True,
+            text=True,
+        )
+        return binary.read_bytes()
 
 
 def defined_functions(objdump: str, object_path: Path) -> list[int]:
@@ -247,15 +330,9 @@ def text_and_relocations(
                 (int(match.group(1), 16), match.group(2), match.group(3))
             )
 
-    with tempfile.TemporaryDirectory(prefix="fates-probe-text-") as directory:
-        binary = Path(directory) / "text.bin"
-        subprocess.run(
-            [objcopy, "-O", "binary", "-j", ".text", str(object_path), str(binary)],
-            check=True,
-            capture_output=True,
-            text=True,
-        )
-        return binary.read_bytes(), relocations
+    return section_contents(objcopy, object_path, ".text"), relocations
+
+
 def relocations_for_section(
     objdump: str, object_path: Path, section: str
 ) -> list[tuple[int, str, str]]:
@@ -297,13 +374,6 @@ def region_name(unit: dict[str, Any], function: dict[str, Any]) -> str:
     if len(list(unit.get("functions", []))) == 1:
         return f"ER_{slug}"
     return f"ER_{slug}_{function_index(unit, function)}"
-
-
-def section_bin_name(unit: dict[str, Any], function: dict[str, Any]) -> str:
-    slug = str(unit.get("slug", unit["name"]))
-    if len(list(unit.get("functions", []))) == 1:
-        return f"{slug}.bin"
-    return f"{slug}_{function_index(unit, function)}.bin"
 
 
 def write_symbol_slice(
@@ -850,15 +920,9 @@ def section_bytes(
     headers = objdump_text(objdump, "-h", object_path)
     if not re.search(rf"\s{re.escape(section)}\s+[0-9A-Fa-f]+", headers):
         return None
-    with tempfile.TemporaryDirectory(prefix="fates-section-") as directory:
-        binary = Path(directory) / "section.bin"
-        subprocess.run(
-            [objcopy, "-O", "binary", "-j", section, str(object_path), str(binary)],
-            check=True,
-            capture_output=True,
-            text=True,
-        )
-        return binary.read_bytes()
+    return section_contents(objcopy, object_path, section)
+
+
 def section_size(objdump: str, object_path: Path, section: str) -> int | None:
     headers = objdump_text(objdump, "-h", object_path)
     match = re.search(
@@ -921,15 +985,29 @@ def retail_names(path: Path) -> dict[int, set[str]]:
     return names
 
 
+_demangled: dict[str, str] = {}
+
+
+def preload_demangled_names(symbols: set[str]) -> None:
+    """Demangle many symbols in one c++filt run."""
+    wanted = sorted(symbols - _demangled.keys())
+    if not wanted:
+        return
+    lines = subprocess.run(
+        [tool("arm-none-eabi-c++filt")],
+        input="\n".join(wanted) + "\n",
+        check=True,
+        capture_output=True,
+        text=True,
+    ).stdout.splitlines()
+    if len(lines) != len(wanted):
+        raise RuntimeError("c++filt did not return one name per symbol")
+    _demangled.update(zip(wanted, lines))
+
+
 def demangled_name(symbol: str) -> str:
-    return qualified_name(
-        subprocess.run(
-            [tool("arm-none-eabi-c++filt"), symbol],
-            check=True,
-            capture_output=True,
-            text=True,
-        ).stdout
-    )
+    preload_demangled_names({symbol})
+    return qualified_name(_demangled[symbol])
 
 
 def retail_external_symbol_addresses(
@@ -1871,6 +1949,7 @@ def main() -> int:
 
     objdump = tool("arm-none-eabi-objdump")
     objcopy = tool("arm-none-eabi-objcopy")
+    preload_listings(objdump, [object_path for _, _, object_path in implemented])
     if args.dry_run:
         return dry_run_report(implemented, objects, objdump, objcopy)
 
@@ -1881,6 +1960,14 @@ def main() -> int:
     implemented = export_unwritten_locals(implemented, work_dir, objdump, objcopy)
     prepared = prepare_objects(
         implemented, objects, work_dir, assembler, objcopy, objdump, code, layout
+    )
+    preload_listings(objdump, [object_path for _, _, object_path in prepared])
+    preload_demangled_names(
+        {
+            name
+            for object_path in {path for _, _, path in prepared}
+            for name in undefined_symbol_kinds(objdump, object_path)
+        }
     )
     names_path = resolve(args.retail_names)
     elided: set[int] = set()
@@ -2029,23 +2116,7 @@ def main() -> int:
             retail_offset = image_file_offset(layout, address, size)
         except ValueError:
             continue
-        section_path = work_dir / f"{region}.bin"
-        subprocess.run(
-            [
-                objcopy,
-                "-O",
-                "binary",
-                "-j",
-                region,
-                relative_to_root(output),
-                relative_to_root(section_path),
-            ],
-            check=True,
-            cwd=ROOT,
-            capture_output=True,
-            text=True,
-        )
-        actual = section_path.read_bytes()
+        actual = section_contents(objcopy, output, region)
         expected = code[retail_offset : retail_offset + size]
         if actual != expected:
             detail = (
@@ -2059,23 +2130,7 @@ def main() -> int:
             raise ValueError(f"canonical link differs for {detail}")
     for unit, function, _ in prepared:
         region = region_name(unit, function)
-        section_path = work_dir / section_bin_name(unit, function)
-        subprocess.run(
-            [
-                objcopy,
-                "-O",
-                "binary",
-                "-j",
-                region,
-                relative_to_root(output),
-                relative_to_root(section_path),
-            ],
-            check=True,
-            cwd=ROOT,
-            capture_output=True,
-            text=True,
-        )
-        actual = section_path.read_bytes()
+        actual = section_contents(objcopy, output, region)
         address = int(function["address"], 0)
         offset = address - text_address
         size = len(actual)
