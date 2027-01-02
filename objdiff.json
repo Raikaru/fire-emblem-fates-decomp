@@ -1404,6 +1404,15 @@
       "base_path": "build/tu-base/BasicMenu_Close.o"
     },
     {
+      "name": "BasicMenu_CursorInstant",
+      "target_path": "build/tu-targets/BasicMenu_CursorInstant.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/BasicMenu_CursorInstant.o"
+    },
+    {
       "name": "BasicMenu_CustomCall",
       "target_path": "build/tu-targets/BasicMenu_CustomCall.o",
       "metadata": {
@@ -1503,6 +1512,24 @@
       "base_path": "build/tu-base/BasicMenu_KeyCall.o"
     },
     {
+      "name": "BasicMenu_KeyDown",
+      "target_path": "build/tu-targets/BasicMenu_KeyDown.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/BasicMenu_KeyDown.o"
+    },
+    {
+      "name": "BasicMenu_KeyUp",
+      "target_path": "build/tu-targets/BasicMenu_KeyUp.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/BasicMenu_KeyUp.o"
+    },
+    {
       "name": "BasicMenu_LCall",
       "target_path": "build/tu-targets/BasicMenu_LCall.o",
       "metadata": {
@@ -1519,6 +1546,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/BasicMenu_Pose.o"
+    },
+    {
+      "name": "BasicMenu_PoseXY",
+      "target_path": "build/tu-targets/BasicMenu_PoseXY.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/BasicMenu_PoseXY.o"
     },
     {
       "name": "BasicMenu_RCall",
@@ -9495,6 +9531,15 @@
       "base_path": "build/tu-base/PrizeViewerItem_GetName.o"
     },
     {
+      "name": "ProcAcceShop_ClerkLeave",
+      "target_path": "build/tu-targets/ProcAcceShop_ClerkLeave.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcAcceShop_ClerkLeave.o"
+    },
+    {
       "name": "ProcAcceShop_CreateCounterScene",
       "target_path": "build/tu-targets/ProcAcceShop_CreateCounterScene.o",
       "metadata": {
@@ -9513,6 +9558,15 @@
       "base_path": "build/tu-base/ProcAcceShop_CreateCounterScene_Back.o"
     },
     {
+      "name": "ProcAcceShop_CreateOtherMess",
+      "target_path": "build/tu-targets/ProcAcceShop_CreateOtherMess.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcAcceShop_CreateOtherMess.o"
+    },
+    {
       "name": "ProcAcceShop_CreateViewCounterScene",
       "target_path": "build/tu-targets/ProcAcceShop_CreateViewCounterScene.o",
       "metadata": {
@@ -9520,6 +9574,51 @@
         "complete": false
       },
       "base_path": "build/tu-base/ProcAcceShop_CreateViewCounterScene.o"
+    },
+    {
+      "name": "ProcAcceShop_DeleteWearUnit",
+      "target_path": "build/tu-targets/ProcAcceShop_DeleteWearUnit.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcAcceShop_DeleteWearUnit.o"
+    },
+    {
+      "name": "ProcAcceShop_ExitCounterScene",
+      "target_path": "build/tu-targets/ProcAcceShop_ExitCounterScene.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcAcceShop_ExitCounterScene.o"
+    },
+    {
+      "name": "ProcAcceShop_HideFrameManager",
+      "target_path": "build/tu-targets/ProcAcceShop_HideFrameManager.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcAcceShop_HideFrameManager.o"
+    },
+    {
+      "name": "ProcAcceShop_Initialize",
+      "target_path": "build/tu-targets/ProcAcceShop_Initialize.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcAcceShop_Initialize.o"
+    },
+    {
+      "name": "ProcAcceShop_LoadUnitModel",
+      "target_path": "build/tu-targets/ProcAcceShop_LoadUnitModel.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcAcceShop_LoadUnitModel.o"
     },
     {
       "name": "ProcAcceShop_MyRoomSwimAccePresent",
@@ -9547,6 +9646,24 @@
         "complete": false
       },
       "base_path": "build/tu-base/ProcAcceShop_ResetHelpItem.o"
+    },
+    {
+      "name": "ProcAcceShop_ResetPartsMenuParam",
+      "target_path": "build/tu-targets/ProcAcceShop_ResetPartsMenuParam.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcAcceShop_ResetPartsMenuParam.o"
+    },
+    {
+      "name": "ProcAcceShop_ResetPreview",
+      "target_path": "build/tu-targets/ProcAcceShop_ResetPreview.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcAcceShop_ResetPreview.o"
     },
     {
       "name": "ProcAcceShop_ResetUnitMenuParam",
@@ -9630,6 +9747,69 @@
       "base_path": "build/tu-base/ProcDelaySound_DeleteAll.o"
     },
     {
+      "name": "ProcDining_AgreeClerk",
+      "target_path": "build/tu-targets/ProcDining_AgreeClerk.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcDining_AgreeClerk.o"
+    },
+    {
+      "name": "ProcDining_Cooking4",
+      "target_path": "build/tu-targets/ProcDining_Cooking4.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcDining_Cooking4.o"
+    },
+    {
+      "name": "ProcDining_ExitCounterScene",
+      "target_path": "build/tu-targets/ProcDining_ExitCounterScene.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcDining_ExitCounterScene.o"
+    },
+    {
+      "name": "ProcDining_GetClerkMessId",
+      "target_path": "build/tu-targets/ProcDining_GetClerkMessId.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcDining_GetClerkMessId.o"
+    },
+    {
+      "name": "ProcDining_GoodbyClerk",
+      "target_path": "build/tu-targets/ProcDining_GoodbyClerk.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcDining_GoodbyClerk.o"
+    },
+    {
+      "name": "ProcDining_InitCounterSeq",
+      "target_path": "build/tu-targets/ProcDining_InitCounterSeq.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcDining_InitCounterSeq.o"
+    },
+    {
+      "name": "ProcDining_InitFoodMenuSeq",
+      "target_path": "build/tu-targets/ProcDining_InitFoodMenuSeq.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcDining_InitFoodMenuSeq.o"
+    },
+    {
       "name": "ProcDining_Meal3",
       "target_path": "build/tu-targets/ProcDining_Meal3.o",
       "metadata": {
@@ -9648,6 +9828,33 @@
       "base_path": "build/tu-base/ProcDining_Meal4.o"
     },
     {
+      "name": "ProcDining_MealResult1",
+      "target_path": "build/tu-targets/ProcDining_MealResult1.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcDining_MealResult1.o"
+    },
+    {
+      "name": "ProcDining_MealResult2",
+      "target_path": "build/tu-targets/ProcDining_MealResult2.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcDining_MealResult2.o"
+    },
+    {
+      "name": "ProcDining_MealResult3",
+      "target_path": "build/tu-targets/ProcDining_MealResult3.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcDining_MealResult3.o"
+    },
+    {
       "name": "ProcDining_NoMeal",
       "target_path": "build/tu-targets/ProcDining_NoMeal.o",
       "metadata": {
@@ -9655,6 +9862,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/ProcDining_NoMeal.o"
+    },
+    {
+      "name": "ProcDining_Persistent",
+      "target_path": "build/tu-targets/ProcDining_Persistent.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcDining_Persistent.o"
     },
     {
       "name": "ProcDining_SetupExitCounterScene",
@@ -11799,6 +12015,15 @@
       "base_path": "build/tu-base/TalkLog_GetMaxLines.o"
     },
     {
+      "name": "TalkString_AddLetter",
+      "target_path": "build/tu-targets/TalkString_AddLetter.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/TalkString_AddLetter.o"
+    },
+    {
       "name": "TalkString_Destructor",
       "target_path": "build/tu-targets/TalkString_Destructor.o",
       "metadata": {
@@ -11806,6 +12031,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/TalkString_Destructor.o"
+    },
+    {
+      "name": "TalkString_GetWidth",
+      "target_path": "build/tu-targets/TalkString_GetWidth.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/TalkString_GetWidth.o"
     },
     {
       "name": "TalkUtil_MovableObject_GetPosition",
@@ -11851,6 +12085,51 @@
         "complete": false
       },
       "base_path": "build/tu-base/TalkWindowDrawer_DrawWindowShopBuyD.o"
+    },
+    {
+      "name": "TalkWindow_AddLetter",
+      "target_path": "build/tu-targets/TalkWindow_AddLetter.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/TalkWindow_AddLetter.o"
+    },
+    {
+      "name": "TalkWindow_FadeOutFaceInSkip",
+      "target_path": "build/tu-targets/TalkWindow_FadeOutFaceInSkip.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/TalkWindow_FadeOutFaceInSkip.o"
+    },
+    {
+      "name": "TalkWindow_GetSideType",
+      "target_path": "build/tu-targets/TalkWindow_GetSideType.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/TalkWindow_GetSideType.o"
+    },
+    {
+      "name": "TalkWindow_ResetStrings",
+      "target_path": "build/tu-targets/TalkWindow_ResetStrings.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/TalkWindow_ResetStrings.o"
+    },
+    {
+      "name": "TalkWindow_ResetSystem",
+      "target_path": "build/tu-targets/TalkWindow_ResetSystem.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/TalkWindow_ResetSystem.o"
     },
     {
       "name": "TalkWindow_SetNamePlateText",
@@ -12420,6 +12699,51 @@
       "base_path": "build/tu-base/UnitIconCharaMenuItem_GetMenu.o"
     },
     {
+      "name": "UnitIconHandle_Cleanup",
+      "target_path": "build/tu-targets/UnitIconHandle_Cleanup.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/UnitIconHandle_Cleanup.o"
+    },
+    {
+      "name": "UnitIconHandle_GetAnimData",
+      "target_path": "build/tu-targets/UnitIconHandle_GetAnimData.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/UnitIconHandle_GetAnimData.o"
+    },
+    {
+      "name": "UnitIconHandle_IsDone",
+      "target_path": "build/tu-targets/UnitIconHandle_IsDone.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/UnitIconHandle_IsDone.o"
+    },
+    {
+      "name": "UnitIconHandle_IsTall",
+      "target_path": "build/tu-targets/UnitIconHandle_IsTall.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/UnitIconHandle_IsTall.o"
+    },
+    {
+      "name": "UnitIconHandle_Setup",
+      "target_path": "build/tu-targets/UnitIconHandle_Setup.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/UnitIconHandle_Setup.o"
+    },
+    {
       "name": "UnitIconInstance_OnEnd",
       "target_path": "build/tu-targets/UnitIconInstance_OnEnd.o",
       "metadata": {
@@ -12456,6 +12780,15 @@
       "base_path": "build/tu-base/UnitIcon_DrawCallback_Destructor.o"
     },
     {
+      "name": "UnitIcon_GetActive",
+      "target_path": "build/tu-targets/UnitIcon_GetActive.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/UnitIcon_GetActive.o"
+    },
+    {
       "name": "UnitIcon_GetForceColor",
       "target_path": "build/tu-targets/UnitIcon_GetForceColor.o",
       "metadata": {
@@ -12465,6 +12798,24 @@
       "base_path": "build/tu-base/UnitIcon_GetForceColor.o"
     },
     {
+      "name": "UnitIcon_GetMoveAnimeDirection",
+      "target_path": "build/tu-targets/UnitIcon_GetMoveAnimeDirection.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/UnitIcon_GetMoveAnimeDirection.o"
+    },
+    {
+      "name": "UnitIcon_GetRotDir",
+      "target_path": "build/tu-targets/UnitIcon_GetRotDir.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/UnitIcon_GetRotDir.o"
+    },
+    {
       "name": "UnitIcon_GetWidth",
       "target_path": "build/tu-targets/UnitIcon_GetWidth.o",
       "metadata": {
@@ -12472,6 +12823,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/UnitIcon_GetWidth.o"
+    },
+    {
+      "name": "UnitIcon_SetAnimeProgress",
+      "target_path": "build/tu-targets/UnitIcon_SetAnimeProgress.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/UnitIcon_SetAnimeProgress.o"
     },
     {
       "name": "UnitListMenu_GetResult",
@@ -12834,6 +13194,15 @@
       "base_path": "build/tu-base/Unit_GetFamilyChild.o"
     },
     {
+      "name": "Unit_GetForceAbsentType",
+      "target_path": "build/tu-targets/Unit_GetForceAbsentType.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Unit_GetForceAbsentType.o"
+    },
+    {
       "name": "Unit_GetHasEquipSkillNum",
       "target_path": "build/tu-targets/Unit_GetHasEquipSkillNum.o",
       "metadata": {
@@ -12850,6 +13219,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/Unit_GetHasItemNum.o"
+    },
+    {
+      "name": "Unit_GetLimit",
+      "target_path": "build/tu-targets/Unit_GetLimit.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Unit_GetLimit.o"
     },
     {
       "name": "Unit_GetLimitLevel",
@@ -12886,6 +13264,33 @@
         "complete": false
       },
       "base_path": "build/tu-base/Unit_IsInvisible.o"
+    },
+    {
+      "name": "Unit_IsItemSkillCanEquip",
+      "target_path": "build/tu-targets/Unit_IsItemSkillCanEquip.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Unit_IsItemSkillCanEquip.o"
+    },
+    {
+      "name": "Unit_ItemAdd",
+      "target_path": "build/tu-targets/Unit_ItemAdd.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Unit_ItemAdd.o"
+    },
+    {
+      "name": "Unit_ItemMove",
+      "target_path": "build/tu-targets/Unit_ItemMove.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Unit_ItemMove.o"
     },
     {
       "name": "Unit_ItemPutOffAll",
@@ -32434,6 +32839,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/unit_Identifier_IsValid.o"
+    },
+    {
+      "name": "unit/Item_Assignment",
+      "target_path": "build/tu-targets/unit_Item_Assignment.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/unit_Item_Assignment.o"
     },
     {
       "name": "unit/Item_Clear",
