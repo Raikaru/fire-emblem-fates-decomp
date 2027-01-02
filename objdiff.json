@@ -18,6 +18,33 @@
   ],
   "units": [
     {
+      "name": "AABB_Add",
+      "target_path": "build/tu-targets/AABB_Add.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/AABB_Add.o"
+    },
+    {
+      "name": "AABB_Add_2",
+      "target_path": "build/tu-targets/AABB_Add_2.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/AABB_Add_2.o"
+    },
+    {
+      "name": "AABB_Expand_2",
+      "target_path": "build/tu-targets/AABB_Expand_2.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/AABB_Expand_2.o"
+    },
+    {
       "name": "AABB_GetSqRadius",
       "target_path": "build/tu-targets/AABB_GetSqRadius.o",
       "metadata": {
@@ -34,6 +61,33 @@
         "complete": false
       },
       "base_path": "build/tu-base/AABB_Reset.o"
+    },
+    {
+      "name": "AABB_Scaling",
+      "target_path": "build/tu-targets/AABB_Scaling.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/AABB_Scaling.o"
+    },
+    {
+      "name": "AABB_Setup_2",
+      "target_path": "build/tu-targets/AABB_Setup_2.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/AABB_Setup_2.o"
+    },
+    {
+      "name": "AABB_Square",
+      "target_path": "build/tu-targets/AABB_Square.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/AABB_Square.o"
     },
     {
       "name": "AICannon_GetExclusive",
@@ -2178,6 +2232,15 @@
       "base_path": "build/tu-base/CameraButtonProc_Persistent.o"
     },
     {
+      "name": "CameraParam_CopyParam",
+      "target_path": "build/tu-targets/CameraParam_CopyParam.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/CameraParam_CopyParam.o"
+    },
+    {
       "name": "CameraParam_Destructor",
       "target_path": "build/tu-targets/CameraParam_Destructor.o",
       "metadata": {
@@ -2185,6 +2248,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/CameraParam_Destructor.o"
+    },
+    {
+      "name": "CameraParam_GetFovyDeg",
+      "target_path": "build/tu-targets/CameraParam_GetFovyDeg.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/CameraParam_GetFovyDeg.o"
     },
     {
       "name": "CameraParam_SetFovyDeg",
@@ -6174,6 +6246,15 @@
       "base_path": "build/tu-base/ICamera_GetRotateDeg.o"
     },
     {
+      "name": "ICamera_GetSqDist",
+      "target_path": "build/tu-targets/ICamera_GetSqDist.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ICamera_GetSqDist.o"
+    },
+    {
       "name": "ICamera_GetViewProj",
       "target_path": "build/tu-targets/ICamera_GetViewProj.o",
       "metadata": {
@@ -9081,6 +9162,24 @@
       "base_path": "build/tu-base/ProcGameInfo_SetMapActive.o"
     },
     {
+      "name": "ProcInst_Constructor",
+      "target_path": "build/tu-targets/ProcInst_Constructor.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcInst_Constructor.o"
+    },
+    {
+      "name": "ProcInst_Delete",
+      "target_path": "build/tu-targets/ProcInst_Delete.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcInst_Delete.o"
+    },
+    {
       "name": "ProcInst_Destructor",
       "target_path": "build/tu-targets/ProcInst_Destructor.o",
       "metadata": {
@@ -9099,6 +9198,33 @@
       "base_path": "build/tu-base/ProcInst_Dispose.o"
     },
     {
+      "name": "ProcInst_Jump",
+      "target_path": "build/tu-targets/ProcInst_Jump.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcInst_Jump.o"
+    },
+    {
+      "name": "ProcInst_JumpImm",
+      "target_path": "build/tu-targets/ProcInst_JumpImm.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcInst_JumpImm.o"
+    },
+    {
+      "name": "ProcInst_MarkingDeath",
+      "target_path": "build/tu-targets/ProcInst_MarkingDeath.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcInst_MarkingDeath.o"
+    },
+    {
       "name": "ProcInst_Next",
       "target_path": "build/tu-targets/ProcInst_Next.o",
       "metadata": {
@@ -9108,6 +9234,15 @@
       "base_path": "build/tu-base/ProcInst_Next.o"
     },
     {
+      "name": "ProcInst_NextImm",
+      "target_path": "build/tu-targets/ProcInst_NextImm.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcInst_NextImm.o"
+    },
+    {
       "name": "ProcInst_Persistent",
       "target_path": "build/tu-targets/ProcInst_Persistent.o",
       "metadata": {
@@ -9115,6 +9250,24 @@
         "complete": false
       },
       "base_path": "build/tu-base/ProcInst_Persistent.o"
+    },
+    {
+      "name": "ProcInst_RecursivePersistentTask",
+      "target_path": "build/tu-targets/ProcInst_RecursivePersistentTask.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcInst_RecursivePersistentTask.o"
+    },
+    {
+      "name": "ProcInst_RecursiveTick",
+      "target_path": "build/tu-targets/ProcInst_RecursiveTick.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcInst_RecursiveTick.o"
     },
     {
       "name": "ProcInst_Tick",
@@ -9342,6 +9495,51 @@
       "base_path": "build/tu-base/ProcMyRoom_ResumeVolume.o"
     },
     {
+      "name": "ProcMyRoom_SetupEndMarrigeCounterScene",
+      "target_path": "build/tu-targets/ProcMyRoom_SetupEndMarrigeCounterScene.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcMyRoom_SetupEndMarrigeCounterScene.o"
+    },
+    {
+      "name": "ProcMyRoom_SetupEndNormalCounterScene",
+      "target_path": "build/tu-targets/ProcMyRoom_SetupEndNormalCounterScene.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcMyRoom_SetupEndNormalCounterScene.o"
+    },
+    {
+      "name": "ProcMyRoom_SetupEndSleepCounterScene",
+      "target_path": "build/tu-targets/ProcMyRoom_SetupEndSleepCounterScene.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcMyRoom_SetupEndSleepCounterScene.o"
+    },
+    {
+      "name": "ProcMyRoom_SetupEndSpaCounterScene",
+      "target_path": "build/tu-targets/ProcMyRoom_SetupEndSpaCounterScene.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcMyRoom_SetupEndSpaCounterScene.o"
+    },
+    {
+      "name": "ProcMyRoom_SetupEnterCounterScene",
+      "target_path": "build/tu-targets/ProcMyRoom_SetupEnterCounterScene.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcMyRoom_SetupEnterCounterScene.o"
+    },
+    {
       "name": "ProcMyRoom_SetupExitCounterScene",
       "target_path": "build/tu-targets/ProcMyRoom_SetupExitCounterScene.o",
       "metadata": {
@@ -9349,6 +9547,42 @@
         "complete": false
       },
       "base_path": "build/tu-base/ProcMyRoom_SetupExitCounterScene.o"
+    },
+    {
+      "name": "ProcMyRoom_SetupPresentCounterScene",
+      "target_path": "build/tu-targets/ProcMyRoom_SetupPresentCounterScene.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcMyRoom_SetupPresentCounterScene.o"
+    },
+    {
+      "name": "ProcMyRoom_SetupSleepCounterScene",
+      "target_path": "build/tu-targets/ProcMyRoom_SetupSleepCounterScene.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcMyRoom_SetupSleepCounterScene.o"
+    },
+    {
+      "name": "ProcMyRoom_SetupSpaCounterScene",
+      "target_path": "build/tu-targets/ProcMyRoom_SetupSpaCounterScene.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcMyRoom_SetupSpaCounterScene.o"
+    },
+    {
+      "name": "ProcMyRoom_SetupVisitCounterScene",
+      "target_path": "build/tu-targets/ProcMyRoom_SetupVisitCounterScene.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcMyRoom_SetupVisitCounterScene.o"
     },
     {
       "name": "ProcMyRoom_SleepScene",
