@@ -11331,6 +11331,15 @@
       "base_path": "build/tu-base/TalkLog_GetMaxLines.o"
     },
     {
+      "name": "TalkString_AddLetter",
+      "target_path": "build/tu-targets/TalkString_AddLetter.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/TalkString_AddLetter.o"
+    },
+    {
       "name": "TalkString_Destructor",
       "target_path": "build/tu-targets/TalkString_Destructor.o",
       "metadata": {
@@ -11338,6 +11347,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/TalkString_Destructor.o"
+    },
+    {
+      "name": "TalkString_GetWidth",
+      "target_path": "build/tu-targets/TalkString_GetWidth.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/TalkString_GetWidth.o"
     },
     {
       "name": "TalkUtil_MovableObject_GetPosition",
@@ -11383,6 +11401,51 @@
         "complete": false
       },
       "base_path": "build/tu-base/TalkWindowDrawer_DrawWindowShopBuyD.o"
+    },
+    {
+      "name": "TalkWindow_AddLetter",
+      "target_path": "build/tu-targets/TalkWindow_AddLetter.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/TalkWindow_AddLetter.o"
+    },
+    {
+      "name": "TalkWindow_FadeOutFaceInSkip",
+      "target_path": "build/tu-targets/TalkWindow_FadeOutFaceInSkip.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/TalkWindow_FadeOutFaceInSkip.o"
+    },
+    {
+      "name": "TalkWindow_GetSideType",
+      "target_path": "build/tu-targets/TalkWindow_GetSideType.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/TalkWindow_GetSideType.o"
+    },
+    {
+      "name": "TalkWindow_ResetStrings",
+      "target_path": "build/tu-targets/TalkWindow_ResetStrings.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/TalkWindow_ResetStrings.o"
+    },
+    {
+      "name": "TalkWindow_ResetSystem",
+      "target_path": "build/tu-targets/TalkWindow_ResetSystem.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/TalkWindow_ResetSystem.o"
     },
     {
       "name": "TalkWindow_SetNamePlateText",

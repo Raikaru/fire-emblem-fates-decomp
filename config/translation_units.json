@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 3632,
-  "translation_unit_count": 4499,
+  "implemented_function_count": 3639,
+  "translation_unit_count": 4506,
   "translation_units": [
     {
       "name": "AABB_Add",
@@ -27859,6 +27859,32 @@
       "function_count": 1
     },
     {
+      "name": "TalkString_AddLetter",
+      "slug": "TalkString_AddLetter",
+      "state": "implemented",
+      "source": "src/TalkString_AddLetter.cpp",
+      "headers": [
+        "include/TalkWindow.h",
+        "include/TalkString.h",
+        "include/Color8.h",
+        "include/nn_math_VEC3.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0018E3AC",
+          "source_name": "TalkString::AddLetter",
+          "reference_label": "fn_0018E3AC",
+          "cxx_symbol": "_ZN10TalkString9AddLetterEw",
+          "retail_name": "TalkString::AddLetter(wchar_t)",
+          "address": "0x0018E3AC",
+          "size": 44,
+          "reference_assembly": "asm/retail/fn_0018E3AC.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "TalkString_Destructor",
       "slug": "TalkString_Destructor",
       "state": "implemented",
@@ -27876,6 +27902,32 @@
           "reference_assembly": "asm/retail/fn_0018E428.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "TalkString_GetWidth",
+      "slug": "TalkString_GetWidth",
+      "state": "implemented",
+      "source": "src/TalkString_GetWidth.cpp",
+      "headers": [
+        "include/TalkWindow.h",
+        "include/TalkString.h",
+        "include/Color8.h",
+        "include/nn_math_VEC3.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0018E380",
+          "source_name": "TalkString::GetWidth",
+          "reference_label": "fn_0018E380",
+          "cxx_symbol": "_ZN10TalkString8GetWidthEv",
+          "retail_name": "TalkString::GetWidth(void)",
+          "address": "0x0018E380",
+          "size": 44,
+          "reference_assembly": "asm/retail/fn_0018E380.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -27989,11 +28041,144 @@
       "function_count": 1
     },
     {
+      "name": "TalkWindow_AddLetter",
+      "slug": "TalkWindow_AddLetter",
+      "state": "implemented",
+      "source": "src/TalkWindow_AddLetter.cpp",
+      "headers": [
+        "include/TalkWindow.h",
+        "include/TalkString.h",
+        "include/Color8.h",
+        "include/nn_math_VEC3.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0018FD84",
+          "source_name": "TalkWindow::AddLetter",
+          "reference_label": "fn_0018FD84",
+          "cxx_symbol": "_ZN10TalkWindow9AddLetterEPKw",
+          "retail_name": "TalkWindow::AddLetter(const wchar_t*)",
+          "address": "0x0018FD84",
+          "size": 76,
+          "reference_assembly": "asm/retail/fn_0018FD84.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "TalkWindow_FadeOutFaceInSkip",
+      "slug": "TalkWindow_FadeOutFaceInSkip",
+      "state": "implemented",
+      "source": "src/TalkWindow_FadeOutFaceInSkip.cpp",
+      "headers": [
+        "include/TalkWindow.h",
+        "include/TalkString.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0018F394",
+          "source_name": "TalkWindow::FadeOutFaceInSkip",
+          "reference_label": "fn_0018F394",
+          "cxx_symbol": "_ZN10TalkWindow17FadeOutFaceInSkipEP15ProcTalkManager",
+          "retail_name": "TalkWindow::FadeOutFaceInSkip(ProcTalkManager*)",
+          "address": "0x0018F394",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_0018F394.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "TalkWindow_GetSideType",
+      "slug": "TalkWindow_GetSideType",
+      "state": "implemented",
+      "source": "src/TalkWindow_GetSideType.cpp",
+      "headers": [
+        "include/TalkWindow.h",
+        "include/TalkString.h",
+        "include/Color8.h",
+        "include/nn_math_VEC3.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00507954",
+          "source_name": "TalkWindow::GetSideType",
+          "reference_label": "fn_00507954",
+          "cxx_symbol": "_ZNK10TalkWindow11GetSideTypeEv",
+          "retail_name": "TalkWindow::GetSideType(void) const",
+          "address": "0x00507954",
+          "size": 132,
+          "reference_assembly": "asm/retail/fn_00507954.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "TalkWindow_ResetStrings",
+      "slug": "TalkWindow_ResetStrings",
+      "state": "implemented",
+      "source": "src/TalkWindow_ResetStrings.cpp",
+      "headers": [
+        "include/TalkWindow.h",
+        "include/TalkString.h",
+        "include/Color8.h",
+        "include/nn_math_VEC3.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0018EB40",
+          "source_name": "TalkWindow::ResetStrings",
+          "reference_label": "fn_0018EB40",
+          "cxx_symbol": "_ZN10TalkWindow12ResetStringsEv",
+          "retail_name": "TalkWindow::ResetStrings(void)",
+          "address": "0x0018EB40",
+          "size": 72,
+          "reference_assembly": "asm/retail/fn_0018EB40.s"
+        }
+      ],
+      "flags": "-O3 -Ospace --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "TalkWindow_ResetSystem",
+      "slug": "TalkWindow_ResetSystem",
+      "state": "implemented",
+      "source": "src/TalkWindow_ResetSystem.cpp",
+      "headers": [
+        "include/TalkWindow.h",
+        "include/TalkString.h",
+        "include/Color8.h",
+        "include/nn_math_VEC3.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0018EAF4",
+          "source_name": "TalkWindow::ResetSystem",
+          "reference_label": "fn_0018EAF4",
+          "cxx_symbol": "_ZN10TalkWindow11ResetSystemEv",
+          "retail_name": "TalkWindow::ResetSystem(void)",
+          "address": "0x0018EAF4",
+          "size": 76,
+          "reference_assembly": "asm/retail/fn_0018EAF4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "TalkWindow_SetNamePlateText",
       "slug": "TalkWindow_SetNamePlateText",
       "state": "implemented",
       "source": "src/TalkWindow_SetNamePlateText.cpp",
-      "headers": [],
+      "headers": [
+        "include/TalkWindow.h",
+        "include/TalkString.h",
+        "include/Color8.h",
+        "include/nn_math_VEC3.h"
+      ],
       "functions": [
         {
           "label": "fn_0018F378",
@@ -91073,11 +91258,9 @@
       "name": "TalkString",
       "slug": "TalkString",
       "state": "inventory",
-      "function_count": 5,
+      "function_count": 3,
       "function_labels": [
         "fn_0018E308",
-        "fn_0018E380",
-        "fn_0018E3AC",
         "fn_0018E3D8",
         "fn_004F23E4"
       ]
@@ -91142,7 +91325,7 @@
       "name": "TalkWindow",
       "slug": "TalkWindow",
       "state": "inventory",
-      "function_count": 32,
+      "function_count": 27,
       "function_labels": [
         "fn_0018E458",
         "fn_0018E564",
@@ -91150,15 +91333,12 @@
         "fn_0018E6E0",
         "fn_0018E898",
         "fn_0018EA24",
-        "fn_0018EAF4",
-        "fn_0018EB40",
         "fn_0018EB88",
         "fn_0018ED24",
         "fn_0018EF58",
         "fn_0018F0DC",
         "fn_0018F2F4",
         "fn_0018F338",
-        "fn_0018F394",
         "fn_0018F3BC",
         "fn_0018F6C8",
         "fn_0018FAD0",
@@ -91166,14 +91346,12 @@
         "fn_0018FBF0",
         "fn_0018FC10",
         "fn_0018FD40",
-        "fn_0018FD84",
         "fn_0018FDD0",
         "fn_0018FED0",
         "fn_0018FFC8",
         "fn_00190168",
         "fn_003CF9B4",
         "fn_004F3008",
-        "fn_00507954",
         "fn_005079D8",
         "fn_00507A54"
       ]
