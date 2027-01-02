@@ -23,7 +23,9 @@ The linker also swaps a call to an empty function for a `nop`, and a call to a o
 
 ## Start-up code of each source file
 
-`src/files/` holds the global data of the game's own source files. For every file with globals, the compiler makes a function that builds them when the game starts, and names it after the file: `__sti___10_AIData_cpp` comes from `AIData.cpp`. That makes these files the best evidence we have of how the original source was split up. The functions of each file still live in their own folders for now.
+`src/files/` holds the global data of the game's own source files. For every file with globals, the compiler makes a function that builds them when the game starts, and names it after the file: `__sti___10_AIData_cpp` comes from `AIData.cpp`. That makes these files the best evidence we have of how the original source was split up. Most functions still live in their own folders for now. Once we know which file a function came from, it can move here: `EventCommand.cpp` already holds some of its functions next to its global data.
+
+Functions from one file share its data, so the order of the data they use only comes out right when they are compiled together. Use these flags for new work in `src/files/`: `-O3 -Otime --split_sections`. They match large game functions that `-O2` does not, and `--split_sections` gives every function its own constant pool, as in the game.
 
 Nearly all of them start with the same twelve colours from `GameColors.h`. Many also hold process scripts: lists of steps that a menu or scene runs through, written with the `PROC_` macros in `ProcInst.h`. The step names are ours, based on what `ProcInst::RecursiveTick` does with each number.
 

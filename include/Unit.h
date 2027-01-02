@@ -20,6 +20,12 @@ struct Actor;
 namespace unit {
 struct Edit;
 struct Family;
+
+namespace detail {
+struct EnhanceDefinition {
+    enum Type { TYPE_0 = 0 };
+};
+}
 }
 
 // The one definition of Unit. Offsets and types come from retail: mainly the
@@ -104,6 +110,7 @@ struct Unit {
     void ItemTakeOff(int index);
     map::Actor *ReplaceActor(map::Actor *newActor);
     void SetPlayerBelong(void);
+    void UpdateClone(void);
     void UpdateCloneHP(void);
 
     int CanKeyDoor(void) const;
@@ -117,8 +124,10 @@ struct Unit {
     int GetLimitLevel(void) const;
     Person *GetMarrigePerson(void) const;
     const char *GetMarrigePid(void) const;
+    int GetMHPImpl(bool, bool, unit::detail::EnhanceDefinition::Type) const;
     int GetShowLevel(void) const;
     bool IsDontAttack(const Unit *unit, bool check) const;
+    bool IsEquipSkill(short index) const;
     bool IsInvisible(void) const;
 };
 

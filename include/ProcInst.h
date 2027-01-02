@@ -160,6 +160,7 @@ struct ProcInst {
     void Jump(int label);
     void WaitFrame(int frames);
     void WaitMSec(int msec);
+    ProcInst *Create(const char *name, bool flag, ProcInst *parent);
     void Delete(void);
     void MarkingDeath(bool self);
     ProcInst *FindNext(bool children);

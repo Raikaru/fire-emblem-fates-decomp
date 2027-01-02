@@ -13,7 +13,7 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 3422,
+  "implemented_function_count": 3426,
   "translation_unit_count": 4317,
   "translation_units": [
     {
@@ -38496,13 +38496,67 @@
       "state": "implemented",
       "source": "src/files/EventCommand.cpp",
       "headers": [
+        "include/event_InitializeCommand.h",
         "include/GameColors.h",
         "include/GameSoundArchive.h",
         "include/StructData.h",
         "include/GameSkipSequenceHelper.h",
-        "include/ProcInst.h"
+        "include/EquipSkill.h",
+        "include/Force.h",
+        "include/ProcInst.h",
+        "include/Random.h",
+        "include/Terrain.h",
+        "include/TexFile.h",
+        "include/Unit.h",
+        "include/cmvm.h",
+        "include/event_Instance.h",
+        "include/map_Image.h",
+        "include/map_Mind.h",
+        "include/map_SequenceHelper.h",
+        "include/map_Situation.h",
+        "include/std_nothrow.h"
       ],
       "functions": [
+        {
+          "label": "fn_003A9590",
+          "source_name": "anonymous_namespace::RouteBranchEnd(cmvm::CmContext*)",
+          "reference_label": "anonymous_namespace_RouteBranchEnd",
+          "cxx_symbol": "_ZN19anonymous_namespace14RouteBranchEndEPN4cmvm9CmContextE",
+          "retail_name": "anonymous_namespace::RouteBranchEnd(cmvm::CmContext*)",
+          "address": "0x003A9590",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_003A9590.s"
+        },
+        {
+          "label": "fn_003AB06C",
+          "source_name": "anonymous_namespace::RouteBranchBegin(cmvm::CmContext*)",
+          "reference_label": "anonymous_namespace_RouteBranchBegin",
+          "cxx_symbol": "_ZN19anonymous_namespace16RouteBranchBeginEPN4cmvm9CmContextE",
+          "retail_name": "anonymous_namespace::RouteBranchBegin(cmvm::CmContext*)",
+          "address": "0x003AB06C",
+          "size": 164,
+          "reference_assembly": "asm/retail/fn_003AB06C.s"
+        },
+        {
+          "label": "fn_003AC8D4",
+          "source_name": "anonymous_namespace::GimmickMedicine(cmvm::CmContext*,int,int)",
+          "reference_label": "anonymous_namespace_GimmickMedicine",
+          "cxx_symbol": "_ZN19anonymous_namespace15GimmickMedicineEPN4cmvm9CmContextEii",
+          "retail_name": "anonymous_namespace::GimmickMedicine(cmvm::CmContext*,int,int)",
+          "address": "0x003AC8D4",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_003AC8D4.s"
+        },
+        {
+          "label": "fn_00424968",
+          "source_name": "event::InitializeCommand(void)",
+          "reference_label": "event_InitializeCommand",
+          "cxx_symbol": "_ZN5event17InitializeCommandEv",
+          "retail_name": "event::InitializeCommand(void)",
+          "address": "0x00424968",
+          "size": 39656,
+          "reference_assembly": "asm/retail/fn_00424968.s"
+        },
         {
           "label": "fn_0056FDE0",
           "source_name": "__sti___16_EventCommand_cpp",
@@ -38514,8 +38568,8 @@
           "reference_assembly": "asm/retail/fn_0056FDE0.s"
         }
       ],
-      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
-      "function_count": 1
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 5
     },
     {
       "name": "files/EventInformal",
@@ -88145,7 +88199,7 @@
       "name": "anonymous_namespace",
       "slug": "anonymous_namespace",
       "state": "inventory",
-      "function_count": 1274,
+      "function_count": 1271,
       "function_labels": [
         "fn_001040E8_alias4",
         "fn_00107FE8",
@@ -88475,7 +88529,6 @@
         "fn_003A94A4",
         "fn_003A94E8",
         "fn_003A9524",
-        "fn_003A9590",
         "fn_003A95B8",
         "fn_003A95DC",
         "fn_003A976C",
@@ -88528,7 +88581,6 @@
         "fn_003AAFCC",
         "fn_003AAFDC",
         "fn_003AB024",
-        "fn_003AB06C",
         "fn_003AB110",
         "fn_003AB12C",
         "fn_003AB148",
@@ -88589,7 +88641,6 @@
         "fn_003AC820",
         "fn_003AC838",
         "fn_003AC89C",
-        "fn_003AC8D4",
         "fn_003AC8E4",
         "fn_003ACF6C",
         "fn_003AD024",
@@ -91930,7 +91981,7 @@
       "name": "event",
       "slug": "event",
       "state": "inventory",
-      "function_count": 134,
+      "function_count": 133,
       "function_labels": [
         "fn_00421BDC",
         "fn_00421C00",
@@ -91986,7 +92037,6 @@
         "fn_004248A8",
         "fn_004248C4",
         "fn_00424958",
-        "fn_00424968",
         "fn_0042E450",
         "fn_0042E460",
         "fn_0042E574",

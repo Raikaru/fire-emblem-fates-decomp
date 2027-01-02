@@ -1,5 +1,5 @@
 #include "MapMind.h"
 
-int map::Mind::GetDoubleTradeUnit(void) const {
-    return (int)UnitPool::Get(this->doubleTradeUnit);
+Unit *map::Mind::GetDoubleTradeUnit(void) const {
+    return UnitPool::Get(this->doubleTradeUnit);
 }

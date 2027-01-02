@@ -1,5 +1,5 @@
 #include "MapMind.h"
 
-int map::Mind::GetTargetUnit(void) const {
-    return (int)UnitPool::Get(this->targetUnit);
+Unit *map::Mind::GetTargetUnit(void) const {
+    return UnitPool::Get(this->targetUnit);
 }

@@ -10,8 +10,8 @@ struct Mind {
 
     unsigned char unit;  // 0x00 (GetUnit)
     unsigned char pad01[0x3];
-    signed char field4;  // 0x04
-    signed char field5;  // 0x05
+    signed char x;  // 0x04: map position of GetUnit
+    signed char z;  // 0x05
     unsigned char state;  // 0x06
     signed char field7;  // 0x07
     signed char field8;  // 0x08
@@ -25,9 +25,9 @@ struct Mind {
 
     void ResetMind(void) __attribute__((noinline, used));
     void DoubleChange(const Unit *unit);
-    int GetTargetUnit(void) const __attribute__((noinline, used));
-    int GetDoubleTradeUnit(void) const __attribute__((noinline, used));
-    int GetUnit(void) const __attribute__((noinline, used));
+    Unit *GetTargetUnit(void) const __attribute__((noinline, used));
+    Unit *GetDoubleTradeUnit(void) const __attribute__((noinline, used));
+    Unit *GetUnit(void) const __attribute__((noinline, used));
     static Mind* Get(void) __attribute__((noinline));
 };
 

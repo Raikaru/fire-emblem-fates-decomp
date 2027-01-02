@@ -6,9 +6,12 @@
 namespace map {
 
 struct Situation {
+    static Situation *s_instance;  // 0x006D7ED0
+
     unsigned char values[4];  // 0x00
     unsigned int flags;  // 0x04
-    unsigned char pad08[0xF];
+    unsigned char phase;  // 0x08: Force::Type whose turn it is
+    unsigned char pad09[0xE];
     unsigned char exp_disabled;  // 0x17
     unsigned char pad18[0x10];
     unsigned int restTime;  // 0x28

@@ -338,6 +338,7 @@ def write_symbol_slice(
         )
     lines = [
         ".syntax unified",
+        ".cpu mpcore",  # lets armlink turn calls to Thumb code into blx
         ".eabi_attribute 24, 1",
         ".eabi_attribute 25, 1",
         ".arm",
@@ -407,6 +408,48 @@ def write_symbol_slice(
     return path
 
 
+def use_retail_section_addresses(
+    unit: dict[str, Any],
+    function: dict[str, Any],
+    start: int,
+    size: int,
+    text: bytes,
+    relocations: list[tuple[int, str, str]],
+    sections: set[str],
+    code: bytes,
+    layout: dict[str, Any],
+) -> tuple[bytes, list[tuple[int, str, str]]]:
+    """Point a slice at data sections that another slice of its file provides.
+
+    Every slice would otherwise bring its own copy, and the copies overlap in
+    the image. The section address comes from the retail words this function
+    loads. They must all agree on it, so a wrong offset still shows up.
+    """
+    patched = bytearray(text)
+    kept: list[tuple[int, str, str]] = []
+    bases: dict[str, int] = {}
+    for relocation in relocations:
+        offset, kind, symbol = relocation
+        section = "." + symbol.lstrip(".")
+        if (
+            not start <= offset < start + size
+            or section not in sections
+            or kind != "R_ARM_ABS32"
+        ):
+            kept.append(relocation)
+            continue
+        addend = int.from_bytes(text[offset : offset + 4], "little")
+        slot = image_file_offset(
+            layout, int(function["address"], 0) + offset - start, 4
+        )
+        retail = int.from_bytes(code[slot : slot + 4], "little")
+        base = bases.setdefault(section, (retail - addend) & 0xFFFFFFFF)
+        patched[offset : offset + 4] = ((base + addend) & 0xFFFFFFFF).to_bytes(
+            4, "little"
+        )
+    return bytes(patched), kept
+
+
 def prepare_objects(
     implemented: list[tuple[dict[str, Any], dict[str, Any], Path]],
     objects: Path,
@@ -414,6 +457,8 @@ def prepare_objects(
     assembler: str,
     objcopy: str,
     objdump: str,
+    code: bytes,
+    layout: dict[str, Any],
 ) -> list[tuple[dict[str, Any], dict[str, Any], Path]]:
     """Map each implemented function to the object its scatter region uses."""
     prepared = []
@@ -423,6 +468,7 @@ def prepare_objects(
     constdata_cache: dict[Path, bytes | None] = {}
     data_reloc_cache: dict[Path, list[tuple[int, str, str]]] = {}
     constdata_reloc_cache: dict[Path, list[tuple[int, str, str]]] = {}
+    hosted: dict[Path, set[str]] = {}
     for unit, function, object_path in implemented:
         offsets = defined_functions(objdump, object_path)
         # A source can also emit functions that are not registered, such as the
@@ -467,6 +513,13 @@ def prepare_objects(
             symbol_size = max(
                 symbol_size, min(len(text) - start, int(function.get("size", 0)))
             )
+        else:
+            # With --split_sections every function has a pool of its own, which
+            # fills the space up to the next function.
+            following = min(offset for offset in offsets if offset > start)
+            symbol_size = max(
+                symbol_size, min(following - start, int(function.get("size", 0)))
+            )
         slice_relocations = [
             relocation
             for relocation in relocations
@@ -484,6 +537,22 @@ def prepare_objects(
             relocation[2] in {".constdata", "constdata"}
             for relocation in slice_relocations
         )
+        # The first slice that uses a section brings it into the link.
+        sections = hosted.setdefault(object_path, set())
+        text, relocations = use_retail_section_addresses(
+            unit, function, start, symbol_size, text, relocations,
+            sections, code, layout,
+        )
+        data_referenced = data_referenced and ".data" not in sections
+        bss_referenced = bss_referenced and ".bss" not in sections
+        constdata_referenced = constdata_referenced and ".constdata" not in sections
+        for section, used in (
+            (".data", data_referenced),
+            (".bss", bss_referenced),
+            (".constdata", constdata_referenced),
+        ):
+            if used:
+                sections.add(section)
         slug = str(unit.get("slug", unit["name"]))
         index = function_index(unit, function)
         slice_path = work_dir / f"{slug}_{index}.o"
@@ -800,6 +869,17 @@ def undefined_symbol_kinds(objdump: str, object_path: Path) -> dict[str, str]:
         kind = next((candidate for candidate in ("F", "O") if candidate in fields), "")
         result[fields[-1]] = kind
     return result
+
+
+def defined_data_symbols(objdump: str, object_path: Path) -> set[str]:
+    """Names of the global variables an object defines."""
+    return {
+        line.split()[-1]
+        for line in objdump_text(objdump, "-t", object_path).splitlines()
+        if re.match(r"[0-9A-Fa-f]{8} [guw ][w ]?.*\bO\b", line)
+        and "*UND*" not in line
+        and line[9] != "l"
+    }
 
 
 def undefined_object_symbols(objdump: str, object_path: Path) -> set[str]:
@@ -1790,7 +1870,7 @@ def main() -> int:
     implemented = flatten_template_objects(implemented, work_dir, objdump, objcopy)
     implemented = export_unwritten_locals(implemented, work_dir, objdump, objcopy)
     prepared = prepare_objects(
-        implemented, objects, work_dir, assembler, objcopy, objdump
+        implemented, objects, work_dir, assembler, objcopy, objdump, code, layout
     )
     names_path = resolve(args.retail_names)
     elided: set[int] = set()
@@ -1845,6 +1925,10 @@ def main() -> int:
         )
         for region, address, object_name, section, size in data
     ]
+    # A slice can use a template variable that another file in the link defines.
+    for object_path in {path for _, _, path in prepared}:
+        for name in defined_data_symbols(objdump, object_path) & extra_symbols.keys():
+            del extra_symbols[name]
     stub_source = write_symbol_stub(
         symbols,
         prepared,

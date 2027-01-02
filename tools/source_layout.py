@@ -128,6 +128,9 @@ def source_problem(source: str, retail_names: Iterable[str]) -> str | None:
         return f"{source}: name the file after its retail symbol, not a wave or address"
     expected = {directory_for(name) for name in retail_names}
     actual = path.parent.as_posix().removeprefix("src").strip("/")
+    # src/files holds whole original files, which mix namespaces.
+    if actual == "files":
+        return None
     if expected and actual not in expected:
         wanted = " or ".join(sorted(f"src/{item}".rstrip("/") for item in expected))
         return f"{source}: belongs in {wanted}"

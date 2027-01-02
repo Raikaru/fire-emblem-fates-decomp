@@ -12,6 +12,7 @@ import re
 import shlex
 import shutil
 import subprocess
+import tempfile
 from typing import Any
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -112,6 +113,34 @@ def canonicalize_anonymous_symbols(path: Path) -> None:
         path.write_bytes(canonical)
 
 
+def merge_function_sections(path: Path) -> None:
+    """Join the per-function sections of a ``--split_sections`` object.
+
+    That flag puts each function, with its own literal pool, in a section named
+    ``i.<symbol>``. The other tools expect all code in ``.text``, so link the
+    object with itself to lay the functions out one after another there.
+    """
+    if b"\0i." not in path.read_bytes():
+        return
+    linker = shutil.which("arm-none-eabi-ld")
+    if linker is None:
+        raise RuntimeError("arm-none-eabi-ld is required for --split_sections units")
+    with tempfile.TemporaryDirectory(prefix="fates-merge-") as directory:
+        script = Path(directory) / "merge.ld"
+        merged = Path(directory) / "merged.o"
+        script.write_text("SECTIONS { .text 0 : { *(.text) *(i.*) } }\n", encoding="utf-8")
+        # Functions that are not written yet can be undefined local symbols.
+        # The linker reports those as errors; --noinhibit-exec keeps the output.
+        result = subprocess.run(
+            [linker, "-r", "--noinhibit-exec", "-T", str(script), str(path), "-o", str(merged)],
+            capture_output=True,
+            text=True,
+        )
+        if not merged.is_file():
+            raise RuntimeError(f"{path.name}: {result.stderr.strip()}")
+        shutil.copyfile(merged, path)
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
@@ -200,6 +229,7 @@ def main() -> int:
                 f"{result.stdout}{result.stderr}"
             )
         canonicalize_anonymous_symbols(output)
+        merge_function_sections(output)
         return shlex.join(command), result.stderr
 
     with ThreadPoolExecutor(max_workers=args.jobs) as pool:

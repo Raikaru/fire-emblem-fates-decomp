@@ -3,8 +3,8 @@
 void map::Mind::ResetMind(void) {
     int minusOne = -1;
     int zero = 0;
-    this->field5 = minusOne;
-    this->field4 = minusOne;
+    this->z = minusOne;
+    this->x = minusOne;
     this->state = zero;
     this->field7 = zero;
     this->field8 = minusOne;

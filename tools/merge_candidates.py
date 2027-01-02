@@ -216,14 +216,31 @@ def main() -> int:
             unit["flags"] = str(candidate["flags"])
         additions.append(unit)
 
+    merged_labels = [unit["functions"][0]["label"] for unit in additions]
     if args.dry_run:
         print(f"would merge {len(additions)} candidate function(s)")
         return 0
 
-    registry.setdefault("translation_units", []).extend(additions)
+    # One unit per source file: a function whose source is already registered
+    # joins that unit instead of starting another.
+    units = registry.setdefault("translation_units", [])
+    by_source = {str(unit["source"]).lower(): unit for unit in units}
+    for addition in additions:
+        unit = by_source.get(addition["source"].lower())
+        if unit is None:
+            units.append(addition)
+            by_source[addition["source"].lower()] = addition
+            continue
+        unit["functions"] = sorted(
+            unit["functions"] + addition["functions"],
+            key=lambda function: int(str(function["address"]), 0),
+        )
+        unit["headers"] = addition["headers"]
+        if "flags" in addition:
+            unit["flags"] = addition["flags"]
     registry_path.write_text(json.dumps(registry, indent=2) + "\n", encoding="utf-8")
     print(f"merged {len(additions)} candidate function(s) into {registry_path}")
-    print("labels: " + ", ".join(unit["functions"][0]["label"] for unit in additions))
+    print("labels: " + ", ".join(merged_labels))
     return 0
 
 
