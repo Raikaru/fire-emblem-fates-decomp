@@ -1,5 +1,5 @@
 #include "ProcAcceShop.h"
 
 void ProcAcceShop::SetupExitCounterScene(void) {
-    this->counterScene->Setup();
+    this->counterScene->SetupExitScene();
 }

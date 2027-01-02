@@ -9,6 +9,7 @@ struct CounterScene {
     struct UnitType {
         enum Value {
             None = 0,
+            Clerk = 1,
         };
     };
 

@@ -513,6 +513,42 @@
       "base_path": "build/tu-base/AccActor_SetBlendConstant.o"
     },
     {
+      "name": "AcceShopScene_Destructor",
+      "target_path": "build/tu-targets/AcceShopScene_Destructor.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/AcceShopScene_Destructor.o"
+    },
+    {
+      "name": "AcceShopScene_SetupEnterScene",
+      "target_path": "build/tu-targets/AcceShopScene_SetupEnterScene.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/AcceShopScene_SetupEnterScene.o"
+    },
+    {
+      "name": "AcceShopScene_SetupEnterScene_Back",
+      "target_path": "build/tu-targets/AcceShopScene_SetupEnterScene_Back.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/AcceShopScene_SetupEnterScene_Back.o"
+    },
+    {
+      "name": "AcceShopScene_SetupExitScene",
+      "target_path": "build/tu-targets/AcceShopScene_SetupExitScene.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/AcceShopScene_SetupExitScene.o"
+    },
+    {
       "name": "AcceShopTopMenuItem_BCall",
       "target_path": "build/tu-targets/AcceShopTopMenuItem_BCall.o",
       "metadata": {
@@ -8944,6 +8980,33 @@
         "complete": false
       },
       "base_path": "build/tu-base/PrizeViewerItem_GetName.o"
+    },
+    {
+      "name": "ProcAcceShop_CreateCounterScene",
+      "target_path": "build/tu-targets/ProcAcceShop_CreateCounterScene.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcAcceShop_CreateCounterScene.o"
+    },
+    {
+      "name": "ProcAcceShop_CreateCounterScene_Back",
+      "target_path": "build/tu-targets/ProcAcceShop_CreateCounterScene_Back.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcAcceShop_CreateCounterScene_Back.o"
+    },
+    {
+      "name": "ProcAcceShop_CreateViewCounterScene",
+      "target_path": "build/tu-targets/ProcAcceShop_CreateViewCounterScene.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcAcceShop_CreateViewCounterScene.o"
     },
     {
       "name": "ProcAcceShop_MyRoomSwimAccePresent",
@@ -31625,14 +31688,6 @@
     {
       "name": "AccActor",
       "target_path": "build/tu-targets/AccActor.o",
-      "metadata": {
-        "auto_generated": true,
-        "complete": false
-      }
-    },
-    {
-      "name": "AcceShopScene",
-      "target_path": "build/tu-targets/AcceShopScene.o",
       "metadata": {
         "auto_generated": true,
         "complete": false

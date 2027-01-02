@@ -648,6 +648,50 @@
           }
         }
       ]
+    },
+    {
+      "name": "BattleWorld",
+      "known_size": "0x0A0",
+      "fields": [
+        {
+          "name": "unk9D",
+          "offset": "0x09D",
+          "type": "bool",
+          "evidence": {
+            "function": "0x001B984C",
+            "instruction": "strb r2, [r1, #157] @ 001B98B4; allocation size 0xA0 in BattleWorld::Initialize @00193918"
+          }
+        }
+      ]
+    },
+    {
+      "name": "AcceShopScene",
+      "known_size": "0x024",
+      "fields": []
+    },
+    {
+      "name": "ProcAcceShop",
+      "known_size": null,
+      "fields": [
+        {
+          "name": "counterScene",
+          "offset": "0x870",
+          "type": "AcceShopScene*",
+          "evidence": {
+            "function": "0x001B984C",
+            "instruction": "str r0, [r5, #2160] @ 001B98B8; allocation size 0x24, vtable 0x0068E120"
+          }
+        },
+        {
+          "name": "unk8DB",
+          "offset": "0x8DB",
+          "type": "unsigned char",
+          "evidence": {
+            "function": "0x001B9CF4",
+            "instruction": "strb r0, [r4, #2267] @ 001B9D04"
+          }
+        }
+      ]
     }
   ]
 }
