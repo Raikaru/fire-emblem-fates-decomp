@@ -15,13 +15,13 @@ struct FileObject {
 
 namespace FileCache {
 enum Level {
-    Level0
+    Level0, Level1
 };
 }
 
 namespace FilePrior {
 enum Level {
-    Level0, Level1
+    Level0, Level1, Level2
 };
 }
 

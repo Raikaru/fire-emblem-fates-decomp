@@ -1,0 +1,84 @@
+.syntax unified
+.text
+.global fn_001B0454
+.type fn_001B0454, %function
+fn_001B0454:
+    @ StackTrace: FaceInstance::SetExpressionCommon(const char*)
+    @ fn_001B0454
+    .inst 0xE92D4030    @ 001B0454
+    .inst 0xE24DD024    @ 001B0458
+    .inst 0xE1A04000    @ 001B045C
+    .inst 0xE3A00000    @ 001B0460
+    .inst 0xE58D0000    @ 001B0464
+    .inst 0xE58D0004    @ 001B0468
+    .inst 0xE58D0008    @ 001B046C
+    .inst 0xE58D000C    @ 001B0470
+    .inst 0xE58D0010    @ 001B0474
+    .inst 0xE58D0014    @ 001B0478
+    .inst 0xE58D0018    @ 001B047C
+    .inst 0xE58D001C    @ 001B0480
+    .inst 0xE594016C    @ 001B0484
+    .inst 0xE3A02020    @ 001B0488
+    .inst 0xE3100701    @ 001B048C
+    .inst 0x0A000004    @ 001B0490
+    .inst 0xE59F00E4    @ 001B0494
+    .inst 0xE5901000    @ 001B0498
+    .inst 0xE1A0000D    @ 001B049C
+    .inst 0xEBFDAB0D    @ 001B04A0
+    .inst 0xEA000001    @ 001B04A4
+    .inst 0xE1A0000D    @ 001B04A8
+    .inst 0xEBFDAB0A    @ 001B04AC
+    .inst 0xE2840F51    @ 001B04B0
+    .inst 0xEB07D9C9    @ 001B04B4
+    .inst 0xE1A05000    @ 001B04B8
+    .inst 0xE1A0000D    @ 001B04BC
+    .inst 0xEB07D9C6    @ 001B04C0
+    .inst 0xE1550000    @ 001B04C4
+    .inst 0xE320F000    @ 001B04C8
+    .inst 0x1A000005    @ 001B04CC
+    .inst 0xE1A0100D    @ 001B04D0
+    .inst 0xE2840F51    @ 001B04D4
+    .inst 0xEB07DA5E    @ 001B04D8
+    .inst 0xE3500000    @ 001B04DC
+    .inst 0xE320F000    @ 001B04E0
+    .inst 0x0A000023    @ 001B04E4
+    .inst 0xE3A02020    @ 001B04E8
+    .inst 0xE2841F51    @ 001B04EC
+    .inst 0xE2840F49    @ 001B04F0
+    .inst 0xEBFDAAF8    @ 001B04F4
+    .inst 0xE3A02020    @ 001B04F8
+    .inst 0xE1A0100D    @ 001B04FC
+    .inst 0xE2840F51    @ 001B0500
+    .inst 0xEBFDAAF4    @ 001B0504
+    .inst 0xE284001C    @ 001B0508
+    .inst 0xE320F000    @ 001B050C
+    .inst 0xEB0E5637    @ 001B0510
+    .inst 0xE3500000    @ 001B0514
+    .inst 0xE320F000    @ 001B0518
+    .inst 0x1A000004    @ 001B051C
+    .inst 0xE2840024    @ 001B0520
+    .inst 0xEB0E5632    @ 001B0524
+    .inst 0xE3500000    @ 001B0528
+    .inst 0xE320F000    @ 001B052C
+    .inst 0x0A000010    @ 001B0530
+    .inst 0xE5D4005C    @ 001B0534
+    .inst 0xE3500000    @ 001B0538
+    .inst 0x03A00001    @ 001B053C
+    .inst 0x13A00000    @ 001B0540
+    .inst 0xE3500000    @ 001B0544
+    .inst 0xE5C4005C    @ 001B0548
+    .inst 0x0A000005    @ 001B054C
+    .inst 0xE284101C    @ 001B0550
+    .inst 0xE1A00004    @ 001B0554
+    .inst 0xEBFFFEB7    @ 001B0558
+    .inst 0xE320F000    @ 001B055C
+    .inst 0xE320F000    @ 001B0560
+    .inst 0xEA000002    @ 001B0564
+    .inst 0xE2841024    @ 001B0568
+    .inst 0xE1A00004    @ 001B056C
+    .inst 0xEBFFFEB1    @ 001B0570
+    .inst 0xE3A00001    @ 001B0574
+    .inst 0xE28DD024    @ 001B0578
+    .inst 0xE8BD8030    @ 001B057C
+    .inst 0x006BDB9C    @ 001B0580
+.size fn_001B0454, .-fn_001B0454
