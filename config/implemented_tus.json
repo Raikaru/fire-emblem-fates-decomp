@@ -79470,6 +79470,160 @@
         }
       ],
       "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "Unit_ItemAdd",
+      "slug": "Unit_ItemAdd",
+      "state": "implemented",
+      "source": "src/Unit_ItemAdd.cpp",
+      "headers": [
+        "include/Unit.h",
+        "include/unit_Item.h",
+        "include/EquipSkill.h",
+        "include/Item.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003D7B08",
+          "source_name": "Unit::ItemAdd",
+          "reference_label": "fn_003D7B08",
+          "cxx_symbol": "_ZN4Unit7ItemAddEPKN4unit4ItemE",
+          "retail_name": "Unit::ItemAdd(const unit::Item*)",
+          "address": "0x003D7B08",
+          "size": 116,
+          "reference_assembly": "asm/retail/fn_003D7B08.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "Unit_ItemMove",
+      "slug": "Unit_ItemMove",
+      "state": "implemented",
+      "source": "src/Unit_ItemMove.cpp",
+      "headers": [
+        "include/Unit.h",
+        "include/unit_Item.h",
+        "include/EquipSkill.h",
+        "include/Item.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003D8B88",
+          "source_name": "Unit::ItemMove",
+          "reference_label": "fn_003D8B88",
+          "cxx_symbol": "_ZN4Unit8ItemMoveEii",
+          "retail_name": "Unit::ItemMove(int,int)",
+          "address": "0x003D8B88",
+          "size": 120,
+          "reference_assembly": "asm/retail/fn_003D8B88.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "unit/Item_Assignment",
+      "slug": "unit_Item_Assignment",
+      "state": "implemented",
+      "source": "src/unit/Item_Assignment.cpp",
+      "headers": [
+        "include/Unit.h",
+        "include/unit_Item.h",
+        "include/EquipSkill.h",
+        "include/Item.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00419B08",
+          "source_name": "unit::Item::operator=",
+          "reference_label": "fn_00419B08",
+          "cxx_symbol": "_ZN4unit4ItemaSERKS0_",
+          "retail_name": "unit::Item::operator=(const unit::Item&)",
+          "address": "0x00419B08",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_00419B08.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "Unit_GetForceAbsentType",
+      "slug": "Unit_GetForceAbsentType",
+      "state": "implemented",
+      "source": "src/Unit_GetForceAbsentType.cpp",
+      "headers": [
+        "include/Unit.h",
+        "include/Job.h",
+        "include/Person.h",
+        "include/unit_Family.h",
+        "include/unit_Edit.h",
+        "include/Force.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_005307A8",
+          "source_name": "Unit::GetForceAbsentType",
+          "reference_label": "fn_005307A8",
+          "cxx_symbol": "_ZNK4Unit18GetForceAbsentTypeEv",
+          "retail_name": "Unit::GetForceAbsentType(void) const",
+          "address": "0x005307A8",
+          "size": 108,
+          "reference_assembly": "asm/retail/fn_005307A8.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "Unit_IsItemSkillCanEquip",
+      "slug": "Unit_IsItemSkillCanEquip",
+      "state": "implemented",
+      "source": "src/Unit_IsItemSkillCanEquip.cpp",
+      "headers": [
+        "include/Unit.h",
+        "include/unit_Item.h",
+        "include/EquipSkill.h",
+        "include/Item.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00531048",
+          "source_name": "Unit::IsItemSkillCanEquip",
+          "reference_label": "fn_00531048",
+          "cxx_symbol": "_ZNK4Unit19IsItemSkillCanEquipEy",
+          "retail_name": "Unit::IsItemSkillCanEquip(unsigned long long) const",
+          "address": "0x00531048",
+          "size": 120,
+          "reference_assembly": "asm/retail/fn_00531048.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "Unit_GetLimit",
+      "slug": "Unit_GetLimit",
+      "state": "implemented",
+      "source": "src/Unit_GetLimit.cpp",
+      "headers": [
+        "include/Unit.h",
+        "include/Job.h",
+        "include/Person.h",
+        "include/unit_Family.h",
+        "include/unit_Edit.h",
+        "include/Force.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_005337F0",
+          "source_name": "Unit::GetLimit",
+          "reference_label": "fn_005337F0",
+          "cxx_symbol": "_ZNK4Unit8GetLimitEi",
+          "retail_name": "Unit::GetLimit(int) const",
+          "address": "0x005337F0",
+          "size": 124,
+          "reference_assembly": "asm/retail/fn_005337F0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
     }
   ]
 }

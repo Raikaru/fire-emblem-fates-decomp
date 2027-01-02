@@ -11,6 +11,7 @@ struct Item {
     unsigned short id;            // 0x00
     unsigned short flags;         // 0x02: low 7 bits are compared when stacking
 
+    Item &operator=(const Item &);
     void Clear(void);
     bool IsIntegrate(const Item *other) const;
     const void *ToData(void) const;

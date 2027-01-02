@@ -8,10 +8,13 @@ struct Person {
     char *unk08;       // 0x08: identifier text at unk08 + 4
     unsigned char pad0C[0x24 - 0x0C];
     unsigned short id;  // 0x24
+    unsigned char pad26[0x22];
+    signed char limits[8];
 
     bool IsDownload(void) const;
     bool IsPlayer(void) const;
 
+    static bool IsResident(const Person *);
     static Person *Get(const char *pid);
     static Person *Get(unsigned short id);
     static void SerializePointer(Stream *stream, const Person *person);

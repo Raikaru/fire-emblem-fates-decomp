@@ -12,6 +12,7 @@ struct Edit {
 
     Edit(void) { Clear(); }
     void Clear(void);
+    int GetLimit(int) const;
     void SetDefault(void);
     void Copy(const Edit *);
     void SetVoiceType(int voiceType);

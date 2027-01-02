@@ -38,6 +38,12 @@ struct EnhanceDefinition {
 // proven to exist, but their meaning is not known yet.
 struct Unit {
     const wchar_t *GetName() const;
+    int GetLimit(int index) const;
+    int GetForceAbsentType() const;
+    int ItemAdd(const unit::Item *);
+    void ItemMove(int, int);
+    bool CanItemEquip(const unit::Item *, bool, bool) const;
+    unsigned long long IsItemSkillCanEquip(unsigned long long) const;
     enum { ITEM_MAX = 5, EQUIP_SKILL_MAX = 5, CAPABILITY_MAX = 8 };
 
     struct ExpMode {
