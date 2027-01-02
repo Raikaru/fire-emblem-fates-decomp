@@ -75500,6 +75500,55 @@
         }
       ],
       "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "files/ProcJingleFader",
+      "slug": "files_ProcJingleFader",
+      "state": "implemented",
+      "source": "src/files/ProcJingleFader.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/GameSoundArchive.h",
+        "include/ProcJingleFader.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0058DB58",
+          "source_name": "__sti___19_ProcJingleFader_cpp",
+          "reference_label": "__sti___19_ProcJingleFader_cpp",
+          "cxx_symbol": "__sti___19_ProcJingleFader_cpp",
+          "retail_name": "__sti___19_ProcJingleFader_cpp",
+          "address": "0x0058DB58",
+          "size": 508,
+          "reference_assembly": "asm/retail/fn_0058DB58.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "files/Movie",
+      "slug": "files_Movie",
+      "state": "implemented",
+      "source": "src/files/Movie.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/GameSoundArchive.h",
+        "include/StructData.h",
+        "include/ProcMovie.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_005BEDF4",
+          "source_name": "__sti___9_Movie_cpp",
+          "reference_label": "__sti___9_Movie_cpp",
+          "cxx_symbol": "__sti___9_Movie_cpp",
+          "retail_name": "__sti___9_Movie_cpp",
+          "address": "0x005BEDF4",
+          "size": 540,
+          "reference_assembly": "asm/retail/fn_005BEDF4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
     }
   ]
 }
