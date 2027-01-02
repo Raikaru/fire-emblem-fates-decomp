@@ -5,6 +5,12 @@
 
 namespace title {
 struct ProcMyUnitEdit : ProcInst {
+    enum CALL_MODE {
+        // MyUnitEdit::CreateByMyRoom (0x0043ABCC) passes 2
+        CALL_MODE_MyRoom = 2,
+    };
+
+    static void Create(ProcInst*, CALL_MODE);
     void NormalCameraTick(void);
 };
 }
