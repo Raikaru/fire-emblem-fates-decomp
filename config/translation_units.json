@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 3632,
-  "translation_unit_count": 4499,
+  "implemented_function_count": 3643,
+  "translation_unit_count": 4510,
   "translation_units": [
     {
       "name": "AABB_Add",
@@ -22666,6 +22666,196 @@
       "function_count": 1
     },
     {
+      "name": "ProcDining_AgreeClerk",
+      "slug": "ProcDining_AgreeClerk",
+      "state": "implemented",
+      "source": "src/ProcDining_AgreeClerk.cpp",
+      "headers": [
+        "include/ProcDining.h",
+        "include/CounterScene.h",
+        "include/GameSkipControl.h",
+        "include/NextDirectMethods3.h",
+        "include/CastleSound.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0017DDD0",
+          "source_name": "ProcDining::AgreeClerk",
+          "reference_label": "fn_0017DDD0",
+          "cxx_symbol": "_ZN10ProcDining10AgreeClerkEv",
+          "retail_name": "ProcDining::AgreeClerk(void)",
+          "address": "0x0017DDD0",
+          "size": 68,
+          "reference_assembly": "asm/retail/fn_0017DDD0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcDining_Cooking4",
+      "slug": "ProcDining_Cooking4",
+      "state": "implemented",
+      "source": "src/ProcDining_Cooking4.cpp",
+      "headers": [
+        "include/ProcDining.h",
+        "include/CounterScene.h",
+        "include/GameSkipControl.h",
+        "include/NextDirectMethods3.h",
+        "include/CastleSound.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0018052C",
+          "source_name": "ProcDining::Cooking4",
+          "reference_label": "fn_0018052C",
+          "cxx_symbol": "_ZN10ProcDining8Cooking4Ev",
+          "retail_name": "ProcDining::Cooking4(void)",
+          "address": "0x0018052C",
+          "size": 112,
+          "reference_assembly": "asm/retail/fn_0018052C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcDining_ExitCounterScene",
+      "slug": "ProcDining_ExitCounterScene",
+      "state": "implemented",
+      "source": "src/ProcDining_ExitCounterScene.cpp",
+      "headers": [
+        "include/ProcDining.h",
+        "include/CounterScene.h",
+        "include/GameSkipControl.h",
+        "include/NextDirectMethods3.h",
+        "include/CastleSound.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0017ED40",
+          "source_name": "ProcDining::ExitCounterScene",
+          "reference_label": "fn_0017ED40",
+          "cxx_symbol": "_ZN10ProcDining16ExitCounterSceneEv",
+          "retail_name": "ProcDining::ExitCounterScene(void)",
+          "address": "0x0017ED40",
+          "size": 44,
+          "reference_assembly": "asm/retail/fn_0017ED40.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcDining_GetClerkMessId",
+      "slug": "ProcDining_GetClerkMessId",
+      "state": "implemented",
+      "source": "src/ProcDining_GetClerkMessId.cpp",
+      "headers": [
+        "include/ProcDining.h",
+        "include/castle_cut_functions.h",
+        "include/menu_accessors.h",
+        "include/PackageFile.h",
+        "include/Mess.h",
+        "include/Unit.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0017E9D0",
+          "source_name": "ProcDining::GetClerkMessId",
+          "reference_label": "fn_0017E9D0",
+          "cxx_symbol": "_ZN10ProcDining14GetClerkMessIdEPciNS_13ClerkMessType5ValueE",
+          "retail_name": "ProcDining::GetClerkMessId(char*,int,ProcDining::ClerkMessType::Value)",
+          "address": "0x0017E9D0",
+          "size": 380,
+          "reference_assembly": "asm/retail/fn_0017E9D0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcDining_GoodbyClerk",
+      "slug": "ProcDining_GoodbyClerk",
+      "state": "implemented",
+      "source": "src/ProcDining_GoodbyClerk.cpp",
+      "headers": [
+        "include/ProcDining.h",
+        "include/CounterScene.h",
+        "include/GameSkipControl.h",
+        "include/NextDirectMethods3.h",
+        "include/CastleSound.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0017DE50",
+          "source_name": "ProcDining::GoodbyClerk",
+          "reference_label": "fn_0017DE50",
+          "cxx_symbol": "_ZN10ProcDining11GoodbyClerkEv",
+          "retail_name": "ProcDining::GoodbyClerk(void)",
+          "address": "0x0017DE50",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_0017DE50.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcDining_InitCounterSeq",
+      "slug": "ProcDining_InitCounterSeq",
+      "state": "implemented",
+      "source": "src/ProcDining_InitCounterSeq.cpp",
+      "headers": [
+        "include/ProcDining.h",
+        "include/CounterScene.h",
+        "include/GameSkipControl.h",
+        "include/NextDirectMethods3.h",
+        "include/CastleSound.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0017EB4C",
+          "source_name": "ProcDining::InitCounterSeq",
+          "reference_label": "fn_0017EB4C",
+          "cxx_symbol": "_ZN10ProcDining14InitCounterSeqEv",
+          "retail_name": "ProcDining::InitCounterSeq(void)",
+          "address": "0x0017EB4C",
+          "size": 56,
+          "reference_assembly": "asm/retail/fn_0017EB4C.s"
+        }
+      ],
+      "flags": "-O3 -Ospace --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcDining_InitFoodMenuSeq",
+      "slug": "ProcDining_InitFoodMenuSeq",
+      "state": "implemented",
+      "source": "src/ProcDining_InitFoodMenuSeq.cpp",
+      "headers": [
+        "include/ProcDining.h",
+        "include/CounterScene.h",
+        "include/GameSkipControl.h",
+        "include/NextDirectMethods3.h",
+        "include/CastleSound.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0017EB84",
+          "source_name": "ProcDining::InitFoodMenuSeq",
+          "reference_label": "fn_0017EB84",
+          "cxx_symbol": "_ZN10ProcDining15InitFoodMenuSeqEv",
+          "retail_name": "ProcDining::InitFoodMenuSeq(void)",
+          "address": "0x0017EB84",
+          "size": 56,
+          "reference_assembly": "asm/retail/fn_0017EB84.s"
+        }
+      ],
+      "flags": "-O3 -Ospace --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "ProcDining_Meal3",
       "slug": "ProcDining_Meal3",
       "state": "implemented",
@@ -22710,6 +22900,87 @@
       "function_count": 1
     },
     {
+      "name": "ProcDining_MealResult1",
+      "slug": "ProcDining_MealResult1",
+      "state": "implemented",
+      "source": "src/ProcDining_MealResult1.cpp",
+      "headers": [
+        "include/ProcDining.h",
+        "include/CounterScene.h",
+        "include/GameSkipControl.h",
+        "include/NextDirectMethods3.h",
+        "include/CastleSound.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0017DE6C",
+          "source_name": "ProcDining::MealResult1",
+          "reference_label": "fn_0017DE6C",
+          "cxx_symbol": "_ZN10ProcDining11MealResult1Ev",
+          "retail_name": "ProcDining::MealResult1(void)",
+          "address": "0x0017DE6C",
+          "size": 48,
+          "reference_assembly": "asm/retail/fn_0017DE6C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcDining_MealResult2",
+      "slug": "ProcDining_MealResult2",
+      "state": "implemented",
+      "source": "src/ProcDining_MealResult2.cpp",
+      "headers": [
+        "include/ProcDining.h",
+        "include/CounterScene.h",
+        "include/GameSkipControl.h",
+        "include/NextDirectMethods3.h",
+        "include/CastleSound.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0017DE9C",
+          "source_name": "ProcDining::MealResult2",
+          "reference_label": "fn_0017DE9C",
+          "cxx_symbol": "_ZN10ProcDining11MealResult2Ev",
+          "retail_name": "ProcDining::MealResult2(void)",
+          "address": "0x0017DE9C",
+          "size": 96,
+          "reference_assembly": "asm/retail/fn_0017DE9C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcDining_MealResult3",
+      "slug": "ProcDining_MealResult3",
+      "state": "implemented",
+      "source": "src/ProcDining_MealResult3.cpp",
+      "headers": [
+        "include/ProcDining.h",
+        "include/CounterScene.h",
+        "include/GameSkipControl.h",
+        "include/NextDirectMethods3.h",
+        "include/CastleSound.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0017DEFC",
+          "source_name": "ProcDining::MealResult3",
+          "reference_label": "fn_0017DEFC",
+          "cxx_symbol": "_ZN10ProcDining11MealResult3Ev",
+          "retail_name": "ProcDining::MealResult3(void)",
+          "address": "0x0017DEFC",
+          "size": 124,
+          "reference_assembly": "asm/retail/fn_0017DEFC.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "ProcDining_NoMeal",
       "slug": "ProcDining_NoMeal",
       "state": "implemented",
@@ -22733,13 +23004,40 @@
       "function_count": 1
     },
     {
+      "name": "ProcDining_Persistent",
+      "slug": "ProcDining_Persistent",
+      "state": "implemented",
+      "source": "src/ProcDining_Persistent.cpp",
+      "headers": [
+        "include/ProcDining.h",
+        "include/CounterScene.h",
+        "include/GameSkipControl.h",
+        "include/NextDirectMethods3.h",
+        "include/CastleSound.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0017DE14",
+          "source_name": "ProcDining::Persistent",
+          "reference_label": "fn_0017DE14",
+          "cxx_symbol": "_ZN10ProcDining10PersistentEv",
+          "retail_name": "ProcDining::Persistent(void)",
+          "address": "0x0017DE14",
+          "size": 60,
+          "reference_assembly": "asm/retail/fn_0017DE14.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "ProcDining_SetupExitCounterScene",
       "slug": "ProcDining_SetupExitCounterScene",
       "state": "implemented",
       "source": "src/ProcDining_SetupExitCounterScene.cpp",
       "headers": [
         "include/ProcDining.h",
-        "include/ExitCounterScene.h"
+        "include/CounterScene.h"
       ],
       "functions": [
         {
@@ -88807,25 +89105,15 @@
       "name": "ProcDining",
       "slug": "ProcDining",
       "state": "inventory",
-      "function_count": 43,
+      "function_count": 32,
       "function_labels": [
-        "fn_0017DDD0",
-        "fn_0017DE14",
-        "fn_0017DE50",
-        "fn_0017DE6C",
-        "fn_0017DE9C",
-        "fn_0017DEFC",
         "fn_0017DF78",
         "fn_0017DFD0",
         "fn_0017DFE0",
         "fn_0017E1E0",
         "fn_0017E3E0",
-        "fn_0017E9D0",
-        "fn_0017EB4C",
-        "fn_0017EB84",
         "fn_0017EBBC",
         "fn_0017EBC4",
-        "fn_0017ED40",
         "fn_0017ED6C",
         "fn_0017EDA8",
         "fn_0017EDAC",
@@ -88842,7 +89130,6 @@
         "fn_00180308",
         "fn_00180464",
         "fn_001804F4",
-        "fn_0018052C",
         "fn_0018059C",
         "fn_001805E8",
         "fn_0018065C",

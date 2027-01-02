@@ -10,6 +10,7 @@ struct GameSkip {
     unsigned char pad14[0x4];
     unsigned int value18;  // 0x18
 
+    void Tick(void);
     int IsBlackOut(void) __attribute__((noinline, used));
     int IsSkip(void) __attribute__((noinline, used));
     int IsDisable(void) __attribute__((noinline, used));

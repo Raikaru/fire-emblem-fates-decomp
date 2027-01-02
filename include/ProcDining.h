@@ -1,14 +1,44 @@
 #ifndef FATES_PROC_DINING_H
 #define FATES_PROC_DINING_H
 
-#include "ExitCounterScene.h"
+#include "CounterScene.h"
+#include "GameSkipControl.h"
+#include "NextDirectMethods3.h"
 #include "ProcInst.h"
 
+struct Unit;
+
+struct DiningCookTitle {
+    unsigned char unknown00[8];
+    unsigned char category;
+    unsigned char unknown09[0xB];
+};
+
 struct ProcDining : ProcInst {
-    unsigned char pad30[0x53C - 0x30];
-    ExitCounterScene* exitCounterScene;  // 0x53C
+    unsigned char pad30[0x528 - 0x30];
+    Unit *guest;
+    Unit *cook;
+    unsigned char pad530[12];
+    CounterScene *exitCounterScene;  // 0x53C
+    GameSkipControl skipControl;
+    unsigned char unknown54C[8];
+    castle::SimpleStandTalkWindow *clerkTalkWindow;
+    unsigned char unknown558[0x1C];
+    const DiningCookTitle *cookTitle;
+    unsigned char unknown578[8];
+    int resultState;
+    unsigned char unknown584[0x978 - 0x584];
+    const char *clerkName;
+
 
     virtual ~ProcDining(void);
+    virtual void Persistent(void);
+    struct ClerkMessType {
+        enum Value { Intro = 0, CookComplete = 6, CookAccident = 7, FoodMenu = 99 };
+    };
+    void GetClerkMessId(char *, int, ClerkMessType::Value);
+    void CreateMealResultMess_Dish(wchar_t *, int);
+    bool CreateMealResultMess_CookTitle(wchar_t *, int);
 
     void Meal3(void);
     void Meal4(void);

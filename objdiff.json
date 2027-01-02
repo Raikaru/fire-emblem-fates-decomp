@@ -9234,6 +9234,69 @@
       "base_path": "build/tu-base/ProcDelaySound_DeleteAll.o"
     },
     {
+      "name": "ProcDining_AgreeClerk",
+      "target_path": "build/tu-targets/ProcDining_AgreeClerk.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcDining_AgreeClerk.o"
+    },
+    {
+      "name": "ProcDining_Cooking4",
+      "target_path": "build/tu-targets/ProcDining_Cooking4.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcDining_Cooking4.o"
+    },
+    {
+      "name": "ProcDining_ExitCounterScene",
+      "target_path": "build/tu-targets/ProcDining_ExitCounterScene.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcDining_ExitCounterScene.o"
+    },
+    {
+      "name": "ProcDining_GetClerkMessId",
+      "target_path": "build/tu-targets/ProcDining_GetClerkMessId.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcDining_GetClerkMessId.o"
+    },
+    {
+      "name": "ProcDining_GoodbyClerk",
+      "target_path": "build/tu-targets/ProcDining_GoodbyClerk.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcDining_GoodbyClerk.o"
+    },
+    {
+      "name": "ProcDining_InitCounterSeq",
+      "target_path": "build/tu-targets/ProcDining_InitCounterSeq.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcDining_InitCounterSeq.o"
+    },
+    {
+      "name": "ProcDining_InitFoodMenuSeq",
+      "target_path": "build/tu-targets/ProcDining_InitFoodMenuSeq.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcDining_InitFoodMenuSeq.o"
+    },
+    {
       "name": "ProcDining_Meal3",
       "target_path": "build/tu-targets/ProcDining_Meal3.o",
       "metadata": {
@@ -9252,6 +9315,33 @@
       "base_path": "build/tu-base/ProcDining_Meal4.o"
     },
     {
+      "name": "ProcDining_MealResult1",
+      "target_path": "build/tu-targets/ProcDining_MealResult1.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcDining_MealResult1.o"
+    },
+    {
+      "name": "ProcDining_MealResult2",
+      "target_path": "build/tu-targets/ProcDining_MealResult2.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcDining_MealResult2.o"
+    },
+    {
+      "name": "ProcDining_MealResult3",
+      "target_path": "build/tu-targets/ProcDining_MealResult3.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcDining_MealResult3.o"
+    },
+    {
       "name": "ProcDining_NoMeal",
       "target_path": "build/tu-targets/ProcDining_NoMeal.o",
       "metadata": {
@@ -9259,6 +9349,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/ProcDining_NoMeal.o"
+    },
+    {
+      "name": "ProcDining_Persistent",
+      "target_path": "build/tu-targets/ProcDining_Persistent.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcDining_Persistent.o"
     },
     {
       "name": "ProcDining_SetupExitCounterScene",
