@@ -2,9 +2,8 @@
 #pragma Otime
 #include "ProcAcceShop.h"
 #include "UnitPool.h"
+#include "castle_cut_functions.h"
 #include "std_nothrow.h"
-
-namespace castle { namespace cut { const Unit* GetClerkUnit(int); } }
 
 void ProcAcceShop::CreateCounterScene_Back(void) {
     const char* sceneName = "SHOP_Accessory";

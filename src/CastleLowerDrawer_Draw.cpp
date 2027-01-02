@@ -11,6 +11,9 @@ void SetPriority(short);
 extern void* g_CastleLowerDrawBlock;
 extern ToggleButton* g_CastleLowerButtons[3];
 
+// Stand-in: retail reads showButtons and showTime from a pointer to +0x1400.
+// What the original source looked like there is not known; reading the two
+// fields by name compiles differently.
 struct CastleLowerDrawerFlags {
     unsigned char pad[0x90];
     bool showButtons;

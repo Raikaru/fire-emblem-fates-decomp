@@ -75008,7 +75008,8 @@
         "include/CounterScene.h",
         "include/BattleWorld.h",
         "include/UnitPool.h",
-        "include/std_nothrow.h"
+        "include/std_nothrow.h",
+        "include/castle_cut_functions.h"
       ],
       "functions": [
         {
@@ -75034,7 +75035,8 @@
         "include/CounterScene.h",
         "include/BattleWorld.h",
         "include/UnitPool.h",
-        "include/std_nothrow.h"
+        "include/std_nothrow.h",
+        "include/castle_cut_functions.h"
       ],
       "functions": [
         {
