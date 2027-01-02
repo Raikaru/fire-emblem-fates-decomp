@@ -1,12 +1,48 @@
 #ifndef FATES_GAME_EFFECT_H
 #define FATES_GAME_EFFECT_H
 
+#include "GameHandle.h"
+#include "EffectNode.h"
+#include "MTX.h"
+#include "Darkness.h"
+
+struct Color8;
+
+// Recovered prefix only, anchored by the GameEffect accessors.
 struct GameEffectObject {
-    void* data;    // 0x00 (GameEffectObject layout starts with data)
+    unsigned char unk00[0x14];
+    EffectNode node;              // 0x14
+    unsigned char unk1D0[4];
+    unsigned char target;         // 0x1D4
+    unsigned char unk1D5[3];
+    unsigned short priority;      // 0x1D8
+    unsigned char unk1DA[6];
+    float delay;                  // 0x1E0
+    unsigned int status;          // 0x1E4
+    unsigned char unk1E8[4];
+    void *data;                   // 0x1EC
+    unsigned char unk1F0[0x25C - 0x1F0];
+    nn::math::MTX34 matrix;       // 0x25C
 };
 
 struct GameEffect {
-    void* handle;  // 0x00 (raw handle word, no GameHandle ctor call)
+    GameHandle handle; // 0x00; setters return a copy of this handle
+
+    GameEffect(void);
+    GameEffect SetLayerId(int);
+    GameEffect SetPriority(int);
+    GameEffect SetTimeCh(int);
+    GameEffect SetStatus(unsigned int);
+    GameEffect SetTarget(prim::Target::Type);
+    GameEffect SetFrame(float);
+    GameEffect SetEmitterRatio(float);
+    GameEffect SetIdling(int);
+    GameEffect SetColor(const Color8 &);
+    GameEffect SetDelay(int);
+    GameEffect SetMapPosition(const nn::math::VEC3 &);
+    GameEffect SetMapPosition(float, float, float);
+    nn::math::VEC3 GetTranslate(void) const;
+    static void Finalize(void);
 
     void* GetData(void) const;
     float GetElapse(void) const __attribute__((noinline, used));

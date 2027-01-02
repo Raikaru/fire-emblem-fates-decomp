@@ -1144,6 +1144,28 @@
       }
     },
     {
+      "name": "g_GameEffectProc",
+      "address": "0x006FEBBC",
+      "kind": "object",
+      "section": "data",
+      "type": "ProcInst *",
+      "evidence": {
+        "function": "0x0017B81C",
+        "literal_pool": "0x0017B834"
+      }
+    },
+    {
+      "name": "g_GameEffectZeroVector",
+      "address": "0x0074ABC4",
+      "kind": "object",
+      "section": "bss",
+      "type": "const nn::math::VEC3",
+      "evidence": {
+        "function": "0x005066E4",
+        "literal_pool": "0x0050670C"
+      }
+    },
+    {
       "name": "g_MyRoomScene",
       "address": "0x006FEB88",
       "kind": "object",

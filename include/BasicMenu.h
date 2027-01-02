@@ -23,7 +23,8 @@ struct BasicMenu : ProcInst {
         FLAG_DARKNESS = 0x800000,
         FLAG_HIDDEN = 0x1000000,
         FLAG_IN_PARENT = 0x4000000,       // counted in parentMenu->childMenuNum
-        FLAG_CLOSING_IN_PARENT = 0x8000000
+        FLAG_CLOSING_IN_PARENT = 0x8000000,
+        FLAG_REBUILD_INSTANT = 0x10000000
     };
 
     BasicMenu *parentMenu;       // 0x030
@@ -152,6 +153,7 @@ struct BasicMenu : ProcInst {
     virtual void WindowClose(void);
 
     void SetVisible(bool visible);
+    int GetSelectFromDetail(int scroll, int column, int row) const;
     void SetSelectFromDetail(int scroll, int column, int row, unsigned int key);
     void SetSelectFromPosition(const BasicMenuPosition *position, unsigned int key);
 
