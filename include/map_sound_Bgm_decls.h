@@ -15,6 +15,7 @@ struct Bgm {
     static void Stop(int fade);
 
     static void StopForTurnEnd(int);
+    static void ResetPosition(int);
 
     struct Map {
         static void Play(int);

@@ -4,6 +4,7 @@
 namespace map {
 namespace sound {
 
+void SetMapBgmName(const char *);
 void OnFadeInMap(void);
 
 }  // namespace sound

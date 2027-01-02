@@ -12,6 +12,7 @@ struct Stream {
     void WriteLongLong(unsigned long long value);
     void WriteBlock(const void* data, unsigned int size);
     void WriteShort(unsigned short);
+    unsigned char ReadByte(void);
     unsigned int ReadLong(void);
     void Position(unsigned int position);
 };

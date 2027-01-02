@@ -3087,6 +3087,24 @@
       "base_path": "build/tu-base/Compress_GetOverlapSize.o"
     },
     {
+      "name": "ConfigGaugeItem_GetNum",
+      "target_path": "build/tu-targets/ConfigGaugeItem_GetNum.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ConfigGaugeItem_GetNum.o"
+    },
+    {
+      "name": "ConfigGaugeItem_XCall",
+      "target_path": "build/tu-targets/ConfigGaugeItem_XCall.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ConfigGaugeItem_XCall.o"
+    },
+    {
       "name": "ConfigItem_BuildW",
       "target_path": "build/tu-targets/ConfigItem_BuildW.o",
       "metadata": {
@@ -3094,6 +3112,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/ConfigItem_BuildW.o"
+    },
+    {
+      "name": "ConfigItem_GetHelp",
+      "target_path": "build/tu-targets/ConfigItem_GetHelp.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ConfigItem_GetHelp.o"
     },
     {
       "name": "ConfigItem_GetMask",
@@ -3121,6 +3148,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/ConfigItem_GetNum.o"
+    },
+    {
+      "name": "ConfigItem_GetValue",
+      "target_path": "build/tu-targets/ConfigItem_GetValue.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ConfigItem_GetValue.o"
     },
     {
       "name": "ConfigItem_GetValueHelp",
@@ -3384,6 +3420,24 @@
       "base_path": "build/tu-base/DangerPanel_GetNum.o"
     },
     {
+      "name": "DangerPanel_GetValue",
+      "target_path": "build/tu-targets/DangerPanel_GetValue.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/DangerPanel_GetValue.o"
+    },
+    {
+      "name": "DangerPanel_SetValue",
+      "target_path": "build/tu-targets/DangerPanel_SetValue.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/DangerPanel_SetValue.o"
+    },
+    {
       "name": "DecideMenuItem_BuildH",
       "target_path": "build/tu-targets/DecideMenuItem_BuildH.o",
       "metadata": {
@@ -3636,6 +3690,15 @@
       "base_path": "build/tu-base/EasyEntrustAI_GetMask.o"
     },
     {
+      "name": "EasyEntrustAI_GetValue",
+      "target_path": "build/tu-targets/EasyEntrustAI_GetValue.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/EasyEntrustAI_GetValue.o"
+    },
+    {
       "name": "EasyUI_GetMask",
       "target_path": "build/tu-targets/EasyUI_GetMask.o",
       "metadata": {
@@ -3778,6 +3841,24 @@
         "complete": false
       },
       "base_path": "build/tu-base/EncountBGM_GetNum.o"
+    },
+    {
+      "name": "EncountBGM_GetValueHelp",
+      "target_path": "build/tu-targets/EncountBGM_GetValueHelp.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/EncountBGM_GetValueHelp.o"
+    },
+    {
+      "name": "EncountBGM_SetValue",
+      "target_path": "build/tu-targets/EncountBGM_SetValue.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/EncountBGM_SetValue.o"
     },
     {
       "name": "EncounterCamera_Destructor",
@@ -5112,6 +5193,15 @@
       "base_path": "build/tu-base/GameChapterRecord_Mvp_GetPerson.o"
     },
     {
+      "name": "GameConfigData_Deserialize",
+      "target_path": "build/tu-targets/GameConfigData_Deserialize.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/GameConfigData_Deserialize.o"
+    },
+    {
       "name": "GameConfigData_GetInfoCapability",
       "target_path": "build/tu-targets/GameConfigData_GetInfoCapability.o",
       "metadata": {
@@ -5137,6 +5227,69 @@
         "complete": false
       },
       "base_path": "build/tu-base/GameConfigData_IsSpeedFast.o"
+    },
+    {
+      "name": "GameConfigData_Serialize",
+      "target_path": "build/tu-targets/GameConfigData_Serialize.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/GameConfigData_Serialize.o"
+    },
+    {
+      "name": "GameConfigData_SetInfoCapability",
+      "target_path": "build/tu-targets/GameConfigData_SetInfoCapability.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/GameConfigData_SetInfoCapability.o"
+    },
+    {
+      "name": "GameConfigData_SetVolumeBGM",
+      "target_path": "build/tu-targets/GameConfigData_SetVolumeBGM.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/GameConfigData_SetVolumeBGM.o"
+    },
+    {
+      "name": "GameConfigData_SetVolumeSE",
+      "target_path": "build/tu-targets/GameConfigData_SetVolumeSE.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/GameConfigData_SetVolumeSE.o"
+    },
+    {
+      "name": "GameConfigData_SetVolumeSysSE",
+      "target_path": "build/tu-targets/GameConfigData_SetVolumeSysSE.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/GameConfigData_SetVolumeSysSE.o"
+    },
+    {
+      "name": "GameConfigData_SetVolumeVoice",
+      "target_path": "build/tu-targets/GameConfigData_SetVolumeVoice.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/GameConfigData_SetVolumeVoice.o"
+    },
+    {
+      "name": "GameConfigData_StartFromBeginning",
+      "target_path": "build/tu-targets/GameConfigData_StartFromBeginning.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/GameConfigData_StartFromBeginning.o"
     },
     {
       "name": "GameConfig_Destructor",
@@ -12544,6 +12697,60 @@
         "complete": false
       },
       "base_path": "build/tu-base/VolumeItemBase_GetMax.o"
+    },
+    {
+      "name": "VolumeSysSE_GetValue",
+      "target_path": "build/tu-targets/VolumeSysSE_GetValue.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/VolumeSysSE_GetValue.o"
+    },
+    {
+      "name": "VolumeSysSE_ResetValue",
+      "target_path": "build/tu-targets/VolumeSysSE_ResetValue.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/VolumeSysSE_ResetValue.o"
+    },
+    {
+      "name": "VolumeSysSE_SetValue",
+      "target_path": "build/tu-targets/VolumeSysSE_SetValue.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/VolumeSysSE_SetValue.o"
+    },
+    {
+      "name": "VolumeVoice_GetValue",
+      "target_path": "build/tu-targets/VolumeVoice_GetValue.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/VolumeVoice_GetValue.o"
+    },
+    {
+      "name": "VolumeVoice_ResetValue",
+      "target_path": "build/tu-targets/VolumeVoice_ResetValue.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/VolumeVoice_ResetValue.o"
+    },
+    {
+      "name": "VolumeVoice_SetValue",
+      "target_path": "build/tu-targets/VolumeVoice_SetValue.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/VolumeVoice_SetValue.o"
     },
     {
       "name": "WaitingCamera_CanLookAround",
