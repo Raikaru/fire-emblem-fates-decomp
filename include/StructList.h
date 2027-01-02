@@ -15,6 +15,7 @@ struct StructList {
     static void Free(StructList* list, int index);
     void Load(const char *, const char *, int, unsigned int);
     void *TryGet(int index) const;
+    void *TryGet(const char *) const;
     int GetIndex(const void *) const __attribute__((noinline));
     void Free(int) __attribute__((noinline));
 };

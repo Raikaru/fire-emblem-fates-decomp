@@ -5,15 +5,31 @@
 #include "HelpItemBase.h"
 #include "ProcInst.h"
 #include "Singleton.h"
+#include "NextDirectMethods3.h"
+#include "NextLayoutMethods3.h"
+#include "BattleUnit.h"
 
 struct ProcAcceShop : ProcInst, Singleton<ProcAcceShop> {
     unsigned char pad30[0x34 - 0x30];
     int unitMenuParam[3];                // 0x034
-    unsigned char pad40[0x828 - 0x40];
+    int partsMenuParam[3][4];
+    int selectedPart;
+    int clerkIndex;
+    castle::People::Data *clerk;
+    castle::SimpleStandTalkWindow talkWindow;
+    unsigned char pad81C[0xC];
     HelpItemBase *helpItem;              // 0x828
-    unsigned char pad82C[0x870 - 0x82c];
+    unsigned char pad82C[0x20];
+    const void *savedAccessories[4];
+    const void *previewAccessories[4];
+    unsigned char previewDirty[4];
     AcceShopScene *counterScene;      // 0x870
-    unsigned char pad874[0x8da - 0x874];
+    unsigned char pad874[0x58];
+    BattleUnit *previewUnit;
+    Unit *wearUnit;
+    unsigned char pad8D4[4];
+    unsigned char waitingForModel;
+    unsigned char pad8D9;
     unsigned char present;               // 0x8DA: PresentBranch
     unsigned char unk8DB;
 
@@ -39,6 +55,7 @@ struct ProcAcceShop : ProcInst, Singleton<ProcAcceShop> {
     void DeleteHelp(void);
     void CreateTopMenu(void);
     void LoadUnitModel(void);
+    void WaitModel(void);
     void CreateHelpLeft(void);
     void CreateBuyMenu(void);
     void CreateRightDialog(void);

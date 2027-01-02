@@ -4,6 +4,7 @@
 #include "castle_CastleState.h"
 #include "LightSet.h"
 #include "Sound3D.h"
+struct Unit;
 
 namespace castle {
 
@@ -13,6 +14,11 @@ struct SimpleStandTalkWindow {
     unsigned char padding2[3];
     unsigned int value79c;
     void SetVisible(bool visible) __attribute__((noinline,used));
+    void Draw(void);
+    void SetMessage(const wchar_t *);
+    void LoadFace(const Unit *);
+    void LoadFace(const char *);
+    void SetName(const wchar_t *);
 };
 }
 

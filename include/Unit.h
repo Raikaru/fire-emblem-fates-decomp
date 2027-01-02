@@ -37,6 +37,7 @@ struct EnhanceDefinition {
 // Serialize (0x005347C4). Names describe observed use; unkXX members are
 // proven to exist, but their meaning is not known yet.
 struct Unit {
+    const wchar_t *GetName() const;
     enum { ITEM_MAX = 5, EQUIP_SKILL_MAX = 5, CAPABILITY_MAX = 8 };
 
     struct ExpMode {

@@ -4,11 +4,14 @@
 struct ClothGroup;
 struct MagicTarget;
 struct SceneSystem;
+struct Unit;
 
 struct BattleUnit {
     unsigned char pad00[0x10];
     float timeRate;  // +0x10
-    unsigned char pad14[0x1C];
+    unsigned char pad14[0x10];
+    Unit *unit;
+    unsigned char pad28[8];
     SceneSystem *scene;  // +0x30
     unsigned char pad34[0x44];
     MagicTarget *magic;  // 0x78
