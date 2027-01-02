@@ -18,6 +18,33 @@
   ],
   "units": [
     {
+      "name": "AABB_Add",
+      "target_path": "build/tu-targets/AABB_Add.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/AABB_Add.o"
+    },
+    {
+      "name": "AABB_Add_2",
+      "target_path": "build/tu-targets/AABB_Add_2.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/AABB_Add_2.o"
+    },
+    {
+      "name": "AABB_Expand_2",
+      "target_path": "build/tu-targets/AABB_Expand_2.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/AABB_Expand_2.o"
+    },
+    {
       "name": "AABB_GetSqRadius",
       "target_path": "build/tu-targets/AABB_GetSqRadius.o",
       "metadata": {
@@ -34,6 +61,33 @@
         "complete": false
       },
       "base_path": "build/tu-base/AABB_Reset.o"
+    },
+    {
+      "name": "AABB_Scaling",
+      "target_path": "build/tu-targets/AABB_Scaling.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/AABB_Scaling.o"
+    },
+    {
+      "name": "AABB_Setup_2",
+      "target_path": "build/tu-targets/AABB_Setup_2.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/AABB_Setup_2.o"
+    },
+    {
+      "name": "AABB_Square",
+      "target_path": "build/tu-targets/AABB_Square.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/AABB_Square.o"
     },
     {
       "name": "AICannon_GetExclusive",
@@ -2097,6 +2151,15 @@
       "base_path": "build/tu-base/CameraButtonProc_Persistent.o"
     },
     {
+      "name": "CameraParam_CopyParam",
+      "target_path": "build/tu-targets/CameraParam_CopyParam.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/CameraParam_CopyParam.o"
+    },
+    {
       "name": "CameraParam_Destructor",
       "target_path": "build/tu-targets/CameraParam_Destructor.o",
       "metadata": {
@@ -2104,6 +2167,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/CameraParam_Destructor.o"
+    },
+    {
+      "name": "CameraParam_GetFovyDeg",
+      "target_path": "build/tu-targets/CameraParam_GetFovyDeg.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/CameraParam_GetFovyDeg.o"
     },
     {
       "name": "CameraParam_SetFovyDeg",
@@ -5965,6 +6037,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/ICamera_GetRotateDeg.o"
+    },
+    {
+      "name": "ICamera_GetSqDist",
+      "target_path": "build/tu-targets/ICamera_GetSqDist.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ICamera_GetSqDist.o"
     },
     {
       "name": "ICamera_GetViewProj",

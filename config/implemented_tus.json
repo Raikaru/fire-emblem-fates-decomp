@@ -73215,6 +73215,195 @@
           "reference_assembly": "asm/retail/fn_004DEDD4.s"
         }
       ]
+    },
+    {
+      "name": "CameraParam_CopyParam",
+      "slug": "CameraParam_CopyParam",
+      "state": "implemented",
+      "source": "src/CameraParam_CopyParam.cpp",
+      "headers": [
+        "include/CameraParam.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001948F8",
+          "source_name": "CameraParam::CopyParam(const CameraParam*)",
+          "reference_label": "CameraParam_CopyParam",
+          "cxx_symbol": "_ZN11CameraParam9CopyParamEPKS_",
+          "retail_name": "CameraParam::CopyParam(const CameraParam*)",
+          "address": "0x001948F8",
+          "size": 100,
+          "reference_assembly": "asm/retail/fn_001948F8.s"
+        }
+      ]
+    },
+    {
+      "name": "AABB_Add",
+      "slug": "AABB_Add",
+      "state": "implemented",
+      "source": "src/AABB_Add.cpp",
+      "headers": [
+        "include/AABB.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003CEEC4",
+          "source_name": "AABB::Add(const nn::math::VEC3&)",
+          "reference_label": "AABB_Add",
+          "cxx_symbol": "_ZN4AABB3AddERKN2nn4math4VEC3E",
+          "retail_name": "AABB::Add(const nn::math::VEC3&)",
+          "address": "0x003CEEC4",
+          "size": 148,
+          "reference_assembly": "asm/retail/fn_003CEEC4.s"
+        }
+      ]
+    },
+    {
+      "name": "AABB_Add_2",
+      "slug": "AABB_Add_2",
+      "state": "implemented",
+      "source": "src/AABB_Add_2.cpp",
+      "headers": [
+        "include/AABB.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003CEF58",
+          "source_name": "AABB::Add(const AABB&)",
+          "reference_label": "AABB_Add_2",
+          "cxx_symbol": "_ZN4AABB3AddERKS_",
+          "retail_name": "AABB::Add(const AABB&)",
+          "address": "0x003CEF58",
+          "size": 148,
+          "reference_assembly": "asm/retail/fn_003CEF58.s"
+        }
+      ]
+    },
+    {
+      "name": "AABB_Setup_2",
+      "slug": "AABB_Setup_2",
+      "state": "implemented",
+      "source": "src/AABB_Setup_2.cpp",
+      "headers": [
+        "include/AABB.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003CF08C",
+          "source_name": "AABB::Setup(const nn::math::VEC3&,const nn::math::VEC3&)",
+          "reference_label": "AABB_Setup_2",
+          "cxx_symbol": "_ZN4AABB5SetupERKN2nn4math4VEC3ES4_",
+          "retail_name": "AABB::Setup(const nn::math::VEC3&,const nn::math::VEC3&)",
+          "address": "0x003CF08C",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_003CF08C.s"
+        }
+      ]
+    },
+    {
+      "name": "AABB_Expand_2",
+      "slug": "AABB_Expand_2",
+      "state": "implemented",
+      "source": "src/AABB_Expand_2.cpp",
+      "headers": [
+        "include/AABB.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003CF12C",
+          "source_name": "AABB::Expand(float,float,float)",
+          "reference_label": "AABB_Expand_2",
+          "cxx_symbol": "_ZN4AABB6ExpandEfff",
+          "retail_name": "AABB::Expand(float,float,float)",
+          "address": "0x003CF12C",
+          "size": 72,
+          "reference_assembly": "asm/retail/fn_003CF12C.s"
+        }
+      ]
+    },
+    {
+      "name": "AABB_Square",
+      "slug": "AABB_Square",
+      "state": "implemented",
+      "source": "src/AABB_Square.cpp",
+      "headers": [
+        "include/AABB.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003CF1D8",
+          "source_name": "AABB::Square(void)",
+          "reference_label": "AABB_Square",
+          "cxx_symbol": "_ZN4AABB6SquareEv",
+          "retail_name": "AABB::Square(void)",
+          "address": "0x003CF1D8",
+          "size": 144,
+          "reference_assembly": "asm/retail/fn_003CF1D8.s"
+        }
+      ]
+    },
+    {
+      "name": "AABB_Scaling",
+      "slug": "AABB_Scaling",
+      "state": "implemented",
+      "source": "src/AABB_Scaling.cpp",
+      "headers": [
+        "include/AABB.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003CF2BC",
+          "source_name": "AABB::Scaling(float)",
+          "reference_label": "AABB_Scaling",
+          "cxx_symbol": "_ZN4AABB7ScalingEf",
+          "retail_name": "AABB::Scaling(float)",
+          "address": "0x003CF2BC",
+          "size": 136,
+          "reference_assembly": "asm/retail/fn_003CF2BC.s"
+        }
+      ]
+    },
+    {
+      "name": "CameraParam_GetFovyDeg",
+      "slug": "CameraParam_GetFovyDeg",
+      "state": "implemented",
+      "source": "src/CameraParam_GetFovyDeg.cpp",
+      "headers": [
+        "include/CameraParam.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00507E4C",
+          "source_name": "CameraParam::GetFovyDeg(void) const",
+          "reference_label": "CameraParam_GetFovyDeg",
+          "cxx_symbol": "_ZNK11CameraParam10GetFovyDegEv",
+          "retail_name": "CameraParam::GetFovyDeg(void) const",
+          "address": "0x00507E4C",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_00507E4C.s"
+        }
+      ]
+    },
+    {
+      "name": "ICamera_GetSqDist",
+      "slug": "ICamera_GetSqDist",
+      "state": "implemented",
+      "source": "src/ICamera_GetSqDist.cpp",
+      "headers": [
+        "include/ICamera.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00544764",
+          "source_name": "ICamera::GetSqDist(const AABB&) const",
+          "reference_label": "ICamera_GetSqDist",
+          "cxx_symbol": "_ZNK7ICamera9GetSqDistERK4AABB",
+          "retail_name": "ICamera::GetSqDist(const AABB&) const",
+          "address": "0x00544764",
+          "size": 144,
+          "reference_assembly": "asm/retail/fn_00544764.s"
+        }
+      ]
     }
   ]
 }
