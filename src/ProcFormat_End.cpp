@@ -1,5 +1,6 @@
 #include "ProcFormat.h"
+#include "CommonWaitMessage.h"
 
-int ProcFormat::End(void) {
-    return 1;
+void ProcFormat::End(void) {
+    CommonWaitMessage::Close(true);
 }

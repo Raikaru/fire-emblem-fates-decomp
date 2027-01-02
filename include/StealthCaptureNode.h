@@ -8,6 +8,7 @@ struct StealthCaptureNode {
     void OnUpdate(RenderState&);
     void OnDrawOpa(RenderState&);
     void OnReplace(void);
+    void Capture(void);
 };
 
 #endif

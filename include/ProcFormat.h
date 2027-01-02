@@ -3,7 +3,7 @@
 
 struct ProcFormat {
     void Begin(void);
-    int End(void);
+    void End(void);
 };
 
 #endif

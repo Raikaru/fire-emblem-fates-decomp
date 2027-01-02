@@ -4,8 +4,8 @@
 struct TimerButtonController {
     int GetSelected(void);
     static void Disable(void);
+    static void SetDisabled(bool disabled);
 };
 
-void SetDisabled(bool disabled);
 
 #endif
