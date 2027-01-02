@@ -743,6 +743,131 @@
           }
         }
       ]
+    },
+    {
+      "name": "InfoHelp",
+      "known_size": "0x028",
+      "fields": []
+    },
+    {
+      "name": "CastleLowerDrawer::CastleInfo",
+      "known_size": "0x070",
+      "fields": [
+        {
+          "name": "buildings",
+          "offset": "0x064",
+          "type": "BuildingInfo*",
+          "evidence": {
+            "function": "0x001FD240",
+            "instruction": "ldr r0,[r0,#100] @ 001FD248; stored by constructor 001FD164"
+          }
+        },
+        {
+          "name": "actors",
+          "offset": "0x068",
+          "type": "ActorInfo*",
+          "evidence": {
+            "function": "0x001FD240",
+            "instruction": "ldr r0,[r4,#104] @ 001FD260; stored by constructor 001FD1C4"
+          }
+        },
+        {
+          "name": "balloons",
+          "offset": "0x06C",
+          "type": "BalloonInfo*",
+          "evidence": {
+            "function": "0x001FD240",
+            "instruction": "ldr r0,[r4,#108] @ 001FD274; stored by constructor 001FD218"
+          }
+        }
+      ]
+    },
+    {
+      "name": "CastleLowerDrawer",
+      "known_size": null,
+      "fields": [
+        {
+          "name": "drawMode",
+          "offset": "0x120",
+          "type": "unsigned char",
+          "evidence": {
+            "function": "0x00200B68",
+            "instruction": "ldrb r0,[r5,#288] @ 00200C54"
+          }
+        },
+        {
+          "name": "infoHelp",
+          "offset": "0x124",
+          "type": "InfoHelp[4]",
+          "evidence": {
+            "function": "0x00201038",
+            "instruction": "vec ctor @ 00201070 takes size 0x28 count 4 and this+0x124"
+          }
+        },
+        {
+          "name": "castleInfo",
+          "offset": "0x1C8",
+          "type": "CastleInfo",
+          "evidence": {
+            "function": "0x00201038",
+            "instruction": "constructor @ 00201078 after help array at this+0x124 plus 0xA4"
+          }
+        },
+        {
+          "name": "unitIcons",
+          "offset": "0x12DC",
+          "type": "UnitIcon*[10]",
+          "evidence": {
+            "function": "0x00200B68",
+            "instruction": "ldr r0,[r0,#732] @ 00200B7C, base this+0x1000+4*i, loop count 10"
+          }
+        },
+        {
+          "name": "faceStorage",
+          "offset": "0x1308",
+          "type": "FaceInstance prefix",
+          "evidence": {
+            "function": "0x00200B68",
+            "instruction": "add r0,r0,#776 @ 00200B9C, base this+0x1000; call FaceInstance::Tick"
+          }
+        },
+        {
+          "name": "tradeInfo",
+          "offset": "0x147C",
+          "type": "TradeInfo",
+          "evidence": {
+            "function": "0x00200A34",
+            "instruction": "three-word copy at this+0x147c"
+          }
+        },
+        {
+          "name": "time",
+          "offset": "0x1488",
+          "type": "castle::TimeType",
+          "evidence": {
+            "function": "0x001FFF58",
+            "instruction": "byte store at this+0x1488"
+          }
+        },
+        {
+          "name": "showButtons",
+          "offset": "0x1490",
+          "type": "bool",
+          "evidence": {
+            "function": "0x00200B68",
+            "instruction": "ldrb r0,[r4,#144] @ 00200BAC with r4=this+0x1400"
+          }
+        },
+        {
+          "name": "showTime",
+          "offset": "0x1491",
+          "type": "bool",
+          "evidence": {
+            "function": "0x00200B68",
+            "instruction": "ldrb r0,[r4,#145] @ 00200C44"
+          }
+        }
+      ]
     }
   ]
 }

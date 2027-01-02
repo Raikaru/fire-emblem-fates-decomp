@@ -52770,7 +52770,9 @@
       "slug": "UnitIcon_GetForceColor",
       "state": "implemented",
       "source": "src/UnitIcon_GetForceColor.cpp",
-      "headers": [],
+      "headers": [
+        "include/UnitIcon.h"
+      ],
       "functions": [
         {
           "label": "fn_004F45D4",
@@ -75247,6 +75249,115 @@
           "address": "0x00449F0C",
           "size": 64,
           "reference_assembly": "asm/retail/fn_00449F0C.s"
+        }
+      ]
+    },
+    {
+      "name": "CastleLowerDrawer_CastleInfo_Destructor",
+      "slug": "CastleLowerDrawer_CastleInfo_Destructor",
+      "state": "implemented",
+      "source": "src/CastleLowerDrawer_CastleInfo_Destructor.cpp",
+      "headers": [
+        "include/CastleLowerDrawer.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001FD240",
+          "source_name": "CastleLowerDrawer::CastleInfo::~CastleInfo(void)",
+          "reference_label": "CastleLowerDrawer_CastleInfo_Destructor",
+          "cxx_symbol": "_ZN17CastleLowerDrawer10CastleInfoD1Ev",
+          "retail_name": "CastleLowerDrawer::CastleInfo::~CastleInfo(void)",
+          "address": "0x001FD240",
+          "size": 80,
+          "reference_assembly": "asm/retail/fn_001FD240.s"
+        }
+      ]
+    },
+    {
+      "name": "CastleLowerDrawer_BalloonInfo_Data_SortCompare",
+      "slug": "CastleLowerDrawer_BalloonInfo_Data_SortCompare",
+      "state": "implemented",
+      "source": "src/CastleLowerDrawer_BalloonInfo_Data_SortCompare.cpp",
+      "headers": [
+        "include/CastleLowerDrawer.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001FD290",
+          "source_name": "CastleLowerDrawer::BalloonInfo::Data::SortCompare(CastleLowerDrawer::BalloonInfo::Data&,CastleLowerDrawer::BalloonInfo::Data&,void*)",
+          "reference_label": "CastleLowerDrawer_BalloonInfo_Data_SortCompare",
+          "cxx_symbol": "_ZN17CastleLowerDrawer11BalloonInfo4Data11SortCompareERS1_S2_Pv",
+          "retail_name": "CastleLowerDrawer::BalloonInfo::Data::SortCompare(CastleLowerDrawer::BalloonInfo::Data&,CastleLowerDrawer::BalloonInfo::Data&,void*)",
+          "address": "0x001FD290",
+          "size": 72,
+          "reference_assembly": "asm/retail/fn_001FD290.s"
+        }
+      ]
+    },
+    {
+      "name": "CastleLowerDrawer_BuildingInfo_Data_Data_2",
+      "slug": "CastleLowerDrawer_BuildingInfo_Data_Data_2",
+      "state": "implemented",
+      "source": "src/CastleLowerDrawer_BuildingInfo_Data_Data_2.cpp",
+      "headers": [
+        "include/CastleLowerDrawer.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001FD358",
+          "source_name": "CastleLowerDrawer::BuildingInfo::Data::Data(void)",
+          "reference_label": "CastleLowerDrawer_BuildingInfo_Data_Data_2",
+          "cxx_symbol": "_ZN17CastleLowerDrawer12BuildingInfo4DataC1Ev",
+          "retail_name": "CastleLowerDrawer::BuildingInfo::Data::Data(void)",
+          "address": "0x001FD358",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_001FD358.s"
+        }
+      ]
+    },
+    {
+      "name": "CastleLowerDrawer_Draw",
+      "slug": "CastleLowerDrawer_Draw",
+      "state": "implemented",
+      "source": "src/CastleLowerDrawer_Draw.cpp",
+      "headers": [
+        "include/CastleLowerDrawer.h",
+        "include/InfoHelp.h",
+        "include/FaceInstance.h",
+        "include/ToggleButton.h",
+        "include/UnitIcon.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00200B68",
+          "source_name": "CastleLowerDrawer::Draw(void)",
+          "reference_label": "CastleLowerDrawer_Draw",
+          "cxx_symbol": "_ZN17CastleLowerDrawer4DrawEv",
+          "retail_name": "CastleLowerDrawer::Draw(void)",
+          "address": "0x00200B68",
+          "size": 392,
+          "reference_assembly": "asm/retail/fn_00200B68.s"
+        }
+      ]
+    },
+    {
+      "name": "CastleLowerDrawer_ActorInfo_Data_SortCompare",
+      "slug": "CastleLowerDrawer_ActorInfo_Data_SortCompare",
+      "state": "implemented",
+      "source": "src/CastleLowerDrawer_ActorInfo_Data_SortCompare.cpp",
+      "headers": [
+        "include/CastleLowerDrawer.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00200F58",
+          "source_name": "CastleLowerDrawer::ActorInfo::Data::SortCompare(CastleLowerDrawer::ActorInfo::Data&,CastleLowerDrawer::ActorInfo::Data&,void*)",
+          "reference_label": "CastleLowerDrawer_ActorInfo_Data_SortCompare",
+          "cxx_symbol": "_ZN17CastleLowerDrawer9ActorInfo4Data11SortCompareERS1_S2_Pv",
+          "retail_name": "CastleLowerDrawer::ActorInfo::Data::SortCompare(CastleLowerDrawer::ActorInfo::Data&,CastleLowerDrawer::ActorInfo::Data&,void*)",
+          "address": "0x00200F58",
+          "size": 72,
+          "reference_assembly": "asm/retail/fn_00200F58.s"
         }
       ]
     }

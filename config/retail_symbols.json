@@ -1209,6 +1209,28 @@
         "function": "0x001B984C",
         "literal_pool": "0x001B98E4"
       }
+    },
+    {
+      "name": "g_CastleLowerDrawBlock",
+      "address": "0x006DCF40",
+      "kind": "object",
+      "section": "data",
+      "type": "void*",
+      "evidence": {
+        "function": "0x00200B68",
+        "literal_pool": "0x00200CE8"
+      }
+    },
+    {
+      "name": "g_CastleLowerButtons",
+      "address": "0x006D1B34",
+      "kind": "object",
+      "section": "data",
+      "type": "ToggleButton*[3]",
+      "evidence": {
+        "function": "0x00200B68",
+        "literal_pool": "0x00200CEC"
+      }
     }
   ]
 }

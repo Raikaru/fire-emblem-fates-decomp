@@ -30,6 +30,7 @@ struct ToggleButton {
     unsigned char field50;       // 0x50
     unsigned char pad51[0x7f];
 
+    void Tick(void);
     void SetU(unsigned short value, STATE state) __attribute__((noinline,used));
 };
 

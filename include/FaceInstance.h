@@ -10,6 +10,7 @@ struct FaceInstance {
     unsigned char reserveDead;  // 0x172
     unsigned char pad173[0x9];
 
+    void Tick(void);
     void SetExpressionName(const char *) __attribute__((noinline, used));
     ITexture *GetTextureAccessory1(void) __attribute__((noinline, used));
     void FadeOut(int) __attribute__((noinline, used));
