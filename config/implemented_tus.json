@@ -51874,7 +51874,9 @@
       "slug": "GameFont_GetMaxHeight",
       "state": "implemented",
       "source": "src/GameFont_GetMaxHeight.cpp",
-      "headers": [],
+      "headers": [
+        "include/GameFont.h"
+      ],
       "functions": [
         {
           "label": "fn_004E6BBC",
@@ -76766,6 +76768,592 @@
         }
       ],
       "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include --split_sections"
+    },
+    {
+      "name": "ConfigItem_GetValueName",
+      "slug": "ConfigItem_GetValueName",
+      "state": "implemented",
+      "source": "src/ConfigItem_GetValueName.cpp",
+      "headers": [
+        "include/Mess.h",
+        "include/ConfigOptionKeys.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BA648",
+          "source_name": "ConfigItem::GetValueName",
+          "reference_label": "fn_003BA648",
+          "cxx_symbol": "_ZN51_GLOBAL__N__27_ConfigItem_GetValueName_cpp_0000000010ConfigItem12GetValueNameEi",
+          "retail_name": "anonymous_namespace::ConfigItem::GetValueName(int)",
+          "address": "0x003BA648",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_003BA648.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "ConfigItem_GetSplitWindowType",
+      "slug": "ConfigItem_GetSplitWindowType",
+      "state": "implemented",
+      "source": "src/ConfigItem_GetSplitWindowType.cpp",
+      "headers": [
+        "include/Mess.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BA670",
+          "source_name": "ConfigItem::GetSplitWindowType",
+          "reference_label": "fn_003BA670",
+          "cxx_symbol": "_ZN57_GLOBAL__N__33_ConfigItem_GetSplitWindowType_cpp_0000000010ConfigItem18GetSplitWindowTypeEv",
+          "retail_name": "anonymous_namespace::ConfigItem::GetSplitWindowType(void)",
+          "address": "0x003BA670",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_003BA670.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "ConfigItem_GetValuePositionOffset",
+      "slug": "ConfigItem_GetValuePositionOffset",
+      "state": "implemented",
+      "source": "src/ConfigItem_GetValuePositionOffset.cpp",
+      "headers": [
+        "include/Mess.h",
+        "include/GameFont.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BA680",
+          "source_name": "ConfigItem::GetValuePositionOffset",
+          "reference_label": "fn_003BA680",
+          "cxx_symbol": "_ZN61_GLOBAL__N__37_ConfigItem_GetValuePositionOffset_cpp_0000000010ConfigItem22GetValuePositionOffsetEv",
+          "retail_name": "anonymous_namespace::ConfigItem::GetValuePositionOffset(void)",
+          "address": "0x003BA680",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_003BA680.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "EncountBGM_GetName",
+      "slug": "EncountBGM_GetName",
+      "state": "implemented",
+      "source": "src/EncountBGM_GetName.cpp",
+      "headers": [
+        "include/Mess.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BAD04",
+          "source_name": "EncountBGM::GetName",
+          "reference_label": "fn_003BAD04",
+          "cxx_symbol": "_ZN46_GLOBAL__N__22_EncountBGM_GetName_cpp_0000000010EncountBGM7GetNameEv",
+          "retail_name": "anonymous_namespace::EncountBGM::GetName(void)",
+          "address": "0x003BAD04",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_003BAD04.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "AutoTurnEnd_GetValueHelp",
+      "slug": "AutoTurnEnd_GetValueHelp",
+      "state": "implemented",
+      "source": "src/AutoTurnEnd_GetValueHelp.cpp",
+      "headers": [
+        "include/Mess.h",
+        "include/ConfigOptionKeys.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BADF4",
+          "source_name": "AutoTurnEnd::GetValueHelp",
+          "reference_label": "fn_003BADF4",
+          "cxx_symbol": "_ZN52_GLOBAL__N__28_AutoTurnEnd_GetValueHelp_cpp_0000000011AutoTurnEnd12GetValueHelpEi",
+          "retail_name": "anonymous_namespace::AutoTurnEnd::GetValueHelp(int)",
+          "address": "0x003BADF4",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_003BADF4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "AutoTurnEnd_GetValueName",
+      "slug": "AutoTurnEnd_GetValueName",
+      "state": "implemented",
+      "source": "src/AutoTurnEnd_GetValueName.cpp",
+      "headers": [
+        "include/Mess.h",
+        "include/ConfigOptionKeys.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BAE1C",
+          "source_name": "AutoTurnEnd::GetValueName",
+          "reference_label": "fn_003BAE1C",
+          "cxx_symbol": "_ZN52_GLOBAL__N__28_AutoTurnEnd_GetValueName_cpp_0000000011AutoTurnEnd12GetValueNameEi",
+          "retail_name": "anonymous_namespace::AutoTurnEnd::GetValueName(int)",
+          "address": "0x003BAE1C",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_003BAE1C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "AutoTurnEnd_GetName",
+      "slug": "AutoTurnEnd_GetName",
+      "state": "implemented",
+      "source": "src/AutoTurnEnd_GetName.cpp",
+      "headers": [
+        "include/Mess.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BAE4C",
+          "source_name": "AutoTurnEnd::GetName",
+          "reference_label": "fn_003BAE4C",
+          "cxx_symbol": "_ZN47_GLOBAL__N__23_AutoTurnEnd_GetName_cpp_0000000011AutoTurnEnd7GetNameEv",
+          "retail_name": "anonymous_namespace::AutoTurnEnd::GetName(void)",
+          "address": "0x003BAE4C",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_003BAE4C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "DangerPanel_GetValueHelp",
+      "slug": "DangerPanel_GetValueHelp",
+      "state": "implemented",
+      "source": "src/DangerPanel_GetValueHelp.cpp",
+      "headers": [
+        "include/Mess.h",
+        "include/ConfigOptionKeys.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BAE78",
+          "source_name": "DangerPanel::GetValueHelp",
+          "reference_label": "fn_003BAE78",
+          "cxx_symbol": "_ZN52_GLOBAL__N__28_DangerPanel_GetValueHelp_cpp_0000000011DangerPanel12GetValueHelpEi",
+          "retail_name": "anonymous_namespace::DangerPanel::GetValueHelp(int)",
+          "address": "0x003BAE78",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_003BAE78.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "DangerPanel_GetValueName",
+      "slug": "DangerPanel_GetValueName",
+      "state": "implemented",
+      "source": "src/DangerPanel_GetValueName.cpp",
+      "headers": [
+        "include/Mess.h",
+        "include/ConfigOptionKeys.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BAEA0",
+          "source_name": "DangerPanel::GetValueName",
+          "reference_label": "fn_003BAEA0",
+          "cxx_symbol": "_ZN52_GLOBAL__N__28_DangerPanel_GetValueName_cpp_0000000011DangerPanel12GetValueNameEi",
+          "retail_name": "anonymous_namespace::DangerPanel::GetValueName(int)",
+          "address": "0x003BAEA0",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_003BAEA0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "DangerPanel_GetName",
+      "slug": "DangerPanel_GetName",
+      "state": "implemented",
+      "source": "src/DangerPanel_GetName.cpp",
+      "headers": [
+        "include/Mess.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BAED0",
+          "source_name": "DangerPanel::GetName",
+          "reference_label": "fn_003BAED0",
+          "cxx_symbol": "_ZN47_GLOBAL__N__23_DangerPanel_GetName_cpp_0000000011DangerPanel7GetNameEv",
+          "retail_name": "anonymous_namespace::DangerPanel::GetName(void)",
+          "address": "0x003BAED0",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_003BAED0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "SpeakerMode_GetValueHelp",
+      "slug": "SpeakerMode_GetValueHelp",
+      "state": "implemented",
+      "source": "src/SpeakerMode_GetValueHelp.cpp",
+      "headers": [
+        "include/Mess.h",
+        "include/ConfigOptionKeys.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BAF44",
+          "source_name": "SpeakerMode::GetValueHelp",
+          "reference_label": "fn_003BAF44",
+          "cxx_symbol": "_ZN52_GLOBAL__N__28_SpeakerMode_GetValueHelp_cpp_0000000011SpeakerMode12GetValueHelpEi",
+          "retail_name": "anonymous_namespace::SpeakerMode::GetValueHelp(int)",
+          "address": "0x003BAF44",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_003BAF44.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "SpeakerMode_GetValueName",
+      "slug": "SpeakerMode_GetValueName",
+      "state": "implemented",
+      "source": "src/SpeakerMode_GetValueName.cpp",
+      "headers": [
+        "include/Mess.h",
+        "include/ConfigOptionKeys.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BAF6C",
+          "source_name": "SpeakerMode::GetValueName",
+          "reference_label": "fn_003BAF6C",
+          "cxx_symbol": "_ZN52_GLOBAL__N__28_SpeakerMode_GetValueName_cpp_0000000011SpeakerMode12GetValueNameEi",
+          "retail_name": "anonymous_namespace::SpeakerMode::GetValueName(int)",
+          "address": "0x003BAF6C",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_003BAF6C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "SpeakerMode_GetName",
+      "slug": "SpeakerMode_GetName",
+      "state": "implemented",
+      "source": "src/SpeakerMode_GetName.cpp",
+      "headers": [
+        "include/Mess.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BAF9C",
+          "source_name": "SpeakerMode::GetName",
+          "reference_label": "fn_003BAF9C",
+          "cxx_symbol": "_ZN47_GLOBAL__N__23_SpeakerMode_GetName_cpp_0000000011SpeakerMode7GetNameEv",
+          "retail_name": "anonymous_namespace::SpeakerMode::GetName(void)",
+          "address": "0x003BAF9C",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_003BAF9C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "VolumeSysSE_GetValueHelp",
+      "slug": "VolumeSysSE_GetValueHelp",
+      "state": "implemented",
+      "source": "src/VolumeSysSE_GetValueHelp.cpp",
+      "headers": [
+        "include/Mess.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BB038",
+          "source_name": "VolumeSysSE::GetValueHelp",
+          "reference_label": "fn_003BB038",
+          "cxx_symbol": "_ZN52_GLOBAL__N__28_VolumeSysSE_GetValueHelp_cpp_0000000011VolumeSysSE12GetValueHelpEi",
+          "retail_name": "anonymous_namespace::VolumeSysSE::GetValueHelp(int)",
+          "address": "0x003BB038",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_003BB038.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "VolumeSysSE_GetName",
+      "slug": "VolumeSysSE_GetName",
+      "state": "implemented",
+      "source": "src/VolumeSysSE_GetName.cpp",
+      "headers": [
+        "include/Mess.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BB058",
+          "source_name": "VolumeSysSE::GetName",
+          "reference_label": "fn_003BB058",
+          "cxx_symbol": "_ZN47_GLOBAL__N__23_VolumeSysSE_GetName_cpp_0000000011VolumeSysSE7GetNameEv",
+          "retail_name": "anonymous_namespace::VolumeSysSE::GetName(void)",
+          "address": "0x003BB058",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_003BB058.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "VolumeVoice_GetValueHelp",
+      "slug": "VolumeVoice_GetValueHelp",
+      "state": "implemented",
+      "source": "src/VolumeVoice_GetValueHelp.cpp",
+      "headers": [
+        "include/Mess.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BB128",
+          "source_name": "VolumeVoice::GetValueHelp",
+          "reference_label": "fn_003BB128",
+          "cxx_symbol": "_ZN52_GLOBAL__N__28_VolumeVoice_GetValueHelp_cpp_0000000011VolumeVoice12GetValueHelpEi",
+          "retail_name": "anonymous_namespace::VolumeVoice::GetValueHelp(int)",
+          "address": "0x003BB128",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_003BB128.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "VolumeVoice_GetName",
+      "slug": "VolumeVoice_GetName",
+      "state": "implemented",
+      "source": "src/VolumeVoice_GetName.cpp",
+      "headers": [
+        "include/Mess.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BB148",
+          "source_name": "VolumeVoice::GetName",
+          "reference_label": "fn_003BB148",
+          "cxx_symbol": "_ZN47_GLOBAL__N__23_VolumeVoice_GetName_cpp_0000000011VolumeVoice7GetNameEv",
+          "retail_name": "anonymous_namespace::VolumeVoice::GetName(void)",
+          "address": "0x003BB148",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_003BB148.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "EasyEntrustAI_GetValueHelp",
+      "slug": "EasyEntrustAI_GetValueHelp",
+      "state": "implemented",
+      "source": "src/EasyEntrustAI_GetValueHelp.cpp",
+      "headers": [
+        "include/Mess.h",
+        "include/ConfigOptionKeys.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BB204",
+          "source_name": "EasyEntrustAI::GetValueHelp",
+          "reference_label": "fn_003BB204",
+          "cxx_symbol": "_ZN54_GLOBAL__N__30_EasyEntrustAI_GetValueHelp_cpp_0000000013EasyEntrustAI12GetValueHelpEi",
+          "retail_name": "anonymous_namespace::EasyEntrustAI::GetValueHelp(int)",
+          "address": "0x003BB204",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_003BB204.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "EasyEntrustAI_GetValueName",
+      "slug": "EasyEntrustAI_GetValueName",
+      "state": "implemented",
+      "source": "src/EasyEntrustAI_GetValueName.cpp",
+      "headers": [
+        "include/Mess.h",
+        "include/ConfigOptionKeys.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BB22C",
+          "source_name": "EasyEntrustAI::GetValueName",
+          "reference_label": "fn_003BB22C",
+          "cxx_symbol": "_ZN54_GLOBAL__N__30_EasyEntrustAI_GetValueName_cpp_0000000013EasyEntrustAI12GetValueNameEi",
+          "retail_name": "anonymous_namespace::EasyEntrustAI::GetValueName(int)",
+          "address": "0x003BB22C",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_003BB22C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "EasyEntrustAI_GetName",
+      "slug": "EasyEntrustAI_GetName",
+      "state": "implemented",
+      "source": "src/EasyEntrustAI_GetName.cpp",
+      "headers": [
+        "include/Mess.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BB25C",
+          "source_name": "EasyEntrustAI::GetName",
+          "reference_label": "fn_003BB25C",
+          "cxx_symbol": "_ZN49_GLOBAL__N__25_EasyEntrustAI_GetName_cpp_0000000013EasyEntrustAI7GetNameEv",
+          "retail_name": "anonymous_namespace::EasyEntrustAI::GetName(void)",
+          "address": "0x003BB25C",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_003BB25C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "EntrustConfirm_GetValueHelp",
+      "slug": "EntrustConfirm_GetValueHelp",
+      "state": "implemented",
+      "source": "src/EntrustConfirm_GetValueHelp.cpp",
+      "headers": [
+        "include/Mess.h",
+        "include/ConfigOptionKeys.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BB2FC",
+          "source_name": "EntrustConfirm::GetValueHelp",
+          "reference_label": "fn_003BB2FC",
+          "cxx_symbol": "_ZN55_GLOBAL__N__31_EntrustConfirm_GetValueHelp_cpp_0000000014EntrustConfirm12GetValueHelpEi",
+          "retail_name": "anonymous_namespace::EntrustConfirm::GetValueHelp(int)",
+          "address": "0x003BB2FC",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_003BB2FC.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "EntrustConfirm_GetValueName",
+      "slug": "EntrustConfirm_GetValueName",
+      "state": "implemented",
+      "source": "src/EntrustConfirm_GetValueName.cpp",
+      "headers": [
+        "include/Mess.h",
+        "include/ConfigOptionKeys.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BB324",
+          "source_name": "EntrustConfirm::GetValueName",
+          "reference_label": "fn_003BB324",
+          "cxx_symbol": "_ZN55_GLOBAL__N__31_EntrustConfirm_GetValueName_cpp_0000000014EntrustConfirm12GetValueNameEi",
+          "retail_name": "anonymous_namespace::EntrustConfirm::GetValueName(int)",
+          "address": "0x003BB324",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_003BB324.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "EntrustConfirm_GetName",
+      "slug": "EntrustConfirm_GetName",
+      "state": "implemented",
+      "source": "src/EntrustConfirm_GetName.cpp",
+      "headers": [
+        "include/Mess.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BB354",
+          "source_name": "EntrustConfirm::GetName",
+          "reference_label": "fn_003BB354",
+          "cxx_symbol": "_ZN50_GLOBAL__N__26_EntrustConfirm_GetName_cpp_0000000014EntrustConfirm7GetNameEv",
+          "retail_name": "anonymous_namespace::EntrustConfirm::GetName(void)",
+          "address": "0x003BB354",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_003BB354.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "TurnEndConfirm_GetValueHelp",
+      "slug": "TurnEndConfirm_GetValueHelp",
+      "state": "implemented",
+      "source": "src/TurnEndConfirm_GetValueHelp.cpp",
+      "headers": [
+        "include/Mess.h",
+        "include/ConfigOptionKeys.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BB378",
+          "source_name": "TurnEndConfirm::GetValueHelp",
+          "reference_label": "fn_003BB378",
+          "cxx_symbol": "_ZN55_GLOBAL__N__31_TurnEndConfirm_GetValueHelp_cpp_0000000014TurnEndConfirm12GetValueHelpEi",
+          "retail_name": "anonymous_namespace::TurnEndConfirm::GetValueHelp(int)",
+          "address": "0x003BB378",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_003BB378.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "TurnEndConfirm_GetValueName",
+      "slug": "TurnEndConfirm_GetValueName",
+      "state": "implemented",
+      "source": "src/TurnEndConfirm_GetValueName.cpp",
+      "headers": [
+        "include/Mess.h",
+        "include/ConfigOptionKeys.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BB3A0",
+          "source_name": "TurnEndConfirm::GetValueName",
+          "reference_label": "fn_003BB3A0",
+          "cxx_symbol": "_ZN55_GLOBAL__N__31_TurnEndConfirm_GetValueName_cpp_0000000014TurnEndConfirm12GetValueNameEi",
+          "retail_name": "anonymous_namespace::TurnEndConfirm::GetValueName(int)",
+          "address": "0x003BB3A0",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_003BB3A0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "TurnEndConfirm_GetName",
+      "slug": "TurnEndConfirm_GetName",
+      "state": "implemented",
+      "source": "src/TurnEndConfirm_GetName.cpp",
+      "headers": [
+        "include/Mess.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003BB3D0",
+          "source_name": "TurnEndConfirm::GetName",
+          "reference_label": "fn_003BB3D0",
+          "cxx_symbol": "_ZN50_GLOBAL__N__26_TurnEndConfirm_GetName_cpp_0000000014TurnEndConfirm7GetNameEv",
+          "retail_name": "anonymous_namespace::TurnEndConfirm::GetName(void)",
+          "address": "0x003BB3D0",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_003BB3D0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
     }
   ]
 }
