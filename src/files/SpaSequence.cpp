@@ -56,7 +56,6 @@
 #include "Unit.h"
 #include "unit_Edit.h"
 
-extern Random g_random;
 extern const char g_SpaSummary[];
 extern const char g_SpaCameraHelp[];
 extern const char g_SpaBackHelp[];
@@ -533,9 +532,9 @@ void ProcSpa::AddClerkGreetingTalk(void) {
         return;
     }
     anonymous_namespace::UnitType::Value type;
-    if (clerks[0] != 0 && g_random.GetValue(2) == 0) {
+    if (clerks[0] != 0 && Random::s_instances[Random::TYPE_SYSTEM].GetValue(2) == 0) {
         type = anonymous_namespace::UnitType::UnitType_1;
-    } else if (clerks[1] != 0 && g_random.GetValue(2) == 0) {
+    } else if (clerks[1] != 0 && Random::s_instances[Random::TYPE_SYSTEM].GetValue(2) == 0) {
         type = anonymous_namespace::UnitType::UnitType_2;
     } else if (clerks[2] != 0) {
         type = anonymous_namespace::UnitType::UnitType_3;
@@ -554,7 +553,7 @@ void ProcSpa::AddTogetherClerkTalk(anonymous_namespace::UnitType::Value type) {
     const char *name = unit->person->unk08;
     UnitPose_t *pose = &poses[type];
     wchar_t buf[0x20];
-    const char *src = (g_random.GetValue() & 1) ? pose->unk8->unk8 : pose->unk8->unkC;
+    const char *src = (Random::s_instances[Random::TYPE_SYSTEM].GetValue() & 1) ? pose->unk8->unk8 : pose->unk8->unkC;
     talkFactory->AddBevAction(name, sut::SJISToUTF16(buf, 0x20, src));
     talkFactory->AddBevAction(name, sut::SJISToUTF16(buf, 0x20, pose->unk8->unk4));
     AddClerkTalkCore(type, ClerkTalkType::ClerkTalkType_3);

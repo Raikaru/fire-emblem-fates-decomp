@@ -276,12 +276,38 @@ def separate_vtables(path: Path) -> None:
     path.write_bytes(data)
 
 
-def merge_function_sections(path: Path) -> None:
+def has_shared_function(path: Path, names: set[str]) -> bool:
+    """Tell whether one of the functions is an inline one in a section group."""
+    data = path.read_bytes()
+    table = struct.unpack_from("<I", data, 32)[0]
+    count = struct.unpack_from("<H", data, 48)[0]
+    headers = [
+        struct.unpack_from("<10I", data, table + 40 * index) for index in range(count)
+    ]
+    for header in headers:
+        if header[1] != 2:  # SHT_SYMTAB
+            continue
+        strings = headers[header[6]][4]
+        for position in range(header[4], header[4] + header[5], 16):
+            name, _, _, info, _, section = struct.unpack_from("<IIIBBH", data, position)
+            if info & 15 != 2 or not 0 < section < count:  # STT_FUNC
+                continue
+            start = strings + name
+            symbol = data[start : data.index(b"\0", start)].decode("ascii")
+            if headers[section][2] & 0x200 and symbol in names:  # SHF_GROUP
+                return True
+    return False
+
+
+def merge_function_sections(path: Path, names: set[str]) -> None:
     """Join the per-function sections of a ``--split_sections`` object.
 
     That flag puts each function, with its own literal pool, in a section named
     ``i.<symbol>``. The other tools expect all code in ``.text``, so link the
     object with itself to lay the functions out one after another there.
+
+    An inline function that is registered (one of ``names``) is joined as well;
+    other inline functions stay in their section groups.
     """
     # A section name can also be stored as the end of its relocation section's name.
     if not re.search(rb"(?:\0|\.rel)i\.\w", path.read_bytes()):
@@ -298,7 +324,21 @@ def merge_function_sections(path: Path) -> None:
         # Functions that are not written yet can be undefined local symbols.
         # The linker reports those as errors; --noinhibit-exec keeps the output.
         result = subprocess.run(
-            [linker, "-r", "--noinhibit-exec", "-T", str(script), str(path), "-o", str(merged)],
+            [
+                linker,
+                "-r",
+                "--noinhibit-exec",
+                *(
+                    ["--force-group-allocation"]
+                    if has_shared_function(path, names)
+                    else []
+                ),
+                "-T",
+                str(script),
+                str(path),
+                "-o",
+                str(merged),
+            ],
             capture_output=True,
             text=True,
         )
@@ -395,7 +435,10 @@ def main() -> int:
                 f"{result.stdout}{result.stderr}"
             )
         canonicalize_anonymous_symbols(output)
-        merge_function_sections(output)
+        merge_function_sections(
+            output,
+            {str(f.get("cxx_symbol", "")) for f in unit.get("functions", [])},
+        )
         return shlex.join(command), result.stderr
 
     with ThreadPoolExecutor(max_workers=args.jobs) as pool:

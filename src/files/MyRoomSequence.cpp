@@ -25,7 +25,6 @@
 
 namespace sut { unsigned int strlen(const char *); }
 namespace TalkUtil { const char *GetTalkToneReactionOnly(const unit::Edit *); }
-extern Random g_random;
 
 struct AccessoryData;
 struct MyRoomSceneData;
@@ -62,6 +61,7 @@ void ProcMyRoom::SleepEnd(void) {
     unk40++;
 }
 
+// Not matching yet: 2 words differ.
 void ProcMyRoom::SpaEnd(void) {
     Castle::Data *data = *Castle::Get()->GetData();
     if (data->unk159 == 2) {
@@ -97,6 +97,7 @@ void ProcMyRoom::SpaBegin(void) {
     talkFactory.ConvFactory(labels, units, flag1, flag2, 1, true);
 }
 
+// Not matching yet: 6 words differ.
 void ProcMyRoom::NormalUnitGreeting(void) {
     const Unit *units[1] = { this->visitUnit };
     bool flag1[1] = { false };
@@ -106,7 +107,7 @@ void ProcMyRoom::NormalUnitGreeting(void) {
     int len = sut::strlen(labels[0]);
     labels[0][len] = '_';
     len++;
-    int index = g_random.GetValue(4);
+    int index = Random::s_instances[Random::TYPE_SYSTEM].GetValue(4);
     int code;
     if (this->unit != 0) {
         int table[4] = { 0, 2, 6, 6 };

@@ -5,8 +5,6 @@
 #include "map_Situation.h"
 #include "Random.h"
 
-extern Random g_random;
-
 void map::ExpFactorCalculator::Calculate(void) {
     static short s0 = EquipSkill::Get("SEID_\x82\xa8\x82\xdd\x82\xad\x82\xb6")->index;
     static short s1 = EquipSkill::Get("SEID_\x8d\x82\x8b\x4d\x82\xc8\x82\xe9\x8c\x8c\x93\x9d")->index;
@@ -14,7 +12,7 @@ void map::ExpFactorCalculator::Calculate(void) {
     float ratio = 1.0f;
     if ((flags & 1) != 0 && (flags & 2) != 0) {
         if (unit->IsEquipSkill(s0) &&
-            g_random.GetValue(100) < unit->GetEquipSkillProbability(s0, false))
+            Random::s_instances[Random::TYPE_GAME].GetValue(100) < unit->GetEquipSkillProbability(s0, false))
             ratio = 2.0f;
     }
     if (unit->IsEquipSkill(s2))
