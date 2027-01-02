@@ -60,6 +60,7 @@ struct FieldWorld {
     static void *EntryData(const char *);
     static void *GetGeometry(void);
     static bool IsLoaded(const char *);
+    static FieldObject *FindObject(const char *);
 };
 
 extern FieldWorldImpl* g_FieldWorld;

@@ -1,14 +1,29 @@
 #ifndef FATES_PROC_LILITH_H
 #define FATES_PROC_LILITH_H
 
-#include "ExitCounterScene.h"
+#include "LilithCounterScene_Destructor.h"
+#include "castle_Food.h"
 #include "ProcInst.h"
 
+struct Unit;
+namespace castle { struct SimpleStandTalkWindow; }
+
 struct ProcLilith : ProcInst {
-    unsigned char pad30[0x534 - 0x30];
-    ExitCounterScene* exitCounterScene;  // 0x534
+    unsigned char pad30[6];
+    unsigned char visiting; // +0x36
+    unsigned char unknown37;
+    unsigned char pad38[0x524 - 0x38];
+    Unit *lilith;
+    Unit *player;
+    unsigned char unknown52C[8];
+    LilithCounterScene* exitCounterScene;  // 0x534
+    unsigned char unknown538[0x544-0x538];
+    castle::SimpleStandTalkWindow *talkWindow;
 
     virtual ~ProcLilith(void);
+    virtual void Persistent(void);
+    const char *GetFoodEffect(const castle::Food::Data *);
+    void DrawLower(bool);
 
     void SetupExitCounterScene(void);
 

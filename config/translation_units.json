@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 3881,
-  "translation_unit_count": 4675,
+  "implemented_function_count": 3887,
+  "translation_unit_count": 4681,
   "translation_units": [
     {
       "name": "AABB_Add",
@@ -26339,6 +26339,158 @@
           "reference_assembly": "asm/retail/fn_001BD2E4.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "ProcLilith_ExitCounterScene",
+      "slug": "ProcLilith_ExitCounterScene",
+      "state": "implemented",
+      "source": "src/ProcLilith_ExitCounterScene.cpp",
+      "headers": [
+        "include/ProcLilith.h",
+        "include/LilithCounterScene_Destructor.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00181AB8",
+          "source_name": "ProcLilith::ExitCounterScene",
+          "reference_label": "fn_00181AB8",
+          "cxx_symbol": "_ZN10ProcLilith16ExitCounterSceneEv",
+          "retail_name": "ProcLilith::ExitCounterScene(void)",
+          "address": "0x00181AB8",
+          "size": 44,
+          "reference_assembly": "asm/retail/fn_00181AB8.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcLilith_GetFoodEffect",
+      "slug": "ProcLilith_GetFoodEffect",
+      "state": "implemented",
+      "source": "src/ProcLilith_GetFoodEffect.cpp",
+      "headers": [
+        "include/ProcLilith.h",
+        "include/castle_Food.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00181414",
+          "source_name": "ProcLilith::GetFoodEffect",
+          "reference_label": "fn_00181414",
+          "cxx_symbol": "_ZN10ProcLilith13GetFoodEffectEPKN6castle4Food4DataE",
+          "retail_name": "ProcLilith::GetFoodEffect(const castle::Food::Data*)",
+          "address": "0x00181414",
+          "size": 236,
+          "reference_assembly": "asm/retail/fn_00181414.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcLilith_InitCounterSeq",
+      "slug": "ProcLilith_InitCounterSeq",
+      "state": "implemented",
+      "source": "src/ProcLilith_InitCounterSeq.cpp",
+      "headers": [
+        "include/ProcLilith.h",
+        "include/UnitPool.h",
+        "include/NextDirectMethods3.h",
+        "include/TalkUtil.h",
+        "include/castle_cut_functions.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001818C8",
+          "source_name": "ProcLilith::InitCounterSeq",
+          "reference_label": "fn_001818C8",
+          "cxx_symbol": "_ZN10ProcLilith14InitCounterSeqEv",
+          "retail_name": "ProcLilith::InitCounterSeq(void)",
+          "address": "0x001818C8",
+          "size": 228,
+          "reference_assembly": "asm/retail/fn_001818C8.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcLilith_Persistent",
+      "slug": "ProcLilith_Persistent",
+      "state": "implemented",
+      "source": "src/ProcLilith_Persistent.cpp",
+      "headers": [
+        "include/ProcLilith.h",
+        "include/GameSkipControl.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001811AC",
+          "source_name": "ProcLilith::Persistent",
+          "reference_label": "fn_001811AC",
+          "cxx_symbol": "_ZN10ProcLilith10PersistentEv",
+          "retail_name": "ProcLilith::Persistent(void)",
+          "address": "0x001811AC",
+          "size": 60,
+          "reference_assembly": "asm/retail/fn_001811AC.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcLilith_Persistent_TopMenu",
+      "slug": "ProcLilith_Persistent_TopMenu",
+      "state": "implemented",
+      "source": "src/ProcLilith_Persistent_TopMenu.cpp",
+      "headers": [
+        "include/ProcLilith.h",
+        "include/NextDirectMethods3.h",
+        "include/castle_cut_functions.h",
+        "include/Darkness.h",
+        "include/Mess.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00181B64",
+          "source_name": "ProcLilith::Persistent_TopMenu",
+          "reference_label": "fn_00181B64",
+          "cxx_symbol": "_ZN10ProcLilith18Persistent_TopMenuEv",
+          "retail_name": "ProcLilith::Persistent_TopMenu(void)",
+          "address": "0x00181B64",
+          "size": 96,
+          "reference_assembly": "asm/retail/fn_00181B64.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcLilith_SetupEnterCounterScene",
+      "slug": "ProcLilith_SetupEnterCounterScene",
+      "state": "implemented",
+      "source": "src/ProcLilith_SetupEnterCounterScene.cpp",
+      "headers": [
+        "include/ProcLilith.h",
+        "include/FieldWorld.h",
+        "include/FieldObject.h",
+        "include/std_nothrow.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00181C68",
+          "source_name": "ProcLilith::SetupEnterCounterScene",
+          "reference_label": "fn_00181C68",
+          "cxx_symbol": "_ZN10ProcLilith22SetupEnterCounterSceneEv",
+          "retail_name": "ProcLilith::SetupEnterCounterScene(void)",
+          "address": "0x00181C68",
+          "size": 172,
+          "reference_assembly": "asm/retail/fn_00181C68.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -94469,23 +94621,17 @@
       "name": "ProcLilith",
       "slug": "ProcLilith",
       "state": "inventory",
-      "function_count": 30,
+      "function_count": 24,
       "function_labels": [
-        "fn_001811AC",
         "fn_001811E8",
         "fn_00181214",
-        "fn_00181414",
         "fn_00181500",
         "fn_00181558",
-        "fn_001818C8",
         "fn_001819AC",
         "fn_00181A2C",
-        "fn_00181AB8",
         "fn_00181AE4",
         "fn_00181AFC",
-        "fn_00181B64",
         "fn_00181BD4",
-        "fn_00181C68",
         "fn_00181D14",
         "fn_00181D54",
         "fn_00181E50",

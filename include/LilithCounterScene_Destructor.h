@@ -5,6 +5,8 @@
 
 // Retail symbol: LilithCounterScene::~LilithCounterScene(void)
 struct LilithCounterScene : CounterScene {
+    LilithCounterScene(const char *name,const Unit *a,const Unit *b,const Unit *c,const Unit *d)
+      : CounterScene(name,a,b,c,d) {}
     virtual ~LilithCounterScene(void);
 };
 

@@ -10476,6 +10476,60 @@
       "base_path": "build/tu-base/ProcJobGroup_StopBgm.o"
     },
     {
+      "name": "ProcLilith_ExitCounterScene",
+      "target_path": "build/tu-targets/ProcLilith_ExitCounterScene.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcLilith_ExitCounterScene.o"
+    },
+    {
+      "name": "ProcLilith_GetFoodEffect",
+      "target_path": "build/tu-targets/ProcLilith_GetFoodEffect.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcLilith_GetFoodEffect.o"
+    },
+    {
+      "name": "ProcLilith_InitCounterSeq",
+      "target_path": "build/tu-targets/ProcLilith_InitCounterSeq.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcLilith_InitCounterSeq.o"
+    },
+    {
+      "name": "ProcLilith_Persistent",
+      "target_path": "build/tu-targets/ProcLilith_Persistent.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcLilith_Persistent.o"
+    },
+    {
+      "name": "ProcLilith_Persistent_TopMenu",
+      "target_path": "build/tu-targets/ProcLilith_Persistent_TopMenu.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcLilith_Persistent_TopMenu.o"
+    },
+    {
+      "name": "ProcLilith_SetupEnterCounterScene",
+      "target_path": "build/tu-targets/ProcLilith_SetupEnterCounterScene.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcLilith_SetupEnterCounterScene.o"
+    },
+    {
       "name": "ProcLilith_SetupExitCounterScene",
       "target_path": "build/tu-targets/ProcLilith_SetupExitCounterScene.o",
       "metadata": {
