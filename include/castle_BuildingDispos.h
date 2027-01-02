@@ -64,7 +64,7 @@ struct BuildingDispos {
     virtual void v12(void);
     virtual void v13(void);
     virtual void v14(void);
-    virtual void v15(void);
+    virtual void Build(void);
     virtual void v16(void);
     virtual void v17(void);
     virtual void v18(void);

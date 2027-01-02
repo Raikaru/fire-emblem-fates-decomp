@@ -2,6 +2,10 @@
 #define FATES_PRIM_H
 
 namespace prim {
+struct Callback {
+    static void ResetState(void);
+    static void ResetCombiner(void);
+};
 struct StereoCallback {
     void OnEnd(void);
 };

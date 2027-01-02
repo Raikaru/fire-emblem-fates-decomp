@@ -14408,7 +14408,9 @@
       "slug": "IActor_OnDrawOpa",
       "state": "implemented",
       "source": "src/IActor_OnDrawOpa.cpp",
-      "headers": [],
+      "headers": [
+        "include/IActor.h"
+      ],
       "functions": [
         {
           "label": "fn_0044598C",
@@ -16273,7 +16275,8 @@
       "state": "implemented",
       "source": "src/Live2DCallBack_OnEnd.cpp",
       "headers": [
-        "include/Live2DCallBack.h"
+        "include/Live2DCallBack.h",
+        "include/prim.h"
       ],
       "functions": [
         {
@@ -19500,7 +19503,8 @@
       "state": "implemented",
       "source": "src/MoLiveReaderCtr_Next.cpp",
       "headers": [
-        "include/MoLiveReaderCtr.h"
+        "include/MoLiveReaderCtr.h",
+        "include/MoLiveReaderCtr_decls.h"
       ],
       "functions": [
         {
@@ -19544,7 +19548,8 @@
       "state": "implemented",
       "source": "src/MoLiveReaderCtr_SetPacketSize.cpp",
       "headers": [
-        "include/MoLiveReaderCtr.h"
+        "include/MoLiveReaderCtr.h",
+        "include/MoLiveReaderCtr_decls.h"
       ],
       "functions": [
         {

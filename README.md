@@ -46,7 +46,7 @@ Compiled with the game's compiler, this gives exactly the same 88 bytes as in th
 |---|---:|---:|
 | In the game | 26,122 | |
 | Written in C++ | **3,450** | 13.2% |
-| Byte-identical once linked | **3,413** | 13.1% |
+| Byte-identical once linked | **3,426** | 13.1% |
 
 Most of these are short functions. By size they are 403 KB of 5.1 MB, or **7.77%** of the code.
 

@@ -1,12 +1,6 @@
-#include "MoLiveStream.h"
-#include "MoLiveReaderCtr.h"
-
-// Retail: fn_001E3BB0 MoLiveReaderCtr::Next(unsigned int)
+#include "MoLiveReaderCtr_decls.h"
 
 void MoLiveReaderCtr::Next(unsigned int size) {
-    MoLiveStream *stream = *reinterpret_cast<MoLiveStream **>(
-        reinterpret_cast<unsigned char *>(this) + 0x08);
-    void *packet = *reinterpret_cast<void **>(
-        reinterpret_cast<unsigned char *>(this) + 0x04);
-    stream->vtable = packet;
+    void (*fn)(void *, unsigned int) = this->vtbl->Next;
+    fn(this->stream, size);
 }

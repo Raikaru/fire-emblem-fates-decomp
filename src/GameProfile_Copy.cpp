@@ -1,3 +1,4 @@
+#pragma Otime
 #include "GameProfile.h"
 
 extern "C" void *memcpy(void *, const void *, unsigned int);
