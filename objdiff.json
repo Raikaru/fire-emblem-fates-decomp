@@ -2907,6 +2907,24 @@
       "base_path": "build/tu-base/ChapterSequence_ProcSequence_UnitPoolSortStoreForOpening.o"
     },
     {
+      "name": "Chapter_DeserializePointer",
+      "target_path": "build/tu-targets/Chapter_DeserializePointer.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Chapter_DeserializePointer.o"
+    },
+    {
+      "name": "Chapter_Finalize",
+      "target_path": "build/tu-targets/Chapter_Finalize.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Chapter_Finalize.o"
+    },
+    {
       "name": "Chapter_Get",
       "target_path": "build/tu-targets/Chapter_Get.o",
       "metadata": {
@@ -2934,6 +2952,24 @@
       "base_path": "build/tu-base/Chapter_GetCastlePrefix.o"
     },
     {
+      "name": "Chapter_GetDragonVeinHelp",
+      "target_path": "build/tu-targets/Chapter_GetDragonVeinHelp.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Chapter_GetDragonVeinHelp.o"
+    },
+    {
+      "name": "Chapter_GetEncountCid",
+      "target_path": "build/tu-targets/Chapter_GetEncountCid.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Chapter_GetEncountCid.o"
+    },
+    {
       "name": "Chapter_GetNum",
       "target_path": "build/tu-targets/Chapter_GetNum.o",
       "metadata": {
@@ -2941,6 +2977,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/Chapter_GetNum.o"
+    },
+    {
+      "name": "Chapter_GetTerrainName",
+      "target_path": "build/tu-targets/Chapter_GetTerrainName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Chapter_GetTerrainName.o"
     },
     {
       "name": "Chapter_GetTerrainPrefix",
@@ -2952,6 +2997,33 @@
       "base_path": "build/tu-base/Chapter_GetTerrainPrefix.o"
     },
     {
+      "name": "Chapter_GetTitleName",
+      "target_path": "build/tu-targets/Chapter_GetTitleName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Chapter_GetTitleName.o"
+    },
+    {
+      "name": "Chapter_GetTitlePrefix",
+      "target_path": "build/tu-targets/Chapter_GetTitlePrefix.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Chapter_GetTitlePrefix.o"
+    },
+    {
+      "name": "Chapter_GetVersusCid",
+      "target_path": "build/tu-targets/Chapter_GetVersusCid.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Chapter_GetVersusCid.o"
+    },
+    {
       "name": "Chapter_GetVersusPrefix",
       "target_path": "build/tu-targets/Chapter_GetVersusPrefix.o",
       "metadata": {
@@ -2959,6 +3031,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/Chapter_GetVersusPrefix.o"
+    },
+    {
+      "name": "Chapter_GetWinRule",
+      "target_path": "build/tu-targets/Chapter_GetWinRule.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Chapter_GetWinRule.o"
     },
     {
       "name": "Chapter_GetWinRuleCastleDefense",
@@ -2995,6 +3076,24 @@
         "complete": false
       },
       "base_path": "build/tu-base/Chapter_Get_2.o"
+    },
+    {
+      "name": "Chapter_Initialize",
+      "target_path": "build/tu-targets/Chapter_Initialize.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Chapter_Initialize.o"
+    },
+    {
+      "name": "Chapter_SerializePointer",
+      "target_path": "build/tu-targets/Chapter_SerializePointer.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Chapter_SerializePointer.o"
     },
     {
       "name": "CharacterCategoryMenuItem_BuildBlankH",
@@ -34459,14 +34558,6 @@
     {
       "name": "CecHistoryPool",
       "target_path": "build/tu-targets/CecHistoryPool.o",
-      "metadata": {
-        "auto_generated": true,
-        "complete": false
-      }
-    },
-    {
-      "name": "Chapter",
-      "target_path": "build/tu-targets/Chapter.o",
       "metadata": {
         "auto_generated": true,
         "complete": false
