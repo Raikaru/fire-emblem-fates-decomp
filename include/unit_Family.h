@@ -37,6 +37,7 @@ struct Family {
     BrotherSingle brother;              // 0x28
     unsigned char pad2A[0xE];
 
+    int GetLimit(int) const;
     void ClearChapterReliance(void);
     const Person *GetGrandFather(void) const;
     const Person *GetGrandMother(void) const;

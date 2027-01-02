@@ -12339,6 +12339,15 @@
       "base_path": "build/tu-base/Unit_GetFamilyChild.o"
     },
     {
+      "name": "Unit_GetForceAbsentType",
+      "target_path": "build/tu-targets/Unit_GetForceAbsentType.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Unit_GetForceAbsentType.o"
+    },
+    {
       "name": "Unit_GetHasEquipSkillNum",
       "target_path": "build/tu-targets/Unit_GetHasEquipSkillNum.o",
       "metadata": {
@@ -12355,6 +12364,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/Unit_GetHasItemNum.o"
+    },
+    {
+      "name": "Unit_GetLimit",
+      "target_path": "build/tu-targets/Unit_GetLimit.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Unit_GetLimit.o"
     },
     {
       "name": "Unit_GetLimitLevel",
@@ -12391,6 +12409,33 @@
         "complete": false
       },
       "base_path": "build/tu-base/Unit_IsInvisible.o"
+    },
+    {
+      "name": "Unit_IsItemSkillCanEquip",
+      "target_path": "build/tu-targets/Unit_IsItemSkillCanEquip.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Unit_IsItemSkillCanEquip.o"
+    },
+    {
+      "name": "Unit_ItemAdd",
+      "target_path": "build/tu-targets/Unit_ItemAdd.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Unit_ItemAdd.o"
+    },
+    {
+      "name": "Unit_ItemMove",
+      "target_path": "build/tu-targets/Unit_ItemMove.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/Unit_ItemMove.o"
     },
     {
       "name": "Unit_ItemPutOffAll",
@@ -31777,6 +31822,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/unit_Identifier_IsValid.o"
+    },
+    {
+      "name": "unit/Item_Assignment",
+      "target_path": "build/tu-targets/unit_Item_Assignment.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/unit_Item_Assignment.o"
     },
     {
       "name": "unit/Item_Clear",

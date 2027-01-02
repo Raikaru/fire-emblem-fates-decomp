@@ -6,7 +6,8 @@ struct Stream;
 struct Job {
     unsigned char pad00[0x18];
     unsigned short id;            // 0x18
-    unsigned char pad1A[0x22];
+    unsigned char pad1A[0x1A];
+    signed char limits[8];
     signed char movePower;        // 0x3C: Unit::GetDoubleMovePower
 
     static Job *Get(unsigned short id);

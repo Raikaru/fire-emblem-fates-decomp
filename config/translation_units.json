@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 3632,
-  "translation_unit_count": 4499,
+  "implemented_function_count": 3638,
+  "translation_unit_count": 4505,
   "translation_units": [
     {
       "name": "AABB_Add",
@@ -30323,6 +30323,34 @@
       "function_count": 1
     },
     {
+      "name": "Unit_GetForceAbsentType",
+      "slug": "Unit_GetForceAbsentType",
+      "state": "implemented",
+      "source": "src/Unit_GetForceAbsentType.cpp",
+      "headers": [
+        "include/Unit.h",
+        "include/Job.h",
+        "include/Person.h",
+        "include/unit_Family.h",
+        "include/unit_Edit.h",
+        "include/Force.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_005307A8",
+          "source_name": "Unit::GetForceAbsentType",
+          "reference_label": "fn_005307A8",
+          "cxx_symbol": "_ZNK4Unit18GetForceAbsentTypeEv",
+          "retail_name": "Unit::GetForceAbsentType(void) const",
+          "address": "0x005307A8",
+          "size": 108,
+          "reference_assembly": "asm/retail/fn_005307A8.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "Unit_GetHasEquipSkillNum",
       "slug": "Unit_GetHasEquipSkillNum",
       "state": "implemented",
@@ -30364,6 +30392,34 @@
           "reference_assembly": "asm/retail/fn_0052E594.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "Unit_GetLimit",
+      "slug": "Unit_GetLimit",
+      "state": "implemented",
+      "source": "src/Unit_GetLimit.cpp",
+      "headers": [
+        "include/Unit.h",
+        "include/Job.h",
+        "include/Person.h",
+        "include/unit_Family.h",
+        "include/unit_Edit.h",
+        "include/Force.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_005337F0",
+          "source_name": "Unit::GetLimit",
+          "reference_label": "fn_005337F0",
+          "cxx_symbol": "_ZNK4Unit8GetLimitEi",
+          "retail_name": "Unit::GetLimit(int) const",
+          "address": "0x005337F0",
+          "size": 124,
+          "reference_assembly": "asm/retail/fn_005337F0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -30455,6 +30511,84 @@
           "reference_assembly": "asm/retail/fn_0052C61C.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "Unit_IsItemSkillCanEquip",
+      "slug": "Unit_IsItemSkillCanEquip",
+      "state": "implemented",
+      "source": "src/Unit_IsItemSkillCanEquip.cpp",
+      "headers": [
+        "include/Unit.h",
+        "include/unit_Item.h",
+        "include/EquipSkill.h",
+        "include/Item.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00531048",
+          "source_name": "Unit::IsItemSkillCanEquip",
+          "reference_label": "fn_00531048",
+          "cxx_symbol": "_ZNK4Unit19IsItemSkillCanEquipEy",
+          "retail_name": "Unit::IsItemSkillCanEquip(unsigned long long) const",
+          "address": "0x00531048",
+          "size": 120,
+          "reference_assembly": "asm/retail/fn_00531048.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "Unit_ItemAdd",
+      "slug": "Unit_ItemAdd",
+      "state": "implemented",
+      "source": "src/Unit_ItemAdd.cpp",
+      "headers": [
+        "include/Unit.h",
+        "include/unit_Item.h",
+        "include/EquipSkill.h",
+        "include/Item.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003D7B08",
+          "source_name": "Unit::ItemAdd",
+          "reference_label": "fn_003D7B08",
+          "cxx_symbol": "_ZN4Unit7ItemAddEPKN4unit4ItemE",
+          "retail_name": "Unit::ItemAdd(const unit::Item*)",
+          "address": "0x003D7B08",
+          "size": 116,
+          "reference_assembly": "asm/retail/fn_003D7B08.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "Unit_ItemMove",
+      "slug": "Unit_ItemMove",
+      "state": "implemented",
+      "source": "src/Unit_ItemMove.cpp",
+      "headers": [
+        "include/Unit.h",
+        "include/unit_Item.h",
+        "include/EquipSkill.h",
+        "include/Item.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003D8B88",
+          "source_name": "Unit::ItemMove",
+          "reference_label": "fn_003D8B88",
+          "cxx_symbol": "_ZN4Unit8ItemMoveEii",
+          "retail_name": "Unit::ItemMove(int,int)",
+          "address": "0x003D8B88",
+          "size": 120,
+          "reference_assembly": "asm/retail/fn_003D8B88.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -79406,6 +79540,32 @@
       "function_count": 1
     },
     {
+      "name": "unit/Item_Assignment",
+      "slug": "unit_Item_Assignment",
+      "state": "implemented",
+      "source": "src/unit/Item_Assignment.cpp",
+      "headers": [
+        "include/Unit.h",
+        "include/unit_Item.h",
+        "include/EquipSkill.h",
+        "include/Item.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00419B08",
+          "source_name": "unit::Item::operator=",
+          "reference_label": "fn_00419B08",
+          "cxx_symbol": "_ZN4unit4ItemaSERKS0_",
+          "retail_name": "unit::Item::operator=(const unit::Item&)",
+          "address": "0x00419B08",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_00419B08.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "unit/Item_Clear",
       "slug": "unit_Item_Clear",
       "state": "implemented",
@@ -91825,7 +91985,7 @@
       "name": "Unit",
       "slug": "Unit",
       "state": "inventory",
-      "function_count": 192,
+      "function_count": 187,
       "function_labels": [
         "fn_003D3914",
         "fn_003D3954",
@@ -91873,13 +92033,11 @@
         "fn_003D76DC",
         "fn_003D77EC",
         "fn_003D7AB0",
-        "fn_003D7B08",
         "fn_003D7B7C",
         "fn_003D8154",
         "fn_003D82C0",
         "fn_003D82F4",
         "fn_003D8700",
-        "fn_003D8B88",
         "fn_003D8C00",
         "fn_003D8C08",
         "fn_003D8C38",
@@ -91955,7 +92113,6 @@
         "fn_0053059C",
         "fn_0053068C",
         "fn_005306C4",
-        "fn_005307A8",
         "fn_00530814",
         "fn_00530834",
         "fn_00530884",
@@ -91966,7 +92123,6 @@
         "fn_00530D2C",
         "fn_00530E84",
         "fn_00530E98",
-        "fn_00531048",
         "fn_005310C0",
         "fn_0053114C",
         "fn_00531344",
@@ -92001,7 +92157,6 @@
         "fn_005332C4",
         "fn_005334F0",
         "fn_00533524",
-        "fn_005337F0",
         "fn_0053386C",
         "fn_00533938",
         "fn_005339DC",
@@ -109768,7 +109923,7 @@
       "name": "unit",
       "slug": "unit_0df9eea0",
       "state": "inventory",
-      "function_count": 119,
+      "function_count": 118,
       "function_labels": [
         "fn_003D0EA4",
         "fn_003D1138",
@@ -109808,7 +109963,6 @@
         "fn_004199BC",
         "fn_00419A94",
         "fn_00419AEC",
-        "fn_00419B08",
         "fn_00419B1C",
         "fn_00419BC4",
         "fn_00419E2C",
