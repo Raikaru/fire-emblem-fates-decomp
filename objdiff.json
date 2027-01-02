@@ -19881,6 +19881,15 @@
       "base_path": "build/tu-base/files_ProcLayout.o"
     },
     {
+      "name": "files/ProcStoryViewer",
+      "target_path": "build/tu-targets/files_ProcStoryViewer.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_ProcStoryViewer.o"
+    },
+    {
       "name": "files/ProcTalkManager",
       "target_path": "build/tu-targets/files_ProcTalkManager.o",
       "metadata": {
@@ -20320,6 +20329,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/files_SortiePropertySubMenu.o"
+    },
+    {
+      "name": "files/SortieSequence",
+      "target_path": "build/tu-targets/files_SortieSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_SortieSequence.o"
     },
     {
       "name": "files/SortieSequenceProperty",

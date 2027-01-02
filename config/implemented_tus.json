@@ -74994,6 +74994,61 @@
         }
       ],
       "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "files/SortieSequence",
+      "slug": "files_SortieSequence",
+      "state": "implemented",
+      "source": "src/files/SortieSequence.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/ProcInst.h",
+        "include/Fade.h",
+        "include/sortie.h",
+        "include/sortie_sound.h",
+        "include/sortie_SequenceSkill.h",
+        "include/map_SequenceHuman.h",
+        "include/RelianceTalkSequence.h",
+        "include/TutorialMenu.h",
+        "include/ProcTutorialViewer.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_005862A4",
+          "source_name": "__sti___18_SortieSequence_cpp",
+          "reference_label": "__sti___18_SortieSequence_cpp",
+          "cxx_symbol": "__sti___18_SortieSequence_cpp",
+          "retail_name": "__sti___18_SortieSequence_cpp",
+          "address": "0x005862A4",
+          "size": 1160,
+          "reference_assembly": "asm/retail/fn_005862A4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "files/ProcStoryViewer",
+      "slug": "files_ProcStoryViewer",
+      "state": "implemented",
+      "source": "src/files/ProcStoryViewer.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/GameSoundArchive.h",
+        "include/ProcStoryViewer.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0058DD54",
+          "source_name": "__sti___19_ProcStoryViewer_cpp",
+          "reference_label": "__sti___19_ProcStoryViewer_cpp",
+          "cxx_symbol": "__sti___19_ProcStoryViewer_cpp",
+          "retail_name": "__sti___19_ProcStoryViewer_cpp",
+          "address": "0x0058DD54",
+          "size": 676,
+          "reference_assembly": "asm/retail/fn_0058DD54.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
     }
   ]
 }

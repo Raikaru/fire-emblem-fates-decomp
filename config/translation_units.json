@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 3552,
-  "translation_unit_count": 4436,
+  "implemented_function_count": 3554,
+  "translation_unit_count": 4438,
   "translation_units": [
     {
       "name": "AABB_Add",
@@ -49869,6 +49869,31 @@
       "function_count": 1
     },
     {
+      "name": "files/ProcStoryViewer",
+      "slug": "files_ProcStoryViewer",
+      "state": "implemented",
+      "source": "src/files/ProcStoryViewer.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/GameSoundArchive.h",
+        "include/ProcStoryViewer.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0058DD54",
+          "source_name": "__sti___19_ProcStoryViewer_cpp",
+          "reference_label": "__sti___19_ProcStoryViewer_cpp",
+          "cxx_symbol": "__sti___19_ProcStoryViewer_cpp",
+          "retail_name": "__sti___19_ProcStoryViewer_cpp",
+          "address": "0x0058DD54",
+          "size": 676,
+          "reference_assembly": "asm/retail/fn_0058DD54.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "files/ProcTalkManager",
       "slug": "files_ProcTalkManager",
       "state": "implemented",
@@ -51035,6 +51060,38 @@
         }
       ],
       "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "files/SortieSequence",
+      "slug": "files_SortieSequence",
+      "state": "implemented",
+      "source": "src/files/SortieSequence.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/ProcInst.h",
+        "include/Fade.h",
+        "include/sortie.h",
+        "include/sortie_sound.h",
+        "include/sortie_SequenceSkill.h",
+        "include/map_SequenceHuman.h",
+        "include/RelianceTalkSequence.h",
+        "include/TutorialMenu.h",
+        "include/ProcTutorialViewer.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_005862A4",
+          "source_name": "__sti___18_SortieSequence_cpp",
+          "reference_label": "__sti___18_SortieSequence_cpp",
+          "cxx_symbol": "__sti___18_SortieSequence_cpp",
+          "retail_name": "__sti___18_SortieSequence_cpp",
+          "address": "0x005862A4",
+          "size": 1160,
+          "reference_assembly": "asm/retail/fn_005862A4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -106334,7 +106391,7 @@
       "name": "runtime",
       "slug": "runtime",
       "state": "inventory",
-      "function_count": 1012,
+      "function_count": 1010,
       "function_labels": [
         "fn_00100048",
         "fn_001002EC",
@@ -106815,7 +106872,6 @@
         "fn_0058208C",
         "fn_00582B2C",
         "fn_0058308C",
-        "fn_005862A4",
         "fn_005873B4",
         "fn_005873D8",
         "fn_0058742C",
@@ -106831,7 +106887,6 @@
         "fn_0058A048",
         "fn_0058D308",
         "fn_0058DB58",
-        "fn_0058DD54",
         "fn_0058E3D4",
         "fn_0058ED70",
         "fn_0058F004",
