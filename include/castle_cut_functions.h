@@ -17,6 +17,7 @@ namespace cut {
 
 Unit *GetClerkUnit(int);
 const char *GetMidName(VillagerType);
+const char *GetFid(VillagerType);
 const char *GetMidName(const castle::People::Data *);
 
 void ReserveShopEnterVoice(void);

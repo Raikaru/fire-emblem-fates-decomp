@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 3632,
-  "translation_unit_count": 4499,
+  "implemented_function_count": 3641,
+  "translation_unit_count": 4508,
   "translation_units": [
     {
       "name": "AABB_Add",
@@ -22319,6 +22319,31 @@
       "function_count": 1
     },
     {
+      "name": "ProcAcceShop_ClerkLeave",
+      "slug": "ProcAcceShop_ClerkLeave",
+      "state": "implemented",
+      "source": "src/ProcAcceShop_ClerkLeave.cpp",
+      "headers": [
+        "include/ProcAcceShop.h",
+        "include/Darkness.h",
+        "include/NextDirectMethods3.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001B776C",
+          "source_name": "ProcAcceShop::ClerkLeave",
+          "reference_label": "fn_001B776C",
+          "cxx_symbol": "_ZN12ProcAcceShop10ClerkLeaveEv",
+          "retail_name": "ProcAcceShop::ClerkLeave(void)",
+          "address": "0x001B776C",
+          "size": 68,
+          "reference_assembly": "asm/retail/fn_001B776C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "ProcAcceShop_CreateCounterScene",
       "slug": "ProcAcceShop_CreateCounterScene",
       "state": "implemented",
@@ -22375,6 +22400,34 @@
       "function_count": 1
     },
     {
+      "name": "ProcAcceShop_CreateOtherMess",
+      "slug": "ProcAcceShop_CreateOtherMess",
+      "state": "implemented",
+      "source": "src/ProcAcceShop_CreateOtherMess.cpp",
+      "headers": [
+        "include/ProcAcceShop.h",
+        "include/castle_cut_functions.h",
+        "include/Unit.h",
+        "include/Person.h",
+        "include/Mess.h",
+        "include/PackageFile.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001B8B54",
+          "source_name": "ProcAcceShop::CreateOtherMess",
+          "reference_label": "fn_001B8B54",
+          "cxx_symbol": "_ZN12ProcAcceShop15CreateOtherMessEv",
+          "retail_name": "ProcAcceShop::CreateOtherMess(void)",
+          "address": "0x001B8B54",
+          "size": 156,
+          "reference_assembly": "asm/retail/fn_001B8B54.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "ProcAcceShop_CreateViewCounterScene",
       "slug": "ProcAcceShop_CreateViewCounterScene",
       "state": "implemented",
@@ -22399,6 +22452,134 @@
           "reference_assembly": "asm/retail/fn_001B9CF4.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "ProcAcceShop_DeleteWearUnit",
+      "slug": "ProcAcceShop_DeleteWearUnit",
+      "state": "implemented",
+      "source": "src/ProcAcceShop_DeleteWearUnit.cpp",
+      "headers": [
+        "include/ProcAcceShop.h",
+        "include/Unit.h",
+        "include/Person.h",
+        "include/BattleUnit.h",
+        "include/CutSceneController.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001B89D8",
+          "source_name": "ProcAcceShop::DeleteWearUnit",
+          "reference_label": "fn_001B89D8",
+          "cxx_symbol": "_ZN12ProcAcceShop14DeleteWearUnitEv",
+          "retail_name": "ProcAcceShop::DeleteWearUnit(void)",
+          "address": "0x001B89D8",
+          "size": 92,
+          "reference_assembly": "asm/retail/fn_001B89D8.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcAcceShop_ExitCounterScene",
+      "slug": "ProcAcceShop_ExitCounterScene",
+      "state": "implemented",
+      "source": "src/ProcAcceShop_ExitCounterScene.cpp",
+      "headers": [
+        "include/ProcAcceShop.h",
+        "include/FrameManager.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001B90C8",
+          "source_name": "ProcAcceShop::ExitCounterScene",
+          "reference_label": "fn_001B90C8",
+          "cxx_symbol": "_ZN12ProcAcceShop16ExitCounterSceneEv",
+          "retail_name": "ProcAcceShop::ExitCounterScene(void)",
+          "address": "0x001B90C8",
+          "size": 44,
+          "reference_assembly": "asm/retail/fn_001B90C8.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcAcceShop_HideFrameManager",
+      "slug": "ProcAcceShop_HideFrameManager",
+      "state": "implemented",
+      "source": "src/ProcAcceShop_HideFrameManager.cpp",
+      "headers": [
+        "include/ProcAcceShop.h",
+        "include/FrameManager.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001B937C",
+          "source_name": "ProcAcceShop::HideFrameManager",
+          "reference_label": "fn_001B937C",
+          "cxx_symbol": "_ZN12ProcAcceShop16HideFrameManagerEv",
+          "retail_name": "ProcAcceShop::HideFrameManager(void)",
+          "address": "0x001B937C",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_001B937C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcAcceShop_Initialize",
+      "slug": "ProcAcceShop_Initialize",
+      "state": "implemented",
+      "source": "src/ProcAcceShop_Initialize.cpp",
+      "headers": [
+        "include/ProcAcceShop.h",
+        "include/castle_cut_functions.h",
+        "include/Unit.h",
+        "include/Person.h",
+        "include/Mess.h",
+        "include/PackageFile.h",
+        "include/StructList.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001B77B0",
+          "source_name": "ProcAcceShop::Initialize",
+          "reference_label": "fn_001B77B0",
+          "cxx_symbol": "_ZN12ProcAcceShop10InitializeEv",
+          "retail_name": "ProcAcceShop::Initialize(void)",
+          "address": "0x001B77B0",
+          "size": 344,
+          "reference_assembly": "asm/retail/fn_001B77B0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcAcceShop_LoadUnitModel",
+      "slug": "ProcAcceShop_LoadUnitModel",
+      "state": "implemented",
+      "source": "src/ProcAcceShop_LoadUnitModel.cpp",
+      "headers": [
+        "include/ProcAcceShop.h",
+        "include/FrameManager.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001B8204",
+          "source_name": "ProcAcceShop::LoadUnitModel",
+          "reference_label": "fn_001B8204",
+          "cxx_symbol": "_ZN12ProcAcceShop13LoadUnitModelEv",
+          "retail_name": "ProcAcceShop::LoadUnitModel(void)",
+          "address": "0x001B8204",
+          "size": 56,
+          "reference_assembly": "asm/retail/fn_001B8204.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -22466,6 +22647,54 @@
           "reference_assembly": "asm/retail/fn_001B8254.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "ProcAcceShop_ResetPartsMenuParam",
+      "slug": "ProcAcceShop_ResetPartsMenuParam",
+      "state": "implemented",
+      "source": "src/ProcAcceShop_ResetPartsMenuParam.cpp",
+      "headers": [
+        "include/ProcAcceShop.h",
+        "include/FrameManager.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001B9CA4",
+          "source_name": "ProcAcceShop::ResetPartsMenuParam",
+          "reference_label": "fn_001B9CA4",
+          "cxx_symbol": "_ZN12ProcAcceShop19ResetPartsMenuParamEv",
+          "retail_name": "ProcAcceShop::ResetPartsMenuParam(void)",
+          "address": "0x001B9CA4",
+          "size": 60,
+          "reference_assembly": "asm/retail/fn_001B9CA4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcAcceShop_ResetPreview",
+      "slug": "ProcAcceShop_ResetPreview",
+      "state": "implemented",
+      "source": "src/ProcAcceShop_ResetPreview.cpp",
+      "headers": [
+        "include/ProcAcceShop.h",
+        "include/FrameManager.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001B7A98",
+          "source_name": "ProcAcceShop::ResetPreview",
+          "reference_label": "fn_001B7A98",
+          "cxx_symbol": "_ZN12ProcAcceShop12ResetPreviewEv",
+          "retail_name": "ProcAcceShop::ResetPreview(void)",
+          "address": "0x001B7A98",
+          "size": 60,
+          "reference_assembly": "asm/retail/fn_001B7A98.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -88686,35 +88915,26 @@
       "name": "ProcAcceShop",
       "slug": "ProcAcceShop",
       "state": "inventory",
-      "function_count": 36,
+      "function_count": 27,
       "function_labels": [
-        "fn_001B776C",
-        "fn_001B77B0",
         "fn_001B7908",
-        "fn_001B7A98",
         "fn_001B7AD4",
         "fn_001B7FA4",
-        "fn_001B8204",
         "fn_001B8260",
         "fn_001B841C",
         "fn_001B88AC",
-        "fn_001B89D8",
         "fn_001B8A34",
-        "fn_001B8B54",
         "fn_001B8BF0",
         "fn_001B8E3C",
         "fn_001B8F0C",
-        "fn_001B90C8",
         "fn_001B90F4",
         "fn_001B9198",
-        "fn_001B937C",
         "fn_001B9398",
         "fn_001B95DC",
         "fn_001B97B4",
         "fn_001B9820",
         "fn_001B98E8",
         "fn_001B9AD0",
-        "fn_001B9CA4",
         "fn_001B9E3C",
         "fn_001B9F00",
         "fn_001BA250",

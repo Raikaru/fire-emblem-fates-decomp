@@ -1,0 +1,94 @@
+.syntax unified
+.text
+.global fn_001B77B0
+.type fn_001B77B0, %function
+fn_001B77B0:
+    @ StackTrace: ProcAcceShop::Initialize(void)
+    @ fn_001B77B0
+    .inst 0xE92D4030    @ 001B77B0
+    .inst 0xE1A04000    @ 001B77B4
+    .inst 0xE5900078    @ 001B77B8
+    .inst 0xE24DDF41    @ 001B77BC
+    .inst 0xEB0E2A48    @ 001B77C0
+    .inst 0xE3500000    @ 001B77C4
+    .inst 0x0A00002A    @ 001B77C8
+    .inst 0xE3A00000    @ 001B77CC
+    .inst 0xEB0AB70C    @ 001B77D0
+    .inst 0xE1A01000    @ 001B77D4
+    .inst 0xE284007C    @ 001B77D8
+    .inst 0xEB0AAA4A    @ 001B77DC
+    .inst 0xE3E00000    @ 001B77E0
+    .inst 0xE5840074    @ 001B77E4
+    .inst 0xE5940078    @ 001B77E8
+    .inst 0xE5D01018    @ 001B77EC
+    .inst 0xE3510001    @ 001B77F0
+    .inst 0x0A000028    @ 001B77F4
+    .inst 0xE3A00000    @ 001B77F8
+    .inst 0xEB0AB701    @ 001B77FC
+    .inst 0xE1A05000    @ 001B7800
+    .inst 0xE320F000    @ 001B7804
+    .inst 0xEB0DEE6E    @ 001B7808
+    .inst 0xE1A01000    @ 001B780C
+    .inst 0xE284007C    @ 001B7810
+    .inst 0xEB0AAA36    @ 001B7814
+    .inst 0xE595009C    @ 001B7818
+    .inst 0xE28F20C4    @ 001B781C
+    .inst 0xE3A01C01    @ 001B7820
+    .inst 0xE5900008    @ 001B7824
+    .inst 0xE2803004    @ 001B7828
+    .inst 0xE1A0000D    @ 001B782C
+    .inst 0xEBFD60F0    @ 001B7830
+    .inst 0xE5940078    @ 001B7834
+    .inst 0xE320F000    @ 001B7838
+    .inst 0xEB0E2A29    @ 001B783C
+    .inst 0xE5900008    @ 001B7840
+    .inst 0xE2801004    @ 001B7844
+    .inst 0xE59F00B4    @ 001B7848
+    .inst 0xEB0D3FE4    @ 001B784C
+    .inst 0xE3500000    @ 001B7850
+    .inst 0x15D00008    @ 001B7854
+    .inst 0x15840074    @ 001B7858
+    .inst 0xE1A0000D    @ 001B785C
+    .inst 0xEB086921    @ 001B7860
+    .inst 0xE1A01000    @ 001B7864
+    .inst 0xE284007C    @ 001B7868
+    .inst 0xEB0AA8FB    @ 001B786C
+    .inst 0xE28DDF41    @ 001B7870
+    .inst 0xE8BD8030    @ 001B7874
+    .inst 0xE5940078    @ 001B7878
+    .inst 0xE5D0002C    @ 001B787C
+    .inst 0xEB0AC7FC    @ 001B7880
+    .inst 0xE1A01000    @ 001B7884
+    .inst 0xE284007C    @ 001B7888
+    .inst 0xEB0AAA50    @ 001B788C
+    .inst 0xE320F000    @ 001B7890
+    .inst 0xE320F000    @ 001B7894
+    .inst 0xEAFFFFD0    @ 001B7898
+    .inst 0xE320F000    @ 001B789C
+    .inst 0xEB0E2A10    @ 001B78A0
+    .inst 0xE320F000    @ 001B78A4
+    .inst 0xE320F000    @ 001B78A8
+    .inst 0xEB0E1D35    @ 001B78AC
+    .inst 0xE1A01000    @ 001B78B0
+    .inst 0xE284007C    @ 001B78B4
+    .inst 0xEB0AAA0D    @ 001B78B8
+    .inst 0xE5940078    @ 001B78BC
+    .inst 0xE5D0002C    @ 001B78C0
+    .inst 0xEB0AB3C5    @ 001B78C4
+    .inst 0xE1A03000    @ 001B78C8
+    .inst 0xE28F2014    @ 001B78CC
+    .inst 0xE3A01C01    @ 001B78D0
+    .inst 0xE1A0000D    @ 001B78D4
+    .inst 0xEBFD60C6    @ 001B78D8
+    .inst 0xE320F000    @ 001B78DC
+    .inst 0xE320F000    @ 001B78E0
+    .inst 0xEAFFFFDC    @ 001B78E4
+    .inst 0x44494B4D    @ 001B78E8
+    .inst 0x9458935F    @ 001B78EC
+    .inst 0x41835FD4    @ 001B78F0
+    .inst 0x5A834E83    @ 001B78F4
+    .inst 0x8A835483    @ 001B78F8
+    .inst 0xAE895B81    @ 001B78FC
+    .inst 0x0073255F    @ 001B7900
+    .inst 0x00779644    @ 001B7904
+.size fn_001B77B0, .-fn_001B77B0

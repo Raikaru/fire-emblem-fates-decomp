@@ -18,6 +18,7 @@ struct CutSceneController {
     static void Show(void) __attribute__((noinline));
 
     static void ExitScene(void);
+    static void DeleteCast(const char *);
 };
 
 #endif

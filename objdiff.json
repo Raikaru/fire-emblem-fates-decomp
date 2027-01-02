@@ -9099,6 +9099,15 @@
       "base_path": "build/tu-base/PrizeViewerItem_GetName.o"
     },
     {
+      "name": "ProcAcceShop_ClerkLeave",
+      "target_path": "build/tu-targets/ProcAcceShop_ClerkLeave.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcAcceShop_ClerkLeave.o"
+    },
+    {
       "name": "ProcAcceShop_CreateCounterScene",
       "target_path": "build/tu-targets/ProcAcceShop_CreateCounterScene.o",
       "metadata": {
@@ -9117,6 +9126,15 @@
       "base_path": "build/tu-base/ProcAcceShop_CreateCounterScene_Back.o"
     },
     {
+      "name": "ProcAcceShop_CreateOtherMess",
+      "target_path": "build/tu-targets/ProcAcceShop_CreateOtherMess.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcAcceShop_CreateOtherMess.o"
+    },
+    {
       "name": "ProcAcceShop_CreateViewCounterScene",
       "target_path": "build/tu-targets/ProcAcceShop_CreateViewCounterScene.o",
       "metadata": {
@@ -9124,6 +9142,51 @@
         "complete": false
       },
       "base_path": "build/tu-base/ProcAcceShop_CreateViewCounterScene.o"
+    },
+    {
+      "name": "ProcAcceShop_DeleteWearUnit",
+      "target_path": "build/tu-targets/ProcAcceShop_DeleteWearUnit.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcAcceShop_DeleteWearUnit.o"
+    },
+    {
+      "name": "ProcAcceShop_ExitCounterScene",
+      "target_path": "build/tu-targets/ProcAcceShop_ExitCounterScene.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcAcceShop_ExitCounterScene.o"
+    },
+    {
+      "name": "ProcAcceShop_HideFrameManager",
+      "target_path": "build/tu-targets/ProcAcceShop_HideFrameManager.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcAcceShop_HideFrameManager.o"
+    },
+    {
+      "name": "ProcAcceShop_Initialize",
+      "target_path": "build/tu-targets/ProcAcceShop_Initialize.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcAcceShop_Initialize.o"
+    },
+    {
+      "name": "ProcAcceShop_LoadUnitModel",
+      "target_path": "build/tu-targets/ProcAcceShop_LoadUnitModel.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcAcceShop_LoadUnitModel.o"
     },
     {
       "name": "ProcAcceShop_MyRoomSwimAccePresent",
@@ -9151,6 +9214,24 @@
         "complete": false
       },
       "base_path": "build/tu-base/ProcAcceShop_ResetHelpItem.o"
+    },
+    {
+      "name": "ProcAcceShop_ResetPartsMenuParam",
+      "target_path": "build/tu-targets/ProcAcceShop_ResetPartsMenuParam.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcAcceShop_ResetPartsMenuParam.o"
+    },
+    {
+      "name": "ProcAcceShop_ResetPreview",
+      "target_path": "build/tu-targets/ProcAcceShop_ResetPreview.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcAcceShop_ResetPreview.o"
     },
     {
       "name": "ProcAcceShop_ResetUnitMenuParam",
