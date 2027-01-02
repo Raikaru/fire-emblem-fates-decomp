@@ -1,10 +1,15 @@
 #ifndef FATES_TITLE_TOPMENUDELETEITEM_H
 #define FATES_TITLE_TOPMENUDELETEITEM_H
 
-namespace title {
-struct TopMenuDeleteItem;
-}
+#include "title_TopMenuItem.h"
 
-extern "C" void _ZN5title17TopMenuDeleteItemD0Ev(void*);
+namespace title {
+struct TopMenuDeleteItem : TopMenuItem {
+    virtual ~TopMenuDeleteItem(void);
+    virtual int BuildAttribute(void);
+    virtual void OnSelect(void);
+    virtual int ACall(void);
+};
+}
 
 #endif

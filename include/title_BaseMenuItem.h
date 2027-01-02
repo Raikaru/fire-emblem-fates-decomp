@@ -2,17 +2,18 @@
 #define FATES_TITLE_BASEMENUITEM_H
 
 #include "title_BaseMenu.h"
+#include "GameMenuItem.h"
 
 namespace title {
 
-struct BaseMenuItem {
-    unsigned char pad[0x38];
-    char name[1];
+struct BaseMenuItem : GameMenuItem {
+    virtual int BuildH(void);
+    virtual const wchar_t *GetName(void);
+    virtual void DrawDirect(int x, int y, const wchar_t *text);
+    virtual int GetItemSize(void) const;
+    virtual int GetWidth(BaseMenu::ITEM_SIZE size) const;
 
-    const char *GetName(void) __attribute__((noinline, used));
-    int BuildH(void);
-    int GetItemSize(void) const;
-    int GetWidth(BaseMenu::ITEM_SIZE size) const __attribute__((noinline, used));
+    wchar_t name[0x10];  // 0x38
 };
 
 }  // namespace title

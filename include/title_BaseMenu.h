@@ -1,21 +1,24 @@
 #ifndef FATES_TITLE_BASEMENU_H
 #define FATES_TITLE_BASEMENU_H
 
+#include "game_menu_SplitMenu.h"
+
 namespace title {
 
-struct BaseMenu {
+struct BaseMenu : game::menu::SplitMenu {
     enum ITEM_SIZE {
         ITEM_OTHER = 0,
         ITEM_SMALL = 1,
     };
 
-    unsigned char padding[0x118];
-    unsigned int cursorMoving;
-
-    bool IsCursorMoving(void) const __attribute__((noinline, used));
-    int CursorOffsetY_Big(void) const __attribute__((noinline, used));
-    int CursorOffsetY_Small(void) const __attribute__((noinline, used));
-    void DrawFrontCursorDirect(int, int, int);
+    virtual int CursorOffsetY_Big(void) const;
+    virtual int CursorOffsetY_Small(void) const;
+    virtual bool IsCursorMoving(void) const;
+    virtual void AfterBuild(void);
+    virtual void DrawWindow(void);
+    virtual void DrawWindowDirect(int x, int y, int w, int h);
+    virtual void DrawBackCursorDirect(int x, int y, int w, int h);
+    virtual void DrawFrontCursorDirect(int x, int y, int h);
 };
 
 }  // namespace title

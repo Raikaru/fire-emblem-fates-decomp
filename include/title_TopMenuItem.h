@@ -1,10 +1,15 @@
 #ifndef FATES_TITLE_TOPMENUITEM_H
 #define FATES_TITLE_TOPMENUITEM_H
 
-namespace title {
-struct TopMenuItem;
-}
+#include "title_BaseMenuItem.h"
 
-extern "C" void _ZN5title11TopMenuItemD0Ev(void*);
+namespace title {
+struct TopMenuItem : BaseMenuItem {
+    TopMenuItem(const wchar_t *name);
+    virtual void DrawDirect(int x, int y, const wchar_t *text);
+    virtual int ACall(void);
+    virtual int BCall(void);
+};
+}
 
 #endif

@@ -1,10 +1,15 @@
 #ifndef FATES_TITLE_CONNECTITEM_H
 #define FATES_TITLE_CONNECTITEM_H
 
-namespace title {
-struct ConnectItem;
-}
+#include "title_ExtraItem.h"
 
-extern "C" void _ZN5title11ConnectItemD0Ev(void*);
+namespace title {
+struct ConnectItem : ExtraItem {
+    virtual ~ConnectItem(void);
+    virtual void OnSelect(void);
+    virtual int ACall(void);
+    virtual int GetWidth(BaseMenu::ITEM_SIZE) const;
+};
+}
 
 #endif

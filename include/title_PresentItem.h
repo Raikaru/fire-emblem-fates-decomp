@@ -1,10 +1,15 @@
 #ifndef FATES_TITLE_PRESENTITEM_H
 #define FATES_TITLE_PRESENTITEM_H
 
-namespace title {
-struct PresentItem;
-}
+#include "title_ExtraItem.h"
 
-extern "C" void _ZN5title11PresentItemD0Ev(void*);
+namespace title {
+struct PresentItem : ExtraItem {
+    virtual ~PresentItem(void);
+    virtual void OnSelect(void);
+    virtual int ACall(void);
+    virtual int GetWidth(BaseMenu::ITEM_SIZE) const;
+};
+}
 
 #endif

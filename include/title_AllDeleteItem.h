@@ -1,10 +1,15 @@
 #ifndef FATES_TITLE_ALLDELETEITEM_H
 #define FATES_TITLE_ALLDELETEITEM_H
 
-namespace title {
-struct AllDeleteItem;
-}
+#include "title_ExtraItem.h"
 
-extern "C" void _ZN5title13AllDeleteItemD0Ev(void*);
+namespace title {
+struct AllDeleteItem : ExtraItem {
+    virtual ~AllDeleteItem(void);
+    virtual void OnSelect(void);
+    virtual int ACall(void);
+    virtual int GetWidth(BaseMenu::ITEM_SIZE) const;
+};
+}
 
 #endif

@@ -1,10 +1,15 @@
 #ifndef FATES_TITLE_DOWNLOADITEM_H
 #define FATES_TITLE_DOWNLOADITEM_H
 
-namespace title {
-struct DownLoadItem;
-}
+#include "title_ExtraItem.h"
 
-extern "C" void _ZN5title12DownLoadItemD0Ev(void*);
+namespace title {
+struct DownLoadItem : ExtraItem {
+    virtual ~DownLoadItem(void);
+    virtual void OnSelect(void);
+    virtual int ACall(void);
+    virtual int GetWidth(BaseMenu::ITEM_SIZE) const;
+};
+}
 
 #endif

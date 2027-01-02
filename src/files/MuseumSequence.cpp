@@ -58,15 +58,9 @@ struct RecallUnitMenuItem : UnitMenuItem {
 };
 
 struct RecallSubMenuItem : BasicMenuItem {
-    int unk04;
-    int unk08;
-    unsigned char pad0c[0x34 - 0x0c];
-    int unk34;
-    unsigned char unk38;
-    unsigned char pad39[0x3c - 0x39];
+    unsigned char level;  // 0x38
 
-    explicit RecallSubMenuItem(unsigned char level)
-        : unk04(0), unk08(0), unk34(0), unk38(level) {}
+    explicit RecallSubMenuItem(unsigned char level) : level(level) {}
 };
 
 struct RecallItemList {
