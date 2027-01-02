@@ -3,6 +3,7 @@
 
 #include "Unit.h"
 #include "AIValue.h"
+#include "map_trick_Enumerator.h"
 struct Unit;
 
 struct AICommand {
@@ -10,8 +11,8 @@ struct AICommand {
     unsigned char unk01;      // 0x01
     signed char unk02;        // 0x02
     unsigned char pad03;      // 0x03
-    AIValue *arg0;            // 0x04
-    AIValue *arg1;            // 0x08
+    AIValue arg0;             // 0x04
+    AIValue arg1;             // 0x08
 };
 
 struct AIThink {
@@ -72,6 +73,25 @@ struct AIThink {
     static void UpdateHealCondition(Unit *, int);
     int MoveTo(int, int, unsigned int);
     int ProcessingMutation(void);
+    int EntrustHeal(void);
+    int EntrustAttack(void);
+    int ActionMoveIdle(int, AIValue *, AIValue *);
+    int ResultCauseArrive(int, AIValue *, AIValue *);
+    int ActiveCauseAreaEnemy(int, AIValue *, AIValue *);
+    int ActiveCauseAttackRange(int, AIValue *, AIValue *);
+    int ActiveCauseHealRange(int, AIValue *, AIValue *);
+    int ActionMindBreakDown(int, AIValue *, AIValue *);
+    int ActionMindDance(int, AIValue *, AIValue *);
+    static int HasHealRod(Unit *, bool);
+    static int GetHealRodRange(Unit *, int, unsigned int *, bool);
+    static int HasActiveCommand(AIValue::Order::Type, Unit *);
+    int IsEscapePosition(int, int);
+    void ProcessingEntrust(void);
+    static int IsDualSupportUnit(Unit *, int, int);
+    static int GetDualScore(Unit *, int, int);
+    int IsEnemyInsideAttackArea(int, AIValue *, AIValue *, Unit *, int, int, int, int);
+    static map::trick::Data *GetTrickFromAccess(int, int, map::trick::Type);
+    int GetItemIndexHeal(Unit *, bool, bool);
 };
 
 #endif

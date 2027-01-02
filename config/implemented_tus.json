@@ -12304,6 +12304,16 @@
           "address": "0x00432E6C",
           "size": 8,
           "reference_assembly": "asm/retail/fn_00432E6C.s"
+        },
+        {
+          "label": "fn_00432E7C",
+          "source_name": "title::BaseMenuItem::~BaseMenuItem",
+          "reference_label": "title_BaseMenuItem_Destructor",
+          "cxx_symbol": "_ZN5title12BaseMenuItemD0Ev",
+          "retail_name": "title::BaseMenuItem::~BaseMenuItem(void)",
+          "address": "0x00432E7C",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_00432E7C.s"
         }
       ]
     },
@@ -35856,14 +35866,15 @@
       "state": "implemented",
       "source": "src/AIValue_GetJob.cpp",
       "headers": [
-        "include/ai_AIValue.h"
+        "include/AIValue.h",
+        "include/Job.h"
       ],
       "functions": [
         {
           "label": "fn_00543E3C",
-          "source_name": "ai::AIValue::GetJob",
+          "source_name": "AIValue::GetJob",
           "reference_label": "fn_00543E3C",
-          "cxx_symbol": "_ZNK2ai7AIValue6GetJobEv",
+          "cxx_symbol": "_ZNK7AIValue6GetJobEv",
           "retail_name": "AIValue::GetJob(void) const",
           "address": "0x00543E3C",
           "size": 8,
@@ -37781,48 +37792,6 @@
           "address": "0x00432BCC",
           "size": 4,
           "reference_assembly": "asm/retail/fn_00432BCC.s"
-        }
-      ]
-    },
-    {
-      "name": "title/TopMenuItem_Destructor",
-      "slug": "title_TopMenuItem_Destructor",
-      "state": "implemented",
-      "source": "src/title/TopMenuItem_Destructor.cpp",
-      "headers": [
-        "include/title_TopMenuItem.h"
-      ],
-      "functions": [
-        {
-          "label": "fn_00432CAC",
-          "source_name": "title::TopMenuItem::~TopMenuItem",
-          "reference_label": "title_TopMenuItem_Destructor",
-          "cxx_symbol": "_ZN5title11TopMenuItemD0Ev",
-          "retail_name": "title::TopMenuItem::~TopMenuItem(void)",
-          "address": "0x00432CAC",
-          "size": 4,
-          "reference_assembly": "asm/retail/fn_00432CAC.s"
-        }
-      ]
-    },
-    {
-      "name": "title/BaseMenuItem_Destructor",
-      "slug": "title_BaseMenuItem_Destructor",
-      "state": "implemented",
-      "source": "src/title/BaseMenuItem_Destructor.cpp",
-      "headers": [
-        "include/title_BaseMenuItem.h"
-      ],
-      "functions": [
-        {
-          "label": "fn_00432E7C",
-          "source_name": "title::BaseMenuItem::~BaseMenuItem",
-          "reference_label": "title_BaseMenuItem_Destructor",
-          "cxx_symbol": "_ZN5title12BaseMenuItemD0Ev",
-          "retail_name": "title::BaseMenuItem::~BaseMenuItem(void)",
-          "address": "0x00432E7C",
-          "size": 4,
-          "reference_assembly": "asm/retail/fn_00432E7C.s"
         }
       ]
     },
@@ -55255,9 +55224,23 @@
       "state": "implemented",
       "source": "src/files/AIDual.cpp",
       "headers": [
-        "include/GameColors.h"
+        "include/GameColors.h",
+        "include/AIThink.h",
+        "include/map_BattleDualUnitEnumerator.h",
+        "include/Force.h",
+        "include/map_Image.h"
       ],
       "functions": [
+        {
+          "label": "fn_004C8E10",
+          "source_name": "AIThink::GetDualScore(Unit*,int,int)",
+          "reference_label": "AIThink_GetDualScore",
+          "cxx_symbol": "_ZN7AIThink12GetDualScoreEP4Unitii",
+          "retail_name": "AIThink::GetDualScore(Unit*,int,int)",
+          "address": "0x004C8E10",
+          "size": 144,
+          "reference_assembly": "asm/retail/fn_004C8E10.s"
+        },
         {
           "label": "fn_0054C1D0",
           "source_name": "__sti___10_AIDual_cpp",
@@ -55269,7 +55252,7 @@
           "reference_assembly": "asm/retail/fn_0054C1D0.s"
         }
       ],
-      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
     },
     {
       "name": "files/AIMind",
@@ -55277,9 +55260,23 @@
       "state": "implemented",
       "source": "src/files/AIMind.cpp",
       "headers": [
-        "include/GameColors.h"
+        "include/GameColors.h",
+        "include/AIThink.h",
+        "include/map_Deploy.h",
+        "include/map_Image.h",
+        "include/map_Mind.h"
       ],
       "functions": [
+        {
+          "label": "fn_004D09C4",
+          "source_name": "AIThink::HealMindToVulnerary(void)",
+          "reference_label": "AIThink_HealMindToVulnerary",
+          "cxx_symbol": "_ZN7AIThink19HealMindToVulneraryEv",
+          "retail_name": "AIThink::HealMindToVulnerary(void)",
+          "address": "0x004D09C4",
+          "size": 252,
+          "reference_assembly": "asm/retail/fn_004D09C4.s"
+        },
         {
           "label": "fn_0054C304",
           "source_name": "__sti___10_AIMind_cpp",
@@ -55291,7 +55288,7 @@
           "reference_assembly": "asm/retail/fn_0054C304.s"
         }
       ],
-      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
     },
     {
       "name": "files/AIMove",
@@ -55876,9 +55873,35 @@
       "state": "implemented",
       "source": "src/files/AICause.cpp",
       "headers": [
-        "include/GameColors.h"
+        "include/GameColors.h",
+        "include/AIThink.h",
+        "include/Force.h",
+        "include/map_Deploy.h",
+        "include/map_Image.h",
+        "include/map_Mind.h",
+        "include/map_Situation.h"
       ],
       "functions": [
+        {
+          "label": "fn_004D0B8C",
+          "source_name": "AIThink::ActiveCauseAreaEnemy(int,AIValue*,AIValue*)",
+          "reference_label": "AIThink_ActiveCauseAreaEnemy",
+          "cxx_symbol": "_ZN7AIThink20ActiveCauseAreaEnemyEiP7AIValueS1_",
+          "retail_name": "AIThink::ActiveCauseAreaEnemy(int,AIValue*,AIValue*)",
+          "address": "0x004D0B8C",
+          "size": 196,
+          "reference_assembly": "asm/retail/fn_004D0B8C.s"
+        },
+        {
+          "label": "fn_004D25F8",
+          "source_name": "AIThink::ActiveCauseAttackRange(int,AIValue*,AIValue*)",
+          "reference_label": "AIThink_ActiveCauseAttackRange",
+          "cxx_symbol": "_ZN7AIThink22ActiveCauseAttackRangeEiP7AIValueS1_",
+          "retail_name": "AIThink::ActiveCauseAttackRange(int,AIValue*,AIValue*)",
+          "address": "0x004D25F8",
+          "size": 212,
+          "reference_assembly": "asm/retail/fn_004D25F8.s"
+        },
         {
           "label": "fn_0054F5CC",
           "source_name": "__sti___11_AICause_cpp",
@@ -55890,7 +55913,7 @@
           "reference_assembly": "asm/retail/fn_0054F5CC.s"
         }
       ],
-      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
     },
     {
       "name": "files/AICheer",
@@ -56474,9 +56497,45 @@
       "state": "implemented",
       "source": "src/files/AICommon.cpp",
       "headers": [
-        "include/GameColors.h"
+        "include/GameColors.h",
+        "include/AIThink.h",
+        "include/map_Situation.h",
+        "include/Force.h",
+        "include/map_Deploy.h",
+        "include/map_trick_Enumerator.h",
+        "include/map_trick_Data.h"
       ],
       "functions": [
+        {
+          "label": "fn_004CC870",
+          "source_name": "AIThink::HasActiveCommand(AIValue::Order::Type,Unit*)",
+          "reference_label": "AIThink_HasActiveCommand",
+          "cxx_symbol": "_ZN7AIThink16HasActiveCommandEN7AIValue5Order4TypeEP4Unit",
+          "retail_name": "AIThink::HasActiveCommand(AIValue::Order::Type,Unit*)",
+          "address": "0x004CC870",
+          "size": 264,
+          "reference_assembly": "asm/retail/fn_004CC870.s"
+        },
+        {
+          "label": "fn_004CF5B4",
+          "source_name": "AIThink::GetTrickFromAccess(int,int,map::trick::Type)",
+          "reference_label": "AIThink_GetTrickFromAccess",
+          "cxx_symbol": "_ZN7AIThink18GetTrickFromAccessEiiN3map5trick4TypeE",
+          "retail_name": "AIThink::GetTrickFromAccess(int,int,map::trick::Type)",
+          "address": "0x004CF5B4",
+          "size": 112,
+          "reference_assembly": "asm/retail/fn_004CF5B4.s"
+        },
+        {
+          "label": "fn_004D0AFC",
+          "source_name": "AIThink::UpdateHealCondition(Unit*,int)",
+          "reference_label": "AIThink_UpdateHealCondition",
+          "cxx_symbol": "_ZN7AIThink19UpdateHealConditionEP4Uniti",
+          "retail_name": "AIThink::UpdateHealCondition(Unit*,int)",
+          "address": "0x004D0AFC",
+          "size": 144,
+          "reference_assembly": "asm/retail/fn_004D0AFC.s"
+        },
         {
           "label": "fn_00552344",
           "source_name": "__sti___12_AICommon_cpp",
@@ -56488,7 +56547,7 @@
           "reference_assembly": "asm/retail/fn_00552344.s"
         }
       ],
-      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
     },
     {
       "name": "files/AccActor",
@@ -57500,9 +57559,21 @@
       "state": "implemented",
       "source": "src/files/AIEntrust.cpp",
       "headers": [
-        "include/GameColors.h"
+        "include/GameColors.h",
+        "include/AIThink.h",
+        "include/map_Mind.h"
       ],
       "functions": [
+        {
+          "label": "fn_004CE0D0",
+          "source_name": "AIThink::ProcessingEntrust(void)",
+          "reference_label": "AIThink_ProcessingEntrust",
+          "cxx_symbol": "_ZN7AIThink17ProcessingEntrustEv",
+          "retail_name": "AIThink::ProcessingEntrust(void)",
+          "address": "0x004CE0D0",
+          "size": 208,
+          "reference_assembly": "asm/retail/fn_004CE0D0.s"
+        },
         {
           "label": "fn_0055768C",
           "source_name": "__sti___13_AIEntrust_cpp",
@@ -57514,7 +57585,7 @@
           "reference_assembly": "asm/retail/fn_0055768C.s"
         }
       ],
-      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
     },
     {
       "name": "files/Accessory",
@@ -77977,6 +78048,16 @@
           "reference_assembly": "asm/retail/fn_004C6954.s"
         },
         {
+          "label": "fn_004C6A8C",
+          "source_name": "AIOrder::CheerNoMove(void)",
+          "reference_label": "AIOrder_CheerNoMove",
+          "cxx_symbol": "_ZN7AIOrder11CheerNoMoveEv",
+          "retail_name": "AIOrder::CheerNoMove(void)",
+          "address": "0x004C6A8C",
+          "size": 168,
+          "reference_assembly": "asm/retail/fn_004C6A8C.s"
+        },
+        {
           "label": "fn_004C6B34",
           "source_name": "AIOrder::EntrustHeal(void)",
           "reference_label": "AIOrder_EntrustHeal",
@@ -78047,6 +78128,16 @@
           "reference_assembly": "asm/retail/fn_004C7560.s"
         },
         {
+          "label": "fn_004C7780",
+          "source_name": "AIOrder::EntrustUpdateIdle(void)",
+          "reference_label": "AIOrder_EntrustUpdateIdle",
+          "cxx_symbol": "_ZN7AIOrder17EntrustUpdateIdleEv",
+          "retail_name": "AIOrder::EntrustUpdateIdle(void)",
+          "address": "0x004C7780",
+          "size": 120,
+          "reference_assembly": "asm/retail/fn_004C7780.s"
+        },
+        {
           "label": "fn_004C77F8",
           "source_name": "AIOrder::AttackInterference(void)",
           "reference_label": "AIOrder_AttackInterference",
@@ -78055,6 +78146,26 @@
           "address": "0x004C77F8",
           "size": 36,
           "reference_assembly": "asm/retail/fn_004C77F8.s"
+        },
+        {
+          "label": "fn_004C7924",
+          "source_name": "AIOrder::CheerInsteadOfAttack(void)",
+          "reference_label": "AIOrder_CheerInsteadOfAttack",
+          "cxx_symbol": "_ZN7AIOrder20CheerInsteadOfAttackEv",
+          "retail_name": "AIOrder::CheerInsteadOfAttack(void)",
+          "address": "0x004C7924",
+          "size": 168,
+          "reference_assembly": "asm/retail/fn_004C7924.s"
+        },
+        {
+          "label": "fn_004C7DD8",
+          "source_name": "AIOrder::Mind(void)",
+          "reference_label": "AIOrder_Mind",
+          "cxx_symbol": "_ZN7AIOrder4MindEv",
+          "retail_name": "AIOrder::Mind(void)",
+          "address": "0x004C7DD8",
+          "size": 148,
+          "reference_assembly": "asm/retail/fn_004C7DD8.s"
         },
         {
           "label": "fn_004C7E6C",
@@ -78077,6 +78188,16 @@
           "reference_assembly": "asm/retail/fn_004C7F04.s"
         },
         {
+          "label": "fn_004C7F54",
+          "source_name": "AIOrder::Cause(void)",
+          "reference_label": "AIOrder_Cause",
+          "cxx_symbol": "_ZN7AIOrder5CauseEv",
+          "retail_name": "AIOrder::Cause(void)",
+          "address": "0x004C7F54",
+          "size": 148,
+          "reference_assembly": "asm/retail/fn_004C7F54.s"
+        },
+        {
           "label": "fn_004C7FE8",
           "source_name": "AIOrder::GetUnit(void)",
           "reference_label": "AIOrder_GetUnit",
@@ -78087,6 +78208,16 @@
           "reference_assembly": "asm/retail/fn_004C7FE8.s"
         },
         {
+          "label": "fn_004C8034",
+          "source_name": "AIOrder::Priority(void)",
+          "reference_label": "AIOrder_Priority",
+          "cxx_symbol": "_ZN7AIOrder8PriorityEv",
+          "retail_name": "AIOrder::Priority(void)",
+          "address": "0x004C8034",
+          "size": 188,
+          "reference_assembly": "asm/retail/fn_004C8034.s"
+        },
+        {
           "label": "fn_004C80FC",
           "source_name": "AIOrder::AttackLow(void)",
           "reference_label": "AIOrder_AttackLow",
@@ -78095,6 +78226,16 @@
           "address": "0x004C80FC",
           "size": 152,
           "reference_assembly": "asm/retail/fn_004C80FC.s"
+        },
+        {
+          "label": "fn_004C8194",
+          "source_name": "AIOrder::CheerMove(void)",
+          "reference_label": "AIOrder_CheerMove",
+          "cxx_symbol": "_ZN7AIOrder9CheerMoveEv",
+          "retail_name": "AIOrder::CheerMove(void)",
+          "address": "0x004C8194",
+          "size": 208,
+          "reference_assembly": "asm/retail/fn_004C8194.s"
         },
         {
           "label": "fn_0054F834",
@@ -83997,6 +84138,118 @@
         }
       ],
       "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "files/MainMenu",
+      "slug": "files_MainMenu",
+      "state": "implemented",
+      "source": "src/files/MainMenu.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/GameSoundArchive.h",
+        "include/Fade.h",
+        "include/ProcInst.h",
+        "include/title_ProcTitle.h",
+        "include/title_TopMenu.h",
+        "include/title_BaseMenuItem.h",
+        "include/direct_accessors.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00554AD8",
+          "source_name": "__sti___12_MainMenu_cpp",
+          "reference_label": "__sti___12_MainMenu_cpp",
+          "cxx_symbol": "__sti___12_MainMenu_cpp",
+          "retail_name": "__sti___12_MainMenu_cpp",
+          "address": "0x00554AD8",
+          "size": 1224,
+          "reference_assembly": "asm/retail/fn_00554AD8.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "files/LinkMatchGame",
+      "slug": "files_LinkMatchGame",
+      "state": "implemented",
+      "source": "src/files/LinkMatchGame.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/ProcInst.h",
+        "include/LinkMatchCommon.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00579E78",
+          "source_name": "__sti___17_LinkMatchGame_cpp",
+          "reference_label": "__sti___17_LinkMatchGame_cpp",
+          "cxx_symbol": "__sti___17_LinkMatchGame_cpp",
+          "retail_name": "__sti___17_LinkMatchGame_cpp",
+          "address": "0x00579E78",
+          "size": 556,
+          "reference_assembly": "asm/retail/fn_00579E78.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "files/LinkMatchWiFi",
+      "slug": "files_LinkMatchWiFi",
+      "state": "implemented",
+      "source": "src/files/LinkMatchWiFi.cpp",
+      "headers": [
+        "include/LinkMatchCommon.h",
+        "include/GameColors.h",
+        "include/ProcInst.h",
+        "include/link_AutoConnect.h",
+        "include/link_NexGameServer.h",
+        "include/link_NexMatchmake.h",
+        "include/link_NexPiaErrorHandling.h",
+        "include/link_PiaCommon.h",
+        "include/link_PiaInet.h",
+        "include/link_PiaSession.h",
+        "include/link_PiaTransport.h",
+        "include/link_match_WiFi.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0057A0A4",
+          "source_name": "__sti___17_LinkMatchWiFi_cpp",
+          "reference_label": "__sti___17_LinkMatchWiFi_cpp",
+          "cxx_symbol": "__sti___17_LinkMatchWiFi_cpp",
+          "retail_name": "__sti___17_LinkMatchWiFi_cpp",
+          "address": "0x0057A0A4",
+          "size": 4972,
+          "reference_assembly": "asm/retail/fn_0057A0A4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "files/LinkMatchLocalSequence",
+      "slug": "files_LinkMatchLocalSequence",
+      "state": "implemented",
+      "source": "src/files/LinkMatchLocalSequence.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/LinkMatchCommon.h",
+        "include/Fade.h",
+        "include/ProcInst.h",
+        "include/link_match_Local.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_005AFC78",
+          "source_name": "__sti___26_LinkMatchLocalSequence_cpp",
+          "reference_label": "__sti___26_LinkMatchLocalSequence_cpp",
+          "cxx_symbol": "__sti___26_LinkMatchLocalSequence_cpp",
+          "retail_name": "__sti___26_LinkMatchLocalSequence_cpp",
+          "address": "0x005AFC78",
+          "size": 2060,
+          "reference_assembly": "asm/retail/fn_005AFC78.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
     }
   ]
 }

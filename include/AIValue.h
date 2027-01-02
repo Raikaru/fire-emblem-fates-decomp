@@ -13,8 +13,7 @@ struct AIValue {
     };
 
     short value;
-    unsigned char pad02[0xae];
-    unsigned short job;  // 0xb0
+    unsigned char pad02[2];
 
     AIValue *GetArgument(Order::Type order, Unit *unit) const
         __attribute__((noinline,used));

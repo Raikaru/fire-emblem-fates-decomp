@@ -1,12 +1,5 @@
 #include "TalkString.h"
-
-namespace Font {
-enum Type { Type0, Type1 };
-void PushFont();
-void PopFont();
-void SetCurrent(Type);
-int GetWidth(const wchar_t *);
-}
+#include "Font.h"
 
 int TalkString::GetWidth() {
     Font::PushFont();

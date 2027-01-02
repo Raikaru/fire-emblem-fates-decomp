@@ -1,5 +1,5 @@
 #include "BasicMenuItem.h"
 
-const char *BasicMenuItem::GetName(void) {
+const wchar_t *BasicMenuItem::GetName(void) {
     return 0;
 }

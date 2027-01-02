@@ -1,5 +1,7 @@
-#include "ai_AIValue.h"
+// Retail symbol: AIValue::GetJob(void) const
+#include "AIValue.h"
+#include "Job.h"
 
-int ai::AIValue::GetJob(void) const {
-    return JobById(jobId);
+Job *AIValue::GetJob(void) const {
+    return Job::Get(static_cast<unsigned short>(value));
 }

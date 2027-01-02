@@ -1,18 +1,7 @@
 #include "ProcAcceShop.h"
 #include "Darkness.h"
-
-namespace prim {
-void PushState();
-void PopState();
-void BeginState();
-void EndState();
-void SetTarget(Target::Type);
-void SetPriority(short);
-}
-namespace Font {
-void PushFont();
-void PopFont();
-}
+#include "Font.h"
+#include "prim.h"
 
 void ProcAcceShop::ClerkLeave() {
     prim::PushState();

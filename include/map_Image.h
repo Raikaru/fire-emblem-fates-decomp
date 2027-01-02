@@ -43,7 +43,7 @@ struct Image {
     Unit unit;                     // 0x008
     unsigned char pad408[0x400];
     Core<unsigned char> terrain;   // 0x808
-    unsigned char padC08[0x400];
+    Core<unsigned char> fieldC08;  // 0xC08
     Danger danger;                 // 0x1008
 };
 

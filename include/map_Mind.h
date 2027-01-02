@@ -19,7 +19,7 @@ struct Mind {
     signed char fieldA;  // 0x0A
     signed char fieldB;  // 0x0B
     unsigned short fieldC;  // 0x0C
-    unsigned char pad0E[0x1];
+    unsigned char fieldE;  // 0x0E
     unsigned char doubleTradeUnit;  // 0x0F: 
     signed char field10;  // 0x10
 

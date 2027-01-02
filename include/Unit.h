@@ -166,6 +166,9 @@ struct Unit {
     bool IsInvisible(void) const;
     int GetRelianceLevel(const Unit *unit) const;
     int GetRelianceScoreForUnitStatus(const Unit *unit) const;
+    int HasCheerSkill(void) const;
+    int GetItemIndexEquipped(void) const;
+    int GetItemHealPower(const unit::Item *) const;
 };
 
 // UnitPool::Get (0x004F6174) steps by 0x140 bytes per unit.
