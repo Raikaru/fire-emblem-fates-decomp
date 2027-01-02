@@ -9,6 +9,7 @@ struct Sound {
     static void EnvStop(int);
     static void EnvPlay(const char*, int);
     static void StopAll(int);
+    static void StopAllVoice(int);
     static void BGMStop(int);
     static void BGMVolume(int, int);
     static void MEPlay(const char*, int);

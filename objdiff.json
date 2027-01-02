@@ -10728,6 +10728,60 @@
       "base_path": "build/tu-base/ProcStoryViewer_CloseStart.o"
     },
     {
+      "name": "ProcTalkManager_ActivateCurrentWindow",
+      "target_path": "build/tu-targets/ProcTalkManager_ActivateCurrentWindow.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcTalkManager_ActivateCurrentWindow.o"
+    },
+    {
+      "name": "ProcTalkManager_CloseTalkWindow",
+      "target_path": "build/tu-targets/ProcTalkManager_CloseTalkWindow.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcTalkManager_CloseTalkWindow.o"
+    },
+    {
+      "name": "ProcTalkManager_Cont",
+      "target_path": "build/tu-targets/ProcTalkManager_Cont.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcTalkManager_Cont.o"
+    },
+    {
+      "name": "ProcTalkManager_DisableSkip",
+      "target_path": "build/tu-targets/ProcTalkManager_DisableSkip.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcTalkManager_DisableSkip.o"
+    },
+    {
+      "name": "ProcTalkManager_EndFadeForce",
+      "target_path": "build/tu-targets/ProcTalkManager_EndFadeForce.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcTalkManager_EndFadeForce.o"
+    },
+    {
+      "name": "ProcTalkManager_GetFaceFadeTime",
+      "target_path": "build/tu-targets/ProcTalkManager_GetFaceFadeTime.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcTalkManager_GetFaceFadeTime.o"
+    },
+    {
       "name": "ProcTalkManager_GetMaxPriority",
       "target_path": "build/tu-targets/ProcTalkManager_GetMaxPriority.o",
       "metadata": {
@@ -10735,6 +10789,24 @@
         "complete": false
       },
       "base_path": "build/tu-base/ProcTalkManager_GetMaxPriority.o"
+    },
+    {
+      "name": "ProcTalkManager_GetTalkWindow",
+      "target_path": "build/tu-targets/ProcTalkManager_GetTalkWindow.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcTalkManager_GetTalkWindow.o"
+    },
+    {
+      "name": "ProcTalkManager_GetTalkWindowForCulcWidth",
+      "target_path": "build/tu-targets/ProcTalkManager_GetTalkWindowForCulcWidth.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcTalkManager_GetTalkWindowForCulcWidth.o"
     },
     {
       "name": "ProcTalkManager_IsExist",
@@ -10764,6 +10836,33 @@
       "base_path": "build/tu-base/ProcTalkManager_IsGameSkip.o"
     },
     {
+      "name": "ProcTalkManager_Load",
+      "target_path": "build/tu-targets/ProcTalkManager_Load.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcTalkManager_Load.o"
+    },
+    {
+      "name": "ProcTalkManager_SetTalkType",
+      "target_path": "build/tu-targets/ProcTalkManager_SetTalkType.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcTalkManager_SetTalkType.o"
+    },
+    {
+      "name": "ProcTalkManager_SetVisibleForCastle",
+      "target_path": "build/tu-targets/ProcTalkManager_SetVisibleForCastle.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcTalkManager_SetVisibleForCastle.o"
+    },
+    {
       "name": "ProcTalkManager_StartSkip",
       "target_path": "build/tu-targets/ProcTalkManager_StartSkip.o",
       "metadata": {
@@ -10771,6 +10870,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/ProcTalkManager_StartSkip.o"
+    },
+    {
+      "name": "ProcTalkManager_WaitLoadAsync",
+      "target_path": "build/tu-targets/ProcTalkManager_WaitLoadAsync.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcTalkManager_WaitLoadAsync.o"
     },
     {
       "name": "ProcThread_Begin",

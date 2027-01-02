@@ -80048,6 +80048,313 @@
         }
       ],
       "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "ProcTalkManager_SetVisibleForCastle",
+      "slug": "ProcTalkManager_SetVisibleForCastle",
+      "state": "implemented",
+      "source": "src/ProcTalkManager_SetVisibleForCastle.cpp",
+      "headers": [
+        "include/ProcTalkManager.h",
+        "include/TalkWindow.h",
+        "include/TalkConst.h",
+        "include/TalkString.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0018F3AC",
+          "source_name": "ProcTalkManager::SetVisibleForCastle",
+          "reference_label": "fn_0018F3AC",
+          "cxx_symbol": "_ZN15ProcTalkManager19SetVisibleForCastleEb",
+          "retail_name": "ProcTalkManager::SetVisibleForCastle(bool)",
+          "address": "0x0018F3AC",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_0018F3AC.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "ProcTalkManager_DisableSkip",
+      "slug": "ProcTalkManager_DisableSkip",
+      "state": "implemented",
+      "source": "src/ProcTalkManager_DisableSkip.cpp",
+      "headers": [
+        "include/ProcTalkManager.h",
+        "include/GameSkipControl.h",
+        "include/TalkWindow.h",
+        "include/TalkConst.h",
+        "include/TalkString.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E4B3C",
+          "source_name": "ProcTalkManager::DisableSkip",
+          "reference_label": "fn_001E4B3C",
+          "cxx_symbol": "_ZN15ProcTalkManager11DisableSkipEv",
+          "retail_name": "ProcTalkManager::DisableSkip(void)",
+          "address": "0x001E4B3C",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_001E4B3C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "ProcTalkManager_SetTalkType",
+      "slug": "ProcTalkManager_SetTalkType",
+      "state": "implemented",
+      "source": "src/ProcTalkManager_SetTalkType.cpp",
+      "headers": [
+        "include/ProcTalkManager.h",
+        "include/TalkWindow.h",
+        "include/TalkConst.h",
+        "include/TalkString.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E4B60",
+          "source_name": "ProcTalkManager::SetTalkType",
+          "reference_label": "fn_001E4B60",
+          "cxx_symbol": "_ZN15ProcTalkManager11SetTalkTypeEN9TalkConst8TalkTypeE",
+          "retail_name": "ProcTalkManager::SetTalkType(TalkConst::TalkType)",
+          "address": "0x001E4B60",
+          "size": 164,
+          "reference_assembly": "asm/retail/fn_001E4B60.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "ProcTalkManager_GetTalkWindow",
+      "slug": "ProcTalkManager_GetTalkWindow",
+      "state": "implemented",
+      "source": "src/ProcTalkManager_GetTalkWindow.cpp",
+      "headers": [
+        "include/ProcTalkManager.h",
+        "include/GameSkipControl.h",
+        "include/TalkWindow.h",
+        "include/TalkConst.h",
+        "include/TalkString.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E4D48",
+          "source_name": "ProcTalkManager::GetTalkWindow",
+          "reference_label": "fn_001E4D48",
+          "cxx_symbol": "_ZN15ProcTalkManager13GetTalkWindowEPKcb",
+          "retail_name": "ProcTalkManager::GetTalkWindow(const char*,bool)",
+          "address": "0x001E4D48",
+          "size": 120,
+          "reference_assembly": "asm/retail/fn_001E4D48.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "ProcTalkManager_WaitLoadAsync",
+      "slug": "ProcTalkManager_WaitLoadAsync",
+      "state": "implemented",
+      "source": "src/ProcTalkManager_WaitLoadAsync.cpp",
+      "headers": [
+        "include/ProcTalkManager.h",
+        "include/talk_viewer.h",
+        "include/TalkWindow.h",
+        "include/TalkConst.h",
+        "include/TalkString.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E4E20",
+          "source_name": "ProcTalkManager::WaitLoadAsync",
+          "reference_label": "fn_001E4E20",
+          "cxx_symbol": "_ZN15ProcTalkManager13WaitLoadAsyncEv",
+          "retail_name": "ProcTalkManager::WaitLoadAsync(void)",
+          "address": "0x001E4E20",
+          "size": 80,
+          "reference_assembly": "asm/retail/fn_001E4E20.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "ProcTalkManager_CloseTalkWindow",
+      "slug": "ProcTalkManager_CloseTalkWindow",
+      "state": "implemented",
+      "source": "src/ProcTalkManager_CloseTalkWindow.cpp",
+      "headers": [
+        "include/ProcTalkManager.h",
+        "include/GameSkipControl.h",
+        "include/TalkWindow.h",
+        "include/TalkConst.h",
+        "include/TalkString.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E5030",
+          "source_name": "ProcTalkManager::CloseTalkWindow",
+          "reference_label": "fn_001E5030",
+          "cxx_symbol": "_ZN15ProcTalkManager15CloseTalkWindowEv",
+          "retail_name": "ProcTalkManager::CloseTalkWindow(void)",
+          "address": "0x001E5030",
+          "size": 116,
+          "reference_assembly": "asm/retail/fn_001E5030.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "ProcTalkManager_GetFaceFadeTime",
+      "slug": "ProcTalkManager_GetFaceFadeTime",
+      "state": "implemented",
+      "source": "src/ProcTalkManager_GetFaceFadeTime.cpp",
+      "headers": [
+        "include/ProcTalkManager.h",
+        "include/Fade.h",
+        "include/TalkWindow.h",
+        "include/TalkConst.h",
+        "include/TalkString.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E50A4",
+          "source_name": "ProcTalkManager::GetFaceFadeTime",
+          "reference_label": "fn_001E50A4",
+          "cxx_symbol": "_ZN15ProcTalkManager15GetFaceFadeTimeEv",
+          "retail_name": "ProcTalkManager::GetFaceFadeTime(void)",
+          "address": "0x001E50A4",
+          "size": 56,
+          "reference_assembly": "asm/retail/fn_001E50A4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "ProcTalkManager_ActivateCurrentWindow",
+      "slug": "ProcTalkManager_ActivateCurrentWindow",
+      "state": "implemented",
+      "source": "src/ProcTalkManager_ActivateCurrentWindow.cpp",
+      "headers": [
+        "include/ProcTalkManager.h",
+        "include/Sound.h",
+        "include/TalkWindow.h",
+        "include/TalkConst.h",
+        "include/TalkString.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E57B8",
+          "source_name": "ProcTalkManager::ActivateCurrentWindow",
+          "reference_label": "fn_001E57B8",
+          "cxx_symbol": "_ZN15ProcTalkManager21ActivateCurrentWindowEv",
+          "retail_name": "ProcTalkManager::ActivateCurrentWindow(void)",
+          "address": "0x001E57B8",
+          "size": 136,
+          "reference_assembly": "asm/retail/fn_001E57B8.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "ProcTalkManager_GetTalkWindowForCulcWidth",
+      "slug": "ProcTalkManager_GetTalkWindowForCulcWidth",
+      "state": "implemented",
+      "source": "src/ProcTalkManager_GetTalkWindowForCulcWidth.cpp",
+      "headers": [
+        "include/ProcTalkManager.h",
+        "include/TalkWindow.h",
+        "include/TalkConst.h",
+        "include/TalkString.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E5840",
+          "source_name": "ProcTalkManager::GetTalkWindowForCulcWidth",
+          "reference_label": "fn_001E5840",
+          "cxx_symbol": "_ZN15ProcTalkManager25GetTalkWindowForCulcWidthEPc",
+          "retail_name": "ProcTalkManager::GetTalkWindowForCulcWidth(char*)",
+          "address": "0x001E5840",
+          "size": 88,
+          "reference_assembly": "asm/retail/fn_001E5840.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "ProcTalkManager_Cont",
+      "slug": "ProcTalkManager_Cont",
+      "state": "implemented",
+      "source": "src/ProcTalkManager_Cont.cpp",
+      "headers": [
+        "include/ProcTalkManager.h",
+        "include/TalkWindow.h",
+        "include/TalkConst.h",
+        "include/TalkString.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E5898",
+          "source_name": "ProcTalkManager::Cont",
+          "reference_label": "fn_001E5898",
+          "cxx_symbol": "_ZN15ProcTalkManager4ContEv",
+          "retail_name": "ProcTalkManager::Cont(void)",
+          "address": "0x001E5898",
+          "size": 52,
+          "reference_assembly": "asm/retail/fn_001E5898.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "ProcTalkManager_Load",
+      "slug": "ProcTalkManager_Load",
+      "state": "implemented",
+      "source": "src/ProcTalkManager_Load.cpp",
+      "headers": [
+        "include/ProcTalkManager.h",
+        "include/talk_viewer.h",
+        "include/TalkWindow.h",
+        "include/TalkConst.h",
+        "include/TalkString.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E58CC",
+          "source_name": "ProcTalkManager::Load",
+          "reference_label": "fn_001E58CC",
+          "cxx_symbol": "_ZN15ProcTalkManager4LoadEv",
+          "retail_name": "ProcTalkManager::Load(void)",
+          "address": "0x001E58CC",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_001E58CC.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "ProcTalkManager_EndFadeForce",
+      "slug": "ProcTalkManager_EndFadeForce",
+      "state": "implemented",
+      "source": "src/ProcTalkManager_EndFadeForce.cpp",
+      "headers": [
+        "include/ProcTalkManager.h",
+        "include/TalkWindow.h",
+        "include/TalkConst.h",
+        "include/TalkString.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001E5D9C",
+          "source_name": "ProcTalkManager::EndFadeForce",
+          "reference_label": "fn_001E5D9C",
+          "cxx_symbol": "_ZN15ProcTalkManager12EndFadeForceEv",
+          "retail_name": "ProcTalkManager::EndFadeForce(void)",
+          "address": "0x001E5D9C",
+          "size": 8,
+          "reference_assembly": "asm/retail/fn_001E5D9C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
     }
   ]
 }

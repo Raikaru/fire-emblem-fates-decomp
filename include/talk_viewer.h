@@ -2,11 +2,16 @@
 #define FATES_TALK_VIEWER_H
 
 #include "ViewerUnitStatus.h"
+#include "FileBase.h"
 
 extern void *g_TalkWindowDrawerShopBuy;
 extern void DrawWindowShopBuyDImpl(void *) __attribute__((noinline));
 
 struct TalkWindowDrawer {
+    unsigned char unknown00[4];
+    FileBase files[2];
+    static void Initialize(bool);
+    static void TickLoadAsync(void);
     void DrawWindowShopBuyD(void) __attribute__((noinline));
 };
 
