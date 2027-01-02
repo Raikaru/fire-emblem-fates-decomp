@@ -2,7 +2,7 @@
 #define FATES_ANIM_CLIP_H
 
 struct AnimClip {
-    enum Type { Dummy = 0 };
+    enum Type { Invalid = -1, Dummy = 0, Last = 255 };
 
     static int FixedPriority(Type) __attribute__((noinline, used));
 };

@@ -21,7 +21,7 @@ enum Level {
 
 namespace FilePrior {
 enum Level {
-    Level0
+    Level0, Level1
 };
 }
 

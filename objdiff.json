@@ -1872,6 +1872,15 @@
       "base_path": "build/tu-base/BattleUnitParams_GetWeaponData.o"
     },
     {
+      "name": "BattleUnitResHolder_PreloadAnims",
+      "target_path": "build/tu-targets/BattleUnitResHolder_PreloadAnims.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/BattleUnitResHolder_PreloadAnims.o"
+    },
+    {
       "name": "BattleUnitResName_ClearBattleAnims",
       "target_path": "build/tu-targets/BattleUnitResName_ClearBattleAnims.o",
       "metadata": {

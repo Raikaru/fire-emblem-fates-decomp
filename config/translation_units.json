@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 3584,
-  "translation_unit_count": 4467,
+  "implemented_function_count": 3585,
+  "translation_unit_count": 4468,
   "translation_units": [
     {
       "name": "AABB_Add",
@@ -4704,6 +4704,30 @@
           "reference_assembly": "asm/retail/fn_0050BD38.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "BattleUnitResHolder_PreloadAnims",
+      "slug": "BattleUnitResHolder_PreloadAnims",
+      "state": "implemented",
+      "source": "src/BattleUnitResHolder_PreloadAnims.cpp",
+      "headers": [
+        "include/BattleUnitResHolder.h",
+        "include/BattleUnitResName.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0021378C",
+          "source_name": "BattleUnitResHolder::PreloadAnims",
+          "reference_label": "fn_0021378C",
+          "cxx_symbol": "_ZN19BattleUnitResHolder12PreloadAnimsERK17BattleUnitResName",
+          "retail_name": "BattleUnitResHolder::PreloadAnims(const BattleUnitResName&)",
+          "address": "0x0021378C",
+          "size": 700,
+          "reference_assembly": "asm/retail/fn_0021378C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -80904,11 +80928,10 @@
       "name": "BattleUnitResHolder",
       "slug": "BattleUnitResHolder",
       "state": "inventory",
-      "function_count": 8,
+      "function_count": 7,
       "function_labels": [
         "fn_00212F38",
         "fn_00212FF4",
-        "fn_0021378C",
         "fn_00213A48",
         "fn_00213B38",
         "fn_00214104",
