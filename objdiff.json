@@ -1386,6 +1386,15 @@
       "base_path": "build/tu-base/BasicMenu_Close.o"
     },
     {
+      "name": "BasicMenu_CursorInstant",
+      "target_path": "build/tu-targets/BasicMenu_CursorInstant.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/BasicMenu_CursorInstant.o"
+    },
+    {
       "name": "BasicMenu_CustomCall",
       "target_path": "build/tu-targets/BasicMenu_CustomCall.o",
       "metadata": {
@@ -1485,6 +1494,24 @@
       "base_path": "build/tu-base/BasicMenu_KeyCall.o"
     },
     {
+      "name": "BasicMenu_KeyDown",
+      "target_path": "build/tu-targets/BasicMenu_KeyDown.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/BasicMenu_KeyDown.o"
+    },
+    {
+      "name": "BasicMenu_KeyUp",
+      "target_path": "build/tu-targets/BasicMenu_KeyUp.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/BasicMenu_KeyUp.o"
+    },
+    {
       "name": "BasicMenu_LCall",
       "target_path": "build/tu-targets/BasicMenu_LCall.o",
       "metadata": {
@@ -1501,6 +1528,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/BasicMenu_Pose.o"
+    },
+    {
+      "name": "BasicMenu_PoseXY",
+      "target_path": "build/tu-targets/BasicMenu_PoseXY.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/BasicMenu_PoseXY.o"
     },
     {
       "name": "BasicMenu_RCall",

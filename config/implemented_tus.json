@@ -76677,6 +76677,96 @@
         }
       ],
       "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "BasicMenu_CursorInstant",
+      "slug": "BasicMenu_CursorInstant",
+      "state": "implemented",
+      "source": "src/BasicMenu_CursorInstant.cpp",
+      "headers": [
+        "include/BasicMenu.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004F8C24",
+          "source_name": "BasicMenu::CursorInstant",
+          "reference_label": "fn_004F8C24",
+          "cxx_symbol": "_ZN9BasicMenu13CursorInstantEv",
+          "retail_name": "BasicMenu::CursorInstant(void)",
+          "address": "0x004F8C24",
+          "size": 88,
+          "reference_assembly": "asm/retail/fn_004F8C24.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "BasicMenu_KeyUp",
+      "slug": "BasicMenu_KeyUp",
+      "state": "implemented",
+      "source": "src/BasicMenu_KeyUp.cpp",
+      "headers": [
+        "include/BasicMenu.h",
+        "include/GameConfigData.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004FA674",
+          "source_name": "BasicMenu::KeyUp",
+          "reference_label": "fn_004FA674",
+          "cxx_symbol": "_ZN9BasicMenu5KeyUpEb",
+          "retail_name": "BasicMenu::KeyUp(bool)",
+          "address": "0x004FA674",
+          "size": 60,
+          "reference_assembly": "asm/retail/fn_004FA674.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "BasicMenu_PoseXY",
+      "slug": "BasicMenu_PoseXY",
+      "state": "implemented",
+      "source": "src/BasicMenu_PoseXY.cpp",
+      "headers": [
+        "include/BasicMenu.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004FAC4C",
+          "source_name": "BasicMenu::PoseXY",
+          "reference_label": "fn_004FAC4C",
+          "cxx_symbol": "_ZN9BasicMenu6PoseXYEv",
+          "retail_name": "BasicMenu::PoseXY(void)",
+          "address": "0x004FAC4C",
+          "size": 108,
+          "reference_assembly": "asm/retail/fn_004FAC4C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "BasicMenu_KeyDown",
+      "slug": "BasicMenu_KeyDown",
+      "state": "implemented",
+      "source": "src/BasicMenu_KeyDown.cpp",
+      "headers": [
+        "include/BasicMenu.h",
+        "include/GameConfigData.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004FAD94",
+          "source_name": "BasicMenu::KeyDown",
+          "reference_label": "fn_004FAD94",
+          "cxx_symbol": "_ZN9BasicMenu7KeyDownEb",
+          "retail_name": "BasicMenu::KeyDown(bool)",
+          "address": "0x004FAD94",
+          "size": 60,
+          "reference_assembly": "asm/retail/fn_004FAD94.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
     }
   ]
 }

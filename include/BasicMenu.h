@@ -159,6 +159,7 @@ struct BasicMenu : ProcInst {
     using ProcInst::Create;
     BasicMenu *Create(BasicMenuItem **items);
 
+    void CursorInstant();
     void Build(void);
     void DarknessStart(void);
     void FadeIn(void);
