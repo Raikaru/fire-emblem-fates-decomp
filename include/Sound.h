@@ -7,6 +7,7 @@ struct Sound {
     static void SetVoiceCallback(void (*callback)(const char*));
 
     static void EnvStop(int);
+    static void EnvPlay(const char*, int);
     static void StopAll(int);
     static void BGMStop(int);
     static void BGMVolume(int, int);

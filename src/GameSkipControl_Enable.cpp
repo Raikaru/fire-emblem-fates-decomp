@@ -2,5 +2,5 @@
 #include "GameSkipControl.h"
 
 void GameSkipControl::Enable(void) {
-    if (data != 0) data->flags &= ~3u;
+    if (data != 0) data->value4 &= ~3u;
 }

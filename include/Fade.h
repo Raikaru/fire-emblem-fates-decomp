@@ -4,7 +4,7 @@
 struct ProcInst;
 
 struct Fade {
-    enum Target { TARGET_0 };  // values unknown
+    enum Target { TARGET_0, TARGET_1 };  // values unknown
     enum Type { TYPE_0 };      // values unknown
     static void BlackIn(int, Fade::Target);
     static void WaitBind(ProcInst*, Fade::Target);

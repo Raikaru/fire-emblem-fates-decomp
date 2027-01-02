@@ -1,16 +1,12 @@
 #ifndef FATES_GAME_SKIP_CONTROL_H
 #define FATES_GAME_SKIP_CONTROL_H
 
-struct GameSkipData {
-    unsigned char enabled;       // 0x00
-    unsigned char pad01[3];
-    unsigned int flags;          // 0x04
-};
+#include "GameSkip.h"
 
-extern GameSkipData *g_GameSkipData;
+extern GameSkip *g_GameSkipData;
 
 struct GameSkipControl {
-    GameSkipData *data;          // 0x00
+    GameSkip *data;          // 0x00
     unsigned char escape;        // 0x04
     unsigned char pad05[3];
     unsigned int flags;          // 0x08: flags saved by Record

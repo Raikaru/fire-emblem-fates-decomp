@@ -1,6 +1,7 @@
 #ifndef FATES_PROC_SPA_H
 #define FATES_PROC_SPA_H
 
+#include "ActionStateMachine.h"
 #include "ExitCounterScene.h"
 #include "GameSkipControl.h"
 #include "ProcInst.h"
@@ -24,11 +25,26 @@ struct SpaExitCounterScene : ExitCounterScene {
     virtual void SetupCounterToBathScene(void);
 };
 
+struct SpaTalkSequence {
+    int unk0;
+    float unk4;
+};
+
 struct ProcSpa : ProcInst {
-    unsigned char pad30[0x2ec - 0x30];
+    unsigned char pad30[0x238 - 0x30];
+    void *clerks[3];                         // 0x238, 0x23C, 0x240
+    unsigned char pad244[0x2e8 - 0x244];
+    signed char unk2E8;                      // 0x2E8, -1 means no clerk
+    unsigned char pad2E9[3];
     SpaExitCounterScene *exitCounterScene;  // 0x2EC
     unsigned char pad2F0[0x2f4 - 0x2f0];
     GameSkipControl skip;                   // 0x2F4
+    unsigned char pad300[4];
+    SpaTalkSequence talk;                   // 0x304..0x30B
+    unsigned char pad30C[2];
+    unsigned char unk30E;                   // 0x30E, enables final exit sound
+    unsigned char pad30F;
+    ActionStateMachine clerkCutIn;          // 0x310 (known prefix)
 
     virtual ~ProcSpa(void);
     virtual void Persistent(void);
@@ -41,6 +57,9 @@ struct ProcSpa : ProcInst {
     void WaitSkipEnd(void);
     void WaitBathing(void);
     void AddTogetherClerkTalk(int type);
+    void AddClerkTalkCore(int unitType, int talkType);
+    bool IsMyUnitGenderSame(int unitType);
+    void SetUnitViewerCameraTarget(int target);
     void AddTogetherClerk1stTalk(void);
     void AddTogetherClerk2ndTalk(void);
     void AddTogetherClerk3rdTalk(void);
