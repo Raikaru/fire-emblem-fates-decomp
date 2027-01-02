@@ -2,6 +2,7 @@
 #define FATES_FIELD_WORLD_H
 
 struct FieldData;
+struct HeightMap;
 
 #include "FieldObject.h"
 
@@ -24,7 +25,7 @@ struct FieldWorldImpl {
     unsigned char pad00[0x8];
     FieldData *data;  // 0x08
     unsigned char pad0C[0x18];
-    void *heightMap;  // 0x24
+    HeightMap *heightMap;  // 0x24
     void *geometry;  // 0x28
     void *collision;  // 0x2C
     unsigned char pad30[0x1C];
@@ -54,7 +55,7 @@ struct FieldWorld {
     static void Tick(void);
     static void Draw(void);
     static void *GetCollision(void) __attribute__((noinline, used));
-    static void *GetHeightMap(void) __attribute__((noinline, used));
+    static HeightMap *GetHeightMap(void) __attribute__((noinline, used));
     static void *GetObjectList(void) __attribute__((noinline, used));
     static void *EntryData(const char *);
     static void *GetGeometry(void);
