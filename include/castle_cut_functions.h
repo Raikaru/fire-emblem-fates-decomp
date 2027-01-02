@@ -10,6 +10,8 @@ struct Unit;
 
 namespace castle {
 
+enum BirthdayType { Birthday4 = 4 };
+
 enum VillagerType {
     VILLAGER_0 = 0
 };
@@ -19,6 +21,7 @@ namespace cut {
 struct HelpItem;
 
 bool InOthersCastle(void);
+bool IsBirthDay(BirthdayType,const Unit *);
 void DrawLowerShop(const wchar_t*,const HelpItem*,int);
 
 Unit *GetClerkUnit(int);

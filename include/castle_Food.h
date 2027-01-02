@@ -5,7 +5,9 @@ namespace castle {
 
 struct Food {
     struct Data {
-        unsigned char pad[4];
+        unsigned char unknown00;
+        unsigned char variant;
+        unsigned short effectIndex;
         const char *name;   // 0x04
         const char *help;   // 0x08
         const wchar_t *GetName(void) const __attribute__((noinline,used));
