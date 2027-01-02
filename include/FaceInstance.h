@@ -2,9 +2,12 @@
 #define FATES_FACEINSTANCE_H
 
 #include "TexFile.h"
+#include "util_Carrier.h"
+namespace unit { struct Edit; }
 
 struct ITexture;
 struct FaceData {
+    enum Type { Type1 = 1 };
     unsigned char unknown00[0x10];
     const char *resource10;
     const char *resource14;
@@ -39,6 +42,10 @@ struct FaceInstance {
     unsigned char pad173[0x9];
 
     void Tick(void);
+    void Draw(void);
+    void LoadByUnitEdit(const unit::Edit*,FaceData::Type,bool,bool,bool);
+    // The position carrier resides inside the face instance at +0x60.
+    util::Carrier *PositionCarrier() { return reinterpret_cast<util::Carrier*>(reinterpret_cast<char*>(this)+0x60); }
     bool IsLoadDone();
     const char *GetMessName();
     ITexture *GetTextureNow();

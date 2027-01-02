@@ -5,7 +5,10 @@
 #include "castle_Food.h"
 #include "castle_Gemstone.h"
 
+struct Color8;
+
 namespace GameFont {
+void DrawCenterAlign(float,float,float,const Color8&,const wchar_t*);
 int GetWidth(const wchar_t *) __attribute__((noinline));
 int GetMaxWidth(void) __attribute__((noinline));
 int GetMaxHeight(void) __attribute__((noinline,used));

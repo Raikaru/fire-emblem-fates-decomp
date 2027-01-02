@@ -9,7 +9,9 @@ struct Unit;
 struct BattleUnit {
     unsigned char pad00[0x10];
     float timeRate;  // +0x10
-    unsigned char pad14[0x10];
+    unsigned char pad14[8];
+    unsigned char loadState; // +0x1C
+    unsigned char pad1D[0x24 - 0x1D];
     Unit *unit;
     unsigned char pad28[8];
     SceneSystem *scene;  // +0x30

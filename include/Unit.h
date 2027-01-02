@@ -132,6 +132,7 @@ struct Unit {
 
     void Serialize(Stream *stream) const;
     void CreateEdit(const unit::Edit *);
+    void UpdateHairColor(void);
     void UpdateEdit(void);
     void DeleteChapterReliance(void);
     void DeleteReliance(void);

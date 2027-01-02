@@ -6,7 +6,10 @@ struct Stream;
 namespace unit {
 
 struct Edit {
-    unsigned char pad[0x2a];
+    union {
+        unsigned char pad[0x2a];
+        wchar_t name[13];
+    };
     signed char voiceType;
     unsigned char pad2B[5];
 
@@ -15,6 +18,7 @@ struct Edit {
     int GetLimit(int) const;
     void SetDefault(void);
     void Copy(const Edit *);
+    void SetName(const wchar_t*);
     void SetVoiceType(int voiceType);
     void Serialize(Stream*) const __attribute__((noinline, used));
 };

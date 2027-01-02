@@ -32418,6 +32418,60 @@
       "base_path": "build/tu-base/title_ProcGameOver_GameOverPersistent.o"
     },
     {
+      "name": "title/ProcMyUnitEdit_AfterNameEdit",
+      "target_path": "build/tu-targets/title_ProcMyUnitEdit_AfterNameEdit.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/title_ProcMyUnitEdit_AfterNameEdit.o"
+    },
+    {
+      "name": "title/ProcMyUnitEdit_Branch",
+      "target_path": "build/tu-targets/title_ProcMyUnitEdit_Branch.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/title_ProcMyUnitEdit_Branch.o"
+    },
+    {
+      "name": "title/ProcMyUnitEdit_CreateNameEdit",
+      "target_path": "build/tu-targets/title_ProcMyUnitEdit_CreateNameEdit.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/title_ProcMyUnitEdit_CreateNameEdit.o"
+    },
+    {
+      "name": "title/ProcMyUnitEdit_LookMenuPersistent",
+      "target_path": "build/tu-targets/title_ProcMyUnitEdit_LookMenuPersistent.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/title_ProcMyUnitEdit_LookMenuPersistent.o"
+    },
+    {
+      "name": "title/ProcMyUnitEdit_MyRoomComplete",
+      "target_path": "build/tu-targets/title_ProcMyUnitEdit_MyRoomComplete.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/title_ProcMyUnitEdit_MyRoomComplete.o"
+    },
+    {
+      "name": "title/ProcMyUnitEdit_NamePersistent",
+      "target_path": "build/tu-targets/title_ProcMyUnitEdit_NamePersistent.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/title_ProcMyUnitEdit_NamePersistent.o"
+    },
+    {
       "name": "title/ProcMyUnitEdit_NormalCameraTick",
       "target_path": "build/tu-targets/title_ProcMyUnitEdit_NormalCameraTick.o",
       "metadata": {
@@ -32425,6 +32479,42 @@
         "complete": false
       },
       "base_path": "build/tu-base/title_ProcMyUnitEdit_NormalCameraTick.o"
+    },
+    {
+      "name": "title/ProcMyUnitEdit_ReloadFace",
+      "target_path": "build/tu-targets/title_ProcMyUnitEdit_ReloadFace.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/title_ProcMyUnitEdit_ReloadFace.o"
+    },
+    {
+      "name": "title/ProcMyUnitEdit_UpdateGraph",
+      "target_path": "build/tu-targets/title_ProcMyUnitEdit_UpdateGraph.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/title_ProcMyUnitEdit_UpdateGraph.o"
+    },
+    {
+      "name": "title/ProcMyUnitEdit_WaitGraphAnim",
+      "target_path": "build/tu-targets/title_ProcMyUnitEdit_WaitGraphAnim.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/title_ProcMyUnitEdit_WaitGraphAnim.o"
+    },
+    {
+      "name": "title/ProcMyUnitEdit_WaitSetAcceTick",
+      "target_path": "build/tu-targets/title_ProcMyUnitEdit_WaitSetAcceTick.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/title_ProcMyUnitEdit_WaitSetAcceTick.o"
     },
     {
       "name": "title/ProcTitle_GetMainMenuExtraSelectIndex",
