@@ -10611,6 +10611,51 @@
       "base_path": "build/tu-base/RepeatYesItem_GetName.o"
     },
     {
+      "name": "ResAcc_Delete",
+      "target_path": "build/tu-targets/ResAcc_Delete.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ResAcc_Delete.o"
+    },
+    {
+      "name": "ResAccessories_FindShopAcc",
+      "target_path": "build/tu-targets/ResAccessories_FindShopAcc.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ResAccessories_FindShopAcc.o"
+    },
+    {
+      "name": "ResAccessories_IsLoading",
+      "target_path": "build/tu-targets/ResAccessories_IsLoading.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ResAccessories_IsLoading.o"
+    },
+    {
+      "name": "ResAccessories_LoadAsync",
+      "target_path": "build/tu-targets/ResAccessories_LoadAsync.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ResAccessories_LoadAsync.o"
+    },
+    {
+      "name": "ResAccessories_Remove",
+      "target_path": "build/tu-targets/ResAccessories_Remove.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ResAccessories_Remove.o"
+    },
+    {
       "name": "ResObject_GetAlign",
       "target_path": "build/tu-targets/ResObject_GetAlign.o",
       "metadata": {

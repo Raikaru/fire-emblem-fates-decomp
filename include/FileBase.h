@@ -36,6 +36,7 @@ struct FileBase {
     bool IsDone(void) const;
     void SetFileCache(FileCache::Level level) __attribute__((noinline, used));
     void SetFilePrior(FilePrior::Level level) __attribute__((noinline, used));
+    bool TryFinishAsync(void);
     void Free(void);
 };
 
