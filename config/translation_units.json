@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 3795,
-  "translation_unit_count": 4618,
+  "implemented_function_count": 3881,
+  "translation_unit_count": 4675,
   "translation_units": [
     {
       "name": "AABB_Add",
@@ -2655,6 +2655,29 @@
       "function_count": 1
     },
     {
+      "name": "AssetTallType_GetHeightOffset",
+      "slug": "AssetTallType_GetHeightOffset",
+      "state": "implemented",
+      "source": "src/AssetTallType_GetHeightOffset.cpp",
+      "headers": [
+        "include/AssetTallType.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0050A1C0",
+          "source_name": "AssetTallType::GetHeightOffset",
+          "reference_label": "fn_0050A1C0",
+          "cxx_symbol": "_ZNK13AssetTallType15GetHeightOffsetEv",
+          "retail_name": "AssetTallType::GetHeightOffset(void) const",
+          "address": "0x0050A1C0",
+          "size": 112,
+          "reference_assembly": "asm/retail/fn_0050A1C0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "AttachmentCallback_OnWorld",
       "slug": "AttachmentCallback_OnWorld",
       "state": "implemented",
@@ -4968,7 +4991,10 @@
       "state": "implemented",
       "source": "src/BattleUnitParams_GetWeaponData.cpp",
       "headers": [
-        "include/unit_Item.h"
+        "include/unit_Item.h",
+        "include/BattleUnitParams.h",
+        "include/BattleUnitResName.h",
+        "include/AssetTallType.h"
       ],
       "functions": [
         {
@@ -5057,7 +5083,14 @@
       "slug": "BattleUnit_ChangeMagicTargetSide",
       "state": "implemented",
       "source": "src/BattleUnit_ChangeMagicTargetSide.cpp",
-      "headers": [],
+      "headers": [
+        "include/AnimCtrl.h",
+        "include/AnimConst.h",
+        "include/TimeSpace.h",
+        "include/nn_math_VEC3.h",
+        "include/Model.h",
+        "include/nn_math_VEC2.h"
+      ],
       "functions": [
         {
           "label": "fn_0016F810",
@@ -5073,11 +5106,135 @@
       "function_count": 1
     },
     {
+      "name": "BattleUnit_DeleteBodyColliders",
+      "slug": "BattleUnit_DeleteBodyColliders",
+      "state": "implemented",
+      "source": "src/BattleUnit_DeleteBodyColliders.cpp",
+      "headers": [
+        "include/BattleUnit.h",
+        "include/AnimCtrl.h",
+        "include/AnimConst.h",
+        "include/TimeSpace.h",
+        "include/nn_math_VEC3.h",
+        "include/Model.h",
+        "include/nn_math_VEC2.h",
+        "include/BodyCollider.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0016EEA0",
+          "source_name": "BattleUnit::DeleteBodyColliders",
+          "reference_label": "fn_0016EEA0",
+          "cxx_symbol": "_ZN10BattleUnit19DeleteBodyCollidersEv",
+          "retail_name": "BattleUnit::DeleteBodyColliders(void)",
+          "address": "0x0016EEA0",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_0016EEA0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "BattleUnit_DeleteClothSimulation",
+      "slug": "BattleUnit_DeleteClothSimulation",
+      "state": "implemented",
+      "source": "src/BattleUnit_DeleteClothSimulation.cpp",
+      "headers": [
+        "include/BattleUnit.h",
+        "include/AnimCtrl.h",
+        "include/AnimConst.h",
+        "include/TimeSpace.h",
+        "include/nn_math_VEC3.h",
+        "include/Model.h",
+        "include/nn_math_VEC2.h",
+        "include/BodyCollider.h",
+        "include/ClothGroup.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0016F930",
+          "source_name": "BattleUnit::DeleteClothSimulation",
+          "reference_label": "fn_0016F930",
+          "cxx_symbol": "_ZN10BattleUnit21DeleteClothSimulationEv",
+          "retail_name": "BattleUnit::DeleteClothSimulation(void)",
+          "address": "0x0016F930",
+          "size": 76,
+          "reference_assembly": "asm/retail/fn_0016F930.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "BattleUnit_GetDeathLevel",
+      "slug": "BattleUnit_GetDeathLevel",
+      "state": "implemented",
+      "source": "src/BattleUnit_GetDeathLevel.cpp",
+      "headers": [
+        "include/BattleUnit.h",
+        "include/AnimCtrl.h",
+        "include/AnimConst.h",
+        "include/TimeSpace.h",
+        "include/nn_math_VEC3.h",
+        "include/BattleUnitParams.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0050532C",
+          "source_name": "BattleUnit::GetDeathLevel",
+          "reference_label": "fn_0050532C",
+          "cxx_symbol": "_ZNK10BattleUnit13GetDeathLevelEv",
+          "retail_name": "BattleUnit::GetDeathLevel(void) const",
+          "address": "0x0050532C",
+          "size": 68,
+          "reference_assembly": "asm/retail/fn_0050532C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "BattleUnit_GetFocusPos",
+      "slug": "BattleUnit_GetFocusPos",
+      "state": "implemented",
+      "source": "src/BattleUnit_GetFocusPos.cpp",
+      "headers": [
+        "include/BattleUnit.h",
+        "include/AnimCtrl.h",
+        "include/AnimConst.h",
+        "include/TimeSpace.h",
+        "include/nn_math_VEC3.h",
+        "include/BattleUnitParams.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0050520C",
+          "source_name": "BattleUnit::GetFocusPos",
+          "reference_label": "fn_0050520C",
+          "cxx_symbol": "_ZNK10BattleUnit11GetFocusPosEv",
+          "retail_name": "BattleUnit::GetFocusPos(void) const",
+          "address": "0x0050520C",
+          "size": 112,
+          "reference_assembly": "asm/retail/fn_0050520C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "BattleUnit_GetMaterialOpacity",
       "slug": "BattleUnit_GetMaterialOpacity",
       "state": "implemented",
       "source": "src/BattleUnit_GetMaterialOpacity.cpp",
-      "headers": [],
+      "headers": [
+        "include/AnimCtrl.h",
+        "include/AnimConst.h",
+        "include/TimeSpace.h",
+        "include/nn_math_VEC3.h",
+        "include/Model.h",
+        "include/nn_math_VEC2.h"
+      ],
       "functions": [
         {
           "label": "fn_005055CC",
@@ -5093,12 +5250,129 @@
       "function_count": 1
     },
     {
+      "name": "BattleUnit_GetName",
+      "slug": "BattleUnit_GetName",
+      "state": "implemented",
+      "source": "src/BattleUnit_GetName.cpp",
+      "headers": [
+        "include/BattleUnit.h",
+        "include/AnimCtrl.h",
+        "include/AnimConst.h",
+        "include/TimeSpace.h",
+        "include/nn_math_VEC3.h",
+        "include/Unit.h",
+        "include/Person.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00505998",
+          "source_name": "BattleUnit::GetName",
+          "reference_label": "fn_00505998",
+          "cxx_symbol": "_ZNK10BattleUnit7GetNameEv",
+          "retail_name": "BattleUnit::GetName(void) const",
+          "address": "0x00505998",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_00505998.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "BattleUnit_GetPrimaryAnimObj",
+      "slug": "BattleUnit_GetPrimaryAnimObj",
+      "state": "implemented",
+      "source": "src/BattleUnit_GetPrimaryAnimObj.cpp",
+      "headers": [
+        "include/BattleUnit.h",
+        "include/AnimCtrl.h",
+        "include/AnimConst.h",
+        "include/TimeSpace.h",
+        "include/nn_math_VEC3.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0016E334",
+          "source_name": "BattleUnit::GetPrimaryAnimObj",
+          "reference_label": "fn_0016E334",
+          "cxx_symbol": "_ZN10BattleUnit17GetPrimaryAnimObjEv",
+          "retail_name": "BattleUnit::GetPrimaryAnimObj(void)",
+          "address": "0x0016E334",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_0016E334.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "BattleUnit_GetPrimaryRideAnimObj",
+      "slug": "BattleUnit_GetPrimaryRideAnimObj",
+      "state": "implemented",
+      "source": "src/BattleUnit_GetPrimaryRideAnimObj.cpp",
+      "headers": [
+        "include/BattleUnit.h",
+        "include/AnimCtrl.h",
+        "include/AnimConst.h",
+        "include/TimeSpace.h",
+        "include/nn_math_VEC3.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0016F97C",
+          "source_name": "BattleUnit::GetPrimaryRideAnimObj",
+          "reference_label": "fn_0016F97C",
+          "cxx_symbol": "_ZN10BattleUnit21GetPrimaryRideAnimObjEv",
+          "retail_name": "BattleUnit::GetPrimaryRideAnimObj(void)",
+          "address": "0x0016F97C",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_0016F97C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "BattleUnit_GetResName",
+      "slug": "BattleUnit_GetResName",
+      "state": "implemented",
+      "source": "src/BattleUnit_GetResName.cpp",
+      "headers": [
+        "include/BattleUnit.h",
+        "include/AnimCtrl.h",
+        "include/AnimConst.h",
+        "include/TimeSpace.h",
+        "include/nn_math_VEC3.h",
+        "include/BattleUnitParams.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_005051C8",
+          "source_name": "BattleUnit::GetResName",
+          "reference_label": "fn_005051C8",
+          "cxx_symbol": "_ZNK10BattleUnit10GetResNameEv",
+          "retail_name": "BattleUnit::GetResName(void) const",
+          "address": "0x005051C8",
+          "size": 68,
+          "reference_assembly": "asm/retail/fn_005051C8.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "BattleUnit_GetTimeRate",
       "slug": "BattleUnit_GetTimeRate",
       "state": "implemented",
       "source": "src/BattleUnit_GetTimeRate.cpp",
       "headers": [
-        "include/battle_accessors.h"
+        "include/battle_accessors.h",
+        "include/AnimCtrl.h",
+        "include/AnimConst.h",
+        "include/TimeSpace.h",
+        "include/nn_math_VEC3.h",
+        "include/Model.h",
+        "include/nn_math_VEC2.h"
       ],
       "functions": [
         {
@@ -5115,11 +5389,103 @@
       "function_count": 1
     },
     {
+      "name": "BattleUnit_GetUnitParams",
+      "slug": "BattleUnit_GetUnitParams",
+      "state": "implemented",
+      "source": "src/BattleUnit_GetUnitParams.cpp",
+      "headers": [
+        "include/BattleUnit.h",
+        "include/AnimCtrl.h",
+        "include/AnimConst.h",
+        "include/TimeSpace.h",
+        "include/nn_math_VEC3.h",
+        "include/BattleUnitParams.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00505370",
+          "source_name": "BattleUnit::GetUnitParams",
+          "reference_label": "fn_00505370",
+          "cxx_symbol": "_ZNK10BattleUnit13GetUnitParamsEv",
+          "retail_name": "BattleUnit::GetUnitParams(void) const",
+          "address": "0x00505370",
+          "size": 60,
+          "reference_assembly": "asm/retail/fn_00505370.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "BattleUnit_IsAnimFinished",
+      "slug": "BattleUnit_IsAnimFinished",
+      "state": "implemented",
+      "source": "src/BattleUnit_IsAnimFinished.cpp",
+      "headers": [
+        "include/BattleUnit.h",
+        "include/AnimCtrl.h",
+        "include/AnimConst.h",
+        "include/TimeSpace.h",
+        "include/nn_math_VEC3.h",
+        "include/AnimObj.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_005053AC",
+          "source_name": "BattleUnit::IsAnimFinished",
+          "reference_label": "fn_005053AC",
+          "cxx_symbol": "_ZNK10BattleUnit14IsAnimFinishedEv",
+          "retail_name": "BattleUnit::IsAnimFinished(void) const",
+          "address": "0x005053AC",
+          "size": 52,
+          "reference_assembly": "asm/retail/fn_005053AC.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "BattleUnit_IsNamed",
+      "slug": "BattleUnit_IsNamed",
+      "state": "implemented",
+      "source": "src/BattleUnit_IsNamed.cpp",
+      "headers": [
+        "include/BattleUnit.h",
+        "include/AnimCtrl.h",
+        "include/AnimConst.h",
+        "include/TimeSpace.h",
+        "include/nn_math_VEC3.h",
+        "include/Unit.h",
+        "include/Person.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_005059B4",
+          "source_name": "BattleUnit::IsNamed",
+          "reference_label": "fn_005059B4",
+          "cxx_symbol": "_ZNK10BattleUnit7IsNamedEPKc",
+          "retail_name": "BattleUnit::IsNamed(const char*) const",
+          "address": "0x005059B4",
+          "size": 60,
+          "reference_assembly": "asm/retail/fn_005059B4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "BattleUnit_IsStealth",
       "slug": "BattleUnit_IsStealth",
       "state": "implemented",
       "source": "src/BattleUnit_IsStealth.cpp",
-      "headers": [],
+      "headers": [
+        "include/AnimCtrl.h",
+        "include/AnimConst.h",
+        "include/TimeSpace.h",
+        "include/nn_math_VEC3.h",
+        "include/Model.h",
+        "include/nn_math_VEC2.h"
+      ],
       "functions": [
         {
           "label": "fn_00505E30",
@@ -5135,11 +5501,46 @@
       "function_count": 1
     },
     {
+      "name": "BattleUnit_SetLocalTimeRate",
+      "slug": "BattleUnit_SetLocalTimeRate",
+      "state": "implemented",
+      "source": "src/BattleUnit_SetLocalTimeRate.cpp",
+      "headers": [
+        "include/BattleUnit.h",
+        "include/AnimCtrl.h",
+        "include/AnimConst.h",
+        "include/TimeSpace.h",
+        "include/nn_math_VEC3.h",
+        "include/AnimObj.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0016E160",
+          "source_name": "BattleUnit::SetLocalTimeRate",
+          "reference_label": "fn_0016E160",
+          "cxx_symbol": "_ZN10BattleUnit16SetLocalTimeRateEf",
+          "retail_name": "BattleUnit::SetLocalTimeRate(float)",
+          "address": "0x0016E160",
+          "size": 100,
+          "reference_assembly": "asm/retail/fn_0016E160.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "BattleUnit_SetMagicMissed",
       "slug": "BattleUnit_SetMagicMissed",
       "state": "implemented",
       "source": "src/BattleUnit_SetMagicMissed.cpp",
-      "headers": [],
+      "headers": [
+        "include/AnimCtrl.h",
+        "include/AnimConst.h",
+        "include/TimeSpace.h",
+        "include/nn_math_VEC3.h",
+        "include/Model.h",
+        "include/nn_math_VEC2.h"
+      ],
       "functions": [
         {
           "label": "fn_0016D31C",
@@ -5155,11 +5556,134 @@
       "function_count": 1
     },
     {
+      "name": "BattleUnit_SetMaterialEyePosition",
+      "slug": "BattleUnit_SetMaterialEyePosition",
+      "state": "implemented",
+      "source": "src/BattleUnit_SetMaterialEyePosition.cpp",
+      "headers": [
+        "include/BattleUnit.h",
+        "include/AnimCtrl.h",
+        "include/AnimConst.h",
+        "include/TimeSpace.h",
+        "include/nn_math_VEC3.h",
+        "include/Model.h",
+        "include/nn_math_VEC2.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0016FF50",
+          "source_name": "BattleUnit::SetMaterialEyePosition",
+          "reference_label": "fn_0016FF50",
+          "cxx_symbol": "_ZN10BattleUnit22SetMaterialEyePositionERKN2nn4math4VEC2E",
+          "retail_name": "BattleUnit::SetMaterialEyePosition(const nn::math::VEC2&)",
+          "address": "0x0016FF50",
+          "size": 108,
+          "reference_assembly": "asm/retail/fn_0016FF50.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "BattleUnit_SetOpMatVisibility",
+      "slug": "BattleUnit_SetOpMatVisibility",
+      "state": "implemented",
+      "source": "src/BattleUnit_SetOpMatVisibility.cpp",
+      "headers": [
+        "include/BattleUnit.h",
+        "include/AnimCtrl.h",
+        "include/AnimConst.h",
+        "include/TimeSpace.h",
+        "include/nn_math_VEC3.h",
+        "include/Model.h",
+        "include/nn_math_VEC2.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0016E660",
+          "source_name": "BattleUnit::SetOpMatVisibility",
+          "reference_label": "fn_0016E660",
+          "cxx_symbol": "_ZN10BattleUnit18SetOpMatVisibilityEb",
+          "retail_name": "BattleUnit::SetOpMatVisibility(bool)",
+          "address": "0x0016E660",
+          "size": 128,
+          "reference_assembly": "asm/retail/fn_0016E660.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "BattleUnit_SetTimeSpace",
+      "slug": "BattleUnit_SetTimeSpace",
+      "state": "implemented",
+      "source": "src/BattleUnit_SetTimeSpace.cpp",
+      "headers": [
+        "include/BattleUnit.h",
+        "include/AnimCtrl.h",
+        "include/AnimConst.h",
+        "include/TimeSpace.h",
+        "include/nn_math_VEC3.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0016D044",
+          "source_name": "BattleUnit::SetTimeSpace",
+          "reference_label": "fn_0016D044",
+          "cxx_symbol": "_ZN10BattleUnit12SetTimeSpaceEN9TimeSpace4TypeE",
+          "retail_name": "BattleUnit::SetTimeSpace(TimeSpace::Type)",
+          "address": "0x0016D044",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_0016D044.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "BattleUnit_SetWeaponVisibility",
+      "slug": "BattleUnit_SetWeaponVisibility",
+      "state": "implemented",
+      "source": "src/BattleUnit_SetWeaponVisibility.cpp",
+      "headers": [
+        "include/BattleUnit.h",
+        "include/AnimCtrl.h",
+        "include/AnimConst.h",
+        "include/TimeSpace.h",
+        "include/nn_math_VEC3.h",
+        "include/Model.h",
+        "include/nn_math_VEC2.h",
+        "include/WeaponActor.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0016F464",
+          "source_name": "BattleUnit::SetWeaponVisibility",
+          "reference_label": "fn_0016F464",
+          "cxx_symbol": "_ZN10BattleUnit19SetWeaponVisibilityEb",
+          "retail_name": "BattleUnit::SetWeaponVisibility(bool)",
+          "address": "0x0016F464",
+          "size": 92,
+          "reference_assembly": "asm/retail/fn_0016F464.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "BattleUnit_Stabilize",
       "slug": "BattleUnit_Stabilize",
       "state": "implemented",
       "source": "src/BattleUnit_Stabilize.cpp",
-      "headers": [],
+      "headers": [
+        "include/AnimCtrl.h",
+        "include/AnimConst.h",
+        "include/TimeSpace.h",
+        "include/nn_math_VEC3.h",
+        "include/Model.h",
+        "include/nn_math_VEC2.h",
+        "include/ClothGroup.h"
+      ],
       "functions": [
         {
           "label": "fn_00171E44",
@@ -11691,12 +12215,159 @@
       "function_count": 1
     },
     {
+      "name": "FieldObject_FadeOut",
+      "slug": "FieldObject_FadeOut",
+      "state": "implemented",
+      "source": "src/FieldObject_FadeOut.cpp",
+      "headers": [
+        "include/FieldObject.h",
+        "include/AABB.h",
+        "include/MapPose.h",
+        "include/SceneNode.h",
+        "include/MapRange.h",
+        "include/FieldEffectList.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00198474",
+          "source_name": "FieldObject::FadeOut",
+          "reference_label": "fn_00198474",
+          "cxx_symbol": "_ZN11FieldObject7FadeOutEv",
+          "retail_name": "FieldObject::FadeOut(void)",
+          "address": "0x00198474",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_00198474.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "FieldObject_GetLocatorIndex",
+      "slug": "FieldObject_GetLocatorIndex",
+      "state": "implemented",
+      "source": "src/FieldObject_GetLocatorIndex.cpp",
+      "headers": [
+        "include/FieldObject.h",
+        "include/AABB.h",
+        "include/MapPose.h",
+        "include/SceneNode.h",
+        "include/MapRange.h",
+        "include/PartsData.h",
+        "include/ReferList.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00508288",
+          "source_name": "FieldObject::GetLocatorIndex",
+          "reference_label": "fn_00508288",
+          "cxx_symbol": "_ZNK11FieldObject15GetLocatorIndexEPKc",
+          "retail_name": "FieldObject::GetLocatorIndex(const char*) const",
+          "address": "0x00508288",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_00508288.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "FieldObject_GetLocatorPosIndex",
+      "slug": "FieldObject_GetLocatorPosIndex",
+      "state": "implemented",
+      "source": "src/FieldObject_GetLocatorPosIndex.cpp",
+      "headers": [
+        "include/FieldObject.h",
+        "include/FieldObjectLocator.h",
+        "include/AABB.h",
+        "include/MapPose.h",
+        "include/MTX.h",
+        "include/SceneNode.h",
+        "include/MapRange.h",
+        "include/PartsData.h",
+        "include/ReferList.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0050821C",
+          "source_name": "FieldObject::GetLocatorPos",
+          "reference_label": "fn_0050821C",
+          "cxx_symbol": "_ZNK11FieldObject13GetLocatorPosEi",
+          "retail_name": "FieldObject::GetLocatorPos(int) const",
+          "address": "0x0050821C",
+          "size": 108,
+          "reference_assembly": "asm/retail/fn_0050821C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "FieldObject_GetRange",
+      "slug": "FieldObject_GetRange",
+      "state": "implemented",
+      "source": "src/FieldObject_GetRange.cpp",
+      "headers": [
+        "include/FieldObject.h",
+        "include/AABB.h",
+        "include/MapPose.h",
+        "include/SceneNode.h",
+        "include/MapRange.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_005082B8",
+          "source_name": "FieldObject::GetRange",
+          "reference_label": "fn_005082B8",
+          "cxx_symbol": "_ZNK11FieldObject8GetRangeEv",
+          "retail_name": "FieldObject::GetRange(void) const",
+          "address": "0x005082B8",
+          "size": 96,
+          "reference_assembly": "asm/retail/fn_005082B8.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "FieldObject_IsInside",
+      "slug": "FieldObject_IsInside",
+      "state": "implemented",
+      "source": "src/FieldObject_IsInside.cpp",
+      "headers": [
+        "include/FieldObject.h",
+        "include/AABB.h",
+        "include/MapPose.h",
+        "include/SceneNode.h",
+        "include/MapRange.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00508318",
+          "source_name": "FieldObject::IsInside",
+          "reference_label": "fn_00508318",
+          "cxx_symbol": "_ZNK11FieldObject8IsInsideEii",
+          "retail_name": "FieldObject::IsInside(int,int) const",
+          "address": "0x00508318",
+          "size": 144,
+          "reference_assembly": "asm/retail/fn_00508318.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "FieldObject_IsPlayingAccess",
       "slug": "FieldObject_IsPlayingAccess",
       "state": "implemented",
       "source": "src/FieldObject_IsPlayingAccess.cpp",
       "headers": [
-        "include/FieldObject.h"
+        "include/FieldObject.h",
+        "include/MapPose.h",
+        "include/AABB.h",
+        "include/SceneNode.h",
+        "include/MapRange.h",
+        "include/MTX.h"
       ],
       "functions": [
         {
@@ -11713,12 +12384,44 @@
       "function_count": 1
     },
     {
+      "name": "FieldObject_IsVisible",
+      "slug": "FieldObject_IsVisible",
+      "state": "implemented",
+      "source": "src/FieldObject_IsVisible.cpp",
+      "headers": [
+        "include/FieldObject.h",
+        "include/AABB.h",
+        "include/MapPose.h",
+        "include/SceneNode.h",
+        "include/MapRange.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00549808",
+          "source_name": "FieldObject::IsVisible",
+          "reference_label": "fn_00549808",
+          "cxx_symbol": "_ZNK11FieldObject9IsVisibleEv",
+          "retail_name": "FieldObject::IsVisible(void) const",
+          "address": "0x00549808",
+          "size": 12,
+          "reference_assembly": "asm/retail/fn_00549808.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "FieldObject_SetAlpha",
       "slug": "FieldObject_SetAlpha",
       "state": "implemented",
       "source": "src/FieldObject_SetAlpha.cpp",
       "headers": [
-        "include/FieldObject.h"
+        "include/FieldObject.h",
+        "include/MapPose.h",
+        "include/AABB.h",
+        "include/SceneNode.h",
+        "include/MapRange.h",
+        "include/MTX.h"
       ],
       "functions": [
         {
@@ -11740,7 +12443,12 @@
       "state": "implemented",
       "source": "src/FieldObject_SetColor.cpp",
       "headers": [
-        "include/FieldObject.h"
+        "include/FieldObject.h",
+        "include/MapPose.h",
+        "include/AABB.h",
+        "include/SceneNode.h",
+        "include/MapRange.h",
+        "include/MTX.h"
       ],
       "functions": [
         {
@@ -11754,6 +12462,33 @@
           "reference_assembly": "asm/retail/fn_001984D4.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "FieldObject_SetVisible",
+      "slug": "FieldObject_SetVisible",
+      "state": "implemented",
+      "source": "src/FieldObject_SetVisible.cpp",
+      "headers": [
+        "include/FieldObject.h",
+        "include/AABB.h",
+        "include/MapPose.h",
+        "include/SceneNode.h",
+        "include/MapRange.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00196F8C",
+          "source_name": "FieldObject::SetVisible",
+          "reference_label": "fn_00196F8C",
+          "cxx_symbol": "_ZN11FieldObject10SetVisibleEb",
+          "retail_name": "FieldObject::SetVisible(bool)",
+          "address": "0x00196F8C",
+          "size": 60,
+          "reference_assembly": "asm/retail/fn_00196F8C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -14157,28 +14892,6 @@
           "address": "0x0017B81C",
           "size": 28,
           "reference_assembly": "asm/retail/fn_0017B81C.s"
-        }
-      ],
-      "function_count": 1
-    },
-    {
-      "name": "GameEffect_GameEffect",
-      "slug": "GameEffect_GameEffect",
-      "state": "implemented",
-      "source": "src/GameEffect_GameEffect.cpp",
-      "headers": [
-        "include/GameEffect.h"
-      ],
-      "functions": [
-        {
-          "label": "fn_0017BDAC",
-          "source_name": "GameEffect::GameEffect(void)",
-          "reference_label": "GameEffect_GameEffect",
-          "cxx_symbol": "_ZN10GameEffectC1Ev",
-          "retail_name": "GameEffect::GameEffect(void)",
-          "address": "0x0017BDAC",
-          "size": 4,
-          "reference_assembly": "asm/retail/fn_0017BDAC.s"
         }
       ],
       "function_count": 1
@@ -21660,6 +22373,81 @@
       "function_count": 1
     },
     {
+      "name": "MapPose_Copy",
+      "slug": "MapPose_Copy",
+      "state": "implemented",
+      "source": "src/MapPose_Copy.cpp",
+      "headers": [
+        "include/MapPose.h",
+        "include/MTX.h",
+        "include/nn_math_VEC3.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004DC4EC",
+          "source_name": "MapPose::Copy",
+          "reference_label": "fn_004DC4EC",
+          "cxx_symbol": "_ZN7MapPose4CopyERK7MapPose",
+          "retail_name": "MapPose::Copy(const MapPose&)",
+          "address": "0x004DC4EC",
+          "size": 44,
+          "reference_assembly": "asm/retail/fn_004DC4EC.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "MapPose_IsIdentity",
+      "slug": "MapPose_IsIdentity",
+      "state": "implemented",
+      "source": "src/MapPose_IsIdentity.cpp",
+      "headers": [
+        "include/MapPose.h",
+        "include/MTX.h",
+        "include/nn_math_VEC3.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00544828",
+          "source_name": "MapPose::IsIdentity",
+          "reference_label": "fn_00544828",
+          "cxx_symbol": "_ZNK7MapPose10IsIdentityEv",
+          "retail_name": "MapPose::IsIdentity(void) const",
+          "address": "0x00544828",
+          "size": 208,
+          "reference_assembly": "asm/retail/fn_00544828.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "MapPose_Round",
+      "slug": "MapPose_Round",
+      "state": "implemented",
+      "source": "src/MapPose_Round.cpp",
+      "headers": [
+        "include/MapPose.h",
+        "include/MTX.h",
+        "include/nn_math_VEC3.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004DC518",
+          "source_name": "MapPose::Round",
+          "reference_label": "fn_004DC518",
+          "cxx_symbol": "_ZN7MapPose5RoundEv",
+          "retail_name": "MapPose::Round(void)",
+          "address": "0x004DC518",
+          "size": 52,
+          "reference_assembly": "asm/retail/fn_004DC518.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "MapRange_Reset",
       "slug": "MapRange_Reset",
       "state": "implemented",
@@ -25109,12 +25897,103 @@
       "function_count": 1
     },
     {
+      "name": "ProcJail_ExitCounterScene",
+      "slug": "ProcJail_ExitCounterScene",
+      "state": "implemented",
+      "source": "src/ProcJail_ExitCounterScene.cpp",
+      "headers": [
+        "include/ProcJail.h",
+        "include/CounterScene.h",
+        "include/GameSkipControl.h",
+        "include/GameSkip.h",
+        "include/NextDirectMethods3.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004EEA1C",
+          "source_name": "ProcJail::ExitCounterScene",
+          "reference_label": "fn_004EEA1C",
+          "cxx_symbol": "_ZN8ProcJail16ExitCounterSceneEv",
+          "retail_name": "ProcJail::ExitCounterScene(void)",
+          "address": "0x004EEA1C",
+          "size": 44,
+          "reference_assembly": "asm/retail/fn_004EEA1C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcJail_GetClerkMessId",
+      "slug": "ProcJail_GetClerkMessId",
+      "state": "implemented",
+      "source": "src/ProcJail_GetClerkMessId.cpp",
+      "headers": [
+        "include/ProcJail.h",
+        "include/CounterScene.h",
+        "include/GameSkipControl.h",
+        "include/GameSkip.h",
+        "include/NextDirectMethods3.h",
+        "include/castle_cut_functions.h",
+        "include/menu_accessors.h",
+        "include/PackageFile.h",
+        "include/Mess.h",
+        "include/Unit.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004EE694",
+          "source_name": "ProcJail::GetClerkMessId",
+          "reference_label": "fn_004EE694",
+          "cxx_symbol": "_ZN8ProcJail14GetClerkMessIdEPciNS_13ClerkMessType5ValueE",
+          "retail_name": "ProcJail::GetClerkMessId(char*,int,ProcJail::ClerkMessType::Value)",
+          "address": "0x004EE694",
+          "size": 180,
+          "reference_assembly": "asm/retail/fn_004EE694.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcJail_InitCounterSeq",
+      "slug": "ProcJail_InitCounterSeq",
+      "state": "implemented",
+      "source": "src/ProcJail_InitCounterSeq.cpp",
+      "headers": [
+        "include/ProcJail.h",
+        "include/CounterScene.h",
+        "include/GameSkipControl.h",
+        "include/GameSkip.h",
+        "include/NextDirectMethods3.h",
+        "include/Mess.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004EE748",
+          "source_name": "ProcJail::InitCounterSeq",
+          "reference_label": "fn_004EE748",
+          "cxx_symbol": "_ZN8ProcJail14InitCounterSeqEv",
+          "retail_name": "ProcJail::InitCounterSeq(void)",
+          "address": "0x004EE748",
+          "size": 56,
+          "reference_assembly": "asm/retail/fn_004EE748.s"
+        }
+      ],
+      "flags": "-O3 -Ospace --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "ProcJail_InitLeaveMenuSeq",
       "slug": "ProcJail_InitLeaveMenuSeq",
       "state": "implemented",
       "source": "src/ProcJail_InitLeaveMenuSeq.cpp",
       "headers": [
-        "include/ProcJail.h"
+        "include/ProcJail.h",
+        "include/CounterScene.h",
+        "include/GameSkipControl.h",
+        "include/GameSkip.h",
+        "include/NextDirectMethods3.h"
       ],
       "functions": [
         {
@@ -25131,13 +26010,277 @@
       "function_count": 1
     },
     {
+      "name": "ProcJail_InitPrisonerPrevailMenuSeq",
+      "slug": "ProcJail_InitPrisonerPrevailMenuSeq",
+      "state": "implemented",
+      "source": "src/ProcJail_InitPrisonerPrevailMenuSeq.cpp",
+      "headers": [
+        "include/ProcJail.h",
+        "include/CounterScene.h",
+        "include/GameSkipControl.h",
+        "include/GameSkip.h",
+        "include/NextDirectMethods3.h",
+        "include/Mess.h",
+        "include/ProcGameInfo.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004F0854",
+          "source_name": "ProcJail::InitPrisonerPrevailMenuSeq",
+          "reference_label": "fn_004F0854",
+          "cxx_symbol": "_ZN8ProcJail26InitPrisonerPrevailMenuSeqEv",
+          "retail_name": "ProcJail::InitPrisonerPrevailMenuSeq(void)",
+          "address": "0x004F0854",
+          "size": 92,
+          "reference_assembly": "asm/retail/fn_004F0854.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcJail_InitPrisonerPrevailMenuSeq_Back",
+      "slug": "ProcJail_InitPrisonerPrevailMenuSeq_Back",
+      "state": "implemented",
+      "source": "src/ProcJail_InitPrisonerPrevailMenuSeq_Back.cpp",
+      "headers": [
+        "include/ProcJail.h",
+        "include/CounterScene.h",
+        "include/GameSkipControl.h",
+        "include/GameSkip.h",
+        "include/NextDirectMethods3.h",
+        "include/Mess.h",
+        "include/ProcGameInfo.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004F0AEC",
+          "source_name": "ProcJail::InitPrisonerPrevailMenuSeq_Back",
+          "reference_label": "fn_004F0AEC",
+          "cxx_symbol": "_ZN8ProcJail31InitPrisonerPrevailMenuSeq_BackEv",
+          "retail_name": "ProcJail::InitPrisonerPrevailMenuSeq_Back(void)",
+          "address": "0x004F0AEC",
+          "size": 88,
+          "reference_assembly": "asm/retail/fn_004F0AEC.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcJail_InitPrisonerReleaseMenuSeq",
+      "slug": "ProcJail_InitPrisonerReleaseMenuSeq",
+      "state": "implemented",
+      "source": "src/ProcJail_InitPrisonerReleaseMenuSeq.cpp",
+      "headers": [
+        "include/ProcJail.h",
+        "include/CounterScene.h",
+        "include/GameSkipControl.h",
+        "include/GameSkip.h",
+        "include/NextDirectMethods3.h",
+        "include/Mess.h",
+        "include/ProcGameInfo.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004F08B0",
+          "source_name": "ProcJail::InitPrisonerReleaseMenuSeq",
+          "reference_label": "fn_004F08B0",
+          "cxx_symbol": "_ZN8ProcJail26InitPrisonerReleaseMenuSeqEv",
+          "retail_name": "ProcJail::InitPrisonerReleaseMenuSeq(void)",
+          "address": "0x004F08B0",
+          "size": 88,
+          "reference_assembly": "asm/retail/fn_004F08B0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcJail_InitPrisonerScoutMenuSeq",
+      "slug": "ProcJail_InitPrisonerScoutMenuSeq",
+      "state": "implemented",
+      "source": "src/ProcJail_InitPrisonerScoutMenuSeq.cpp",
+      "headers": [
+        "include/ProcJail.h",
+        "include/CounterScene.h",
+        "include/GameSkipControl.h",
+        "include/GameSkip.h",
+        "include/NextDirectMethods3.h",
+        "include/Mess.h",
+        "include/ProcGameInfo.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004EFF94",
+          "source_name": "ProcJail::InitPrisonerScoutMenuSeq",
+          "reference_label": "fn_004EFF94",
+          "cxx_symbol": "_ZN8ProcJail24InitPrisonerScoutMenuSeqEv",
+          "retail_name": "ProcJail::InitPrisonerScoutMenuSeq(void)",
+          "address": "0x004EFF94",
+          "size": 92,
+          "reference_assembly": "asm/retail/fn_004EFF94.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcJail_InitPrisonerStatusMenuSeq",
+      "slug": "ProcJail_InitPrisonerStatusMenuSeq",
+      "state": "implemented",
+      "source": "src/ProcJail_InitPrisonerStatusMenuSeq.cpp",
+      "headers": [
+        "include/ProcJail.h",
+        "include/CounterScene.h",
+        "include/GameSkipControl.h",
+        "include/GameSkip.h",
+        "include/NextDirectMethods3.h",
+        "include/Mess.h",
+        "include/ProcGameInfo.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004F07F8",
+          "source_name": "ProcJail::InitPrisonerStatusMenuSeq",
+          "reference_label": "fn_004F07F8",
+          "cxx_symbol": "_ZN8ProcJail25InitPrisonerStatusMenuSeqEv",
+          "retail_name": "ProcJail::InitPrisonerStatusMenuSeq(void)",
+          "address": "0x004F07F8",
+          "size": 92,
+          "reference_assembly": "asm/retail/fn_004F07F8.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcJail_Persistent",
+      "slug": "ProcJail_Persistent",
+      "state": "implemented",
+      "source": "src/ProcJail_Persistent.cpp",
+      "headers": [
+        "include/ProcJail.h",
+        "include/CounterScene.h",
+        "include/GameSkipControl.h",
+        "include/GameSkip.h",
+        "include/NextDirectMethods3.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004EE31C",
+          "source_name": "ProcJail::Persistent",
+          "reference_label": "fn_004EE31C",
+          "cxx_symbol": "_ZN8ProcJail10PersistentEv",
+          "retail_name": "ProcJail::Persistent(void)",
+          "address": "0x004EE31C",
+          "size": 60,
+          "reference_assembly": "asm/retail/fn_004EE31C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcJail_Persistent_LeaveMenuSeq",
+      "slug": "ProcJail_Persistent_LeaveMenuSeq",
+      "state": "implemented",
+      "source": "src/ProcJail_Persistent_LeaveMenuSeq.cpp",
+      "headers": [
+        "include/ProcJail.h",
+        "include/CounterScene.h",
+        "include/GameSkipControl.h",
+        "include/GameSkip.h",
+        "include/NextDirectMethods3.h",
+        "include/direct_accessors.h",
+        "include/prim.h",
+        "include/Darkness.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004EFD38",
+          "source_name": "ProcJail::Persistent_LeaveMenuSeq",
+          "reference_label": "fn_004EFD38",
+          "cxx_symbol": "_ZN8ProcJail23Persistent_LeaveMenuSeqEv",
+          "retail_name": "ProcJail::Persistent_LeaveMenuSeq(void)",
+          "address": "0x004EFD38",
+          "size": 52,
+          "reference_assembly": "asm/retail/fn_004EFD38.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcJail_Persistent_TopMenuSeq",
+      "slug": "ProcJail_Persistent_TopMenuSeq",
+      "state": "implemented",
+      "source": "src/ProcJail_Persistent_TopMenuSeq.cpp",
+      "headers": [
+        "include/ProcJail.h",
+        "include/CounterScene.h",
+        "include/GameSkipControl.h",
+        "include/GameSkip.h",
+        "include/NextDirectMethods3.h",
+        "include/direct_accessors.h",
+        "include/prim.h",
+        "include/Darkness.h",
+        "include/castle_cut_functions.h",
+        "include/Mess.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004EF818",
+          "source_name": "ProcJail::Persistent_TopMenuSeq",
+          "reference_label": "fn_004EF818",
+          "cxx_symbol": "_ZN8ProcJail21Persistent_TopMenuSeqEv",
+          "retail_name": "ProcJail::Persistent_TopMenuSeq(void)",
+          "address": "0x004EF818",
+          "size": 96,
+          "reference_assembly": "asm/retail/fn_004EF818.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcJail_ScoutPrisoner2",
+      "slug": "ProcJail_ScoutPrisoner2",
+      "state": "implemented",
+      "source": "src/ProcJail_ScoutPrisoner2.cpp",
+      "headers": [
+        "include/ProcJail.h",
+        "include/CounterScene.h",
+        "include/GameSkipControl.h",
+        "include/GameSkip.h",
+        "include/NextDirectMethods3.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004EE944",
+          "source_name": "ProcJail::ScoutPrisoner2",
+          "reference_label": "fn_004EE944",
+          "cxx_symbol": "_ZN8ProcJail14ScoutPrisoner2Ev",
+          "retail_name": "ProcJail::ScoutPrisoner2(void)",
+          "address": "0x004EE944",
+          "size": 52,
+          "reference_assembly": "asm/retail/fn_004EE944.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "ProcJail_SetupExitCounterScene",
       "slug": "ProcJail_SetupExitCounterScene",
       "state": "implemented",
       "source": "src/ProcJail_SetupExitCounterScene.cpp",
       "headers": [
         "include/ProcJail.h",
-        "include/ExitCounterScene.h"
+        "include/CounterScene.h",
+        "include/GameSkipControl.h",
+        "include/GameSkip.h",
+        "include/NextDirectMethods3.h"
       ],
       "functions": [
         {
@@ -25333,6 +26476,136 @@
       "function_count": 1
     },
     {
+      "name": "ProcMuseum_CastleSoundPause",
+      "slug": "ProcMuseum_CastleSoundPause",
+      "state": "implemented",
+      "source": "src/ProcMuseum_CastleSoundPause.cpp",
+      "headers": [
+        "include/ProcMuseum.h",
+        "include/CounterScene.h",
+        "include/CastleSound.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0044F2C4",
+          "source_name": "ProcMuseum::CastleSoundPause",
+          "reference_label": "fn_0044F2C4",
+          "cxx_symbol": "_ZN10ProcMuseum16CastleSoundPauseEv",
+          "retail_name": "ProcMuseum::CastleSoundPause(void)",
+          "address": "0x0044F2C4",
+          "size": 8,
+          "reference_assembly": "asm/retail/fn_0044F2C4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcMuseum_CastleSoundResume",
+      "slug": "ProcMuseum_CastleSoundResume",
+      "state": "implemented",
+      "source": "src/ProcMuseum_CastleSoundResume.cpp",
+      "headers": [
+        "include/ProcMuseum.h",
+        "include/CounterScene.h",
+        "include/CastleSound.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0044F3C4",
+          "source_name": "ProcMuseum::CastleSoundResume",
+          "reference_label": "fn_0044F3C4",
+          "cxx_symbol": "_ZN10ProcMuseum17CastleSoundResumeEv",
+          "retail_name": "ProcMuseum::CastleSoundResume(void)",
+          "address": "0x0044F3C4",
+          "size": 8,
+          "reference_assembly": "asm/retail/fn_0044F3C4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcMuseum_CreateMoviePlay",
+      "slug": "ProcMuseum_CreateMoviePlay",
+      "state": "implemented",
+      "source": "src/ProcMuseum_CreateMoviePlay.cpp",
+      "headers": [
+        "include/ProcMuseum.h",
+        "include/CounterScene.h",
+        "include/Movie_class.h",
+        "include/PackageFile.h",
+        "include/UnitPool.h",
+        "include/Person.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00189D0C",
+          "source_name": "ProcMuseum::CreateMoviePlay",
+          "reference_label": "fn_00189D0C",
+          "cxx_symbol": "_ZN10ProcMuseum15CreateMoviePlayEv",
+          "retail_name": "ProcMuseum::CreateMoviePlay(void)",
+          "address": "0x00189D0C",
+          "size": 120,
+          "reference_assembly": "asm/retail/fn_00189D0C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcMuseum_CreateNewFortune",
+      "slug": "ProcMuseum_CreateNewFortune",
+      "state": "implemented",
+      "source": "src/ProcMuseum_CreateNewFortune.cpp",
+      "headers": [
+        "include/ProcMuseum.h",
+        "include/CounterScene.h",
+        "include/FrameManager.h",
+        "include/FortuneSequence.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0018A238",
+          "source_name": "ProcMuseum::CreateNewFortune",
+          "reference_label": "fn_0018A238",
+          "cxx_symbol": "_ZN10ProcMuseum16CreateNewFortuneEv",
+          "retail_name": "ProcMuseum::CreateNewFortune(void)",
+          "address": "0x0018A238",
+          "size": 56,
+          "reference_assembly": "asm/retail/fn_0018A238.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcMuseum_CreateOldFortune",
+      "slug": "ProcMuseum_CreateOldFortune",
+      "state": "implemented",
+      "source": "src/ProcMuseum_CreateOldFortune.cpp",
+      "headers": [
+        "include/ProcMuseum.h",
+        "include/CounterScene.h",
+        "include/FrameManager.h",
+        "include/FortuneSequence.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0018A270",
+          "source_name": "ProcMuseum::CreateOldFortune",
+          "reference_label": "fn_0018A270",
+          "cxx_symbol": "_ZN10ProcMuseum16CreateOldFortuneEv",
+          "retail_name": "ProcMuseum::CreateOldFortune(void)",
+          "address": "0x0018A270",
+          "size": 56,
+          "reference_assembly": "asm/retail/fn_0018A270.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "ProcMuseum_ExitCounterScene",
       "slug": "ProcMuseum_ExitCounterScene",
       "state": "implemented",
@@ -25350,6 +26623,163 @@
           "reference_assembly": "asm/retail/fn_0018A538.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "ProcMuseum_MovieDeathWait",
+      "slug": "ProcMuseum_MovieDeathWait",
+      "state": "implemented",
+      "source": "src/ProcMuseum_MovieDeathWait.cpp",
+      "headers": [
+        "include/ProcMuseum.h",
+        "include/CounterScene.h",
+        "include/Movie_class.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001897EC",
+          "source_name": "ProcMuseum::MovieDeathWait",
+          "reference_label": "fn_001897EC",
+          "cxx_symbol": "_ZN10ProcMuseum14MovieDeathWaitEv",
+          "retail_name": "ProcMuseum::MovieDeathWait(void)",
+          "address": "0x001897EC",
+          "size": 44,
+          "reference_assembly": "asm/retail/fn_001897EC.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcMuseum_MovieWait",
+      "slug": "ProcMuseum_MovieWait",
+      "state": "implemented",
+      "source": "src/ProcMuseum_MovieWait.cpp",
+      "headers": [
+        "include/ProcMuseum.h",
+        "include/CounterScene.h",
+        "include/Movie_class.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0018BA18",
+          "source_name": "ProcMuseum::MovieWait",
+          "reference_label": "fn_0018BA18",
+          "cxx_symbol": "_ZN10ProcMuseum9MovieWaitEv",
+          "retail_name": "ProcMuseum::MovieWait(void)",
+          "address": "0x0018BA18",
+          "size": 76,
+          "reference_assembly": "asm/retail/fn_0018BA18.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcMuseum_Persistent_Movie",
+      "slug": "ProcMuseum_Persistent_Movie",
+      "state": "implemented",
+      "source": "src/ProcMuseum_Persistent_Movie.cpp",
+      "headers": [
+        "include/ProcMuseum.h",
+        "include/CounterScene.h",
+        "include/prim.h",
+        "include/castle_cut_functions.h",
+        "include/game_graphics_Wallpaper_Process.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0018A564",
+          "source_name": "ProcMuseum::Persistent_Movie",
+          "reference_label": "fn_0018A564",
+          "cxx_symbol": "_ZN10ProcMuseum16Persistent_MovieEv",
+          "retail_name": "ProcMuseum::Persistent_Movie(void)",
+          "address": "0x0018A564",
+          "size": 64,
+          "reference_assembly": "asm/retail/fn_0018A564.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcMuseum_ReliancePersistent",
+      "slug": "ProcMuseum_ReliancePersistent",
+      "state": "implemented",
+      "source": "src/ProcMuseum_ReliancePersistent.cpp",
+      "headers": [
+        "include/ProcMuseum.h",
+        "include/CounterScene.h",
+        "include/prim.h",
+        "include/castle_cut_functions.h",
+        "include/game_graphics_Wallpaper_Process.h",
+        "include/GameSkipControl.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0018ADCC",
+          "source_name": "ProcMuseum::ReliancePersistent",
+          "reference_label": "fn_0018ADCC",
+          "cxx_symbol": "_ZN10ProcMuseum18ReliancePersistentEv",
+          "retail_name": "ProcMuseum::ReliancePersistent(void)",
+          "address": "0x0018ADCC",
+          "size": 64,
+          "reference_assembly": "asm/retail/fn_0018ADCC.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcMuseum_SetupEnterCounterScene",
+      "slug": "ProcMuseum_SetupEnterCounterScene",
+      "state": "implemented",
+      "source": "src/ProcMuseum_SetupEnterCounterScene.cpp",
+      "headers": [
+        "include/ProcMuseum.h",
+        "include/CounterScene.h",
+        "include/MuseumScene.h",
+        "include/std_nothrow.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0018B334",
+          "source_name": "ProcMuseum::SetupEnterCounterScene",
+          "reference_label": "fn_0018B334",
+          "cxx_symbol": "_ZN10ProcMuseum22SetupEnterCounterSceneEv",
+          "retail_name": "ProcMuseum::SetupEnterCounterScene(void)",
+          "address": "0x0018B334",
+          "size": 120,
+          "reference_assembly": "asm/retail/fn_0018B334.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcMuseum_SetupShopScene",
+      "slug": "ProcMuseum_SetupShopScene",
+      "state": "implemented",
+      "source": "src/ProcMuseum_SetupShopScene.cpp",
+      "headers": [
+        "include/ProcMuseum.h",
+        "include/CounterScene.h",
+        "include/MuseumScene.h",
+        "include/std_nothrow.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00189818",
+          "source_name": "ProcMuseum::SetupShopScene",
+          "reference_label": "fn_00189818",
+          "cxx_symbol": "_ZN10ProcMuseum14SetupShopSceneEv",
+          "retail_name": "ProcMuseum::SetupShopScene(void)",
+          "address": "0x00189818",
+          "size": 156,
+          "reference_assembly": "asm/retail/fn_00189818.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -26254,6 +27684,31 @@
           "reference_assembly": "asm/retail/fn_001E0AF8.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "ProcSpa_EndUnitViewerCameraSeq",
+      "slug": "ProcSpa_EndUnitViewerCameraSeq",
+      "state": "implemented",
+      "source": "src/ProcSpa_EndUnitViewerCameraSeq.cpp",
+      "headers": [
+        "include/ProcSpa.h",
+        "include/BattleUnit.h",
+        "include/nw_ut_Color8.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004DEE88",
+          "source_name": "ProcSpa::EndUnitViewerCameraSeq(void)",
+          "reference_label": "ProcSpa_EndUnitViewerCameraSeq",
+          "cxx_symbol": "_ZN7ProcSpa22EndUnitViewerCameraSeqEv",
+          "retail_name": "ProcSpa::EndUnitViewerCameraSeq(void)",
+          "address": "0x004DEE88",
+          "size": 112,
+          "reference_assembly": "asm/retail/fn_004DEE88.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -33788,7 +35243,9 @@
       "state": "implemented",
       "source": "src/WeaponActor_GetMagicName.cpp",
       "headers": [
-        "include/WeaponActor.h"
+        "include/WeaponActor.h",
+        "include/SceneNode.h",
+        "include/AABB.h"
       ],
       "functions": [
         {
@@ -54176,6 +55633,85 @@
       "function_count": 1
     },
     {
+      "name": "files/RecvBoxSequence",
+      "slug": "files_RecvBoxSequence",
+      "state": "implemented",
+      "source": "src/files/RecvBoxSequence.cpp",
+      "headers": [
+        "include/Mess.h",
+        "include/GameColors.h",
+        "include/StructData.h",
+        "include/ProcInst.h",
+        "include/game_menu_SplitMenu.h",
+        "include/game_graphics_SplitWindow.h",
+        "include/link_castle_DataStore.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00473C6C",
+          "source_name": "castle::anonymous_namespace::CommentMenu::Menu::DrawWindow(void)",
+          "reference_label": "castle_anonymous_namespace_CommentMenu_Menu_DrawWindow",
+          "cxx_symbol": "_ZN6castle43_GLOBAL__N__19_RecvBoxSequence_cpp_0000000011CommentMenu4Menu10DrawWindowEv",
+          "retail_name": "castle::anonymous_namespace::CommentMenu::Menu::DrawWindow(void)",
+          "address": "0x00473C6C",
+          "size": 124,
+          "reference_assembly": "asm/retail/fn_00473C6C.s"
+        },
+        {
+          "label": "fn_00474C38",
+          "source_name": "castle::anonymous_namespace::AccessoryMenu::Menu::DrawWindow(void)",
+          "reference_label": "castle_anonymous_namespace_AccessoryMenu_Menu_DrawWindow",
+          "cxx_symbol": "_ZN6castle43_GLOBAL__N__19_RecvBoxSequence_cpp_0000000013AccessoryMenu4Menu10DrawWindowEv",
+          "retail_name": "castle::anonymous_namespace::AccessoryMenu::Menu::DrawWindow(void)",
+          "address": "0x00474C38",
+          "size": 124,
+          "reference_assembly": "asm/retail/fn_00474C38.s"
+        },
+        {
+          "label": "fn_00475128",
+          "source_name": "castle::anonymous_namespace::EvaluationMenu::Menu::DrawWindow(void)",
+          "reference_label": "castle_anonymous_namespace_EvaluationMenu_Menu_DrawWindow",
+          "cxx_symbol": "_ZN6castle43_GLOBAL__N__19_RecvBoxSequence_cpp_0000000014EvaluationMenu4Menu10DrawWindowEv",
+          "retail_name": "castle::anonymous_namespace::EvaluationMenu::Menu::DrawWindow(void)",
+          "address": "0x00475128",
+          "size": 268,
+          "reference_assembly": "asm/retail/fn_00475128.s"
+        },
+        {
+          "label": "fn_00475A38",
+          "source_name": "castle::anonymous_namespace::EstablishmentMenu::Menu::DrawWindow(void)",
+          "reference_label": "castle_anonymous_namespace_EstablishmentMenu_Menu_DrawWindow",
+          "cxx_symbol": "_ZN6castle43_GLOBAL__N__19_RecvBoxSequence_cpp_0000000017EstablishmentMenu4Menu10DrawWindowEv",
+          "retail_name": "castle::anonymous_namespace::EstablishmentMenu::Menu::DrawWindow(void)",
+          "address": "0x00475A38",
+          "size": 124,
+          "reference_assembly": "asm/retail/fn_00475A38.s"
+        },
+        {
+          "label": "fn_00475EE8",
+          "source_name": "castle::anonymous_namespace::AngelMenu::Menu::DrawWindow(void)",
+          "reference_label": "castle_anonymous_namespace_AngelMenu_Menu_DrawWindow",
+          "cxx_symbol": "_ZN6castle43_GLOBAL__N__19_RecvBoxSequence_cpp_000000009AngelMenu4Menu10DrawWindowEv",
+          "retail_name": "castle::anonymous_namespace::AngelMenu::Menu::DrawWindow(void)",
+          "address": "0x00475EE8",
+          "size": 228,
+          "reference_assembly": "asm/retail/fn_00475EE8.s"
+        },
+        {
+          "label": "fn_0058E3D4",
+          "source_name": "__sti___19_RecvBoxSequence_cpp",
+          "reference_label": "__sti___19_RecvBoxSequence_cpp",
+          "cxx_symbol": "__sti___19_RecvBoxSequence_cpp",
+          "retail_name": "__sti___19_RecvBoxSequence_cpp",
+          "address": "0x0058E3D4",
+          "size": 1192,
+          "reference_assembly": "asm/retail/fn_0058E3D4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 6
+    },
+    {
       "name": "files/Refine",
       "slug": "files_Refine",
       "state": "implemented",
@@ -55986,9 +57522,263 @@
         "include/Fade.h",
         "include/Proc.h",
         "include/ProcInst.h",
-        "include/ProcSpa.h"
+        "include/ProcSpa.h",
+        "include/BattleUnit.h",
+        "include/castle_cut_functions.h",
+        "include/CEmotionController.h",
+        "include/CutSceneController.h",
+        "include/Font.h",
+        "include/GameConfigData.h",
+        "include/GameEffect.h",
+        "include/GameHandle.h",
+        "include/GameMessage.h",
+        "include/Job.h",
+        "include/Mess.h",
+        "include/NextDirectMethods3.h",
+        "include/NextTinyMethods4.h",
+        "include/PackageFile.h",
+        "include/Person.h",
+        "include/prim.h",
+        "include/ProcTalkManager.h",
+        "include/Random.h",
+        "include/Sound.h",
+        "include/std_nothrow.h",
+        "include/TalkCodeFactory.h",
+        "include/TalkUtil.h",
+        "include/Unit.h",
+        "include/unit_Edit.h"
       ],
       "functions": [
+        {
+          "label": "fn_004DC6A0",
+          "source_name": "ProcSpa::AddEndTalk(void)",
+          "reference_label": "ProcSpa_AddEndTalk",
+          "cxx_symbol": "_ZN7ProcSpa10AddEndTalkEv",
+          "retail_name": "ProcSpa::AddEndTalk(void)",
+          "address": "0x004DC6A0",
+          "size": 152,
+          "reference_assembly": "asm/retail/fn_004DC6A0.s"
+        },
+        {
+          "label": "fn_004DC738",
+          "source_name": "ProcSpa::Persistent(void)",
+          "reference_label": "ProcSpa_Persistent",
+          "cxx_symbol": "_ZN7ProcSpa10PersistentEv",
+          "retail_name": "ProcSpa::Persistent(void)",
+          "address": "0x004DC738",
+          "size": 236,
+          "reference_assembly": "asm/retail/fn_004DC738.s"
+        },
+        {
+          "label": "fn_004DC970",
+          "source_name": "ProcSpa::ExtraDialog(void)",
+          "reference_label": "ProcSpa_ExtraDialog",
+          "cxx_symbol": "_ZN7ProcSpa11ExtraDialogEv",
+          "retail_name": "ProcSpa::ExtraDialog(void)",
+          "address": "0x004DC970",
+          "size": 88,
+          "reference_assembly": "asm/retail/fn_004DC970.s"
+        },
+        {
+          "label": "fn_004DCA10",
+          "source_name": "ProcSpa::SetExitMess(void)",
+          "reference_label": "ProcSpa_SetExitMess",
+          "cxx_symbol": "_ZN7ProcSpa11SetExitMessEv",
+          "retail_name": "ProcSpa::SetExitMess(void)",
+          "address": "0x004DCA10",
+          "size": 96,
+          "reference_assembly": "asm/retail/fn_004DCA10.s"
+        },
+        {
+          "label": "fn_004DCAE0",
+          "source_name": "ProcSpa::AddAloneTalk(void)",
+          "reference_label": "ProcSpa_AddAloneTalk",
+          "cxx_symbol": "_ZN7ProcSpa12AddAloneTalkEv",
+          "retail_name": "ProcSpa::AddAloneTalk(void)",
+          "address": "0x004DCAE0",
+          "size": 100,
+          "reference_assembly": "asm/retail/fn_004DCAE0.s"
+        },
+        {
+          "label": "fn_004DCB44",
+          "source_name": "ProcSpa::AddSorryTalk(void)",
+          "reference_label": "ProcSpa_AddSorryTalk",
+          "cxx_symbol": "_ZN7ProcSpa12AddSorryTalkEv",
+          "retail_name": "ProcSpa::AddSorryTalk(void)",
+          "address": "0x004DCB44",
+          "size": 144,
+          "reference_assembly": "asm/retail/fn_004DCB44.s"
+        },
+        {
+          "label": "fn_004DDAA0",
+          "source_name": "ProcSpa::DeleteExtraUnit(void)",
+          "reference_label": "ProcSpa_DeleteExtraUnit",
+          "cxx_symbol": "_ZN7ProcSpa15DeleteExtraUnitEv",
+          "retail_name": "ProcSpa::DeleteExtraUnit(void)",
+          "address": "0x004DDAA0",
+          "size": 52,
+          "reference_assembly": "asm/retail/fn_004DDAA0.s"
+        },
+        {
+          "label": "fn_004DE05C",
+          "source_name": "ProcSpa::ChangeCameraExit(void)",
+          "reference_label": "ProcSpa_ChangeCameraExit",
+          "cxx_symbol": "_ZN7ProcSpa16ChangeCameraExitEv",
+          "retail_name": "ProcSpa::ChangeCameraExit(void)",
+          "address": "0x004DE05C",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_004DE05C.s"
+        },
+        {
+          "label": "fn_004DE074",
+          "source_name": "ProcSpa::DeleteClerkUnits(void)",
+          "reference_label": "ProcSpa_DeleteClerkUnits",
+          "cxx_symbol": "_ZN7ProcSpa16DeleteClerkUnitsEv",
+          "retail_name": "ProcSpa::DeleteClerkUnits(void)",
+          "address": "0x004DE074",
+          "size": 124,
+          "reference_assembly": "asm/retail/fn_004DE074.s"
+        },
+        {
+          "label": "fn_004DE368",
+          "source_name": "ProcSpa::Persistent_TopMenu(void)",
+          "reference_label": "ProcSpa_Persistent_TopMenu",
+          "cxx_symbol": "_ZN7ProcSpa18Persistent_TopMenuEv",
+          "retail_name": "ProcSpa::Persistent_TopMenu(void)",
+          "address": "0x004DE368",
+          "size": 96,
+          "reference_assembly": "asm/retail/fn_004DE368.s"
+        },
+        {
+          "label": "fn_004DE3C8",
+          "source_name": "ProcSpa::SetupBathSceneUnit(anonymous_namespace::UnitType::Value,const char*,const char*)",
+          "reference_label": "ProcSpa_SetupBathSceneUnit",
+          "cxx_symbol": "_ZN7ProcSpa18SetupBathSceneUnitEN19anonymous_namespace8UnitType5ValueEPKcS4_",
+          "retail_name": "ProcSpa::SetupBathSceneUnit(anonymous_namespace::UnitType::Value,const char*,const char*)",
+          "address": "0x004DE3C8",
+          "size": 80,
+          "reference_assembly": "asm/retail/fn_004DE3C8.s"
+        },
+        {
+          "label": "fn_004DE708",
+          "source_name": "ProcSpa::SetupAloneBathScene(void)",
+          "reference_label": "ProcSpa_SetupAloneBathScene",
+          "cxx_symbol": "_ZN7ProcSpa19SetupAloneBathSceneEv",
+          "retail_name": "ProcSpa::SetupAloneBathScene(void)",
+          "address": "0x004DE708",
+          "size": 100,
+          "reference_assembly": "asm/retail/fn_004DE708.s"
+        },
+        {
+          "label": "fn_004DE848",
+          "source_name": "ProcSpa::AddClerkGreetingTalk(void)",
+          "reference_label": "ProcSpa_AddClerkGreetingTalk",
+          "cxx_symbol": "_ZN7ProcSpa20AddClerkGreetingTalkEv",
+          "retail_name": "ProcSpa::AddClerkGreetingTalk(void)",
+          "address": "0x004DE848",
+          "size": 168,
+          "reference_assembly": "asm/retail/fn_004DE848.s"
+        },
+        {
+          "label": "fn_004DE8F8",
+          "source_name": "ProcSpa::AddTogetherClerkTalk(anonymous_namespace::UnitType::Value)",
+          "reference_label": "ProcSpa_AddTogetherClerkTalk",
+          "cxx_symbol": "_ZN7ProcSpa20AddTogetherClerkTalkEN19anonymous_namespace8UnitType5ValueE",
+          "retail_name": "ProcSpa::AddTogetherClerkTalk(anonymous_namespace::UnitType::Value)",
+          "address": "0x004DE8F8",
+          "size": 168,
+          "reference_assembly": "asm/retail/fn_004DE8F8.s"
+        },
+        {
+          "label": "fn_004DEA34",
+          "source_name": "ProcSpa::Persistent_BathEvent(void)",
+          "reference_label": "ProcSpa_Persistent_BathEvent",
+          "cxx_symbol": "_ZN7ProcSpa20Persistent_BathEventEv",
+          "retail_name": "ProcSpa::Persistent_BathEvent(void)",
+          "address": "0x004DEA34",
+          "size": 64,
+          "reference_assembly": "asm/retail/fn_004DEA34.s"
+        },
+        {
+          "label": "fn_004DEA74",
+          "source_name": "ProcSpa::Persistent_TalkEvent(void)",
+          "reference_label": "ProcSpa_Persistent_TalkEvent",
+          "cxx_symbol": "_ZN7ProcSpa20Persistent_TalkEventEv",
+          "retail_name": "ProcSpa::Persistent_TalkEvent(void)",
+          "address": "0x004DEA74",
+          "size": 76,
+          "reference_assembly": "asm/retail/fn_004DEA74.s"
+        },
+        {
+          "label": "fn_004DEC64",
+          "source_name": "ProcSpa::TalkCodeFactory_Flush(void)",
+          "reference_label": "ProcSpa_TalkCodeFactory_Flush",
+          "cxx_symbol": "_ZN7ProcSpa21TalkCodeFactory_FlushEv",
+          "retail_name": "ProcSpa::TalkCodeFactory_Flush(void)",
+          "address": "0x004DEC64",
+          "size": 128,
+          "reference_assembly": "asm/retail/fn_004DEC64.s"
+        },
+        {
+          "label": "fn_004DECE4",
+          "source_name": "ProcSpa::TalkCodeFactory_Reset(void)",
+          "reference_label": "ProcSpa_TalkCodeFactory_Reset",
+          "cxx_symbol": "_ZN7ProcSpa21TalkCodeFactory_ResetEv",
+          "retail_name": "ProcSpa::TalkCodeFactory_Reset(void)",
+          "address": "0x004DECE4",
+          "size": 112,
+          "reference_assembly": "asm/retail/fn_004DECE4.s"
+        },
+        {
+          "label": "fn_004DEE14",
+          "source_name": "ProcSpa::AddTogetherMyUnitTalk2(void)",
+          "reference_label": "ProcSpa_AddTogetherMyUnitTalk2",
+          "cxx_symbol": "_ZN7ProcSpa22AddTogetherMyUnitTalk2Ev",
+          "retail_name": "ProcSpa::AddTogetherMyUnitTalk2(void)",
+          "address": "0x004DEE14",
+          "size": 116,
+          "reference_assembly": "asm/retail/fn_004DEE14.s"
+        },
+        {
+          "label": "fn_004DEEF8",
+          "source_name": "ProcSpa::Persistent_CameraEvent(void)",
+          "reference_label": "ProcSpa_Persistent_CameraEvent",
+          "cxx_symbol": "_ZN7ProcSpa22Persistent_CameraEventEv",
+          "retail_name": "ProcSpa::Persistent_CameraEvent(void)",
+          "address": "0x004DEEF8",
+          "size": 260,
+          "reference_assembly": "asm/retail/fn_004DEEF8.s"
+        },
+        {
+          "label": "fn_004DEFFC",
+          "source_name": "ProcSpa::SetupEnterCounterScene(void)",
+          "reference_label": "ProcSpa_SetupEnterCounterScene",
+          "cxx_symbol": "_ZN7ProcSpa22SetupEnterCounterSceneEv",
+          "retail_name": "ProcSpa::SetupEnterCounterScene(void)",
+          "address": "0x004DEFFC",
+          "size": 96,
+          "reference_assembly": "asm/retail/fn_004DEFFC.s"
+        },
+        {
+          "label": "fn_004DF0A8",
+          "source_name": "ProcSpa::TickUnitViewerCameraSeq(void)",
+          "reference_label": "ProcSpa_TickUnitViewerCameraSeq",
+          "cxx_symbol": "_ZN7ProcSpa23TickUnitViewerCameraSeqEv",
+          "retail_name": "ProcSpa::TickUnitViewerCameraSeq(void)",
+          "address": "0x004DF0A8",
+          "size": 104,
+          "reference_assembly": "asm/retail/fn_004DF0A8.s"
+        },
+        {
+          "label": "fn_004DF440",
+          "source_name": "ProcSpa::TickUnitViewerCameraSeq_Extra(void)",
+          "reference_label": "ProcSpa_TickUnitViewerCameraSeq_Extra",
+          "cxx_symbol": "_ZN7ProcSpa29TickUnitViewerCameraSeq_ExtraEv",
+          "retail_name": "ProcSpa::TickUnitViewerCameraSeq_Extra(void)",
+          "address": "0x004DF440",
+          "size": 96,
+          "reference_assembly": "asm/retail/fn_004DF440.s"
+        },
         {
           "label": "fn_0056B1D0",
           "source_name": "__sti___15_SpaSequence_cpp",
@@ -56000,8 +57790,8 @@
           "reference_assembly": "asm/retail/fn_0056B1D0.s"
         }
       ],
-      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
-      "function_count": 1
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 24
     },
     {
       "name": "files/Spells",
@@ -63478,10 +65268,20 @@
           "address": "0x00372820",
           "size": 112,
           "reference_assembly": "asm/retail/fn_00372820.s"
+        },
+        {
+          "label": "fn_0017BDAC",
+          "source_name": "GameEffect::GameEffect(void)",
+          "reference_label": "fn_0017BDAC",
+          "cxx_symbol": "_ZN10GameEffectC1Ev",
+          "retail_name": "GameEffect::GameEffect(void)",
+          "address": "0x0017BDAC",
+          "size": 4,
+          "reference_assembly": "asm/retail/fn_0017BDAC.s"
         }
       ],
-      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
-      "function_count": 1
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 2
     },
     {
       "name": "map/ProcSequenceBattleCommon_EffectBeginWait",
@@ -65000,6 +66800,103 @@
       "function_count": 1
     },
     {
+      "name": "map/Target_Data_SetPosition",
+      "slug": "map_Target_Data_SetPosition",
+      "state": "implemented",
+      "source": "src/map/Target_Data_SetPosition.cpp",
+      "headers": [
+        "include/map_Target.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003A2FD0",
+          "source_name": "map::Target::Data::Set",
+          "reference_label": "fn_003A2FD0",
+          "cxx_symbol": "_ZN3map6Target4Data3SetEiiti",
+          "retail_name": "map::Target::Data::Set(int,int,unsigned short,int)",
+          "address": "0x003A2FD0",
+          "size": 132,
+          "reference_assembly": "asm/retail/fn_003A2FD0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "map/Target_Data_SetUnit",
+      "slug": "map_Target_Data_SetUnit",
+      "state": "implemented",
+      "source": "src/map/Target_Data_SetUnit.cpp",
+      "headers": [
+        "include/map_Target.h",
+        "include/Unit.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003A2F2C",
+          "source_name": "map::Target::Data::Set",
+          "reference_label": "fn_003A2F2C",
+          "cxx_symbol": "_ZN3map6Target4Data3SetEP4Unitti",
+          "retail_name": "map::Target::Data::Set(Unit*,unsigned short,int)",
+          "address": "0x003A2F2C",
+          "size": 164,
+          "reference_assembly": "asm/retail/fn_003A2F2C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "map/Target_EnumerateTransform",
+      "slug": "map_Target_EnumerateTransform",
+      "state": "implemented",
+      "source": "src/map/Target_EnumerateTransform.cpp",
+      "headers": [
+        "include/map_Target.h",
+        "include/map_trick_Data.h",
+        "include/map_trick_Enumerator.h",
+        "include/map_Image.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003A223C",
+          "source_name": "map::Target::EnumerateTransform",
+          "reference_label": "fn_003A223C",
+          "cxx_symbol": "_ZN3map6Target18EnumerateTransformEv",
+          "retail_name": "map::Target::EnumerateTransform(void)",
+          "address": "0x003A223C",
+          "size": 240,
+          "reference_assembly": "asm/retail/fn_003A223C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "map/Target_Finalize",
+      "slug": "map_Target_Finalize",
+      "state": "implemented",
+      "source": "src/map/Target_Finalize.cpp",
+      "headers": [
+        "include/map_Target.h",
+        "include/std_nothrow.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003A30B4",
+          "source_name": "map::Target::Finalize",
+          "reference_label": "fn_003A30B4",
+          "cxx_symbol": "_ZN3map6Target8FinalizeEv",
+          "retail_name": "map::Target::Finalize(void)",
+          "address": "0x003A30B4",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_003A30B4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "map/Target_Get",
       "slug": "map_Target_Get",
       "state": "implemented",
@@ -65022,6 +66919,30 @@
       "function_count": 1
     },
     {
+      "name": "map/Target_Reset",
+      "slug": "map_Target_Reset",
+      "state": "implemented",
+      "source": "src/map/Target_Reset.cpp",
+      "headers": [
+        "include/map_Target.h",
+        "include/std_nothrow.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003A3054",
+          "source_name": "map::Target::Reset",
+          "reference_label": "fn_003A3054",
+          "cxx_symbol": "_ZN3map6Target5ResetEv",
+          "retail_name": "map::Target::Reset(void)",
+          "address": "0x003A3054",
+          "size": 96,
+          "reference_assembly": "asm/retail/fn_003A3054.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "map/Target_SetSelectPosition",
       "slug": "map_Target_SetSelectPosition",
       "state": "implemented",
@@ -65041,6 +66962,30 @@
           "reference_assembly": "asm/retail/fn_003A2030.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "map/Target_SetSelectUnit",
+      "slug": "map_Target_SetSelectUnit",
+      "state": "implemented",
+      "source": "src/map/Target_SetSelectUnit.cpp",
+      "headers": [
+        "include/map_Target.h",
+        "include/Unit.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003A0A14",
+          "source_name": "map::Target::SetSelectUnit",
+          "reference_label": "fn_003A0A14",
+          "cxx_symbol": "_ZN3map6Target13SetSelectUnitEPK4Unit",
+          "retail_name": "map::Target::SetSelectUnit(const Unit*)",
+          "address": "0x003A0A14",
+          "size": 68,
+          "reference_assembly": "asm/retail/fn_003A0A14.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -84884,11 +86829,10 @@
       "name": "AssetTallType",
       "slug": "AssetTallType",
       "state": "inventory",
-      "function_count": 4,
+      "function_count": 3,
       "function_labels": [
         "fn_001C6678",
         "fn_001C67D8",
-        "fn_0050A1C0",
         "fn_0050A230"
       ]
     },
@@ -85202,7 +87146,7 @@
       "name": "BattleUnit",
       "slug": "BattleUnit",
       "state": "inventory",
-      "function_count": 93,
+      "function_count": 77,
       "function_labels": [
         "fn_0016C688",
         "fn_0016C6B8",
@@ -85216,7 +87160,6 @@
         "fn_0016CEF4",
         "fn_0016CF68",
         "fn_0016CFEC",
-        "fn_0016D044",
         "fn_0016D060",
         "fn_0016D0E0",
         "fn_0016D14C",
@@ -85227,34 +87170,26 @@
         "fn_0016DC64",
         "fn_0016DEE8",
         "fn_0016E02C",
-        "fn_0016E160",
         "fn_0016E1C4",
         "fn_0016E258",
-        "fn_0016E334",
         "fn_0016E350",
         "fn_0016E3F8",
         "fn_0016E4D8",
         "fn_0016E5E0",
-        "fn_0016E660",
         "fn_0016E6E0",
         "fn_0016E7A4",
         "fn_0016ED30",
-        "fn_0016EEA0",
         "fn_0016EFEC",
         "fn_0016F1C0",
         "fn_0016F284",
-        "fn_0016F464",
         "fn_0016F4C0",
         "fn_0016F594",
         "fn_0016F638",
         "fn_0016F6A0",
         "fn_0016F748",
         "fn_0016F82C",
-        "fn_0016F930",
-        "fn_0016F97C",
         "fn_0016F998",
         "fn_0016FE18",
-        "fn_0016FF50",
         "fn_0016FFBC",
         "fn_001700BC",
         "fn_0017011C",
@@ -85276,12 +87211,7 @@
         "fn_0017213C",
         "fn_00172494",
         "fn_001724A4",
-        "fn_005051C8",
-        "fn_0050520C",
         "fn_005052B8",
-        "fn_0050532C",
-        "fn_00505370",
-        "fn_005053AC",
         "fn_005053E0",
         "fn_00505430",
         "fn_0050554C",
@@ -85290,8 +87220,6 @@
         "fn_00505720",
         "fn_005057C4",
         "fn_005058F4",
-        "fn_00505998",
-        "fn_005059B4",
         "fn_005059F0",
         "fn_00505A40",
         "fn_00505C68",
@@ -87508,10 +89436,9 @@
       "name": "FieldObject",
       "slug": "FieldObject",
       "state": "inventory",
-      "function_count": 30,
+      "function_count": 23,
       "function_labels": [
         "fn_00196D60",
-        "fn_00196F8C",
         "fn_00196FC8",
         "fn_001970BC",
         "fn_001971C8",
@@ -87523,7 +89450,6 @@
         "fn_00197B9C",
         "fn_00197D5C",
         "fn_00198074",
-        "fn_00198474",
         "fn_00198488",
         "fn_001984EC",
         "fn_001985D8",
@@ -87534,12 +89460,7 @@
         "fn_00198D44",
         "fn_00508004",
         "fn_00508170",
-        "fn_0050821C",
-        "fn_00508288",
-        "fn_005082B8",
-        "fn_00508318",
-        "fn_005083A8",
-        "fn_00549808"
+        "fn_005083A8"
       ]
     },
     {
@@ -90925,11 +92846,8 @@
       "name": "MapPose",
       "slug": "MapPose",
       "state": "inventory",
-      "function_count": 5,
+      "function_count": 2,
       "function_labels": [
-        "fn_004DC4EC",
-        "fn_004DC518",
-        "fn_00544828",
         "fn_005448F8",
         "fn_00544964"
       ]
@@ -92429,18 +94347,13 @@
       "name": "ProcJail",
       "slug": "ProcJail",
       "state": "inventory",
-      "function_count": 49,
+      "function_count": 37,
       "function_labels": [
-        "fn_004EE31C",
         "fn_004EE358",
-        "fn_004EE694",
-        "fn_004EE748",
         "fn_004EE780",
         "fn_004EE83C",
-        "fn_004EE944",
         "fn_004EE978",
         "fn_004EE9D0",
-        "fn_004EEA1C",
         "fn_004EEA50",
         "fn_004EEC10",
         "fn_004EECD0",
@@ -92456,26 +94369,19 @@
         "fn_004EF328",
         "fn_004EF450",
         "fn_004EF750",
-        "fn_004EF818",
         "fn_004EF888",
         "fn_004EF8CC",
         "fn_004EFAEC",
         "fn_004EFB68",
-        "fn_004EFD38",
         "fn_004EFD6C",
         "fn_004EFDD0",
-        "fn_004EFF94",
         "fn_004EFFF0",
         "fn_004F01D4",
         "fn_004F0364",
         "fn_004F0544",
         "fn_004F0708",
-        "fn_004F07F8",
-        "fn_004F0854",
-        "fn_004F08B0",
         "fn_004F0908",
         "fn_004F092C",
-        "fn_004F0AEC",
         "fn_004F0B44",
         "fn_004F0C40",
         "fn_004F0E24",
@@ -92731,7 +94637,7 @@
       "name": "ProcMuseum",
       "slug": "ProcMuseum",
       "state": "inventory",
-      "function_count": 30,
+      "function_count": 19,
       "function_labels": [
         "fn_00188CF8",
         "fn_00188E80",
@@ -92740,29 +94646,18 @@
         "fn_001890F8",
         "fn_00189510",
         "fn_00189730",
-        "fn_001897EC",
-        "fn_00189818",
         "fn_001898B4",
-        "fn_00189D0C",
         "fn_00189D84",
-        "fn_0018A238",
-        "fn_0018A270",
         "fn_0018A2A8",
-        "fn_0018A564",
         "fn_0018A5A4",
         "fn_0018A6A8",
         "fn_0018A920",
         "fn_0018AB30",
-        "fn_0018ADCC",
         "fn_0018AE0C",
-        "fn_0018B334",
         "fn_0018B3AC",
         "fn_0018B62C",
         "fn_0018B8A8",
-        "fn_0018BA18",
-        "fn_0018BA64",
-        "fn_0044F2C4",
-        "fn_0044F3C4"
+        "fn_0018BA64"
       ]
     },
     {
@@ -92892,17 +94787,11 @@
       "name": "ProcSpa",
       "slug": "ProcSpa",
       "state": "inventory",
-      "function_count": 55,
+      "function_count": 31,
       "function_labels": [
         "fn_0020B450",
-        "fn_004DC6A0",
-        "fn_004DC738",
         "fn_004DC860",
-        "fn_004DC970",
-        "fn_004DCA10",
         "fn_004DCA70",
-        "fn_004DCAE0",
-        "fn_004DCB44",
         "fn_004DCBD4",
         "fn_004DCEE4",
         "fn_004DD190",
@@ -92911,38 +94800,20 @@
         "fn_004DD6D8",
         "fn_004DD8BC",
         "fn_004DD97C",
-        "fn_004DDAA0",
         "fn_004DDAD4",
         "fn_004DDBF8",
         "fn_004DDE10",
         "fn_004DDFCC",
-        "fn_004DE05C",
-        "fn_004DE074",
         "fn_004DE11C",
         "fn_004DE210",
         "fn_004DE2FC",
-        "fn_004DE368",
-        "fn_004DE3C8",
         "fn_004DE418",
         "fn_004DE54C",
         "fn_004DE640",
-        "fn_004DE708",
         "fn_004DE76C",
-        "fn_004DE848",
-        "fn_004DE8F8",
-        "fn_004DEA34",
-        "fn_004DEA74",
         "fn_004DEAD8",
-        "fn_004DEC64",
-        "fn_004DECE4",
-        "fn_004DEE14",
-        "fn_004DEE88",
-        "fn_004DEEF8",
-        "fn_004DEFFC",
-        "fn_004DF0A8",
         "fn_004DF128",
         "fn_004DF3CC",
-        "fn_004DF440",
         "fn_004DF4A0",
         "fn_004DF4FC",
         "fn_004DF62C",
@@ -97507,7 +99378,7 @@
       "name": "castle",
       "slug": "castle_36e473c8",
       "state": "inventory",
-      "function_count": 2376,
+      "function_count": 2371,
       "function_labels": [
         "fn_00105020",
         "fn_00108960",
@@ -98552,7 +100423,6 @@
         "fn_0047379C",
         "fn_00473958",
         "fn_00473BE4",
-        "fn_00473C6C",
         "fn_00473CE8",
         "fn_00473D7C",
         "fn_00473D8C",
@@ -98586,7 +100456,6 @@
         "fn_00474B90",
         "fn_00474BCC",
         "fn_00474BDC",
-        "fn_00474C38",
         "fn_00474CB4",
         "fn_00474D48",
         "fn_00474D58",
@@ -98595,7 +100464,6 @@
         "fn_00474E28",
         "fn_004750A4",
         "fn_004750F8",
-        "fn_00475128",
         "fn_00475234",
         "fn_004752C8",
         "fn_00475418",
@@ -98607,7 +100475,6 @@
         "fn_004756C8",
         "fn_004759D8",
         "fn_00475A28",
-        "fn_00475A38",
         "fn_00475AB4",
         "fn_00475B48",
         "fn_00475B58",
@@ -98616,7 +100483,6 @@
         "fn_00475C24",
         "fn_00475E84",
         "fn_00475ED8",
-        "fn_00475EE8",
         "fn_00475FCC",
         "fn_00476060",
         "fn_00476080",
@@ -102983,7 +104849,7 @@
       "name": "map",
       "slug": "map_37745ed7",
       "state": "inventory",
-      "function_count": 1474,
+      "function_count": 1468,
       "function_labels": [
         "fn_00176E20",
         "fn_0017AB50",
@@ -104296,7 +106162,6 @@
         "fn_003A0330",
         "fn_003A0508",
         "fn_003A0758",
-        "fn_003A0A14",
         "fn_003A0A58",
         "fn_003A0C48",
         "fn_003A0E08",
@@ -104307,17 +106172,12 @@
         "fn_003A1B88",
         "fn_003A1DCC",
         "fn_003A2044",
-        "fn_003A223C",
         "fn_003A232C",
         "fn_003A2684",
         "fn_003A2880",
         "fn_003A2A54",
         "fn_003A2B74",
         "fn_003A2D48",
-        "fn_003A2F2C",
-        "fn_003A2FD0",
-        "fn_003A3054",
-        "fn_003A30B4",
         "fn_003A30DC",
         "fn_003A3360",
         "fn_003A34B4",
@@ -111343,7 +113203,7 @@
       "name": "runtime",
       "slug": "runtime",
       "state": "inventory",
-      "function_count": 1003,
+      "function_count": 1002,
       "function_labels": [
         "fn_00100048",
         "fn_001002EC",
@@ -111836,7 +113696,6 @@
         "fn_00588D84",
         "fn_0058A048",
         "fn_0058D308",
-        "fn_0058E3D4",
         "fn_0058ED70",
         "fn_0058F004",
         "fn_0058F060",
