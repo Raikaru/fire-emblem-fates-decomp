@@ -29718,6 +29718,15 @@
       "base_path": "build/tu-base/prim_Context_RenderUpper.o"
     },
     {
+      "name": "prim/Context_ReserveVertex",
+      "target_path": "build/tu-targets/prim_Context_ReserveVertex.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/prim_Context_ReserveVertex.o"
+    },
+    {
       "name": "prim/Context_SetColorMode",
       "target_path": "build/tu-targets/prim_Context_SetColorMode.o",
       "metadata": {
@@ -29736,6 +29745,24 @@
       "base_path": "build/tu-base/prim_Context_SetupFixedState.o"
     },
     {
+      "name": "prim/State_CloseVertex",
+      "target_path": "build/tu-targets/prim_State_CloseVertex.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/prim_State_CloseVertex.o"
+    },
+    {
+      "name": "prim/State_ReserveVertex",
+      "target_path": "build/tu-targets/prim_State_ReserveVertex.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/prim_State_ReserveVertex.o"
+    },
+    {
       "name": "prim/State_SortComp",
       "target_path": "build/tu-targets/prim_State_SortComp.o",
       "metadata": {
@@ -29743,6 +29770,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/prim_State_SortComp.o"
+    },
+    {
+      "name": "prim/State_TransferVertex",
+      "target_path": "build/tu-targets/prim_State_TransferVertex.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/prim_State_TransferVertex.o"
     },
     {
       "name": "prim/StereoCallback_OnEnd",

@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 3584,
-  "translation_unit_count": 4467,
+  "implemented_function_count": 3588,
+  "translation_unit_count": 4471,
   "translation_units": [
     {
       "name": "AABB_Add",
@@ -74149,6 +74149,30 @@
       "function_count": 1
     },
     {
+      "name": "prim/Context_ReserveVertex",
+      "slug": "prim_Context_ReserveVertex",
+      "state": "implemented",
+      "source": "src/prim/Context_ReserveVertex.cpp",
+      "headers": [
+        "include/prim_Context.h",
+        "include/prim_State.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00416184",
+          "source_name": "prim::Context::ReserveVertex",
+          "reference_label": "fn_00416184",
+          "cxx_symbol": "_ZN4prim7Context13ReserveVertexEi",
+          "retail_name": "prim::Context::ReserveVertex(int)",
+          "address": "0x00416184",
+          "size": 116,
+          "reference_assembly": "asm/retail/fn_00416184.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include --split_sections",
+      "function_count": 1
+    },
+    {
       "name": "prim/Context_SetColorMode",
       "slug": "prim_Context_SetColorMode",
       "state": "implemented",
@@ -74196,6 +74220,52 @@
       "function_count": 1
     },
     {
+      "name": "prim/State_CloseVertex",
+      "slug": "prim_State_CloseVertex",
+      "state": "implemented",
+      "source": "src/prim/State_CloseVertex.cpp",
+      "headers": [
+        "include/prim_State.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00415890",
+          "source_name": "prim::State::CloseVertex",
+          "reference_label": "fn_00415890",
+          "cxx_symbol": "_ZN4prim5State11CloseVertexEi",
+          "retail_name": "prim::State::CloseVertex(int)",
+          "address": "0x00415890",
+          "size": 44,
+          "reference_assembly": "asm/retail/fn_00415890.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include --split_sections",
+      "function_count": 1
+    },
+    {
+      "name": "prim/State_ReserveVertex",
+      "slug": "prim_State_ReserveVertex",
+      "state": "implemented",
+      "source": "src/prim/State_ReserveVertex.cpp",
+      "headers": [
+        "include/prim_State.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004158BC",
+          "source_name": "prim::State::ReserveVertex",
+          "reference_label": "fn_004158BC",
+          "cxx_symbol": "_ZN4prim5State13ReserveVertexEi",
+          "retail_name": "prim::State::ReserveVertex(int)",
+          "address": "0x004158BC",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_004158BC.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include --split_sections",
+      "function_count": 1
+    },
+    {
       "name": "prim/State_SortComp",
       "slug": "prim_State_SortComp",
       "state": "implemented",
@@ -74215,6 +74285,29 @@
           "reference_assembly": "asm/retail/fn_0011BCC0.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "prim/State_TransferVertex",
+      "slug": "prim_State_TransferVertex",
+      "state": "implemented",
+      "source": "src/prim/State_TransferVertex.cpp",
+      "headers": [
+        "include/prim_State.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004158DC",
+          "source_name": "prim::State::TransferVertex",
+          "reference_label": "fn_004158DC",
+          "cxx_symbol": "_ZN4prim5State14TransferVertexEPS0_",
+          "retail_name": "prim::State::TransferVertex(prim::State*)",
+          "address": "0x004158DC",
+          "size": 72,
+          "reference_assembly": "asm/retail/fn_004158DC.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include --split_sections",
       "function_count": 1
     },
     {
@@ -106982,7 +107075,7 @@
       "name": "prim",
       "slug": "prim",
       "state": "inventory",
-      "function_count": 97,
+      "function_count": 93,
       "function_labels": [
         "fn_00108BE4",
         "fn_00108DF8",
@@ -107031,9 +107124,6 @@
         "fn_00415864",
         "fn_00415878",
         "fn_00415888",
-        "fn_00415890",
-        "fn_004158BC",
-        "fn_004158DC",
         "fn_00415924",
         "fn_004159A4",
         "fn_00415C58",
@@ -107045,7 +107135,6 @@
         "fn_00415F84",
         "fn_00416014",
         "fn_004160DC",
-        "fn_00416184",
         "fn_004161F8",
         "fn_00416284",
         "fn_00416320",

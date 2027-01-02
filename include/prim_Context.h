@@ -17,9 +17,15 @@ struct Context {
     unsigned int unk1C, unk20;      // cleared at the render boundaries
     unsigned char pad24[0x45-0x24];
     bool rendering;
-    unsigned char pad46[0x29e4-0x46];
+    unsigned char pad46[0x24b8-0x46];
+    struct Vertex { unsigned char storage[24]; };
+    Vertex *vertices; // 0x24B8
+    unsigned char pad24bc[0x29e4-0x24bc];
     ShaderObj* shader;              // 0x29e4
 
+    void BeginState();
+    void EndState();
+    Vertex *ReserveVertex(int);
     void SetColorMode(ColorMode::Type);
     void ResetCombiner(void);
     void CleanupFixedState(void);
