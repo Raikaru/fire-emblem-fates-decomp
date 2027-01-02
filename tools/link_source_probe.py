@@ -677,6 +677,7 @@ def export_unwritten_locals(
     unwritten functions.
     """
     copies: dict[Path, Path] = {}
+    commands: list[list[str]] = []
     for _, _, object_path in implemented:
         if object_path in copies:
             continue
@@ -694,7 +695,7 @@ def export_unwritten_locals(
         exported = work_dir / f"{object_path.stem}__exported.o"
         listing = exported.with_suffix(".symbols")
         listing.write_text("\n".join(symbols) + "\n", encoding="utf-8")
-        subprocess.run(
+        commands.append(
             [
                 objcopy,
                 f"--globalize-symbols={listing}",
@@ -710,12 +711,15 @@ def export_unwritten_locals(
                 ),
                 str(object_path),
                 str(exported),
-            ],
-            check=True,
-            capture_output=True,
-            text=True,
+            ]
         )
         copies[object_path] = exported
+
+    def run(command: list[str]) -> None:
+        subprocess.run(command, check=True, capture_output=True, text=True)
+
+    with ThreadPoolExecutor(max_workers=8) as executor:
+        list(executor.map(run, commands))
     return [
         (unit, function, copies[object_path])
         for unit, function, object_path in implemented
@@ -1958,6 +1962,7 @@ def main() -> int:
     work_dir.mkdir(parents=True, exist_ok=True)
     implemented = flatten_template_objects(implemented, work_dir, objdump, objcopy)
     implemented = export_unwritten_locals(implemented, work_dir, objdump, objcopy)
+    preload_listings(objdump, [object_path for _, _, object_path in implemented])
     prepared = prepare_objects(
         implemented, objects, work_dir, assembler, objcopy, objdump, code, layout
     )
