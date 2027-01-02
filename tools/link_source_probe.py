@@ -551,6 +551,14 @@ def export_unwritten_locals(
                 f"--globalize-symbols={listing}",
                 "--remove-section", ".init_array",
                 "--remove-section", ".rel.init_array",
+                # Notes on unused virtual functions; they name type information.
+                "--remove-section", ".arm_vfe_*",
+                "--remove-section", ".rel.arm_vfe_*",
+                *(
+                    f"--strip-unneeded-symbol={symbol}"
+                    for symbol in symbols
+                    if symbol.startswith("_ZTI")
+                ),
                 str(object_path),
                 str(exported),
             ],
@@ -853,7 +861,9 @@ def retail_external_symbol_addresses(
 
     armlink also inlines tiny callees: a call to an empty function becomes a
     nop and a call to one instruction and a return becomes that instruction.
-    `inlined` maps such slots to the callee's address and the instruction.
+    `inlined` maps such slots to the callee's address and the instruction. A
+    callee that retail does not name, such as __cxa_guard_release, is accepted
+    when another call that retail kept leads to an empty function.
     """
     by_name: dict[str, set[int]] = {}
     for address, known in (names or {}).items():
@@ -874,6 +884,17 @@ def retail_external_symbol_addresses(
                 return address
         return None
 
+    def is_empty_function(address: int) -> bool:
+        if retail_word_at(address) == ARM_RETURN:
+            return True
+        # add ip, pc, #1; bx ip; then Thumb code that only returns
+        return (
+            retail_word_at(address) == 0xE28FC001
+            and retail_word_at(address + 4) == 0xE12FFF1C
+            and retail_word_at(address + 8) & 0xFFFF == 0x4770
+        )
+
+    unnamed: list[tuple[int, str]] = []
     entries_by_path: dict[Path, list[tuple[dict[str, Any], dict[str, Any]]]] = {}
     for unit, function, object_path in prepared:
         entries_by_path.setdefault(object_path, []).append((unit, function))
@@ -932,6 +953,8 @@ def retail_external_symbol_addresses(
                             if callee is not None:
                                 inlined[retail_slot] = (callee, retail_instruction)
                                 addresses.setdefault(rel_symbol, callee)
+                            elif retail_instruction == ARM_NOP:
+                                unnamed.append((retail_slot, rel_symbol))
                         continue
                     displacement = retail_instruction & 0x00FFFFFF
                     if displacement & 0x00800000:
@@ -958,6 +981,10 @@ def retail_external_symbol_addresses(
                         f"0x{old:08X} and 0x{address:08X}"
                     )
                 addresses[rel_symbol] = address
+    for slot, name in unnamed:
+        callee = addresses.get(name)
+        if callee is not None and is_empty_function(callee):
+            inlined[slot] = (callee, ARM_NOP)
     for name in sorted(referenced):
         if name not in addresses:
             addresses[name] = scratch_address
