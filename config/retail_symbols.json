@@ -1119,6 +1119,29 @@
           "type": "R_ARM_ABS32"
         }
       }
+    },
+    {
+      "name": "g_GameSkipData",
+      "address": "0x006D8808",
+      "kind": "object",
+      "section": "data",
+      "type": "GameSkip *",
+      "evidence": {
+        "function": "0x001E0B60",
+        "literal_pool": "0x001E0B90"
+      }
+    },
+    {
+      "name": "g_SpaExitSe",
+      "address": "0x00625828",
+      "kind": "object",
+      "section": "ro",
+      "type": "const char[11]",
+      "value": "SE_SPA_OUT",
+      "evidence": {
+        "function": "0x004DD6A8",
+        "literal_pool": "0x004DD6D4"
+      }
     }
   ]
 }

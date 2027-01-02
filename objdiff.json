@@ -9144,6 +9144,42 @@
       "base_path": "build/tu-base/ProcSoundMonitor_GetPosition.o"
     },
     {
+      "name": "ProcSpa_AddDismissClerk1stTalk",
+      "target_path": "build/tu-targets/ProcSpa_AddDismissClerk1stTalk.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcSpa_AddDismissClerk1stTalk.o"
+    },
+    {
+      "name": "ProcSpa_AddDismissClerk2ndTalk",
+      "target_path": "build/tu-targets/ProcSpa_AddDismissClerk2ndTalk.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcSpa_AddDismissClerk2ndTalk.o"
+    },
+    {
+      "name": "ProcSpa_AddDismissClerk3rdTalk",
+      "target_path": "build/tu-targets/ProcSpa_AddDismissClerk3rdTalk.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcSpa_AddDismissClerk3rdTalk.o"
+    },
+    {
+      "name": "ProcSpa_AddExtraGreetingTalk",
+      "target_path": "build/tu-targets/ProcSpa_AddExtraGreetingTalk.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcSpa_AddExtraGreetingTalk.o"
+    },
+    {
       "name": "ProcSpa_AddTogetherClerk1stTalk",
       "target_path": "build/tu-targets/ProcSpa_AddTogetherClerk1stTalk.o",
       "metadata": {
@@ -9171,6 +9207,33 @@
       "base_path": "build/tu-base/ProcSpa_AddTogetherClerk3rdTalk.o"
     },
     {
+      "name": "ProcSpa_AddTogetherExtraTalk",
+      "target_path": "build/tu-targets/ProcSpa_AddTogetherExtraTalk.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcSpa_AddTogetherExtraTalk.o"
+    },
+    {
+      "name": "ProcSpa_AddTogetherRelianceSTalk",
+      "target_path": "build/tu-targets/ProcSpa_AddTogetherRelianceSTalk.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcSpa_AddTogetherRelianceSTalk.o"
+    },
+    {
+      "name": "ProcSpa_CutInClerk_Wait",
+      "target_path": "build/tu-targets/ProcSpa_CutInClerk_Wait.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcSpa_CutInClerk_Wait.o"
+    },
+    {
       "name": "ProcSpa_DisableSkip",
       "target_path": "build/tu-targets/ProcSpa_DisableSkip.o",
       "metadata": {
@@ -9189,6 +9252,51 @@
       "base_path": "build/tu-base/ProcSpa_DisableSkipIfNotSkip.o"
     },
     {
+      "name": "ProcSpa_EnableSkip",
+      "target_path": "build/tu-targets/ProcSpa_EnableSkip.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcSpa_EnableSkip.o"
+    },
+    {
+      "name": "ProcSpa_ExitCounterScene",
+      "target_path": "build/tu-targets/ProcSpa_ExitCounterScene.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcSpa_ExitCounterScene.o"
+    },
+    {
+      "name": "ProcSpa_FadeBlackInFastUpper",
+      "target_path": "build/tu-targets/ProcSpa_FadeBlackInFastUpper.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcSpa_FadeBlackInFastUpper.o"
+    },
+    {
+      "name": "ProcSpa_FadeBlackOutFastBoth",
+      "target_path": "build/tu-targets/ProcSpa_FadeBlackOutFastBoth.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcSpa_FadeBlackOutFastBoth.o"
+    },
+    {
+      "name": "ProcSpa_FadeBlackOutFastUpper",
+      "target_path": "build/tu-targets/ProcSpa_FadeBlackOutFastUpper.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcSpa_FadeBlackOutFastUpper.o"
+    },
+    {
       "name": "ProcSpa_InitCounterSeq",
       "target_path": "build/tu-targets/ProcSpa_InitCounterSeq.o",
       "metadata": {
@@ -9196,6 +9304,51 @@
         "complete": false
       },
       "base_path": "build/tu-base/ProcSpa_InitCounterSeq.o"
+    },
+    {
+      "name": "ProcSpa_InitTalkSeq",
+      "target_path": "build/tu-targets/ProcSpa_InitTalkSeq.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcSpa_InitTalkSeq.o"
+    },
+    {
+      "name": "ProcSpa_InitUnitViewerCameraSeq",
+      "target_path": "build/tu-targets/ProcSpa_InitUnitViewerCameraSeq.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcSpa_InitUnitViewerCameraSeq.o"
+    },
+    {
+      "name": "ProcSpa_PlayBathBGM",
+      "target_path": "build/tu-targets/ProcSpa_PlayBathBGM.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcSpa_PlayBathBGM.o"
+    },
+    {
+      "name": "ProcSpa_PlayExitBathSe",
+      "target_path": "build/tu-targets/ProcSpa_PlayExitBathSe.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcSpa_PlayExitBathSe.o"
+    },
+    {
+      "name": "ProcSpa_PlayLastSe",
+      "target_path": "build/tu-targets/ProcSpa_PlayLastSe.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcSpa_PlayLastSe.o"
     },
     {
       "name": "ProcSpa_SetupCounterToBathScene",
@@ -9214,6 +9367,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/ProcSpa_SetupExitCounterScene.o"
+    },
+    {
+      "name": "ProcSpa_StopBgm",
+      "target_path": "build/tu-targets/ProcSpa_StopBgm.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcSpa_StopBgm.o"
     },
     {
       "name": "ProcSpa_SurpriseClerk1stUnit",
@@ -9241,6 +9403,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/ProcSpa_SurpriseClerk3rdUnit.o"
+    },
+    {
+      "name": "ProcSpa_SurpriseMyUnit",
+      "target_path": "build/tu-targets/ProcSpa_SurpriseMyUnit.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcSpa_SurpriseMyUnit.o"
     },
     {
       "name": "ProcSpa_WaitBathing",
