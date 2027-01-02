@@ -19557,6 +19557,15 @@
       "base_path": "build/tu-base/files_Move.o"
     },
     {
+      "name": "files/Movie",
+      "target_path": "build/tu-targets/files_Movie.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_Movie.o"
+    },
+    {
       "name": "files/MovieBGM",
       "target_path": "build/tu-targets/files_MovieBGM.o",
       "metadata": {
@@ -19870,6 +19879,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/files_ProcGameInfo.o"
+    },
+    {
+      "name": "files/ProcJingleFader",
+      "target_path": "build/tu-targets/files_ProcJingleFader.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_ProcJingleFader.o"
     },
     {
       "name": "files/ProcLayout",
