@@ -19458,6 +19458,15 @@
       "base_path": "build/tu-base/files_Museum.o"
     },
     {
+      "name": "files/MuseumSequence",
+      "target_path": "build/tu-targets/files_MuseumSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MuseumSequence.o"
+    },
+    {
       "name": "files/MyRoomData",
       "target_path": "build/tu-targets/files_MyRoomData.o",
       "metadata": {
@@ -19465,6 +19474,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/files_MyRoomData.o"
+    },
+    {
+      "name": "files/MyRoomSequence",
+      "target_path": "build/tu-targets/files_MyRoomSequence.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/files_MyRoomSequence.o"
     },
     {
       "name": "files/MyUnitEdit",

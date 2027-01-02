@@ -156,6 +156,8 @@ struct BasicMenu : ProcInst {
     int GetSelectFromDetail(int scroll, int column, int row) const;
     void SetSelectFromDetail(int scroll, int column, int row, unsigned int key);
     void SetSelectFromPosition(const BasicMenuPosition *position, unsigned int key);
+    using ProcInst::Create;
+    BasicMenu *Create(BasicMenuItem **items);
 
     void Build(void);
     void DarknessStart(void);

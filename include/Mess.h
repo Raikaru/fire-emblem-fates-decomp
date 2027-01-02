@@ -3,6 +3,8 @@
 
 struct Mess {
     static void FileLoad(const char *);
+    static void FileFree(const char *);
+    static bool IsExist(const char *);
     static const wchar_t *Get(const char *) __attribute__((noinline));
 };
 

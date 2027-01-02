@@ -4,6 +4,7 @@
 #include "CutSceneController.h"
 #include "File.h"
 #include "cmvm.h"
+#include "contents_accessors.h"
 
 namespace event {
 struct ErrorLevel { enum Type { }; };
@@ -16,7 +17,6 @@ void BevInitField(void*,const char*);
 void spot(void*,const char*,int,int,int);
 void camdef(void*,const char*,int,int,bool);
 void camkey(void*,int,int,int,int,int,int,int,int,int);
-struct DelayManager { static bool IsActive(void); };
 void IsAnyoneMoving(void);
 void IsCameraMoving(void);
 void BevIsViewer(void);

@@ -1,9 +1,12 @@
 #ifndef FATES_UNITMENUITEM_H
 #define FATES_UNITMENUITEM_H
 
+#include "BasicMenuItem.h"
+
 struct Unit;
 
-struct UnitMenuItem {
+struct UnitMenuItem : BasicMenuItem {
+    UnitMenuItem(void);
     virtual ~UnitMenuItem(void);
 
     unsigned char pad04[0x30];

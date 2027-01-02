@@ -4,11 +4,16 @@
 struct Castle {
     struct Data {
         unsigned char padding;
-        unsigned char type;
+        unsigned char type;              // 0x01
+        unsigned char pad02[0x159 - 2];
+        unsigned char unk159;            // 0x159: how a guest's visit went
     };
 
     unsigned char padding[4];
     const Data *data;
+
+    static Castle *Get(void);
+    Data **GetData(void);
     int NeedSendMessage(void) const __attribute__((noinline,used));
 };
 

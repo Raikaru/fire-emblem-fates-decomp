@@ -74313,7 +74313,8 @@
       "headers": [
         "include/CutSceneController.h",
         "include/File.h",
-        "include/cmvm.h"
+        "include/cmvm.h",
+        "include/contents_accessors.h"
       ],
       "functions": [
         {
@@ -74325,6 +74326,132 @@
           "address": "0x002077D4",
           "size": 7776,
           "reference_assembly": "asm/retail/fn_002077D4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "files/MyRoomSequence",
+      "slug": "files_MyRoomSequence",
+      "state": "implemented",
+      "source": "src/files/MyRoomSequence.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/GameMessage.h",
+        "include/GameSoundArchive.h",
+        "include/StructData.h",
+        "include/CastleSound.h",
+        "include/Fade.h",
+        "include/Mess.h",
+        "include/Proc.h",
+        "include/ProcInst.h",
+        "include/ProcMyRoom.h",
+        "include/UnitPool.h",
+        "include/FaceInstance_decls.h",
+        "include/castle_CastleTalkFactory.h",
+        "include/castle_misc_accessors.h",
+        "include/Random.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0018BADC",
+          "source_name": "ProcMyRoom::SleepBegin(void)",
+          "reference_label": "ProcMyRoom_SleepBegin",
+          "cxx_symbol": "_ZN10ProcMyRoom10SleepBeginEv",
+          "retail_name": "ProcMyRoom::SleepBegin(void)",
+          "address": "0x0018BADC",
+          "size": 128,
+          "reference_assembly": "asm/retail/fn_0018BADC.s"
+        },
+        {
+          "label": "fn_0018C9F0",
+          "source_name": "ProcMyRoom::MarriagePresentBegin(void)",
+          "reference_label": "ProcMyRoom_MarriagePresentBegin",
+          "cxx_symbol": "_ZN10ProcMyRoom20MarriagePresentBeginEv",
+          "retail_name": "ProcMyRoom::MarriagePresentBegin(void)",
+          "address": "0x0018C9F0",
+          "size": 120,
+          "reference_assembly": "asm/retail/fn_0018C9F0.s"
+        },
+        {
+          "label": "fn_0018CB5C",
+          "source_name": "ProcMyRoom::MarriagePresentThanks(void)",
+          "reference_label": "ProcMyRoom_MarriagePresentThanks",
+          "cxx_symbol": "_ZN10ProcMyRoom21MarriagePresentThanksEv",
+          "retail_name": "ProcMyRoom::MarriagePresentThanks(void)",
+          "address": "0x0018CB5C",
+          "size": 164,
+          "reference_assembly": "asm/retail/fn_0018CB5C.s"
+        },
+        {
+          "label": "fn_0018D4D0",
+          "source_name": "ProcMyRoom::SleepEnd(void)",
+          "reference_label": "ProcMyRoom_SleepEnd",
+          "cxx_symbol": "_ZN10ProcMyRoom8SleepEndEv",
+          "retail_name": "ProcMyRoom::SleepEnd(void)",
+          "address": "0x0018D4D0",
+          "size": 264,
+          "reference_assembly": "asm/retail/fn_0018D4D0.s"
+        },
+        {
+          "label": "fn_0018D5D8",
+          "source_name": "ProcMyRoom::SpaBegin(void)",
+          "reference_label": "ProcMyRoom_SpaBegin",
+          "cxx_symbol": "_ZN10ProcMyRoom8SpaBeginEv",
+          "retail_name": "ProcMyRoom::SpaBegin(void)",
+          "address": "0x0018D5D8",
+          "size": 120,
+          "reference_assembly": "asm/retail/fn_0018D5D8.s"
+        },
+        {
+          "label": "fn_00584078",
+          "source_name": "__sti___18_MyRoomSequence_cpp",
+          "reference_label": "__sti___18_MyRoomSequence_cpp",
+          "cxx_symbol": "__sti___18_MyRoomSequence_cpp",
+          "retail_name": "__sti___18_MyRoomSequence_cpp",
+          "address": "0x00584078",
+          "size": 4012,
+          "reference_assembly": "asm/retail/fn_00584078.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "files/MuseumSequence",
+      "slug": "files_MuseumSequence",
+      "state": "implemented",
+      "source": "src/files/MuseumSequence.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/GameSoundArchive.h",
+        "include/StructData.h",
+        "include/CastleSound.h",
+        "include/Fade.h",
+        "include/GameSkipSequenceHelper.h",
+        "include/Movie_class.h",
+        "include/Proc.h",
+        "include/ProcInst.h",
+        "include/ProcMuseum.h",
+        "include/TalkUtil_class.h",
+        "include/std_nothrow.h",
+        "include/BasicMenu.h",
+        "include/BasicMenuItem.h",
+        "include/BasicMenuPosition.h",
+        "include/UnitMenuItem.h",
+        "include/UnitMenu.h",
+        "include/game_graphics_ArrowButton.h",
+        "include/RelianceRecallMenu.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00583308",
+          "source_name": "__sti___18_MuseumSequence_cpp",
+          "reference_label": "__sti___18_MuseumSequence_cpp",
+          "cxx_symbol": "__sti___18_MuseumSequence_cpp",
+          "retail_name": "__sti___18_MuseumSequence_cpp",
+          "address": "0x00583308",
+          "size": 3440,
+          "reference_assembly": "asm/retail/fn_00583308.s"
         }
       ],
       "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
