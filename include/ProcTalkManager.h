@@ -12,7 +12,7 @@ extern void StartSkipImpl(void *, int) __attribute__((noinline));
 struct ProcTalkManager {
     void IsGameSkip(void) __attribute__((noinline));
     unsigned short GetMaxPriority(void) __attribute__((noinline));
-    int IsExist(void) __attribute__((noinline));
+    static int IsExist(void) __attribute__((noinline));
     int IsFading(void) __attribute__((noinline));
     void StartSkip(void) __attribute__((noinline));
 };

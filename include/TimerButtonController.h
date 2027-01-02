@@ -3,7 +3,7 @@
 
 struct TimerButtonController {
     int GetSelected(void);
-    void Disable(void);
+    static void Disable(void);
 };
 
 void SetDisabled(bool disabled);

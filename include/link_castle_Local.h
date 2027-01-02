@@ -11,7 +11,7 @@ struct PiaLocal {
 
 namespace castle {
 struct Local {
-    void StartScan(void);
+    static void StartScan(void);
 };
 }
 }

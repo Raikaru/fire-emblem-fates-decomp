@@ -5,7 +5,7 @@ namespace map {
 
 struct TerrainInfo {
     static TerrainInfo* Get(void);
-    void HideForDesc(void);
+    static void HideForDesc(void);
     void Hide(void);
 
     unsigned int state;      // 0x00
