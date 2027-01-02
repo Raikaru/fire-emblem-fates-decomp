@@ -16,7 +16,7 @@ struct EffectNode {
     unsigned char pad1AC[4];
     float elapsed;                  // 0x1B0
     float emitterRatio;  // 0x1B4
-    unsigned char pad1B8[0x2];
+    unsigned short idleFrames; // +0x1B8
     unsigned short flags;  // 0x1BA
 
     void SetStepFrame(float value);

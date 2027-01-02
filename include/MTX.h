@@ -41,4 +41,9 @@ struct MTX44 {
 }
 }
 
+namespace MTX {
+void SetTranslate(nn::math::MTX34 *, const nn::math::VEC3 &);
+void RotateXYZ(nn::math::MTX34 *, float, float, float);
+}
+
 #endif

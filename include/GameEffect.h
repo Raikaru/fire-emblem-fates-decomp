@@ -5,6 +5,7 @@
 #include "EffectNode.h"
 #include "MTX.h"
 #include "Darkness.h"
+#include "EffectData.h"
 
 struct Color8;
 
@@ -20,15 +21,20 @@ struct GameEffectObject {
     float delay;                  // 0x1E0
     unsigned int status;          // 0x1E4
     unsigned char unk1E8[4];
-    void *data;                   // 0x1EC
+    EffectData *data;                   // 0x1EC
     unsigned char unk1F0[0x25C - 0x1F0];
     nn::math::MTX34 matrix;       // 0x25C
+    void UpdateMatrix();
 };
 
 struct GameEffect {
     GameHandle handle; // 0x00; setters return a copy of this handle
 
     GameEffect(void);
+    GameEffect(const GameHandle &value) : handle(value) {}
+    GameEffect SetTranslate(float,float,float);
+    GameEffect SetScreenPosition(float,float,float);
+    GameEffect SetRotateY(float);
     static GameEffect FindByHandle(const GameHandle &);
     void Delete(void);
     GameEffect SetEternal(bool);

@@ -53387,7 +53387,9 @@
       "slug": "EffectData_HasBBox",
       "state": "implemented",
       "source": "src/EffectData_HasBBox.cpp",
-      "headers": [],
+      "headers": [
+        "include/EffectData.h"
+      ],
       "functions": [
         {
           "label": "fn_00505E48",
@@ -80045,6 +80047,133 @@
           "address": "0x0018052C",
           "size": 112,
           "reference_assembly": "asm/retail/fn_0018052C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "EffectNode_SetIdling",
+      "slug": "EffectNode_SetIdling",
+      "state": "implemented",
+      "source": "src/EffectNode_SetIdling.cpp",
+      "headers": [
+        "include/EffectNode.h",
+        "include/Color8.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001756BC",
+          "source_name": "EffectNode::SetIdling",
+          "reference_label": "fn_001756BC",
+          "cxx_symbol": "_ZN10EffectNode9SetIdlingEi",
+          "retail_name": "EffectNode::SetIdling(int)",
+          "address": "0x001756BC",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_001756BC.s"
+        }
+      ],
+      "flags": "-O2 -Ospace --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "GameEffect_SetRotateY",
+      "slug": "GameEffect_SetRotateY",
+      "state": "implemented",
+      "source": "src/GameEffect_SetRotateY.cpp",
+      "headers": [
+        "include/GameEffect.h",
+        "include/ObjectManager.h",
+        "include/EffectData.h",
+        "include/EffectNode.h",
+        "include/MTX.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0017A8A0",
+          "source_name": "GameEffect::SetRotateY",
+          "reference_label": "fn_0017A8A0",
+          "cxx_symbol": "_ZN10GameEffect10SetRotateYEf",
+          "retail_name": "GameEffect::SetRotateY(float)",
+          "address": "0x0017A8A0",
+          "size": 132,
+          "reference_assembly": "asm/retail/fn_0017A8A0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "GameEffect_SetTranslateXYZ",
+      "slug": "GameEffect_SetTranslateXYZ",
+      "state": "implemented",
+      "source": "src/GameEffect_SetTranslateXYZ.cpp",
+      "headers": [
+        "include/GameEffect.h",
+        "include/ObjectManager.h",
+        "include/EffectData.h",
+        "include/EffectNode.h",
+        "include/MTX.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0017B014",
+          "source_name": "GameEffect::SetTranslate",
+          "reference_label": "fn_0017B014",
+          "cxx_symbol": "_ZN10GameEffect12SetTranslateEfff",
+          "retail_name": "GameEffect::SetTranslate(float,float,float)",
+          "address": "0x0017B014",
+          "size": 88,
+          "reference_assembly": "asm/retail/fn_0017B014.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "GameEffect_SetScreenPosition",
+      "slug": "GameEffect_SetScreenPosition",
+      "state": "implemented",
+      "source": "src/GameEffect_SetScreenPosition.cpp",
+      "headers": [
+        "include/GameEffect.h",
+        "include/ObjectManager.h",
+        "include/EffectData.h",
+        "include/EffectNode.h",
+        "include/MTX.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0017B400",
+          "source_name": "GameEffect::SetScreenPosition",
+          "reference_label": "fn_0017B400",
+          "cxx_symbol": "_ZN10GameEffect17SetScreenPositionEfff",
+          "retail_name": "GameEffect::SetScreenPosition(float,float,float)",
+          "address": "0x0017B400",
+          "size": 164,
+          "reference_assembly": "asm/retail/fn_0017B400.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "GameEffect_IsSeparated",
+      "slug": "GameEffect_IsSeparated",
+      "state": "implemented",
+      "source": "src/GameEffect_IsSeparated.cpp",
+      "headers": [
+        "include/GameEffect.h",
+        "include/ObjectManager.h",
+        "include/EffectData.h",
+        "include/EffectNode.h",
+        "include/MTX.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_005066A4",
+          "source_name": "GameEffect::IsSeparated",
+          "reference_label": "fn_005066A4",
+          "cxx_symbol": "_ZNK10GameEffect11IsSeparatedEv",
+          "retail_name": "GameEffect::IsSeparated(void) const",
+          "address": "0x005066A4",
+          "size": 64,
+          "reference_assembly": "asm/retail/fn_005066A4.s"
         }
       ],
       "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"

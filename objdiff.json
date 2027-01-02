@@ -3897,6 +3897,15 @@
       "base_path": "build/tu-base/EffectNode_SetEmitterRatio.o"
     },
     {
+      "name": "EffectNode_SetIdling",
+      "target_path": "build/tu-targets/EffectNode_SetIdling.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/EffectNode_SetIdling.o"
+    },
+    {
       "name": "EffectNode_SetModelAlpha",
       "target_path": "build/tu-targets/EffectNode_SetModelAlpha.o",
       "metadata": {
@@ -5769,6 +5778,15 @@
       "base_path": "build/tu-base/GameEffect_IsFinished.o"
     },
     {
+      "name": "GameEffect_IsSeparated",
+      "target_path": "build/tu-targets/GameEffect_IsSeparated.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/GameEffect_IsSeparated.o"
+    },
+    {
       "name": "GameEffect_SetColor",
       "target_path": "build/tu-targets/GameEffect_SetColor.o",
       "metadata": {
@@ -5841,6 +5859,24 @@
       "base_path": "build/tu-base/GameEffect_SetPriority.o"
     },
     {
+      "name": "GameEffect_SetRotateY",
+      "target_path": "build/tu-targets/GameEffect_SetRotateY.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/GameEffect_SetRotateY.o"
+    },
+    {
+      "name": "GameEffect_SetScreenPosition",
+      "target_path": "build/tu-targets/GameEffect_SetScreenPosition.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/GameEffect_SetScreenPosition.o"
+    },
+    {
       "name": "GameEffect_SetStatus",
       "target_path": "build/tu-targets/GameEffect_SetStatus.o",
       "metadata": {
@@ -5866,6 +5902,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/GameEffect_SetTimeCh.o"
+    },
+    {
+      "name": "GameEffect_SetTranslateXYZ",
+      "target_path": "build/tu-targets/GameEffect_SetTranslateXYZ.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/GameEffect_SetTranslateXYZ.o"
     },
     {
       "name": "GameFileMenuHandler_IsDecide",
