@@ -4212,6 +4212,24 @@
       "base_path": "build/tu-base/FaceData_GetStandCenterOffset.o"
     },
     {
+      "name": "FaceInstance_ChangeExpression",
+      "target_path": "build/tu-targets/FaceInstance_ChangeExpression.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/FaceInstance_ChangeExpression.o"
+    },
+    {
+      "name": "FaceInstance_ChangeHairStyle",
+      "target_path": "build/tu-targets/FaceInstance_ChangeHairStyle.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/FaceInstance_ChangeHairStyle.o"
+    },
+    {
       "name": "FaceInstance_FadeOut",
       "target_path": "build/tu-targets/FaceInstance_FadeOut.o",
       "metadata": {
@@ -4221,6 +4239,15 @@
       "base_path": "build/tu-base/FaceInstance_FadeOut.o"
     },
     {
+      "name": "FaceInstance_GetMessName",
+      "target_path": "build/tu-targets/FaceInstance_GetMessName.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/FaceInstance_GetMessName.o"
+    },
+    {
       "name": "FaceInstance_GetTextureAccessory1",
       "target_path": "build/tu-targets/FaceInstance_GetTextureAccessory1.o",
       "metadata": {
@@ -4228,6 +4255,24 @@
         "complete": false
       },
       "base_path": "build/tu-base/FaceInstance_GetTextureAccessory1.o"
+    },
+    {
+      "name": "FaceInstance_GetTextureNow",
+      "target_path": "build/tu-targets/FaceInstance_GetTextureNow.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/FaceInstance_GetTextureNow.o"
+    },
+    {
+      "name": "FaceInstance_IsLoadDone",
+      "target_path": "build/tu-targets/FaceInstance_IsLoadDone.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/FaceInstance_IsLoadDone.o"
     },
     {
       "name": "FaceInstance_IsReserveDead",
@@ -4246,6 +4291,42 @@
         "complete": false
       },
       "base_path": "build/tu-base/FaceInstance_ReserveDead.o"
+    },
+    {
+      "name": "FaceInstance_SetDirection",
+      "target_path": "build/tu-targets/FaceInstance_SetDirection.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/FaceInstance_SetDirection.o"
+    },
+    {
+      "name": "FaceInstance_SetExpression",
+      "target_path": "build/tu-targets/FaceInstance_SetExpression.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/FaceInstance_SetExpression.o"
+    },
+    {
+      "name": "FaceInstance_SetExpressionCommon",
+      "target_path": "build/tu-targets/FaceInstance_SetExpressionCommon.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/FaceInstance_SetExpressionCommon.o"
+    },
+    {
+      "name": "FaceInstance_SetExpressionHpNormal",
+      "target_path": "build/tu-targets/FaceInstance_SetExpressionHpNormal.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/FaceInstance_SetExpressionHpNormal.o"
     },
     {
       "name": "FaceInstance_SetExpressionName",

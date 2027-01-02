@@ -10,6 +10,7 @@ struct TexFile : FileBase {
     ~TexFile(void);
 
     void ReadAsync(const char *path, unsigned int flags);
+    bool TryRead(const char *, unsigned int);
     ITexture *GetTexture(int) const;
     unsigned int GetTextureCount(void) const __attribute__((noinline,used));
 };

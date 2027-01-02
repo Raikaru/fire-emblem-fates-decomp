@@ -76677,6 +76677,213 @@
         }
       ],
       "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "FaceInstance_IsLoadDone",
+      "slug": "FaceInstance_IsLoadDone",
+      "state": "implemented",
+      "source": "src/FaceInstance_IsLoadDone.cpp",
+      "headers": [
+        "include/FaceInstance.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001AE688",
+          "source_name": "FaceInstance::IsLoadDone",
+          "reference_label": "fn_001AE688",
+          "cxx_symbol": "_ZN12FaceInstance10IsLoadDoneEv",
+          "retail_name": "FaceInstance::IsLoadDone(void)",
+          "address": "0x001AE688",
+          "size": 168,
+          "reference_assembly": "asm/retail/fn_001AE688.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "FaceInstance_GetMessName",
+      "slug": "FaceInstance_GetMessName",
+      "state": "implemented",
+      "source": "src/FaceInstance_GetMessName.cpp",
+      "headers": [
+        "include/FaceInstance.h",
+        "include/FaceInstance_decls.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001AE8D4",
+          "source_name": "FaceInstance::GetMessName",
+          "reference_label": "fn_001AE8D4",
+          "cxx_symbol": "_ZN12FaceInstance11GetMessNameEv",
+          "retail_name": "FaceInstance::GetMessName(void)",
+          "address": "0x001AE8D4",
+          "size": 44,
+          "reference_assembly": "asm/retail/fn_001AE8D4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "FaceInstance_SetDirection",
+      "slug": "FaceInstance_SetDirection",
+      "state": "implemented",
+      "source": "src/FaceInstance_SetDirection.cpp",
+      "headers": [
+        "include/FaceInstance.h",
+        "include/FaceInstance_decls.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001AEC00",
+          "source_name": "FaceInstance::SetDirection",
+          "reference_label": "fn_001AEC00",
+          "cxx_symbol": "_ZN12FaceInstance12SetDirectionEb",
+          "retail_name": "FaceInstance::SetDirection(bool)",
+          "address": "0x001AEC00",
+          "size": 100,
+          "reference_assembly": "asm/retail/fn_001AEC00.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "FaceInstance_GetTextureNow",
+      "slug": "FaceInstance_GetTextureNow",
+      "state": "implemented",
+      "source": "src/FaceInstance_GetTextureNow.cpp",
+      "headers": [
+        "include/FaceInstance.h",
+        "include/FaceInstance_decls.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001AF040",
+          "source_name": "FaceInstance::GetTextureNow",
+          "reference_label": "fn_001AF040",
+          "cxx_symbol": "_ZN12FaceInstance13GetTextureNowEv",
+          "retail_name": "FaceInstance::GetTextureNow(void)",
+          "address": "0x001AF040",
+          "size": 108,
+          "reference_assembly": "asm/retail/fn_001AF040.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "FaceInstance_SetExpression",
+      "slug": "FaceInstance_SetExpression",
+      "state": "implemented",
+      "source": "src/FaceInstance_SetExpression.cpp",
+      "headers": [
+        "include/FaceInstance.h",
+        "include/FaceInstance_decls.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001AF11C",
+          "source_name": "FaceInstance::SetExpression",
+          "reference_label": "fn_001AF11C",
+          "cxx_symbol": "_ZN12FaceInstance13SetExpressionEPKc",
+          "retail_name": "FaceInstance::SetExpression(const char*)",
+          "address": "0x001AF11C",
+          "size": 72,
+          "reference_assembly": "asm/retail/fn_001AF11C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "FaceInstance_ChangeHairStyle",
+      "slug": "FaceInstance_ChangeHairStyle",
+      "state": "implemented",
+      "source": "src/FaceInstance_ChangeHairStyle.cpp",
+      "headers": [
+        "include/FaceInstance.h",
+        "include/FaceInstance_decls.h",
+        "include/TexFile.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001AF800",
+          "source_name": "FaceInstance::ChangeHairStyle",
+          "reference_label": "fn_001AF800",
+          "cxx_symbol": "_ZN12FaceInstance15ChangeHairStyleEi",
+          "retail_name": "FaceInstance::ChangeHairStyle(int)",
+          "address": "0x001AF800",
+          "size": 176,
+          "reference_assembly": "asm/retail/fn_001AF800.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "FaceInstance_ChangeExpression",
+      "slug": "FaceInstance_ChangeExpression",
+      "state": "implemented",
+      "source": "src/FaceInstance_ChangeExpression.cpp",
+      "headers": [
+        "include/FaceInstance.h",
+        "include/FaceInstance_decls.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001AFA5C",
+          "source_name": "FaceInstance::ChangeExpression",
+          "reference_label": "fn_001AFA5C",
+          "cxx_symbol": "_ZN12FaceInstance16ChangeExpressionEPKcb",
+          "retail_name": "FaceInstance::ChangeExpression(const char*,bool)",
+          "address": "0x001AFA5C",
+          "size": 92,
+          "reference_assembly": "asm/retail/fn_001AFA5C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "FaceInstance_SetExpressionCommon",
+      "slug": "FaceInstance_SetExpressionCommon",
+      "state": "implemented",
+      "source": "src/FaceInstance_SetExpressionCommon.cpp",
+      "headers": [
+        "include/FaceInstance.h",
+        "include/FaceInstance_decls.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001B0454",
+          "source_name": "FaceInstance::SetExpressionCommon",
+          "reference_label": "fn_001B0454",
+          "cxx_symbol": "_ZN12FaceInstance19SetExpressionCommonEPKc",
+          "retail_name": "FaceInstance::SetExpressionCommon(const char*)",
+          "address": "0x001B0454",
+          "size": 304,
+          "reference_assembly": "asm/retail/fn_001B0454.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "FaceInstance_SetExpressionHpNormal",
+      "slug": "FaceInstance_SetExpressionHpNormal",
+      "state": "implemented",
+      "source": "src/FaceInstance_SetExpressionHpNormal.cpp",
+      "headers": [
+        "include/FaceInstance.h",
+        "include/FaceInstance_decls.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001B0A38",
+          "source_name": "FaceInstance::SetExpressionHpNormal",
+          "reference_label": "fn_001B0A38",
+          "cxx_symbol": "_ZN12FaceInstance21SetExpressionHpNormalEv",
+          "retail_name": "FaceInstance::SetExpressionHpNormal(void)",
+          "address": "0x001B0A38",
+          "size": 80,
+          "reference_assembly": "asm/retail/fn_001B0A38.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
     }
   ]
 }
