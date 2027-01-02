@@ -11,6 +11,7 @@ struct Person {
 
     bool IsDownload(void) const;
     bool IsPlayer(void) const;
+    bool IsFemale(void) const;
 
     static Person *Get(const char *pid);
     static Person *Get(unsigned short id);

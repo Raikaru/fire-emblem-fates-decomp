@@ -1,0 +1,8 @@
+#include "ProcMuseum.h"
+#include "FrameManager.h"
+#include "FortuneSequence.h"
+
+void ProcMuseum::CreateNewFortune() {
+    g_FrameManagerState->footer.Hide(66, util::Curve::Type0);
+    FortuneSequence::Create(this, FortuneSequence::New, fortuneMode);
+}

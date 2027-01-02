@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 3736,
-  "translation_unit_count": 4572,
+  "implemented_function_count": 3747,
+  "translation_unit_count": 4583,
   "translation_units": [
     {
       "name": "AABB_Add",
@@ -24712,6 +24712,136 @@
       "function_count": 1
     },
     {
+      "name": "ProcMuseum_CastleSoundPause",
+      "slug": "ProcMuseum_CastleSoundPause",
+      "state": "implemented",
+      "source": "src/ProcMuseum_CastleSoundPause.cpp",
+      "headers": [
+        "include/ProcMuseum.h",
+        "include/CounterScene.h",
+        "include/CastleSound.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0044F2C4",
+          "source_name": "ProcMuseum::CastleSoundPause",
+          "reference_label": "fn_0044F2C4",
+          "cxx_symbol": "_ZN10ProcMuseum16CastleSoundPauseEv",
+          "retail_name": "ProcMuseum::CastleSoundPause(void)",
+          "address": "0x0044F2C4",
+          "size": 8,
+          "reference_assembly": "asm/retail/fn_0044F2C4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcMuseum_CastleSoundResume",
+      "slug": "ProcMuseum_CastleSoundResume",
+      "state": "implemented",
+      "source": "src/ProcMuseum_CastleSoundResume.cpp",
+      "headers": [
+        "include/ProcMuseum.h",
+        "include/CounterScene.h",
+        "include/CastleSound.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0044F3C4",
+          "source_name": "ProcMuseum::CastleSoundResume",
+          "reference_label": "fn_0044F3C4",
+          "cxx_symbol": "_ZN10ProcMuseum17CastleSoundResumeEv",
+          "retail_name": "ProcMuseum::CastleSoundResume(void)",
+          "address": "0x0044F3C4",
+          "size": 8,
+          "reference_assembly": "asm/retail/fn_0044F3C4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcMuseum_CreateMoviePlay",
+      "slug": "ProcMuseum_CreateMoviePlay",
+      "state": "implemented",
+      "source": "src/ProcMuseum_CreateMoviePlay.cpp",
+      "headers": [
+        "include/ProcMuseum.h",
+        "include/CounterScene.h",
+        "include/Movie_class.h",
+        "include/PackageFile.h",
+        "include/UnitPool.h",
+        "include/Person.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00189D0C",
+          "source_name": "ProcMuseum::CreateMoviePlay",
+          "reference_label": "fn_00189D0C",
+          "cxx_symbol": "_ZN10ProcMuseum15CreateMoviePlayEv",
+          "retail_name": "ProcMuseum::CreateMoviePlay(void)",
+          "address": "0x00189D0C",
+          "size": 120,
+          "reference_assembly": "asm/retail/fn_00189D0C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcMuseum_CreateNewFortune",
+      "slug": "ProcMuseum_CreateNewFortune",
+      "state": "implemented",
+      "source": "src/ProcMuseum_CreateNewFortune.cpp",
+      "headers": [
+        "include/ProcMuseum.h",
+        "include/CounterScene.h",
+        "include/FrameManager.h",
+        "include/FortuneSequence.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0018A238",
+          "source_name": "ProcMuseum::CreateNewFortune",
+          "reference_label": "fn_0018A238",
+          "cxx_symbol": "_ZN10ProcMuseum16CreateNewFortuneEv",
+          "retail_name": "ProcMuseum::CreateNewFortune(void)",
+          "address": "0x0018A238",
+          "size": 56,
+          "reference_assembly": "asm/retail/fn_0018A238.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcMuseum_CreateOldFortune",
+      "slug": "ProcMuseum_CreateOldFortune",
+      "state": "implemented",
+      "source": "src/ProcMuseum_CreateOldFortune.cpp",
+      "headers": [
+        "include/ProcMuseum.h",
+        "include/CounterScene.h",
+        "include/FrameManager.h",
+        "include/FortuneSequence.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0018A270",
+          "source_name": "ProcMuseum::CreateOldFortune",
+          "reference_label": "fn_0018A270",
+          "cxx_symbol": "_ZN10ProcMuseum16CreateOldFortuneEv",
+          "retail_name": "ProcMuseum::CreateOldFortune(void)",
+          "address": "0x0018A270",
+          "size": 56,
+          "reference_assembly": "asm/retail/fn_0018A270.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "ProcMuseum_ExitCounterScene",
       "slug": "ProcMuseum_ExitCounterScene",
       "state": "implemented",
@@ -24729,6 +24859,163 @@
           "reference_assembly": "asm/retail/fn_0018A538.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "ProcMuseum_MovieDeathWait",
+      "slug": "ProcMuseum_MovieDeathWait",
+      "state": "implemented",
+      "source": "src/ProcMuseum_MovieDeathWait.cpp",
+      "headers": [
+        "include/ProcMuseum.h",
+        "include/CounterScene.h",
+        "include/Movie_class.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001897EC",
+          "source_name": "ProcMuseum::MovieDeathWait",
+          "reference_label": "fn_001897EC",
+          "cxx_symbol": "_ZN10ProcMuseum14MovieDeathWaitEv",
+          "retail_name": "ProcMuseum::MovieDeathWait(void)",
+          "address": "0x001897EC",
+          "size": 44,
+          "reference_assembly": "asm/retail/fn_001897EC.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcMuseum_MovieWait",
+      "slug": "ProcMuseum_MovieWait",
+      "state": "implemented",
+      "source": "src/ProcMuseum_MovieWait.cpp",
+      "headers": [
+        "include/ProcMuseum.h",
+        "include/CounterScene.h",
+        "include/Movie_class.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0018BA18",
+          "source_name": "ProcMuseum::MovieWait",
+          "reference_label": "fn_0018BA18",
+          "cxx_symbol": "_ZN10ProcMuseum9MovieWaitEv",
+          "retail_name": "ProcMuseum::MovieWait(void)",
+          "address": "0x0018BA18",
+          "size": 76,
+          "reference_assembly": "asm/retail/fn_0018BA18.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcMuseum_Persistent_Movie",
+      "slug": "ProcMuseum_Persistent_Movie",
+      "state": "implemented",
+      "source": "src/ProcMuseum_Persistent_Movie.cpp",
+      "headers": [
+        "include/ProcMuseum.h",
+        "include/CounterScene.h",
+        "include/prim.h",
+        "include/castle_cut_functions.h",
+        "include/game_graphics_Wallpaper_Process.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0018A564",
+          "source_name": "ProcMuseum::Persistent_Movie",
+          "reference_label": "fn_0018A564",
+          "cxx_symbol": "_ZN10ProcMuseum16Persistent_MovieEv",
+          "retail_name": "ProcMuseum::Persistent_Movie(void)",
+          "address": "0x0018A564",
+          "size": 64,
+          "reference_assembly": "asm/retail/fn_0018A564.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcMuseum_ReliancePersistent",
+      "slug": "ProcMuseum_ReliancePersistent",
+      "state": "implemented",
+      "source": "src/ProcMuseum_ReliancePersistent.cpp",
+      "headers": [
+        "include/ProcMuseum.h",
+        "include/CounterScene.h",
+        "include/prim.h",
+        "include/castle_cut_functions.h",
+        "include/game_graphics_Wallpaper_Process.h",
+        "include/GameSkipControl.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0018ADCC",
+          "source_name": "ProcMuseum::ReliancePersistent",
+          "reference_label": "fn_0018ADCC",
+          "cxx_symbol": "_ZN10ProcMuseum18ReliancePersistentEv",
+          "retail_name": "ProcMuseum::ReliancePersistent(void)",
+          "address": "0x0018ADCC",
+          "size": 64,
+          "reference_assembly": "asm/retail/fn_0018ADCC.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcMuseum_SetupEnterCounterScene",
+      "slug": "ProcMuseum_SetupEnterCounterScene",
+      "state": "implemented",
+      "source": "src/ProcMuseum_SetupEnterCounterScene.cpp",
+      "headers": [
+        "include/ProcMuseum.h",
+        "include/CounterScene.h",
+        "include/MuseumScene.h",
+        "include/std_nothrow.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0018B334",
+          "source_name": "ProcMuseum::SetupEnterCounterScene",
+          "reference_label": "fn_0018B334",
+          "cxx_symbol": "_ZN10ProcMuseum22SetupEnterCounterSceneEv",
+          "retail_name": "ProcMuseum::SetupEnterCounterScene(void)",
+          "address": "0x0018B334",
+          "size": 120,
+          "reference_assembly": "asm/retail/fn_0018B334.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "ProcMuseum_SetupShopScene",
+      "slug": "ProcMuseum_SetupShopScene",
+      "state": "implemented",
+      "source": "src/ProcMuseum_SetupShopScene.cpp",
+      "headers": [
+        "include/ProcMuseum.h",
+        "include/CounterScene.h",
+        "include/MuseumScene.h",
+        "include/std_nothrow.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00189818",
+          "source_name": "ProcMuseum::SetupShopScene",
+          "reference_label": "fn_00189818",
+          "cxx_symbol": "_ZN10ProcMuseum14SetupShopSceneEv",
+          "retail_name": "ProcMuseum::SetupShopScene(void)",
+          "address": "0x00189818",
+          "size": 156,
+          "reference_assembly": "asm/retail/fn_00189818.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -91422,7 +91709,7 @@
       "name": "ProcMuseum",
       "slug": "ProcMuseum",
       "state": "inventory",
-      "function_count": 30,
+      "function_count": 19,
       "function_labels": [
         "fn_00188CF8",
         "fn_00188E80",
@@ -91431,29 +91718,18 @@
         "fn_001890F8",
         "fn_00189510",
         "fn_00189730",
-        "fn_001897EC",
-        "fn_00189818",
         "fn_001898B4",
-        "fn_00189D0C",
         "fn_00189D84",
-        "fn_0018A238",
-        "fn_0018A270",
         "fn_0018A2A8",
-        "fn_0018A564",
         "fn_0018A5A4",
         "fn_0018A6A8",
         "fn_0018A920",
         "fn_0018AB30",
-        "fn_0018ADCC",
         "fn_0018AE0C",
-        "fn_0018B334",
         "fn_0018B3AC",
         "fn_0018B62C",
         "fn_0018B8A8",
-        "fn_0018BA18",
-        "fn_0018BA64",
-        "fn_0044F2C4",
-        "fn_0044F3C4"
+        "fn_0018BA64"
       ]
     },
     {

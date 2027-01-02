@@ -9972,6 +9972,51 @@
       "base_path": "build/tu-base/ProcMagicCardShop_SetupExitCounterScene.o"
     },
     {
+      "name": "ProcMuseum_CastleSoundPause",
+      "target_path": "build/tu-targets/ProcMuseum_CastleSoundPause.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcMuseum_CastleSoundPause.o"
+    },
+    {
+      "name": "ProcMuseum_CastleSoundResume",
+      "target_path": "build/tu-targets/ProcMuseum_CastleSoundResume.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcMuseum_CastleSoundResume.o"
+    },
+    {
+      "name": "ProcMuseum_CreateMoviePlay",
+      "target_path": "build/tu-targets/ProcMuseum_CreateMoviePlay.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcMuseum_CreateMoviePlay.o"
+    },
+    {
+      "name": "ProcMuseum_CreateNewFortune",
+      "target_path": "build/tu-targets/ProcMuseum_CreateNewFortune.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcMuseum_CreateNewFortune.o"
+    },
+    {
+      "name": "ProcMuseum_CreateOldFortune",
+      "target_path": "build/tu-targets/ProcMuseum_CreateOldFortune.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcMuseum_CreateOldFortune.o"
+    },
+    {
       "name": "ProcMuseum_ExitCounterScene",
       "target_path": "build/tu-targets/ProcMuseum_ExitCounterScene.o",
       "metadata": {
@@ -9979,6 +10024,60 @@
         "complete": false
       },
       "base_path": "build/tu-base/ProcMuseum_ExitCounterScene.o"
+    },
+    {
+      "name": "ProcMuseum_MovieDeathWait",
+      "target_path": "build/tu-targets/ProcMuseum_MovieDeathWait.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcMuseum_MovieDeathWait.o"
+    },
+    {
+      "name": "ProcMuseum_MovieWait",
+      "target_path": "build/tu-targets/ProcMuseum_MovieWait.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcMuseum_MovieWait.o"
+    },
+    {
+      "name": "ProcMuseum_Persistent_Movie",
+      "target_path": "build/tu-targets/ProcMuseum_Persistent_Movie.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcMuseum_Persistent_Movie.o"
+    },
+    {
+      "name": "ProcMuseum_ReliancePersistent",
+      "target_path": "build/tu-targets/ProcMuseum_ReliancePersistent.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcMuseum_ReliancePersistent.o"
+    },
+    {
+      "name": "ProcMuseum_SetupEnterCounterScene",
+      "target_path": "build/tu-targets/ProcMuseum_SetupEnterCounterScene.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcMuseum_SetupEnterCounterScene.o"
+    },
+    {
+      "name": "ProcMuseum_SetupShopScene",
+      "target_path": "build/tu-targets/ProcMuseum_SetupShopScene.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcMuseum_SetupShopScene.o"
     },
     {
       "name": "ProcMuseum_SoundAllStop",

@@ -14,6 +14,8 @@ enum VillagerType {
 };
 
 namespace cut {
+struct HelpItem;
+void DrawLowerShop(const wchar_t*,const HelpItem*,int);
 
 Unit *GetClerkUnit(int);
 const char *GetMidName(VillagerType);
