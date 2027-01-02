@@ -14,6 +14,8 @@ enum VillagerType {
 };
 
 namespace cut {
+bool InOthersCastle(void);
+void DrawLowerHelp(const wchar_t*);
 
 Unit *GetClerkUnit(int);
 const char *GetMidName(VillagerType);

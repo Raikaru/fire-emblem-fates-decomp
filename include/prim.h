@@ -2,6 +2,10 @@
 #define FATES_PRIM_H
 
 namespace prim {
+void PushState(void);
+void PopState(void);
+void BeginState(void);
+void EndState(void);
 struct Callback {
     static void ResetState(void);
     static void ResetCombiner(void);

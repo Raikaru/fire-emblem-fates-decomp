@@ -1,20 +1,42 @@
 #ifndef FATES_PROC_JAIL_H
 #define FATES_PROC_JAIL_H
 
-#include "ExitCounterScene.h"
+#include "CounterScene.h"
+#include "GameSkipControl.h"
+#include "NextDirectMethods3.h"
+
+struct Unit;
 #include "ProcInst.h"
 
 struct ProcJail : ProcInst {
-    unsigned char pad30[0x7a4 - 0x30];
+    unsigned char pad30[0x23a - 0x30];
+    wchar_t menuHelp[256]; // 0x23A (localized description)
+    unsigned char pad43A[0x724 - 0x43a];
+    Unit *guest;
+    Unit *clerk;
+    unsigned char pad72C[0x7a4 - 0x72c];
     void *leaveMenuArg;                  // 0x7A4: CreateSeqBind argument
     unsigned char pad7A8[0x7ac - 0x7a8];
-    ExitCounterScene *exitCounterScene;  // 0x7AC
-    unsigned char pad7B0[0x854 - 0x7b0];
+    CounterScene *exitCounterScene; // 0x7AC
+    unsigned char pad7B0[0x7c4 - 0x7b0];
+    castle::SimpleStandTalkWindow *clerkTalkWindow;
+    const char *clerkName;
+    unsigned char pad7CC[0x854 - 0x7cc];
     unsigned char scoutMenuState;        // 0x854: cleared by MI_ScoutNo::ACall
+    struct ClerkMessType { enum Value { Intro = 0, Other = 99 }; };
+    void GetClerkMessId(char*, int, ClerkMessType::Value);
+    void DrawLower(bool);
 
     virtual ~ProcJail(void);
     virtual void Persistent(void);
 
+    void JoinTargetPrisoner(void);
+    void RemoveTargetPrisoner(void);
+    void CreatePrisonerScoutMenu(void);
+    void CreatePrisonerReleaseMenu(void);
+    void CreatePrisonerStatusMenu(void);
+    void CreatePrisonerPrevailMenu(bool);
+    void InitPrisonerMenuSeqCommon(bool);
     void InitLeaveMenuSeq(void);
     void SetupExitCounterScene(void);
 

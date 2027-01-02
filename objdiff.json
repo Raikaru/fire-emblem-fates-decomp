@@ -9882,6 +9882,33 @@
       "base_path": "build/tu-base/ProcInst_WaitMSec.o"
     },
     {
+      "name": "ProcJail_ExitCounterScene",
+      "target_path": "build/tu-targets/ProcJail_ExitCounterScene.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcJail_ExitCounterScene.o"
+    },
+    {
+      "name": "ProcJail_GetClerkMessId",
+      "target_path": "build/tu-targets/ProcJail_GetClerkMessId.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcJail_GetClerkMessId.o"
+    },
+    {
+      "name": "ProcJail_InitCounterSeq",
+      "target_path": "build/tu-targets/ProcJail_InitCounterSeq.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcJail_InitCounterSeq.o"
+    },
+    {
       "name": "ProcJail_InitLeaveMenuSeq",
       "target_path": "build/tu-targets/ProcJail_InitLeaveMenuSeq.o",
       "metadata": {
@@ -9889,6 +9916,87 @@
         "complete": false
       },
       "base_path": "build/tu-base/ProcJail_InitLeaveMenuSeq.o"
+    },
+    {
+      "name": "ProcJail_InitPrisonerPrevailMenuSeq",
+      "target_path": "build/tu-targets/ProcJail_InitPrisonerPrevailMenuSeq.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcJail_InitPrisonerPrevailMenuSeq.o"
+    },
+    {
+      "name": "ProcJail_InitPrisonerPrevailMenuSeq_Back",
+      "target_path": "build/tu-targets/ProcJail_InitPrisonerPrevailMenuSeq_Back.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcJail_InitPrisonerPrevailMenuSeq_Back.o"
+    },
+    {
+      "name": "ProcJail_InitPrisonerReleaseMenuSeq",
+      "target_path": "build/tu-targets/ProcJail_InitPrisonerReleaseMenuSeq.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcJail_InitPrisonerReleaseMenuSeq.o"
+    },
+    {
+      "name": "ProcJail_InitPrisonerScoutMenuSeq",
+      "target_path": "build/tu-targets/ProcJail_InitPrisonerScoutMenuSeq.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcJail_InitPrisonerScoutMenuSeq.o"
+    },
+    {
+      "name": "ProcJail_InitPrisonerStatusMenuSeq",
+      "target_path": "build/tu-targets/ProcJail_InitPrisonerStatusMenuSeq.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcJail_InitPrisonerStatusMenuSeq.o"
+    },
+    {
+      "name": "ProcJail_Persistent",
+      "target_path": "build/tu-targets/ProcJail_Persistent.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcJail_Persistent.o"
+    },
+    {
+      "name": "ProcJail_Persistent_LeaveMenuSeq",
+      "target_path": "build/tu-targets/ProcJail_Persistent_LeaveMenuSeq.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcJail_Persistent_LeaveMenuSeq.o"
+    },
+    {
+      "name": "ProcJail_Persistent_TopMenuSeq",
+      "target_path": "build/tu-targets/ProcJail_Persistent_TopMenuSeq.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcJail_Persistent_TopMenuSeq.o"
+    },
+    {
+      "name": "ProcJail_ScoutPrisoner2",
+      "target_path": "build/tu-targets/ProcJail_ScoutPrisoner2.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcJail_ScoutPrisoner2.o"
     },
     {
       "name": "ProcJail_SetupExitCounterScene",

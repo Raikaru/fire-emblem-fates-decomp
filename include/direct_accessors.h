@@ -15,6 +15,8 @@ struct HomeButton {
 };
 
 struct Font {
+    static void PushFont(void);
+    static void PopFont(void);
     static int GetCurrent(void) __attribute__((noinline,used));
 };
 

@@ -17811,7 +17811,10 @@
       "source": "src/ProcJail_SetupExitCounterScene.cpp",
       "headers": [
         "include/ProcJail.h",
-        "include/ExitCounterScene.h"
+        "include/CounterScene.h",
+        "include/GameSkipControl.h",
+        "include/GameSkip.h",
+        "include/NextDirectMethods3.h"
       ],
       "functions": [
         {
@@ -52288,7 +52291,11 @@
       "state": "implemented",
       "source": "src/ProcJail_InitLeaveMenuSeq.cpp",
       "headers": [
-        "include/ProcJail.h"
+        "include/ProcJail.h",
+        "include/CounterScene.h",
+        "include/GameSkipControl.h",
+        "include/GameSkip.h",
+        "include/NextDirectMethods3.h"
       ],
       "functions": [
         {
@@ -78761,6 +78768,342 @@
         }
       ],
       "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "ProcJail_Persistent",
+      "slug": "ProcJail_Persistent",
+      "state": "implemented",
+      "source": "src/ProcJail_Persistent.cpp",
+      "headers": [
+        "include/ProcJail.h",
+        "include/CounterScene.h",
+        "include/GameSkipControl.h",
+        "include/GameSkip.h",
+        "include/NextDirectMethods3.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004EE31C",
+          "source_name": "ProcJail::Persistent",
+          "reference_label": "fn_004EE31C",
+          "cxx_symbol": "_ZN8ProcJail10PersistentEv",
+          "retail_name": "ProcJail::Persistent(void)",
+          "address": "0x004EE31C",
+          "size": 60,
+          "reference_assembly": "asm/retail/fn_004EE31C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "ProcJail_GetClerkMessId",
+      "slug": "ProcJail_GetClerkMessId",
+      "state": "implemented",
+      "source": "src/ProcJail_GetClerkMessId.cpp",
+      "headers": [
+        "include/ProcJail.h",
+        "include/CounterScene.h",
+        "include/GameSkipControl.h",
+        "include/GameSkip.h",
+        "include/NextDirectMethods3.h",
+        "include/castle_cut_functions.h",
+        "include/menu_accessors.h",
+        "include/PackageFile.h",
+        "include/Mess.h",
+        "include/Unit.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004EE694",
+          "source_name": "ProcJail::GetClerkMessId",
+          "reference_label": "fn_004EE694",
+          "cxx_symbol": "_ZN8ProcJail14GetClerkMessIdEPciNS_13ClerkMessType5ValueE",
+          "retail_name": "ProcJail::GetClerkMessId(char*,int,ProcJail::ClerkMessType::Value)",
+          "address": "0x004EE694",
+          "size": 180,
+          "reference_assembly": "asm/retail/fn_004EE694.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "ProcJail_InitCounterSeq",
+      "slug": "ProcJail_InitCounterSeq",
+      "state": "implemented",
+      "source": "src/ProcJail_InitCounterSeq.cpp",
+      "headers": [
+        "include/ProcJail.h",
+        "include/CounterScene.h",
+        "include/GameSkipControl.h",
+        "include/GameSkip.h",
+        "include/NextDirectMethods3.h",
+        "include/Mess.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004EE748",
+          "source_name": "ProcJail::InitCounterSeq",
+          "reference_label": "fn_004EE748",
+          "cxx_symbol": "_ZN8ProcJail14InitCounterSeqEv",
+          "retail_name": "ProcJail::InitCounterSeq(void)",
+          "address": "0x004EE748",
+          "size": 56,
+          "reference_assembly": "asm/retail/fn_004EE748.s"
+        }
+      ],
+      "flags": "-O3 -Ospace --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "ProcJail_ScoutPrisoner2",
+      "slug": "ProcJail_ScoutPrisoner2",
+      "state": "implemented",
+      "source": "src/ProcJail_ScoutPrisoner2.cpp",
+      "headers": [
+        "include/ProcJail.h",
+        "include/CounterScene.h",
+        "include/GameSkipControl.h",
+        "include/GameSkip.h",
+        "include/NextDirectMethods3.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004EE944",
+          "source_name": "ProcJail::ScoutPrisoner2",
+          "reference_label": "fn_004EE944",
+          "cxx_symbol": "_ZN8ProcJail14ScoutPrisoner2Ev",
+          "retail_name": "ProcJail::ScoutPrisoner2(void)",
+          "address": "0x004EE944",
+          "size": 52,
+          "reference_assembly": "asm/retail/fn_004EE944.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "ProcJail_ExitCounterScene",
+      "slug": "ProcJail_ExitCounterScene",
+      "state": "implemented",
+      "source": "src/ProcJail_ExitCounterScene.cpp",
+      "headers": [
+        "include/ProcJail.h",
+        "include/CounterScene.h",
+        "include/GameSkipControl.h",
+        "include/GameSkip.h",
+        "include/NextDirectMethods3.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004EEA1C",
+          "source_name": "ProcJail::ExitCounterScene",
+          "reference_label": "fn_004EEA1C",
+          "cxx_symbol": "_ZN8ProcJail16ExitCounterSceneEv",
+          "retail_name": "ProcJail::ExitCounterScene(void)",
+          "address": "0x004EEA1C",
+          "size": 44,
+          "reference_assembly": "asm/retail/fn_004EEA1C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "ProcJail_Persistent_TopMenuSeq",
+      "slug": "ProcJail_Persistent_TopMenuSeq",
+      "state": "implemented",
+      "source": "src/ProcJail_Persistent_TopMenuSeq.cpp",
+      "headers": [
+        "include/ProcJail.h",
+        "include/CounterScene.h",
+        "include/GameSkipControl.h",
+        "include/GameSkip.h",
+        "include/NextDirectMethods3.h",
+        "include/direct_accessors.h",
+        "include/prim.h",
+        "include/Darkness.h",
+        "include/castle_cut_functions.h",
+        "include/Mess.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004EF818",
+          "source_name": "ProcJail::Persistent_TopMenuSeq",
+          "reference_label": "fn_004EF818",
+          "cxx_symbol": "_ZN8ProcJail21Persistent_TopMenuSeqEv",
+          "retail_name": "ProcJail::Persistent_TopMenuSeq(void)",
+          "address": "0x004EF818",
+          "size": 96,
+          "reference_assembly": "asm/retail/fn_004EF818.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "ProcJail_Persistent_LeaveMenuSeq",
+      "slug": "ProcJail_Persistent_LeaveMenuSeq",
+      "state": "implemented",
+      "source": "src/ProcJail_Persistent_LeaveMenuSeq.cpp",
+      "headers": [
+        "include/ProcJail.h",
+        "include/CounterScene.h",
+        "include/GameSkipControl.h",
+        "include/GameSkip.h",
+        "include/NextDirectMethods3.h",
+        "include/direct_accessors.h",
+        "include/prim.h",
+        "include/Darkness.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004EFD38",
+          "source_name": "ProcJail::Persistent_LeaveMenuSeq",
+          "reference_label": "fn_004EFD38",
+          "cxx_symbol": "_ZN8ProcJail23Persistent_LeaveMenuSeqEv",
+          "retail_name": "ProcJail::Persistent_LeaveMenuSeq(void)",
+          "address": "0x004EFD38",
+          "size": 52,
+          "reference_assembly": "asm/retail/fn_004EFD38.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "ProcJail_InitPrisonerScoutMenuSeq",
+      "slug": "ProcJail_InitPrisonerScoutMenuSeq",
+      "state": "implemented",
+      "source": "src/ProcJail_InitPrisonerScoutMenuSeq.cpp",
+      "headers": [
+        "include/ProcJail.h",
+        "include/CounterScene.h",
+        "include/GameSkipControl.h",
+        "include/GameSkip.h",
+        "include/NextDirectMethods3.h",
+        "include/Mess.h",
+        "include/ProcGameInfo.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004EFF94",
+          "source_name": "ProcJail::InitPrisonerScoutMenuSeq",
+          "reference_label": "fn_004EFF94",
+          "cxx_symbol": "_ZN8ProcJail24InitPrisonerScoutMenuSeqEv",
+          "retail_name": "ProcJail::InitPrisonerScoutMenuSeq(void)",
+          "address": "0x004EFF94",
+          "size": 92,
+          "reference_assembly": "asm/retail/fn_004EFF94.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "ProcJail_InitPrisonerStatusMenuSeq",
+      "slug": "ProcJail_InitPrisonerStatusMenuSeq",
+      "state": "implemented",
+      "source": "src/ProcJail_InitPrisonerStatusMenuSeq.cpp",
+      "headers": [
+        "include/ProcJail.h",
+        "include/CounterScene.h",
+        "include/GameSkipControl.h",
+        "include/GameSkip.h",
+        "include/NextDirectMethods3.h",
+        "include/Mess.h",
+        "include/ProcGameInfo.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004F07F8",
+          "source_name": "ProcJail::InitPrisonerStatusMenuSeq",
+          "reference_label": "fn_004F07F8",
+          "cxx_symbol": "_ZN8ProcJail25InitPrisonerStatusMenuSeqEv",
+          "retail_name": "ProcJail::InitPrisonerStatusMenuSeq(void)",
+          "address": "0x004F07F8",
+          "size": 92,
+          "reference_assembly": "asm/retail/fn_004F07F8.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "ProcJail_InitPrisonerPrevailMenuSeq",
+      "slug": "ProcJail_InitPrisonerPrevailMenuSeq",
+      "state": "implemented",
+      "source": "src/ProcJail_InitPrisonerPrevailMenuSeq.cpp",
+      "headers": [
+        "include/ProcJail.h",
+        "include/CounterScene.h",
+        "include/GameSkipControl.h",
+        "include/GameSkip.h",
+        "include/NextDirectMethods3.h",
+        "include/Mess.h",
+        "include/ProcGameInfo.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004F0854",
+          "source_name": "ProcJail::InitPrisonerPrevailMenuSeq",
+          "reference_label": "fn_004F0854",
+          "cxx_symbol": "_ZN8ProcJail26InitPrisonerPrevailMenuSeqEv",
+          "retail_name": "ProcJail::InitPrisonerPrevailMenuSeq(void)",
+          "address": "0x004F0854",
+          "size": 92,
+          "reference_assembly": "asm/retail/fn_004F0854.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "ProcJail_InitPrisonerReleaseMenuSeq",
+      "slug": "ProcJail_InitPrisonerReleaseMenuSeq",
+      "state": "implemented",
+      "source": "src/ProcJail_InitPrisonerReleaseMenuSeq.cpp",
+      "headers": [
+        "include/ProcJail.h",
+        "include/CounterScene.h",
+        "include/GameSkipControl.h",
+        "include/GameSkip.h",
+        "include/NextDirectMethods3.h",
+        "include/Mess.h",
+        "include/ProcGameInfo.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004F08B0",
+          "source_name": "ProcJail::InitPrisonerReleaseMenuSeq",
+          "reference_label": "fn_004F08B0",
+          "cxx_symbol": "_ZN8ProcJail26InitPrisonerReleaseMenuSeqEv",
+          "retail_name": "ProcJail::InitPrisonerReleaseMenuSeq(void)",
+          "address": "0x004F08B0",
+          "size": 88,
+          "reference_assembly": "asm/retail/fn_004F08B0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "ProcJail_InitPrisonerPrevailMenuSeq_Back",
+      "slug": "ProcJail_InitPrisonerPrevailMenuSeq_Back",
+      "state": "implemented",
+      "source": "src/ProcJail_InitPrisonerPrevailMenuSeq_Back.cpp",
+      "headers": [
+        "include/ProcJail.h",
+        "include/CounterScene.h",
+        "include/GameSkipControl.h",
+        "include/GameSkip.h",
+        "include/NextDirectMethods3.h",
+        "include/Mess.h",
+        "include/ProcGameInfo.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004F0AEC",
+          "source_name": "ProcJail::InitPrisonerPrevailMenuSeq_Back",
+          "reference_label": "fn_004F0AEC",
+          "cxx_symbol": "_ZN8ProcJail31InitPrisonerPrevailMenuSeq_BackEv",
+          "retail_name": "ProcJail::InitPrisonerPrevailMenuSeq_Back(void)",
+          "address": "0x004F0AEC",
+          "size": 88,
+          "reference_assembly": "asm/retail/fn_004F0AEC.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
     }
   ]
 }
