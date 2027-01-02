@@ -45,10 +45,10 @@ Compiled with the game's compiler, this gives exactly the same 88 bytes as in th
 | | Functions | |
 |---|---:|---:|
 | In the game | 26,122 | |
-| Written in C++ | **3,881** | 14.9% |
-| Byte-identical once linked | **3,875** | 14.8% |
+| Written in C++ | **3,888** | 14.9% |
+| Byte-identical once linked | **3,882** | 14.9% |
 
-Most of these are short functions. By size they are 494 KB of 5.1 MB, or **9.53%** of the code.
+Most of these are short functions. By size they are 495 KB of 5.1 MB, or **9.55%** of the code.
 
 | Part of the game | Written | Total | |
 |---|---:|---:|---:|
@@ -58,7 +58,7 @@ Most of these are short functions. By size they are 494 KB of 5.1 MB, or **9.53%
 | Online and local link | 111 | 2,007 | 5.5% |
 | Nintendo system libraries | 581 | 7,295 | 8.0% |
 | Live2D | 32 | 383 | 8.4% |
-| Everything else, such as units, AI, menus and battles | 2,540 | 11,187 | 22.7% |
+| Everything else, such as units, AI, menus and battles | 2,547 | 11,187 | 22.8% |
 <!-- progress:end -->
 
 A function counts as byte-identical when it is compiled, linked at its original address and equal to the game's code there. The rest of the written functions still differ somewhere.

@@ -81936,6 +81936,165 @@
         }
       ],
       "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "GameProfile_SetMessage",
+      "slug": "GameProfile_SetMessage",
+      "state": "implemented",
+      "source": "src/GameProfile_SetMessage.cpp",
+      "headers": [
+        "include/GameProfile.h",
+        "include/Mess.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0019AFA0",
+          "source_name": "GameProfile::SetMessage",
+          "reference_label": "fn_0019AFA0",
+          "cxx_symbol": "_ZN11GameProfile10SetMessageEiPKw",
+          "retail_name": "GameProfile::SetMessage(int,const wchar_t*)",
+          "address": "0x0019AFA0",
+          "size": 120,
+          "reference_assembly": "asm/retail/fn_0019AFA0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "GameProfile_GetMessReal",
+      "slug": "GameProfile_GetMessReal",
+      "state": "implemented",
+      "source": "src/GameProfile_GetMessReal.cpp",
+      "headers": [
+        "include/GameProfile.h",
+        "include/Mess.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0019B118",
+          "source_name": "GameProfile::GetMessReal",
+          "reference_label": "fn_0019B118",
+          "cxx_symbol": "_ZN11GameProfile11GetMessRealEib",
+          "retail_name": "GameProfile::GetMessReal(int,bool)",
+          "address": "0x0019B118",
+          "size": 80,
+          "reference_assembly": "asm/retail/fn_0019B118.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "GameProfile_GetMessEpithet",
+      "slug": "GameProfile_GetMessEpithet",
+      "state": "implemented",
+      "source": "src/GameProfile_GetMessEpithet.cpp",
+      "headers": [
+        "include/GameProfile.h",
+        "include/Mess.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0019B188",
+          "source_name": "GameProfile::GetMessEpithet",
+          "reference_label": "fn_0019B188",
+          "cxx_symbol": "_ZN11GameProfile14GetMessEpithetEib",
+          "retail_name": "GameProfile::GetMessEpithet(int,bool)",
+          "address": "0x0019B188",
+          "size": 80,
+          "reference_assembly": "asm/retail/fn_0019B188.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "GameProfile_GetMessHometown",
+      "slug": "GameProfile_GetMessHometown",
+      "state": "implemented",
+      "source": "src/GameProfile_GetMessHometown.cpp",
+      "headers": [
+        "include/GameProfile.h",
+        "include/Mess.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0019B310",
+          "source_name": "GameProfile::GetMessHometown",
+          "reference_label": "fn_0019B310",
+          "cxx_symbol": "_ZN11GameProfile15GetMessHometownEib",
+          "retail_name": "GameProfile::GetMessHometown(int,bool)",
+          "address": "0x0019B310",
+          "size": 80,
+          "reference_assembly": "asm/retail/fn_0019B310.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "GameProfile_GetMessExpression",
+      "slug": "GameProfile_GetMessExpression",
+      "state": "implemented",
+      "source": "src/GameProfile_GetMessExpression.cpp",
+      "headers": [
+        "include/GameProfile.h",
+        "include/Mess.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0019B390",
+          "source_name": "GameProfile::GetMessExpression",
+          "reference_label": "fn_0019B390",
+          "cxx_symbol": "_ZN11GameProfile17GetMessExpressionEi",
+          "retail_name": "GameProfile::GetMessExpression(int)",
+          "address": "0x0019B390",
+          "size": 208,
+          "reference_assembly": "asm/retail/fn_0019B390.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "GameProfile_SetEvaluationVisit",
+      "slug": "GameProfile_SetEvaluationVisit",
+      "state": "implemented",
+      "source": "src/GameProfile_SetEvaluationVisit.cpp",
+      "headers": [
+        "include/GameProfile.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0019B460",
+          "source_name": "GameProfile::SetEvaluationVisit",
+          "reference_label": "fn_0019B460",
+          "cxx_symbol": "_ZN11GameProfile18SetEvaluationVisitEi",
+          "retail_name": "GameProfile::SetEvaluationVisit(int)",
+          "address": "0x0019B460",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_0019B460.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "GameProfile_SetEvaluationBattle",
+      "slug": "GameProfile_SetEvaluationBattle",
+      "state": "implemented",
+      "source": "src/GameProfile_SetEvaluationBattle.cpp",
+      "headers": [
+        "include/GameProfile.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0019B484",
+          "source_name": "GameProfile::SetEvaluationBattle",
+          "reference_label": "fn_0019B484",
+          "cxx_symbol": "_ZN11GameProfile19SetEvaluationBattleEi",
+          "retail_name": "GameProfile::SetEvaluationBattle(int)",
+          "address": "0x0019B484",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_0019B484.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
     }
   ]
 }
