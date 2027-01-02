@@ -1989,6 +1989,15 @@
       "base_path": "build/tu-base/BattleUnit_DeleteClothSimulation.o"
     },
     {
+      "name": "BattleUnit_FindBoneMtxPtr",
+      "target_path": "build/tu-targets/BattleUnit_FindBoneMtxPtr.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/BattleUnit_FindBoneMtxPtr.o"
+    },
+    {
       "name": "BattleUnit_GetDeathLevel",
       "target_path": "build/tu-targets/BattleUnit_GetDeathLevel.o",
       "metadata": {
@@ -2124,6 +2133,15 @@
       "base_path": "build/tu-base/BattleUnit_SetMaterialEyePosition.o"
     },
     {
+      "name": "BattleUnit_SetMaterialHairColor",
+      "target_path": "build/tu-targets/BattleUnit_SetMaterialHairColor.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/BattleUnit_SetMaterialHairColor.o"
+    },
+    {
       "name": "BattleUnit_SetOpMatVisibility",
       "target_path": "build/tu-targets/BattleUnit_SetOpMatVisibility.o",
       "metadata": {
@@ -2142,6 +2160,24 @@
       "base_path": "build/tu-base/BattleUnit_SetTimeSpace.o"
     },
     {
+      "name": "BattleUnit_SetVisible",
+      "target_path": "build/tu-targets/BattleUnit_SetVisible.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/BattleUnit_SetVisible.o"
+    },
+    {
+      "name": "BattleUnit_SetVisibleFromView",
+      "target_path": "build/tu-targets/BattleUnit_SetVisibleFromView.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/BattleUnit_SetVisibleFromView.o"
+    },
+    {
       "name": "BattleUnit_SetWeaponVisibility",
       "target_path": "build/tu-targets/BattleUnit_SetWeaponVisibility.o",
       "metadata": {
@@ -2158,6 +2194,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/BattleUnit_Stabilize.o"
+    },
+    {
+      "name": "BattleUnit_WaitLoading",
+      "target_path": "build/tu-targets/BattleUnit_WaitLoading.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/BattleUnit_WaitLoading.o"
     },
     {
       "name": "BattleUtil_GetCurrentUnitSide",

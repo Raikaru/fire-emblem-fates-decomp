@@ -81936,6 +81936,123 @@
         }
       ],
       "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "BattleUnit_SetVisible",
+      "slug": "BattleUnit_SetVisible",
+      "state": "implemented",
+      "source": "src/BattleUnit_SetVisible.cpp",
+      "headers": [
+        "include/BattleUnit.h",
+        "include/WeaponActor.h",
+        "include/SceneNode.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0016C6E4",
+          "source_name": "BattleUnit::SetVisible",
+          "reference_label": "fn_0016C6E4",
+          "cxx_symbol": "_ZN10BattleUnit10SetVisibleEib",
+          "retail_name": "BattleUnit::SetVisible(int,bool)",
+          "address": "0x0016C6E4",
+          "size": 300,
+          "reference_assembly": "asm/retail/fn_0016C6E4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "BattleUnit_WaitLoading",
+      "slug": "BattleUnit_WaitLoading",
+      "state": "implemented",
+      "source": "src/BattleUnit_WaitLoading.cpp",
+      "headers": [
+        "include/BattleUnit.h",
+        "include/BattleUnitResHolder.h",
+        "include/nn_fnd_TimeSpan.h",
+        "include/nn_os_Thread.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0016CE04",
+          "source_name": "BattleUnit::WaitLoading",
+          "reference_label": "fn_0016CE04",
+          "cxx_symbol": "_ZN10BattleUnit11WaitLoadingEv",
+          "retail_name": "BattleUnit::WaitLoading(void)",
+          "address": "0x0016CE04",
+          "size": 136,
+          "reference_assembly": "asm/retail/fn_0016CE04.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "BattleUnit_FindBoneMtxPtr",
+      "slug": "BattleUnit_FindBoneMtxPtr",
+      "state": "implemented",
+      "source": "src/BattleUnit_FindBoneMtxPtr.cpp",
+      "headers": [
+        "include/BattleUnit.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0016D0E0",
+          "source_name": "BattleUnit::FindBoneMtxPtr",
+          "reference_label": "fn_0016D0E0",
+          "cxx_symbol": "_ZN10BattleUnit14FindBoneMtxPtrEPKc",
+          "retail_name": "BattleUnit::FindBoneMtxPtr(const char*)",
+          "address": "0x0016D0E0",
+          "size": 108,
+          "reference_assembly": "asm/retail/fn_0016D0E0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "BattleUnit_SetVisibleFromView",
+      "slug": "BattleUnit_SetVisibleFromView",
+      "state": "implemented",
+      "source": "src/BattleUnit_SetVisibleFromView.cpp",
+      "headers": [
+        "include/BattleUnit.h",
+        "include/WeaponActor.h",
+        "include/SceneNode.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0016E6E0",
+          "source_name": "BattleUnit::SetVisibleFromView",
+          "reference_label": "fn_0016E6E0",
+          "cxx_symbol": "_ZN10BattleUnit18SetVisibleFromViewEib",
+          "retail_name": "BattleUnit::SetVisibleFromView(int,bool)",
+          "address": "0x0016E6E0",
+          "size": 196,
+          "reference_assembly": "asm/retail/fn_0016E6E0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "BattleUnit_SetMaterialHairColor",
+      "slug": "BattleUnit_SetMaterialHairColor",
+      "state": "implemented",
+      "source": "src/BattleUnit_SetMaterialHairColor.cpp",
+      "headers": [
+        "include/BattleUnit.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0016F638",
+          "source_name": "BattleUnit::SetMaterialHairColor",
+          "reference_label": "fn_0016F638",
+          "cxx_symbol": "_ZN10BattleUnit20SetMaterialHairColorERKN2nw2ut6Color8E",
+          "retail_name": "BattleUnit::SetMaterialHairColor(const nw::ut::Color8&)",
+          "address": "0x0016F638",
+          "size": 104,
+          "reference_assembly": "asm/retail/fn_0016F638.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
     }
   ]
 }
