@@ -76498,6 +76498,29 @@
         }
       ],
       "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "BattleUnitResHolder_PreloadAnims",
+      "slug": "BattleUnitResHolder_PreloadAnims",
+      "state": "implemented",
+      "source": "src/BattleUnitResHolder_PreloadAnims.cpp",
+      "headers": [
+        "include/BattleUnitResHolder.h",
+        "include/BattleUnitResName.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0021378C",
+          "source_name": "BattleUnitResHolder::PreloadAnims",
+          "reference_label": "fn_0021378C",
+          "cxx_symbol": "_ZN19BattleUnitResHolder12PreloadAnimsERK17BattleUnitResName",
+          "retail_name": "BattleUnitResHolder::PreloadAnims(const BattleUnitResName&)",
+          "address": "0x0021378C",
+          "size": 700,
+          "reference_assembly": "asm/retail/fn_0021378C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
     }
   ]
 }
