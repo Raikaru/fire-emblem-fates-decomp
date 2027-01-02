@@ -8,8 +8,10 @@ struct Controller;
 }
 
 namespace nn {
+namespace fnd { struct TimeSpan; }
 namespace os {
 struct Thread {
+    static void SleepImpl(fnd::TimeSpan);
     struct TypeInfo {
         template <typename T>
         static void Destroy(void*) __attribute__((noinline,used));

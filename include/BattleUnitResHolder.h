@@ -5,6 +5,7 @@
 #include "BattleUnitResName.h"
 
 struct BattleUnitResHolder {
+    bool IsLoading(void);
     void PreloadAnims(const BattleUnitResName &);
     void loadanim(const BattleUnitResName &, AnimClip::Type, FilePrior::Level);
 };
