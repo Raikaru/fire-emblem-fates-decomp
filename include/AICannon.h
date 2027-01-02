@@ -10,6 +10,7 @@ struct AICannon {
     unsigned int GetTrick(int index) const __attribute__((noinline,used));
     int GetExclusive(int index) const __attribute__((noinline,used));
     int IsEnable(int index) const __attribute__((noinline,used));
+    void Update(void);
 };
 
 #endif

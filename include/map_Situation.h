@@ -11,7 +11,9 @@ struct Situation {
     unsigned char values[4];  // 0x00
     unsigned int flags;  // 0x04
     unsigned char phase;  // 0x08: Force::Type whose turn it is
-    unsigned char pad09[0xE];
+    unsigned char pad09[3];
+    unsigned short turn;  // 0x0C
+    unsigned char pad0E[9];
     unsigned char exp_disabled;  // 0x17
     unsigned char pad18[0x10];
     unsigned int restTime;  // 0x28

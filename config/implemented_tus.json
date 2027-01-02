@@ -50580,25 +50580,6 @@
       ]
     },
     {
-      "name": "AIThink_IsMoveOver",
-      "slug": "AIThink_IsMoveOver",
-      "state": "implemented",
-      "source": "src/AIThink_IsMoveOver.cpp",
-      "headers": [],
-      "functions": [
-        {
-          "label": "fn_004C8584",
-          "source_name": "AIThink::IsMoveOver(void)",
-          "reference_label": "AIThink_IsMoveOver",
-          "cxx_symbol": "_ZN7AIThink10IsMoveOverEv",
-          "retail_name": "AIThink::IsMoveOver(void)",
-          "address": "0x004C8584",
-          "size": 32,
-          "reference_assembly": "asm/retail/fn_004C8584.s"
-        }
-      ]
-    },
-    {
       "name": "versus/SequenceRuleEdit_IsDecide",
       "slug": "versus_SequenceRuleEdit_IsDecide",
       "state": "implemented",
@@ -50675,25 +50656,6 @@
       ]
     },
     {
-      "name": "AIThink_IsAllowIdleMutation",
-      "slug": "AIThink_IsAllowIdleMutation",
-      "state": "implemented",
-      "source": "src/AIThink_IsAllowIdleMutation.cpp",
-      "headers": [],
-      "functions": [
-        {
-          "label": "fn_004D0AC0",
-          "source_name": "AIThink::IsAllowIdleMutation(void)",
-          "reference_label": "AIThink_IsAllowIdleMutation",
-          "cxx_symbol": "_ZN7AIThink19IsAllowIdleMutationEv",
-          "retail_name": "AIThink::IsAllowIdleMutation(void)",
-          "address": "0x004D0AC0",
-          "size": 28,
-          "reference_assembly": "asm/retail/fn_004D0AC0.s"
-        }
-      ]
-    },
-    {
       "name": "AIThink_IsHealRodPermission",
       "slug": "AIThink_IsHealRodPermission",
       "state": "implemented",
@@ -50749,25 +50711,6 @@
           "address": "0x004D36EC",
           "size": 20,
           "reference_assembly": "asm/retail/fn_004D36EC.s"
-        }
-      ]
-    },
-    {
-      "name": "AIThink_IsClever",
-      "slug": "AIThink_IsClever",
-      "state": "implemented",
-      "source": "src/AIThink_IsClever.cpp",
-      "headers": [],
-      "functions": [
-        {
-          "label": "fn_004D61E4",
-          "source_name": "AIThink::IsClever(void)",
-          "reference_label": "AIThink_IsClever",
-          "cxx_symbol": "_ZN7AIThink8IsCleverEv",
-          "retail_name": "AIThink::IsClever(void)",
-          "address": "0x004D61E4",
-          "size": 32,
-          "reference_assembly": "asm/retail/fn_004D61E4.s"
         }
       ]
     },
@@ -55883,28 +55826,6 @@
           "address": "0x0054F700",
           "size": 308,
           "reference_assembly": "asm/retail/fn_0054F700.s"
-        }
-      ],
-      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
-    },
-    {
-      "name": "files/AIOrder",
-      "slug": "files_AIOrder",
-      "state": "implemented",
-      "source": "src/files/AIOrder.cpp",
-      "headers": [
-        "include/GameColors.h"
-      ],
-      "functions": [
-        {
-          "label": "fn_0054F834",
-          "source_name": "__sti___11_AIOrder_cpp",
-          "reference_label": "files_AIOrder",
-          "cxx_symbol": "__sti___11_AIOrder_cpp",
-          "retail_name": "__sti___11_AIOrder_cpp",
-          "address": "0x0054F834",
-          "size": 308,
-          "reference_assembly": "asm/retail/fn_0054F834.s"
         }
       ],
       "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
@@ -77536,6 +77457,337 @@
           "address": "0x005B6DE0",
           "size": 2096,
           "reference_assembly": "asm/retail/fn_005B6DE0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "files/AIOrder",
+      "slug": "files_AIOrder",
+      "state": "implemented",
+      "source": "src/files/AIOrder.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/AICannon.h",
+        "include/AIOrder.h",
+        "include/AIState.h",
+        "include/AIThink.h",
+        "include/Force.h",
+        "include/GameUserData.h",
+        "include/UnitPool.h",
+        "include/map_Situation.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004C6954",
+          "source_name": "AIOrder::AttackHigh(void)",
+          "reference_label": "AIOrder_AttackHigh",
+          "cxx_symbol": "_ZN7AIOrder10AttackHighEv",
+          "retail_name": "AIOrder::AttackHigh(void)",
+          "address": "0x004C6954",
+          "size": 152,
+          "reference_assembly": "asm/retail/fn_004C6954.s"
+        },
+        {
+          "label": "fn_004C6B34",
+          "source_name": "AIOrder::EntrustHeal(void)",
+          "reference_label": "AIOrder_EntrustHeal",
+          "cxx_symbol": "_ZN7AIOrder11EntrustHealEv",
+          "retail_name": "AIOrder::EntrustHeal(void)",
+          "address": "0x004C6B34",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_004C6B34.s"
+        },
+        {
+          "label": "fn_004C6B58",
+          "source_name": "AIOrder::EntrustMove(void)",
+          "reference_label": "AIOrder_EntrustMove",
+          "cxx_symbol": "_ZN7AIOrder11EntrustMoveEv",
+          "retail_name": "AIOrder::EntrustMove(void)",
+          "address": "0x004C6B58",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_004C6B58.s"
+        },
+        {
+          "label": "fn_004C72C8",
+          "source_name": "AIOrder::AttackMiddle(void)",
+          "reference_label": "AIOrder_AttackMiddle",
+          "cxx_symbol": "_ZN7AIOrder12AttackMiddleEv",
+          "retail_name": "AIOrder::AttackMiddle(void)",
+          "address": "0x004C72C8",
+          "size": 152,
+          "reference_assembly": "asm/retail/fn_004C72C8.s"
+        },
+        {
+          "label": "fn_004C7360",
+          "source_name": "AIOrder::UpdateTarget(void)",
+          "reference_label": "AIOrder_UpdateTarget",
+          "cxx_symbol": "_ZN7AIOrder12UpdateTargetEv",
+          "retail_name": "AIOrder::UpdateTarget(void)",
+          "address": "0x004C7360",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_004C7360.s"
+        },
+        {
+          "label": "fn_004C7388",
+          "source_name": "AIOrder::EntrustAttack(void)",
+          "reference_label": "AIOrder_EntrustAttack",
+          "cxx_symbol": "_ZN7AIOrder13EntrustAttackEv",
+          "retail_name": "AIOrder::EntrustAttack(void)",
+          "address": "0x004C7388",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_004C7388.s"
+        },
+        {
+          "label": "fn_004C752C",
+          "source_name": "AIOrder::AttackCrossfire(void)",
+          "reference_label": "AIOrder_AttackCrossfire",
+          "cxx_symbol": "_ZN7AIOrder15AttackCrossfireEv",
+          "retail_name": "AIOrder::AttackCrossfire(void)",
+          "address": "0x004C752C",
+          "size": 52,
+          "reference_assembly": "asm/retail/fn_004C752C.s"
+        },
+        {
+          "label": "fn_004C7560",
+          "source_name": "AIOrder::AttackLongRange(void)",
+          "reference_label": "AIOrder_AttackLongRange",
+          "cxx_symbol": "_ZN7AIOrder15AttackLongRangeEv",
+          "retail_name": "AIOrder::AttackLongRange(void)",
+          "address": "0x004C7560",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_004C7560.s"
+        },
+        {
+          "label": "fn_004C77F8",
+          "source_name": "AIOrder::AttackInterference(void)",
+          "reference_label": "AIOrder_AttackInterference",
+          "cxx_symbol": "_ZN7AIOrder18AttackInterferenceEv",
+          "retail_name": "AIOrder::AttackInterference(void)",
+          "address": "0x004C77F8",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_004C77F8.s"
+        },
+        {
+          "label": "fn_004C7E6C",
+          "source_name": "AIOrder::Move(void)",
+          "reference_label": "AIOrder_Move",
+          "cxx_symbol": "_ZN7AIOrder4MoveEv",
+          "retail_name": "AIOrder::Move(void)",
+          "address": "0x004C7E6C",
+          "size": 152,
+          "reference_assembly": "asm/retail/fn_004C7E6C.s"
+        },
+        {
+          "label": "fn_004C7F04",
+          "source_name": "AIOrder::Next(void)",
+          "reference_label": "AIOrder_Next",
+          "cxx_symbol": "_ZN7AIOrder4NextEv",
+          "retail_name": "AIOrder::Next(void)",
+          "address": "0x004C7F04",
+          "size": 80,
+          "reference_assembly": "asm/retail/fn_004C7F04.s"
+        },
+        {
+          "label": "fn_004C7FE8",
+          "source_name": "AIOrder::GetUnit(void)",
+          "reference_label": "AIOrder_GetUnit",
+          "cxx_symbol": "_ZN7AIOrder7GetUnitEv",
+          "retail_name": "AIOrder::GetUnit(void)",
+          "address": "0x004C7FE8",
+          "size": 52,
+          "reference_assembly": "asm/retail/fn_004C7FE8.s"
+        },
+        {
+          "label": "fn_004C80FC",
+          "source_name": "AIOrder::AttackLow(void)",
+          "reference_label": "AIOrder_AttackLow",
+          "cxx_symbol": "_ZN7AIOrder9AttackLowEv",
+          "retail_name": "AIOrder::AttackLow(void)",
+          "address": "0x004C80FC",
+          "size": 152,
+          "reference_assembly": "asm/retail/fn_004C80FC.s"
+        },
+        {
+          "label": "fn_0054F834",
+          "source_name": "__sti___11_AIOrder_cpp",
+          "reference_label": "__sti___11_AIOrder_cpp",
+          "cxx_symbol": "__sti___11_AIOrder_cpp",
+          "retail_name": "__sti___11_AIOrder_cpp",
+          "address": "0x0054F834",
+          "size": 308,
+          "reference_assembly": "asm/retail/fn_0054F834.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "AIThink_Core",
+      "slug": "AIThink_Core",
+      "state": "implemented",
+      "source": "src/AIThink_Core.cpp",
+      "headers": [
+        "include/AIThink.h",
+        "include/AIState.h",
+        "include/AIOrder.h",
+        "include/Force.h",
+        "include/GameUserData.h",
+        "include/map_Situation.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004C8544",
+          "source_name": "AIThink::IsMoveOver(Unit*,int,int)",
+          "reference_label": "AIThink_IsMoveOver",
+          "cxx_symbol": "_ZN7AIThink10IsMoveOverEP4Unitii",
+          "retail_name": "AIThink::IsMoveOver(Unit*,int,int)",
+          "address": "0x004C8544",
+          "size": 64,
+          "reference_assembly": "asm/retail/fn_004C8544.s"
+        },
+        {
+          "label": "fn_004C8584",
+          "source_name": "AIThink::IsMoveOver(void)",
+          "reference_label": "AIThink_IsMoveOver",
+          "cxx_symbol": "_ZN7AIThink10IsMoveOverEv",
+          "retail_name": "AIThink::IsMoveOver(void)",
+          "address": "0x004C8584",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_004C8584.s"
+        },
+        {
+          "label": "fn_004C8DCC",
+          "source_name": "AIThink::EntrustMove(void)",
+          "reference_label": "AIThink_EntrustMove",
+          "cxx_symbol": "_ZN7AIThink11EntrustMoveEv",
+          "retail_name": "AIThink::EntrustMove(void)",
+          "address": "0x004C8DCC",
+          "size": 68,
+          "reference_assembly": "asm/retail/fn_004C8DCC.s"
+        },
+        {
+          "label": "fn_004C8EA0",
+          "source_name": "AIThink::UpdateTarget(void)",
+          "reference_label": "AIThink_UpdateTarget",
+          "cxx_symbol": "_ZN7AIThink12UpdateTargetEv",
+          "retail_name": "AIThink::UpdateTarget(void)",
+          "address": "0x004C8EA0",
+          "size": 84,
+          "reference_assembly": "asm/retail/fn_004C8EA0.s"
+        },
+        {
+          "label": "fn_004CAB08",
+          "source_name": "AIThink::ActiveCauseTurn(int,AIValue*,AIValue*)",
+          "reference_label": "AIThink_ActiveCauseTurn",
+          "cxx_symbol": "_ZN7AIThink15ActiveCauseTurnEiP7AIValueS1_",
+          "retail_name": "AIThink::ActiveCauseTurn(int,AIValue*,AIValue*)",
+          "address": "0x004CAB08",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_004CAB08.s"
+        },
+        {
+          "label": "fn_004CC818",
+          "source_name": "AIThink::GetMovePowerSlow(void)",
+          "reference_label": "AIThink_GetMovePowerSlow",
+          "cxx_symbol": "_ZN7AIThink16GetMovePowerSlowEv",
+          "retail_name": "AIThink::GetMovePowerSlow(void)",
+          "address": "0x004CC818",
+          "size": 88,
+          "reference_assembly": "asm/retail/fn_004CC818.s"
+        },
+        {
+          "label": "fn_004D0AC0",
+          "source_name": "AIThink::IsAllowIdleMutation(void)",
+          "reference_label": "AIThink_IsAllowIdleMutation",
+          "cxx_symbol": "_ZN7AIThink19IsAllowIdleMutationEv",
+          "retail_name": "AIThink::IsAllowIdleMutation(void)",
+          "address": "0x004D0AC0",
+          "size": 28,
+          "reference_assembly": "asm/retail/fn_004D0AC0.s"
+        },
+        {
+          "label": "fn_004D61E4",
+          "source_name": "AIThink::IsClever(void)",
+          "reference_label": "AIThink_IsClever",
+          "cxx_symbol": "_ZN7AIThink8IsCleverEv",
+          "retail_name": "AIThink::IsClever(void)",
+          "address": "0x004D61E4",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_004D61E4.s"
+        },
+        {
+          "label": "fn_004D6C34",
+          "source_name": "AIThink::AIThink(void)",
+          "reference_label": "AIThink_AIThink",
+          "cxx_symbol": "_ZN7AIThinkC2Ev",
+          "retail_name": "AIThink::AIThink(void)",
+          "address": "0x004D6C34",
+          "size": 88,
+          "reference_assembly": "asm/retail/fn_004D6C34.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "AIThink_Actions",
+      "slug": "AIThink_Actions",
+      "state": "implemented",
+      "source": "src/AIThink_Actions.cpp",
+      "headers": [
+        "include/AIThink.h",
+        "include/Force.h",
+        "include/map_Mind.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004CA67C",
+          "source_name": "AIThink::ActionAttackLow(int,AIValue*,AIValue*)",
+          "reference_label": "AIThink_ActionAttackLow",
+          "cxx_symbol": "_ZN7AIThink15ActionAttackLowEiP7AIValueS1_",
+          "retail_name": "AIThink::ActionAttackLow(int,AIValue*,AIValue*)",
+          "address": "0x004CA67C",
+          "size": 84,
+          "reference_assembly": "asm/retail/fn_004CA67C.s"
+        },
+        {
+          "label": "fn_004CB2D0",
+          "source_name": "AIThink::ResultCauseTalk(int,AIValue*,AIValue*)",
+          "reference_label": "AIThink_ResultCauseTalk",
+          "cxx_symbol": "_ZN7AIThink15ResultCauseTalkEiP7AIValueS1_",
+          "retail_name": "AIThink::ResultCauseTalk(int,AIValue*,AIValue*)",
+          "address": "0x004CB2D0",
+          "size": 88,
+          "reference_assembly": "asm/retail/fn_004CB2D0.s"
+        },
+        {
+          "label": "fn_004CCFF4",
+          "source_name": "AIThink::ActionHealDefault(int,AIValue*,AIValue*)",
+          "reference_label": "AIThink_ActionHealDefault",
+          "cxx_symbol": "_ZN7AIThink17ActionHealDefaultEiP7AIValueS1_",
+          "retail_name": "AIThink::ActionHealDefault(int,AIValue*,AIValue*)",
+          "address": "0x004CCFF4",
+          "size": 72,
+          "reference_assembly": "asm/retail/fn_004CCFF4.s"
+        },
+        {
+          "label": "fn_004D1C30",
+          "source_name": "AIThink::ActionAttackMiddleLow(int,AIValue*,AIValue*)",
+          "reference_label": "AIThink_ActionAttackMiddleLow",
+          "cxx_symbol": "_ZN7AIThink21ActionAttackMiddleLowEiP7AIValueS1_",
+          "retail_name": "AIThink::ActionAttackMiddleLow(int,AIValue*,AIValue*)",
+          "address": "0x004D1C30",
+          "size": 80,
+          "reference_assembly": "asm/retail/fn_004D1C30.s"
+        },
+        {
+          "label": "fn_004D4054",
+          "source_name": "AIThink::IsHealConditionForEntrust(Unit*)",
+          "reference_label": "AIThink_IsHealConditionForEntrust",
+          "cxx_symbol": "_ZN7AIThink25IsHealConditionForEntrustEP4Unit",
+          "retail_name": "AIThink::IsHealConditionForEntrust(Unit*)",
+          "address": "0x004D4054",
+          "size": 92,
+          "reference_assembly": "asm/retail/fn_004D4054.s"
         }
       ],
       "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"

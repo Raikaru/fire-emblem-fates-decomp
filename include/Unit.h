@@ -140,6 +140,8 @@ struct Unit {
     Person *GetMarrigePerson(void) const;
     const char *GetMarrigePid(void) const;
     int GetMHPImpl(bool, bool, unit::detail::EnhanceDefinition::Type) const;
+    int GetMovePower(bool, unit::detail::EnhanceDefinition::Type) const;
+    int GetEntrustForAI(void) const;
     int GetShowLevel(void) const;
     bool IsDontAttack(const Unit *unit, bool check) const;
     bool IsEquipSkill(short index) const;
