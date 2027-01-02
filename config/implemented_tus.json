@@ -75165,6 +75165,90 @@
           "reference_assembly": "asm/retail/fn_001C5E6C.s"
         }
       ]
+    },
+    {
+      "name": "PVtxUt_SetOffsetUV0",
+      "slug": "PVtxUt_SetOffsetUV0",
+      "state": "implemented",
+      "source": "src/PVtxUt_SetOffsetUV0.cpp",
+      "headers": [
+        "include/PVtxUt.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00449C84",
+          "source_name": "PVtxUt::SetOffsetUV0(PostEffectVertex*,float,float)",
+          "reference_label": "PVtxUt_SetOffsetUV0",
+          "cxx_symbol": "_ZN6PVtxUt12SetOffsetUV0EP16PostEffectVertexff",
+          "retail_name": "PVtxUt::SetOffsetUV0(PostEffectVertex*,float,float)",
+          "address": "0x00449C84",
+          "size": 100,
+          "reference_assembly": "asm/retail/fn_00449C84.s"
+        }
+      ]
+    },
+    {
+      "name": "PVtxUt_SetOffsetUV1",
+      "slug": "PVtxUt_SetOffsetUV1",
+      "state": "implemented",
+      "source": "src/PVtxUt_SetOffsetUV1.cpp",
+      "headers": [
+        "include/PVtxUt.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00449CE8",
+          "source_name": "PVtxUt::SetOffsetUV1(PostEffectVertex*,float,float)",
+          "reference_label": "PVtxUt_SetOffsetUV1",
+          "cxx_symbol": "_ZN6PVtxUt12SetOffsetUV1EP16PostEffectVertexff",
+          "retail_name": "PVtxUt::SetOffsetUV1(PostEffectVertex*,float,float)",
+          "address": "0x00449CE8",
+          "size": 100,
+          "reference_assembly": "asm/retail/fn_00449CE8.s"
+        }
+      ]
+    },
+    {
+      "name": "PVtxUt_SetOffsetUV2",
+      "slug": "PVtxUt_SetOffsetUV2",
+      "state": "implemented",
+      "source": "src/PVtxUt_SetOffsetUV2.cpp",
+      "headers": [
+        "include/PVtxUt.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00449D4C",
+          "source_name": "PVtxUt::SetOffsetUV2(PostEffectVertex*,float,float)",
+          "reference_label": "PVtxUt_SetOffsetUV2",
+          "cxx_symbol": "_ZN6PVtxUt12SetOffsetUV2EP16PostEffectVertexff",
+          "retail_name": "PVtxUt::SetOffsetUV2(PostEffectVertex*,float,float)",
+          "address": "0x00449D4C",
+          "size": 100,
+          "reference_assembly": "asm/retail/fn_00449D4C.s"
+        }
+      ]
+    },
+    {
+      "name": "PVtxUt_SetXYWH",
+      "slug": "PVtxUt_SetXYWH",
+      "state": "implemented",
+      "source": "src/PVtxUt_SetXYWH.cpp",
+      "headers": [
+        "include/PVtxUt.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00449F0C",
+          "source_name": "PVtxUt::SetXYWH(PostEffectVertex*,float,float,float,float)",
+          "reference_label": "PVtxUt_SetXYWH",
+          "cxx_symbol": "_ZN6PVtxUt7SetXYWHEP16PostEffectVertexffff",
+          "retail_name": "PVtxUt::SetXYWH(PostEffectVertex*,float,float,float,float)",
+          "address": "0x00449F0C",
+          "size": 64,
+          "reference_assembly": "asm/retail/fn_00449F0C.s"
+        }
+      ]
     }
   ]
 }
