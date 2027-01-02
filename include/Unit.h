@@ -115,6 +115,14 @@ struct Unit {
     void UpdateCloneHP(void);
 
     void Serialize(Stream *stream) const;
+    void CreateEdit(const unit::Edit *);
+    void UpdateEdit(void);
+    void DeleteChapterReliance(void);
+    void DeleteReliance(void);
+    int GetChapterReliance(const Unit *) const;
+    bool IsReliance(const Unit *) const;
+    bool IsFamilyBrotherSister(const Unit *) const;
+    void CreateChapterReliance(const unsigned char *);
 
     int CanKeyDoor(void) const;
     int GetDoubleMovePower(const Unit *unit) const;

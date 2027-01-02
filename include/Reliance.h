@@ -1,20 +1,22 @@
 #ifndef FATES_RELIANCE_H
 #define FATES_RELIANCE_H
 
-namespace Person {
-unsigned short Get(unsigned short id);
-}
+struct Person;
 
 struct Reliance {
-    unsigned char padding[4];
+    unsigned short personId;  // 0x00
+    unsigned short index;     // 0x02: index into the per-unit relation array
     unsigned char values[4];
-    unsigned char pad08[0xa8];
+    unsigned char ownRecord;  // 0x08: use the current unit rather than its partner
+    unsigned char pad09[0xb0 - 0x09];
     unsigned short person;  // 0xb0
 
     int GetMaxLevel(void) const __attribute__((noinline,used));
     int GetMaxPoint(void) const __attribute__((noinline,used));
     unsigned char GetLevelPoint(int index) const __attribute__((noinline,used));
-    unsigned short GetPerson(void) const __attribute__((noinline,used));
+    Person *GetPerson(void) const __attribute__((noinline,used));
+    static int GetNum(const Person *);
+    static const Reliance *GetFromPerson(const Person *, const Person *);
 };
 
 #endif

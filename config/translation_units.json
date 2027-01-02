@@ -13,8 +13,8 @@
   "function_count": 26122,
   "zero_size_symbol_count": 5,
   "objdiff_function_count": 26117,
-  "implemented_function_count": 3568,
-  "translation_unit_count": 4451,
+  "implemented_function_count": 3573,
+  "translation_unit_count": 4456,
   "translation_units": [
     {
       "name": "AABB_Add",
@@ -25798,14 +25798,15 @@
       "state": "implemented",
       "source": "src/Reliance_GetPerson.cpp",
       "headers": [
-        "include/reliance_Reliance.h"
+        "include/Reliance.h",
+        "include/Person.h"
       ],
       "functions": [
         {
           "label": "fn_005468BC",
-          "source_name": "reliance::Reliance::GetPerson",
+          "source_name": "Reliance::GetPerson",
           "reference_label": "fn_005468BC",
-          "cxx_symbol": "_ZNK8reliance8Reliance9GetPersonEv",
+          "cxx_symbol": "_ZNK8Reliance9GetPersonEv",
           "retail_name": "Reliance::GetPerson(void) const",
           "address": "0x005468BC",
           "size": 8,
@@ -29848,6 +29849,106 @@
       "function_count": 1
     },
     {
+      "name": "Unit_CreateChapterReliance",
+      "slug": "Unit_CreateChapterReliance",
+      "state": "implemented",
+      "source": "src/Unit_CreateChapterReliance.cpp",
+      "headers": [
+        "include/Unit.h",
+        "include/Person.h",
+        "include/std_nothrow.h",
+        "include/unit_Family.h",
+        "include/Reliance.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003D6E8C",
+          "source_name": "Unit::CreateChapterReliance",
+          "reference_label": "fn_003D6E8C",
+          "cxx_symbol": "_ZN4Unit21CreateChapterRelianceEPKh",
+          "retail_name": "Unit::CreateChapterReliance(const unsigned char*)",
+          "address": "0x003D6E8C",
+          "size": 168,
+          "reference_assembly": "asm/retail/fn_003D6E8C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "Unit_CreateEdit",
+      "slug": "Unit_CreateEdit",
+      "state": "implemented",
+      "source": "src/Unit_CreateEdit.cpp",
+      "headers": [
+        "include/Unit.h",
+        "include/unit_Edit.h",
+        "include/std_nothrow.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003D3F74",
+          "source_name": "Unit::CreateEdit",
+          "reference_label": "fn_003D3F74",
+          "cxx_symbol": "_ZN4Unit10CreateEditEPKN4unit4EditE",
+          "retail_name": "Unit::CreateEdit(const unit::Edit*)",
+          "address": "0x003D3F74",
+          "size": 92,
+          "reference_assembly": "asm/retail/fn_003D3F74.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "Unit_DeleteChapterReliance",
+      "slug": "Unit_DeleteChapterReliance",
+      "state": "implemented",
+      "source": "src/Unit_DeleteChapterReliance.cpp",
+      "headers": [
+        "include/Unit.h",
+        "include/unit_Family.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003D6F34",
+          "source_name": "Unit::DeleteChapterReliance",
+          "reference_label": "fn_003D6F34",
+          "cxx_symbol": "_ZN4Unit21DeleteChapterRelianceEv",
+          "retail_name": "Unit::DeleteChapterReliance(void)",
+          "address": "0x003D6F34",
+          "size": 52,
+          "reference_assembly": "asm/retail/fn_003D6F34.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
+      "name": "Unit_DeleteReliance",
+      "slug": "Unit_DeleteReliance",
+      "state": "implemented",
+      "source": "src/Unit_DeleteReliance.cpp",
+      "headers": [
+        "include/Unit.h",
+        "include/std_nothrow.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_003D5F10",
+          "source_name": "Unit::DeleteReliance",
+          "reference_label": "fn_003D5F10",
+          "cxx_symbol": "_ZN4Unit14DeleteRelianceEv",
+          "retail_name": "Unit::DeleteReliance(void)",
+          "address": "0x003D5F10",
+          "size": 40,
+          "reference_assembly": "asm/retail/fn_003D5F10.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
+      "function_count": 1
+    },
+    {
       "name": "Unit_DetachClone",
       "slug": "Unit_DetachClone",
       "state": "implemented",
@@ -29867,6 +29968,32 @@
           "reference_assembly": "asm/retail/fn_003D4DDC.s"
         }
       ],
+      "function_count": 1
+    },
+    {
+      "name": "Unit_GetChapterReliance",
+      "slug": "Unit_GetChapterReliance",
+      "state": "implemented",
+      "source": "src/Unit_GetChapterReliance.cpp",
+      "headers": [
+        "include/Unit.h",
+        "include/Person.h",
+        "include/unit_Family.h",
+        "include/Reliance.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_005305C8",
+          "source_name": "Unit::GetChapterReliance",
+          "reference_label": "fn_005305C8",
+          "cxx_symbol": "_ZNK4Unit18GetChapterRelianceEPKS_",
+          "retail_name": "Unit::GetChapterReliance(const Unit*) const",
+          "address": "0x005305C8",
+          "size": 184,
+          "reference_assembly": "asm/retail/fn_005305C8.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include",
       "function_count": 1
     },
     {
@@ -90473,13 +90600,12 @@
       "name": "Unit",
       "slug": "Unit",
       "state": "inventory",
-      "function_count": 197,
+      "function_count": 192,
       "function_labels": [
         "fn_003D3914",
         "fn_003D3954",
         "fn_003D3DB4",
         "fn_003D3DC8",
-        "fn_003D3F74",
         "fn_003D3FD0",
         "fn_003D40C8",
         "fn_003D43CC",
@@ -90501,7 +90627,6 @@
         "fn_003D5AE0",
         "fn_003D5BB4",
         "fn_003D5E40",
-        "fn_003D5F10",
         "fn_003D5F38",
         "fn_003D5FB0",
         "fn_003D6034",
@@ -90515,8 +90640,6 @@
         "fn_003D6C78",
         "fn_003D6D74",
         "fn_003D6E1C",
-        "fn_003D6E8C",
-        "fn_003D6F34",
         "fn_003D6F68",
         "fn_003D6FB8",
         "fn_003D70E0",
@@ -90605,7 +90728,6 @@
         "fn_0052FB98",
         "fn_0053055C",
         "fn_0053059C",
-        "fn_005305C8",
         "fn_0053068C",
         "fn_005306C4",
         "fn_005307A8",

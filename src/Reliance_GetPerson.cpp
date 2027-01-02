@@ -1,5 +1,6 @@
-#include "reliance_Reliance.h"
+#include "Reliance.h"
+#include "Person.h"
 
-int reliance::Reliance::GetPerson(void) const {
-    return PersonById(personId);
+Person *Reliance::GetPerson(void) const {
+    return Person::Get(personId);
 }
