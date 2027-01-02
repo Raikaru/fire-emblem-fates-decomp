@@ -83746,6 +83746,257 @@
         }
       ],
       "flags": "-O2 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "Chapter_Initialize",
+      "slug": "Chapter_Initialize",
+      "state": "implemented",
+      "source": "src/Chapter_Initialize.cpp",
+      "headers": [
+        "include/Chapter.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004D94AC",
+          "source_name": "Chapter::Initialize",
+          "reference_label": "fn_004D94AC",
+          "cxx_symbol": "_ZN7Chapter10InitializeEPKvi",
+          "retail_name": "Chapter::Initialize(const void*,int)",
+          "address": "0x004D94AC",
+          "size": 16,
+          "reference_assembly": "asm/retail/fn_004D94AC.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "Chapter_SerializePointer",
+      "slug": "Chapter_SerializePointer",
+      "state": "implemented",
+      "source": "src/Chapter_SerializePointer.cpp",
+      "headers": [
+        "include/Chapter.h",
+        "include/Stream.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004D9528",
+          "source_name": "Chapter::SerializePointer",
+          "reference_label": "fn_004D9528",
+          "cxx_symbol": "_ZN7Chapter16SerializePointerEP6StreamPKS_",
+          "retail_name": "Chapter::SerializePointer(Stream*,const Chapter*)",
+          "address": "0x004D9528",
+          "size": 24,
+          "reference_assembly": "asm/retail/fn_004D9528.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "Chapter_DeserializePointer",
+      "slug": "Chapter_DeserializePointer",
+      "state": "implemented",
+      "source": "src/Chapter_DeserializePointer.cpp",
+      "headers": [
+        "include/Chapter.h",
+        "include/Stream.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004D955C",
+          "source_name": "Chapter::DeserializePointer",
+          "reference_label": "fn_004D955C",
+          "cxx_symbol": "_ZN7Chapter18DeserializePointerEP6Stream",
+          "retail_name": "Chapter::DeserializePointer(Stream*)",
+          "address": "0x004D955C",
+          "size": 52,
+          "reference_assembly": "asm/retail/fn_004D955C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "Chapter_Finalize",
+      "slug": "Chapter_Finalize",
+      "state": "implemented",
+      "source": "src/Chapter_Finalize.cpp",
+      "headers": [
+        "include/Chapter.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_004D9604",
+          "source_name": "Chapter::Finalize",
+          "reference_label": "fn_004D9604",
+          "cxx_symbol": "_ZN7Chapter8FinalizeEv",
+          "retail_name": "Chapter::Finalize(void)",
+          "address": "0x004D9604",
+          "size": 36,
+          "reference_assembly": "asm/retail/fn_004D9604.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "Chapter_GetWinRule",
+      "slug": "Chapter_GetWinRule",
+      "state": "implemented",
+      "source": "src/Chapter_GetWinRule.cpp",
+      "headers": [
+        "include/Chapter.h",
+        "include/Mess.h",
+        "include/GameUserData.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00543ED4",
+          "source_name": "Chapter::GetWinRule",
+          "reference_label": "fn_00543ED4",
+          "cxx_symbol": "_ZNK7Chapter10GetWinRuleEbi",
+          "retail_name": "Chapter::GetWinRule(bool,int) const",
+          "address": "0x00543ED4",
+          "size": 736,
+          "reference_assembly": "asm/retail/fn_00543ED4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "Chapter_GetTitleName",
+      "slug": "Chapter_GetTitleName",
+      "state": "implemented",
+      "source": "src/Chapter_GetTitleName.cpp",
+      "headers": [
+        "include/Chapter.h",
+        "include/Mess.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_005441B4",
+          "source_name": "Chapter::GetTitleName",
+          "reference_label": "fn_005441B4",
+          "cxx_symbol": "_ZNK7Chapter12GetTitleNameEv",
+          "retail_name": "Chapter::GetTitleName(void) const",
+          "address": "0x005441B4",
+          "size": 76,
+          "reference_assembly": "asm/retail/fn_005441B4.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "Chapter_GetVersusCid",
+      "slug": "Chapter_GetVersusCid",
+      "state": "implemented",
+      "source": "src/Chapter_GetVersusCid.cpp",
+      "headers": [
+        "include/Chapter.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00544200",
+          "source_name": "Chapter::GetVersusCid",
+          "reference_label": "fn_00544200",
+          "cxx_symbol": "_ZNK7Chapter12GetVersusCidEv",
+          "retail_name": "Chapter::GetVersusCid(void) const",
+          "address": "0x00544200",
+          "size": 52,
+          "reference_assembly": "asm/retail/fn_00544200.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "Chapter_GetEncountCid",
+      "slug": "Chapter_GetEncountCid",
+      "state": "implemented",
+      "source": "src/Chapter_GetEncountCid.cpp",
+      "headers": [
+        "include/Chapter.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00544234",
+          "source_name": "Chapter::GetEncountCid",
+          "reference_label": "fn_00544234",
+          "cxx_symbol": "_ZNK7Chapter13GetEncountCidEv",
+          "retail_name": "Chapter::GetEncountCid(void) const",
+          "address": "0x00544234",
+          "size": 52,
+          "reference_assembly": "asm/retail/fn_00544234.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "Chapter_GetTerrainName",
+      "slug": "Chapter_GetTerrainName",
+      "state": "implemented",
+      "source": "src/Chapter_GetTerrainName.cpp",
+      "headers": [
+        "include/Chapter.h",
+        "include/Mess.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00544274",
+          "source_name": "Chapter::GetTerrainName",
+          "reference_label": "fn_00544274",
+          "cxx_symbol": "_ZNK7Chapter14GetTerrainNameEv",
+          "retail_name": "Chapter::GetTerrainName(void) const",
+          "address": "0x00544274",
+          "size": 80,
+          "reference_assembly": "asm/retail/fn_00544274.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "Chapter_GetTitlePrefix",
+      "slug": "Chapter_GetTitlePrefix",
+      "state": "implemented",
+      "source": "src/Chapter_GetTitlePrefix.cpp",
+      "headers": [
+        "include/Chapter.h",
+        "include/Mess.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_005442D0",
+          "source_name": "Chapter::GetTitlePrefix",
+          "reference_label": "fn_005442D0",
+          "cxx_symbol": "_ZNK7Chapter14GetTitlePrefixEv",
+          "retail_name": "Chapter::GetTitlePrefix(void) const",
+          "address": "0x005442D0",
+          "size": 84,
+          "reference_assembly": "asm/retail/fn_005442D0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "Chapter_GetDragonVeinHelp",
+      "slug": "Chapter_GetDragonVeinHelp",
+      "state": "implemented",
+      "source": "src/Chapter_GetDragonVeinHelp.cpp",
+      "headers": [
+        "include/Chapter.h",
+        "include/Mess.h",
+        "include/GameUserData.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00544324",
+          "source_name": "Chapter::GetDragonVeinHelp",
+          "reference_label": "fn_00544324",
+          "cxx_symbol": "_ZNK7Chapter17GetDragonVeinHelpEv",
+          "retail_name": "Chapter::GetDragonVeinHelp(void) const",
+          "address": "0x00544324",
+          "size": 200,
+          "reference_assembly": "asm/retail/fn_00544324.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
     }
   ]
 }
