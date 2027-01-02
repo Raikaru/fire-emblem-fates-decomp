@@ -4617,6 +4617,24 @@
       "base_path": "build/tu-base/FaceData_GetStandCenterOffset.o"
     },
     {
+      "name": "FaceInstance_ChangeEquipAccessory1",
+      "target_path": "build/tu-targets/FaceInstance_ChangeEquipAccessory1.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/FaceInstance_ChangeEquipAccessory1.o"
+    },
+    {
+      "name": "FaceInstance_ChangeEquipAccessory2",
+      "target_path": "build/tu-targets/FaceInstance_ChangeEquipAccessory2.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/FaceInstance_ChangeEquipAccessory2.o"
+    },
+    {
       "name": "FaceInstance_ChangeExpression",
       "target_path": "build/tu-targets/FaceInstance_ChangeExpression.o",
       "metadata": {
@@ -4633,6 +4651,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/FaceInstance_ChangeHairStyle.o"
+    },
+    {
+      "name": "FaceInstance_FadeIn",
+      "target_path": "build/tu-targets/FaceInstance_FadeIn.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/FaceInstance_FadeIn.o"
     },
     {
       "name": "FaceInstance_FadeOut",
@@ -4660,6 +4687,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/FaceInstance_GetTextureAccessory1.o"
+    },
+    {
+      "name": "FaceInstance_GetTextureHair",
+      "target_path": "build/tu-targets/FaceInstance_GetTextureHair.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/FaceInstance_GetTextureHair.o"
     },
     {
       "name": "FaceInstance_GetTextureNow",

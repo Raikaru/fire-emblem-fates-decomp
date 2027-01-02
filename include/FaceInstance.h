@@ -4,6 +4,10 @@
 #include "TexFile.h"
 
 struct ITexture;
+struct FaceAccessoryData;
+struct FaceAccessoryDataManager {
+    static FaceAccessoryData *GetAccessoryDataByACID(const char *);
+};
 struct FaceData {
     unsigned char unknown00[0x10];
     const char *resource10;
@@ -12,6 +16,8 @@ struct FaceData {
     unsigned char unknown1C[4];
     const char *GetMessName() const;
     void GetHairFilePath(char *, int) const;
+    void GetAccessory1FilePath(char *, FaceAccessoryData *) const;
+    void GetAccessory2FilePath(char *, FaceAccessoryData *) const;
 };
 
 struct FaceInstance {
@@ -27,8 +33,8 @@ struct FaceInstance {
     unsigned char unknown5D[0xBC];
     signed char hairStyle;
     unsigned char unknown11A[2];
-    const void *accessoryData1;
-    const void *accessoryData2;
+    FaceAccessoryData *accessoryData1;
+    FaceAccessoryData *accessoryData2;
     char previousExpressionName[32];
     char expressionName[32];
     signed short expressionFade;
@@ -48,9 +54,13 @@ struct FaceInstance {
     void ChangeExpression(const char *, bool);
     void SetDirection(bool);
     void ChangeHairStyle(int);
+    void ChangeEquipAccessory1(FaceAccessoryData *);
+    void ChangeEquipAccessory2(FaceAccessoryData *);
     void SetExpressionHpNormal();
     void SetExpressionName(const char *) __attribute__((noinline, used));
     ITexture *GetTextureAccessory1(void) __attribute__((noinline, used));
+    void FadeIn(int);
+    ITexture *GetTextureHair();
     void FadeOut(int) __attribute__((noinline, used));
     void SetSweat(bool) __attribute__((noinline, used));
     void ReserveDead(void) __attribute__((noinline, used));
