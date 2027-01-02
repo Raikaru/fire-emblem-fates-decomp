@@ -8,6 +8,7 @@ namespace AIOrder {
 void TurnEnd(void) __attribute__((noinline, used));
 // Retail symbol: AIOrder::TurnEnd(void)
 void TurnEnd(void) {
-    g_ai_order_state->value20 = 5;
+    State *state = g_ai_order_state;
+    state->value20 = 5;
 }
 }

@@ -1,19 +1,11 @@
 #pragma Otime
 #include "ITexture.h"
-#include "TexFormat_Type.h"
 
-int ITexture::GetImageSize(void) const {
-    unsigned int address = reinterpret_cast<unsigned int>(this);
-    if (address == 0 || *reinterpret_cast<void *const *>(
-            reinterpret_cast<const unsigned char *>(address) + 8) == 0)
-        return 0;
-    return ITexture::GetImageSize(
-        *reinterpret_cast<const unsigned short *>(
-            reinterpret_cast<const unsigned char *>(address) + 12),
-        *reinterpret_cast<const unsigned short *>(
-            reinterpret_cast<const unsigned char *>(address) + 14),
-        static_cast<TexFormat::Type>(*reinterpret_cast<const unsigned char *>(
-            reinterpret_cast<const unsigned char *>(address) + 17)),
-        *reinterpret_cast<const unsigned char *>(
-            reinterpret_cast<const unsigned char *>(address) + 21));
+int ITexture::GetImageSize(const ITexture *texture) {
+    if (texture == 0 || texture->data == 0) return 0;
+    int width = texture->width;
+    int height = texture->height;
+    int levels = texture->unk15;
+    TexFormat::Type format = static_cast<TexFormat::Type>(texture->colorFormat);
+    return ITexture::GetImageSize(width, height, format, levels);
 }

@@ -7,5 +7,8 @@ float BattleUnit::GetTimeRate(void) const {
         return 1.0f;
     int kind = *reinterpret_cast<const unsigned char *>(
         reinterpret_cast<const char *>(scene) + 0x15);
-    return SceneSystem::GetDeltaTime(kind) * 0.5f * timeRate;
+    float delta = SceneSystem::GetDeltaTime(kind);
+    float half = 0.5f;
+    float scale = timeRate;
+    return delta * half * scale;
 }

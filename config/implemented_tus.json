@@ -39220,7 +39220,8 @@
           "size": 12,
           "reference_assembly": "asm/retail/fn_0020E9E8.s"
         }
-      ]
+      ],
+      "flags": "-O2 --cpp --arm --cpu MPCore --split_sections"
     },
     {
       "name": "StealthCaptureNode_OnReplace",
@@ -39335,7 +39336,8 @@
           "size": 12,
           "reference_assembly": "asm/retail/fn_0021C1B8.s"
         }
-      ]
+      ],
+      "flags": "-O2 --cpp --arm --cpu MPCore --split_sections"
     },
     {
       "name": "TimerButtonController_Disable",
@@ -40416,13 +40418,16 @@
       "slug": "AIValue_GetPerson",
       "state": "implemented",
       "source": "src/AIValue_GetPerson.cpp",
-      "headers": [],
+      "headers": [
+        "include/AIValue.h",
+        "include/Person.h"
+      ],
       "functions": [
         {
           "label": "fn_0044A6F0",
           "source_name": "AIValue::GetPerson",
           "reference_label": "fn_0044A6F0",
-          "cxx_symbol": "_ZNK2ai7AIValue9GetPersonEv",
+          "cxx_symbol": "_ZNK7AIValue9GetPersonEv",
           "retail_name": "AIValue::GetPerson(void) const",
           "address": "0x0044A6F0",
           "size": 8,
@@ -52127,7 +52132,7 @@
           "label": "fn_004EBBE0",
           "source_name": "ITexture::GetImageSize",
           "reference_label": "fn_004EBBE0",
-          "cxx_symbol": "_ZNK8ITexture12GetImageSizeEv",
+          "cxx_symbol": "_ZN8ITexture12GetImageSizeEPKS_",
           "retail_name": "ITexture::GetImageSize(const ITexture*)",
           "address": "0x004EBBE0",
           "size": 48,

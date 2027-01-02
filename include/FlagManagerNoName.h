@@ -5,8 +5,11 @@ struct Stream;
 
 struct FlagManagerNoName {
     void* vtable;
-    unsigned char* flags;
-    unsigned int count;
+    struct Storage {
+        unsigned char *flags;
+        unsigned int count;
+    };
+    Storage storage; // 0x04..0x0B
 
     void Set(int id);
     void Reset(void);

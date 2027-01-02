@@ -2,6 +2,7 @@
 #define FATES_AIVALUE_H
 
 struct Job;
+struct Person;
 struct Unit;
 
 struct AIValue {
@@ -22,6 +23,7 @@ struct AIValue {
     bool IsSkip(void) const __attribute__((noinline,used));
     bool IsSignal(void) const __attribute__((noinline,used));
     bool IsDefault(void) const __attribute__((noinline,used));
+    Person *GetPerson(void) const __attribute__((noinline,used));
     Job *GetJob(void) const __attribute__((noinline,used));
 };
 

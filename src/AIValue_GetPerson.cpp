@@ -1,8 +1,6 @@
-// Retail symbol: AIValue::GetPerson(void) const
+#include "AIValue.h"
+#include "Person.h"
 
-// Retail symbol: AIValue::GetPerson(void) const
-#include "ai_AIValue.h"
-
-unsigned short ai::AIValue::GetPerson(void) const {
-    return this->jobId;
+Person *AIValue::GetPerson(void) const {
+    return Person::Get(static_cast<unsigned short>(value));
 }
