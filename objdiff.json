@@ -10485,6 +10485,24 @@
       "base_path": "build/tu-base/ProcLilith_SetupExitCounterScene.o"
     },
     {
+      "name": "ProcLive2D_AfterFinishVoiceBegin",
+      "target_path": "build/tu-targets/ProcLive2D_AfterFinishVoiceBegin.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcLive2D_AfterFinishVoiceBegin.o"
+    },
+    {
+      "name": "ProcLive2D_AfterFinishVoiceTick",
+      "target_path": "build/tu-targets/ProcLive2D_AfterFinishVoiceTick.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcLive2D_AfterFinishVoiceTick.o"
+    },
+    {
       "name": "ProcLive2D_AfterFinishVoiceWait",
       "target_path": "build/tu-targets/ProcLive2D_AfterFinishVoiceWait.o",
       "metadata": {
@@ -10492,6 +10510,42 @@
         "complete": false
       },
       "base_path": "build/tu-base/ProcLive2D_AfterFinishVoiceWait.o"
+    },
+    {
+      "name": "ProcLive2D_FinishWait",
+      "target_path": "build/tu-targets/ProcLive2D_FinishWait.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcLive2D_FinishWait.o"
+    },
+    {
+      "name": "ProcLive2D_PrepareMotion_FinishFirstParam",
+      "target_path": "build/tu-targets/ProcLive2D_PrepareMotion_FinishFirstParam.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcLive2D_PrepareMotion_FinishFirstParam.o"
+    },
+    {
+      "name": "ProcLive2D_RelianceTick",
+      "target_path": "build/tu-targets/ProcLive2D_RelianceTick.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcLive2D_RelianceTick.o"
+    },
+    {
+      "name": "ProcLive2D_RelianceVoiceWait",
+      "target_path": "build/tu-targets/ProcLive2D_RelianceVoiceWait.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcLive2D_RelianceVoiceWait.o"
     },
     {
       "name": "ProcLive2D_VoiceWait",
@@ -10510,6 +10564,24 @@
         "complete": false
       },
       "base_path": "build/tu-base/ProcLive2D_WaitReliance.o"
+    },
+    {
+      "name": "ProcLive2D_WhiteIn",
+      "target_path": "build/tu-targets/ProcLive2D_WhiteIn.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcLive2D_WhiteIn.o"
+    },
+    {
+      "name": "ProcLive2D_ZoomTick",
+      "target_path": "build/tu-targets/ProcLive2D_ZoomTick.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/ProcLive2D_ZoomTick.o"
     },
     {
       "name": "ProcMagicCardShop_InitLeaveMenuSeq",

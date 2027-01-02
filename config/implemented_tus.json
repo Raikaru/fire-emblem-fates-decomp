@@ -81936,6 +81936,194 @@
         }
       ],
       "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "ProcLive2D_FinishWait",
+      "slug": "ProcLive2D_FinishWait",
+      "state": "implemented",
+      "source": "src/ProcLive2D_FinishWait.cpp",
+      "headers": [
+        "include/ProcLive2D.h",
+        "include/Live2DModelManager.h",
+        "include/GameConfigData.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00182B6C",
+          "source_name": "ProcLive2D::FinishWait",
+          "reference_label": "fn_00182B6C",
+          "cxx_symbol": "_ZN10ProcLive2D10FinishWaitEv",
+          "retail_name": "ProcLive2D::FinishWait(void)",
+          "address": "0x00182B6C",
+          "size": 136,
+          "reference_assembly": "asm/retail/fn_00182B6C.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "ProcLive2D_RelianceTick",
+      "slug": "ProcLive2D_RelianceTick",
+      "state": "implemented",
+      "source": "src/ProcLive2D_RelianceTick.cpp",
+      "headers": [
+        "include/ProcLive2D.h",
+        "include/Live2DModelManager.h",
+        "include/GameConfigData.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001830C0",
+          "source_name": "ProcLive2D::RelianceTick",
+          "reference_label": "fn_001830C0",
+          "cxx_symbol": "_ZN10ProcLive2D12RelianceTickEv",
+          "retail_name": "ProcLive2D::RelianceTick(void)",
+          "address": "0x001830C0",
+          "size": 68,
+          "reference_assembly": "asm/retail/fn_001830C0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "ProcLive2D_RelianceVoiceWait",
+      "slug": "ProcLive2D_RelianceVoiceWait",
+      "state": "implemented",
+      "source": "src/ProcLive2D_RelianceVoiceWait.cpp",
+      "headers": [
+        "include/ProcLive2D.h",
+        "include/Live2DModelManager.h",
+        "include/GameConfigData.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00183FC0",
+          "source_name": "ProcLive2D::RelianceVoiceWait",
+          "reference_label": "fn_00183FC0",
+          "cxx_symbol": "_ZN10ProcLive2D17RelianceVoiceWaitEv",
+          "retail_name": "ProcLive2D::RelianceVoiceWait(void)",
+          "address": "0x00183FC0",
+          "size": 76,
+          "reference_assembly": "asm/retail/fn_00183FC0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "ProcLive2D_AfterFinishVoiceTick",
+      "slug": "ProcLive2D_AfterFinishVoiceTick",
+      "state": "implemented",
+      "source": "src/ProcLive2D_AfterFinishVoiceTick.cpp",
+      "headers": [
+        "include/ProcLive2D.h",
+        "include/Live2DModelManager.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_001844D8",
+          "source_name": "ProcLive2D::AfterFinishVoiceTick",
+          "reference_label": "fn_001844D8",
+          "cxx_symbol": "_ZN10ProcLive2D20AfterFinishVoiceTickEv",
+          "retail_name": "ProcLive2D::AfterFinishVoiceTick(void)",
+          "address": "0x001844D8",
+          "size": 76,
+          "reference_assembly": "asm/retail/fn_001844D8.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "ProcLive2D_AfterFinishVoiceBegin",
+      "slug": "ProcLive2D_AfterFinishVoiceBegin",
+      "state": "implemented",
+      "source": "src/ProcLive2D_AfterFinishVoiceBegin.cpp",
+      "headers": [
+        "include/ProcLive2D.h",
+        "include/Live2DModelManager.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00184548",
+          "source_name": "ProcLive2D::AfterFinishVoiceBegin",
+          "reference_label": "fn_00184548",
+          "cxx_symbol": "_ZN10ProcLive2D21AfterFinishVoiceBeginEv",
+          "retail_name": "ProcLive2D::AfterFinishVoiceBegin(void)",
+          "address": "0x00184548",
+          "size": 60,
+          "reference_assembly": "asm/retail/fn_00184548.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "ProcLive2D_PrepareMotion_FinishFirstParam",
+      "slug": "ProcLive2D_PrepareMotion_FinishFirstParam",
+      "state": "implemented",
+      "source": "src/ProcLive2D_PrepareMotion_FinishFirstParam.cpp",
+      "headers": [
+        "include/ProcLive2D.h",
+        "include/Live2DModelManager.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00184BCC",
+          "source_name": "ProcLive2D::PrepareMotion_FinishFirstParam",
+          "reference_label": "fn_00184BCC",
+          "cxx_symbol": "_ZN10ProcLive2D30PrepareMotion_FinishFirstParamEv",
+          "retail_name": "ProcLive2D::PrepareMotion_FinishFirstParam(void)",
+          "address": "0x00184BCC",
+          "size": 112,
+          "reference_assembly": "asm/retail/fn_00184BCC.s"
+        }
+      ],
+      "flags": "-O3 -Ospace --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "ProcLive2D_WhiteIn",
+      "slug": "ProcLive2D_WhiteIn",
+      "state": "implemented",
+      "source": "src/ProcLive2D_WhiteIn.cpp",
+      "headers": [
+        "include/ProcLive2D.h",
+        "include/Live2DModelManager.h",
+        "include/Fade.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00186938",
+          "source_name": "ProcLive2D::WhiteIn",
+          "reference_label": "fn_00186938",
+          "cxx_symbol": "_ZN10ProcLive2D7WhiteInEv",
+          "retail_name": "ProcLive2D::WhiteIn(void)",
+          "address": "0x00186938",
+          "size": 48,
+          "reference_assembly": "asm/retail/fn_00186938.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "ProcLive2D_ZoomTick",
+      "slug": "ProcLive2D_ZoomTick",
+      "state": "implemented",
+      "source": "src/ProcLive2D_ZoomTick.cpp",
+      "headers": [
+        "include/ProcLive2D.h",
+        "include/Live2DModelManager.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_00186B60",
+          "source_name": "ProcLive2D::ZoomTick",
+          "reference_label": "fn_00186B60",
+          "cxx_symbol": "_ZN10ProcLive2D8ZoomTickEv",
+          "retail_name": "ProcLive2D::ZoomTick(void)",
+          "address": "0x00186B60",
+          "size": 76,
+          "reference_assembly": "asm/retail/fn_00186B60.s"
+        }
+      ],
+      "flags": "-O3 -Otime --cpp --arm --cpu MPCore -I include"
     }
   ]
 }
