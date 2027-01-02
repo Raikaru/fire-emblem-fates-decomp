@@ -12,4 +12,13 @@ struct GameConfigData {
     int IsSpeedFast(void) const __attribute__((noinline, used));
 };
 
+// Runtime configuration block accessed by speed/skip helpers.
+struct GameConfigRuntimeState {
+    unsigned char pad00[0xC];
+    unsigned int speedFlags; // 0x0C
+    unsigned char pad10[4];
+    unsigned int skipFlags;  // 0x14
+};
+extern "C" GameConfigRuntimeState *g_game_config;
+
 #endif
