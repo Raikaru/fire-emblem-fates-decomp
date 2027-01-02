@@ -10,7 +10,11 @@ extern unsigned char g_BattleState[];
 extern unsigned char g_BattleControllerHandle[];
 extern void *GetBattleController(void *) __attribute__((noinline));
 
+struct ProcInst;
+namespace map { struct BattleCalculator; }
+
 struct BattleController {
+    static void Create(ProcInst *, map::BattleCalculator *);
     static int IsBlurring(void) __attribute__((noinline));
     static int IsRunning(void) __attribute__((noinline));
 

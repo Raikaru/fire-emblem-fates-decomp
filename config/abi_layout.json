@@ -943,6 +943,213 @@
           }
         }
       ]
+    },
+    {
+      "name": "map::ProcSequenceBattleCommon",
+      "known_size": "0x24C",
+      "fields": [
+        {
+          "name": "flags",
+          "offset": "0x030",
+          "type": "unsigned int",
+          "evidence": {
+            "function": "0x00372668",
+            "instruction": "ldr r1,[r0,#48] and set skip-input bit"
+          }
+        },
+        {
+          "name": "effects",
+          "offset": "0x034",
+          "type": "BattleEffectList<GameEffect,64>",
+          "evidence": {
+            "function": "0x00372820",
+            "instruction": "vec ctor at 00372854 takes this+0x40, element size 4, count 64; metadata stores at this+0x34"
+          }
+        },
+        {
+          "name": "procEffects",
+          "offset": "0x140",
+          "type": "BattleEffectList<BattleEffectProc*,64>",
+          "evidence": {
+            "function": "0x00372820",
+            "instruction": "stores capacity/count/storage pointer at this+0x140, +0x144, +0x148 and storage starts +0x14C"
+          }
+        }
+      ]
+    },
+    {
+      "name": "map::SequenceBattle::ProcSequence",
+      "known_size": null,
+      "fields": [
+        {
+          "name": "unk24C",
+          "offset": "0x24C",
+          "type": "unsigned int",
+          "evidence": {
+            "function": "0x0035D2E8",
+            "instruction": "zero store at 0035D308 after base construction"
+          }
+        },
+        {
+          "name": "calculator",
+          "offset": "0x250",
+          "type": "BattleCalculator*",
+          "evidence": {
+            "function": "0x003596D0",
+            "instruction": "ldr r1,[r0,#592] before BattleController::Create"
+          }
+        },
+        {
+          "name": "eventData",
+          "offset": "0x25C",
+          "type": "const EventData*",
+          "evidence": {
+            "function": "0x0035D0D8",
+            "instruction": "ldr r0,[r0,#604] conditional event push"
+          }
+        },
+        {
+          "name": "pushedEvent",
+          "offset": "0x264",
+          "type": "ProcInst*",
+          "evidence": {
+            "function": "0x0035D0D8",
+            "instruction": "str r0,[r4,#612] from event::PushInstance"
+          }
+        },
+        {
+          "name": "savedUnit",
+          "offset": "0x268",
+          "type": "Unit*",
+          "evidence": {
+            "function": "0x0035D0D8",
+            "instruction": "str r0,[r4,#616] from event::GetUnit"
+          }
+        },
+        {
+          "name": "savedUnit2",
+          "offset": "0x26C",
+          "type": "Unit*",
+          "evidence": {
+            "function": "0x0035D0D8",
+            "instruction": "str r0,[r4,#620] from event::GetUnit2"
+          }
+        },
+        {
+          "name": "rodUnit",
+          "offset": "0x270",
+          "type": "Unit*",
+          "evidence": {
+            "function": "0x00357E8C",
+            "instruction": "ldr r0,[r4,#624] then Unit::actor +0xB8"
+          }
+        },
+        {
+          "name": "hpWindows",
+          "offset": "0x284",
+          "type": "HpWindow*[2]",
+          "evidence": {
+            "function": "0x003584E0",
+            "instruction": "ldr r0,[r5,#644] with 2-element stride-4 loop"
+          }
+        },
+        {
+          "name": "wait",
+          "offset": "0x298",
+          "type": "int",
+          "evidence": {
+            "function": "0x00354DE8",
+            "instruction": "sub and str r0,[r4,#664] frame count"
+          }
+        }
+      ]
+    },
+    {
+      "name": "map::Actor",
+      "known_size": "0x40",
+      "fields": [
+        {
+          "name": "unit",
+          "offset": "0x034",
+          "type": "Unit*",
+          "evidence": {
+            "function": "0x0038ECD0",
+            "instruction": "constructor calls UnitActor at 0038ECD8, then str r5,[r4,#52]"
+          }
+        },
+        {
+          "name": "unk38",
+          "offset": "0x038",
+          "type": "void*",
+          "evidence": {
+            "function": "0x0038ECD0",
+            "instruction": "str r1,[r4,#56] zero"
+          }
+        },
+        {
+          "name": "unk3C",
+          "offset": "0x03C",
+          "type": "unsigned char",
+          "evidence": {
+            "function": "0x0038ECD0",
+            "instruction": "strb r1,[r4,#60] zero"
+          }
+        }
+      ]
+    },
+    {
+      "name": "map::Binder",
+      "known_size": null,
+      "fields": [
+        {
+          "name": "actionCount",
+          "offset": "0x004",
+          "type": "unsigned int",
+          "evidence": {
+            "function": "0x00354DA8",
+            "instruction": "ldr r0,[r0,#4] after map::Binder::Get"
+          }
+        }
+      ]
+    },
+    {
+      "name": "map::Cursor",
+      "known_size": null,
+      "fields": [
+        {
+          "name": "flags",
+          "offset": "0x044",
+          "type": "unsigned int",
+          "evidence": {
+            "function": "0x0035CAC4",
+            "instruction": "ldr r1,[r0,#68], clear bit 2, store"
+          }
+        }
+      ]
+    },
+    {
+      "name": "GameConfigRuntimeState",
+      "known_size": null,
+      "fields": [
+        {
+          "name": "speedFlags",
+          "offset": "0x00C",
+          "type": "unsigned int",
+          "evidence": {
+            "function": "0x00354DE8",
+            "instruction": "ldr r1,[r0,#12] test bit 1 for frame-step doubling"
+          }
+        },
+        {
+          "name": "skipFlags",
+          "offset": "0x014",
+          "type": "unsigned int",
+          "evidence": {
+            "function": "0x0050AA4C",
+            "instruction": "runtime pointer +0x14, test 0x0a"
+          }
+        }
+      ]
     }
   ]
 }

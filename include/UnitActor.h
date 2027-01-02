@@ -29,6 +29,7 @@ struct UnitActor {
         Color8(const Color8&);
     };
 
+    bool IsMotionFinished(void) const;
     void ActionBind(void);
     void TransMotion(UnitAnim::Type, int);
     void ActionUnbind(void);

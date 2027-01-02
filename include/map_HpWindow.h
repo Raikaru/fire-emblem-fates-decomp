@@ -2,14 +2,17 @@
 #define FATES_MAP_HP_WINDOW_H
 
 #include "Unit.h"
+#include "ProcInst.h"
 
 namespace map {
-struct HpWindow {
+struct HpWindow : ProcInst {
     void ShowDualGuardGauge(void);
 
-    unsigned char pad[0xad];  // 0x00 - 0xAC
+    unsigned char pad30[0xad - 0x30];
     unsigned char dualGuardGauge; // 0xAD
 
+    void Open(void);
+    void Close(void);
     void WindowOpen(void);
     void WindowClose(void);
 };

@@ -29,6 +29,10 @@ struct GameEffect {
     GameHandle handle; // 0x00; setters return a copy of this handle
 
     GameEffect(void);
+    static GameEffect FindByHandle(const GameHandle &);
+    void Delete(void);
+    GameEffect SetEternal(bool);
+    bool IsSeparated(void) const;
     GameEffect SetLayerId(int);
     GameEffect SetPriority(int);
     GameEffect SetTimeCh(int);

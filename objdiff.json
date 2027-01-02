@@ -23679,6 +23679,15 @@
       "base_path": "build/tu-base/map_ProcMoveSmoke_Stop.o"
     },
     {
+      "name": "map/ProcSequenceBattleCommon_ClearEffect",
+      "target_path": "build/tu-targets/map_ProcSequenceBattleCommon_ClearEffect.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/map_ProcSequenceBattleCommon_ClearEffect.o"
+    },
+    {
       "name": "map/ProcSequenceBattleCommon_ClearSkip",
       "target_path": "build/tu-targets/map_ProcSequenceBattleCommon_ClearSkip.o",
       "metadata": {
@@ -23686,6 +23695,33 @@
         "complete": false
       },
       "base_path": "build/tu-base/map_ProcSequenceBattleCommon_ClearSkip.o"
+    },
+    {
+      "name": "map/ProcSequenceBattleCommon_Constructor",
+      "target_path": "build/tu-targets/map_ProcSequenceBattleCommon_Constructor.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/map_ProcSequenceBattleCommon_Constructor.o"
+    },
+    {
+      "name": "map/ProcSequenceBattleCommon_EffectBeginWait",
+      "target_path": "build/tu-targets/map_ProcSequenceBattleCommon_EffectBeginWait.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/map_ProcSequenceBattleCommon_EffectBeginWait.o"
+    },
+    {
+      "name": "map/ProcSequenceBattleCommon_EffectEndWait",
+      "target_path": "build/tu-targets/map_ProcSequenceBattleCommon_EffectEndWait.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/map_ProcSequenceBattleCommon_EffectEndWait.o"
     },
     {
       "name": "map/ProcSequenceBattleCommon_IsShow",
@@ -23704,6 +23740,15 @@
         "complete": false
       },
       "base_path": "build/tu-base/map_ProcSequenceBattleCommon_IsSkip.o"
+    },
+    {
+      "name": "map/ProcSequenceBattleCommon_Persistent",
+      "target_path": "build/tu-targets/map_ProcSequenceBattleCommon_Persistent.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/map_ProcSequenceBattleCommon_Persistent.o"
     },
     {
       "name": "map/ProcSequenceBattleCommon_SkipInputDisable",
@@ -23893,6 +23938,177 @@
         "complete": false
       },
       "base_path": "build/tu-base/map_Sender_Get.o"
+    },
+    {
+      "name": "map/SequenceBattle_ProcSequence_ActionWait",
+      "target_path": "build/tu-targets/map_SequenceBattle_ProcSequence_ActionWait.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/map_SequenceBattle_ProcSequence_ActionWait.o"
+    },
+    {
+      "name": "map/SequenceBattle_ProcSequence_AfterDetailBattle",
+      "target_path": "build/tu-targets/map_SequenceBattle_ProcSequence_AfterDetailBattle.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/map_SequenceBattle_ProcSequence_AfterDetailBattle.o"
+    },
+    {
+      "name": "map/SequenceBattle_ProcSequence_BeforeDetailBattle",
+      "target_path": "build/tu-targets/map_SequenceBattle_ProcSequence_BeforeDetailBattle.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/map_SequenceBattle_ProcSequence_BeforeDetailBattle.o"
+    },
+    {
+      "name": "map/SequenceBattle_ProcSequence_CheerAfterBattleDf",
+      "target_path": "build/tu-targets/map_SequenceBattle_ProcSequence_CheerAfterBattleDf.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/map_SequenceBattle_ProcSequence_CheerAfterBattleDf.o"
+    },
+    {
+      "name": "map/SequenceBattle_ProcSequence_CheerAfterBattleDualDf",
+      "target_path": "build/tu-targets/map_SequenceBattle_ProcSequence_CheerAfterBattleDualDf.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/map_SequenceBattle_ProcSequence_CheerAfterBattleDualDf.o"
+    },
+    {
+      "name": "map/SequenceBattle_ProcSequence_CheerAfterBattleDualOf",
+      "target_path": "build/tu-targets/map_SequenceBattle_ProcSequence_CheerAfterBattleDualOf.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/map_SequenceBattle_ProcSequence_CheerAfterBattleDualOf.o"
+    },
+    {
+      "name": "map/SequenceBattle_ProcSequence_CheerAfterBattleOf",
+      "target_path": "build/tu-targets/map_SequenceBattle_ProcSequence_CheerAfterBattleOf.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/map_SequenceBattle_ProcSequence_CheerAfterBattleOf.o"
+    },
+    {
+      "name": "map/SequenceBattle_ProcSequence_CommonWait",
+      "target_path": "build/tu-targets/map_SequenceBattle_ProcSequence_CommonWait.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/map_SequenceBattle_ProcSequence_CommonWait.o"
+    },
+    {
+      "name": "map/SequenceBattle_ProcSequence_CreateDetailBattle",
+      "target_path": "build/tu-targets/map_SequenceBattle_ProcSequence_CreateDetailBattle.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/map_SequenceBattle_ProcSequence_CreateDetailBattle.o"
+    },
+    {
+      "name": "map/SequenceBattle_ProcSequence_CursorEnd",
+      "target_path": "build/tu-targets/map_SequenceBattle_ProcSequence_CursorEnd.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/map_SequenceBattle_ProcSequence_CursorEnd.o"
+    },
+    {
+      "name": "map/SequenceBattle_ProcSequence_EnhanceAfterBattle",
+      "target_path": "build/tu-targets/map_SequenceBattle_ProcSequence_EnhanceAfterBattle.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/map_SequenceBattle_ProcSequence_EnhanceAfterBattle.o"
+    },
+    {
+      "name": "map/SequenceBattle_ProcSequence_EnhanceAfterBattleCalculateEffect",
+      "target_path": "build/tu-targets/map_SequenceBattle_ProcSequence_EnhanceAfterBattleCalculateEffect.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/map_SequenceBattle_ProcSequence_EnhanceAfterBattleCalculateEffect.o"
+    },
+    {
+      "name": "map/SequenceBattle_ProcSequence_GaleReflect",
+      "target_path": "build/tu-targets/map_SequenceBattle_ProcSequence_GaleReflect.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/map_SequenceBattle_ProcSequence_GaleReflect.o"
+    },
+    {
+      "name": "map/SequenceBattle_ProcSequence_HpWindowClose",
+      "target_path": "build/tu-targets/map_SequenceBattle_ProcSequence_HpWindowClose.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/map_SequenceBattle_ProcSequence_HpWindowClose.o"
+    },
+    {
+      "name": "map/SequenceBattle_ProcSequence_HpWindowDelete",
+      "target_path": "build/tu-targets/map_SequenceBattle_ProcSequence_HpWindowDelete.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/map_SequenceBattle_ProcSequence_HpWindowDelete.o"
+    },
+    {
+      "name": "map/SequenceBattle_ProcSequence_HpWindowOpen",
+      "target_path": "build/tu-targets/map_SequenceBattle_ProcSequence_HpWindowOpen.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/map_SequenceBattle_ProcSequence_HpWindowOpen.o"
+    },
+    {
+      "name": "map/SequenceBattle_ProcSequence_PopEvent",
+      "target_path": "build/tu-targets/map_SequenceBattle_ProcSequence_PopEvent.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/map_SequenceBattle_ProcSequence_PopEvent.o"
+    },
+    {
+      "name": "map/SequenceBattle_ProcSequence_PushEvent",
+      "target_path": "build/tu-targets/map_SequenceBattle_ProcSequence_PushEvent.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/map_SequenceBattle_ProcSequence_PushEvent.o"
+    },
+    {
+      "name": "map/SequenceBattle_ProcSequence_RodMotionWait",
+      "target_path": "build/tu-targets/map_SequenceBattle_ProcSequence_RodMotionWait.o",
+      "metadata": {
+        "auto_generated": false,
+        "complete": false
+      },
+      "base_path": "build/tu-base/map_SequenceBattle_ProcSequence_RodMotionWait.o"
     },
     {
       "name": "map/SequenceHelper_ProcHpEffect_ClearSkipStatus",

@@ -3,6 +3,6 @@
 namespace map {
 __attribute__((used))
 int ActorSortCompare(Actor *a, Actor *b, void *) {
-    return a->pos.z > b->pos.z ? 1 : 0;
+    return a->objectPos.z > b->objectPos.z ? 1 : 0;
 }
 }
