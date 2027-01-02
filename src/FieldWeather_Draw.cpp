@@ -3,8 +3,7 @@
 
 // Retail symbol: FieldWeather::Draw(void)
 void FieldWeather::Draw(void) {
-    FieldWeatherImpl *weather =
-        *reinterpret_cast<FieldWeatherImpl **>(g_FieldWeatherState);
+    FieldWeatherImpl *weather = g_FieldWeatherState;
     if (weather)
         weather->Draw();
 }

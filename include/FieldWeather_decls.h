@@ -7,13 +7,21 @@ namespace WeatherConst {
 enum Type { Type0 = 0 };
 }
 
+// Known prefix only: offsets from FieldWeather::SetType (0x001B1E9C),
+// GetWind (0x001B1E7C), and SetWind (0x001B1EC4). Free dispatches through
+// the vtable at 0x00. The complete object size is not known.
 struct FieldWeatherImpl {
+    unsigned char type;      // 0x04
+    unsigned char unk05[3];  // 0x05
+    nn::math::VEC3 wind;      // 0x08
+
     void Draw(void);
     void Update(float);
     virtual ~FieldWeatherImpl(void);
 };
 
-extern unsigned char g_FieldWeatherState[];
+// All six accessors load the pointer at the same retail global address.
+extern FieldWeatherImpl *g_FieldWeatherState;
 extern nn::math::VEC3 g_DefaultWind;
 
 struct FieldWeather {
