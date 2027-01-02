@@ -13,6 +13,8 @@ struct SimpleStandTalkWindow {
     unsigned char value798;
     unsigned char padding2[3];
     unsigned int value79c;
+    void Draw(void);
+    void SetMessage(const wchar_t*);
     void SetVisible(bool visible) __attribute__((noinline,used));
     void Draw(void);
     void SetMessage(const wchar_t *);

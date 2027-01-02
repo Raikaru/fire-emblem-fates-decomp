@@ -15,6 +15,8 @@ enum VillagerType {
 };
 
 namespace cut {
+bool InOthersCastle(void);
+void DrawLowerHelp(const wchar_t*);
 
 struct HelpItem;
 

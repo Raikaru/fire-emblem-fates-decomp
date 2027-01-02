@@ -5,6 +5,7 @@ namespace prim {
 namespace Target {
 enum Type { TYPE_0 = 0 };
 }
+void SetTarget(Target::Type);
 }
 
 // Dims the picture behind a menu.
