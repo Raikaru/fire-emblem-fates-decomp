@@ -44,6 +44,11 @@ struct TalkWindow {
 
     void SetNamePlateText(const wchar_t *) __attribute__((noinline,used));
     void ResetSystem();
+    void Reset(void);
+    void FadeOutFace(ProcTalkManager*);
+    void SetVisibleForCastle(ProcTalkManager*,bool);
+    void SetActive(bool,ProcTalkManager*);
+    void StartClose(ProcTalkManager*);
     void FadeOutFaceInSkip(ProcTalkManager *);
     void ResetStrings();
     void NextString();
