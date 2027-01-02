@@ -51818,7 +51818,7 @@
       "state": "implemented",
       "source": "src/GameFont_GetMaxHeight.cpp",
       "headers": [
-        "include/GameFont.h"
+        "include/gamefont.h"
       ],
       "functions": [
         {
@@ -76742,7 +76742,7 @@
       "source": "src/ConfigItem_GetValuePositionOffset.cpp",
       "headers": [
         "include/Mess.h",
-        "include/GameFont.h"
+        "include/gamefont.h"
       ],
       "functions": [
         {

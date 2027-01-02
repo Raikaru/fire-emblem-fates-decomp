@@ -266,6 +266,15 @@ def layout_problems(
                 f"it to {UNREGISTERED}"
             )
 
+    # Windows does not tell such names apart, so one file would replace the other.
+    spelled: dict[str, str] = {}
+    for folder in ("include", "src"):
+        for path in sorted((root / folder).rglob("*")):
+            name = path.relative_to(root).as_posix()
+            other = spelled.setdefault(name.lower(), name)
+            if other != name:
+                problems.append(f"{name}: differs from {other} only in upper and lower case")
+
     state = current_state(root)
     known_headers = set(baseline.get("process_named_headers", []))
     headers = set(state["process_named_headers"])

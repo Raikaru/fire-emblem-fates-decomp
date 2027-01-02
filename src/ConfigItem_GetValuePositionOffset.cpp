@@ -1,7 +1,7 @@
 #pragma Otime
 #include "Mess.h"
 
-#include "GameFont.h"
+#include "gamefont.h"
 namespace {
 struct ConfigItem { int GetValuePositionOffset(); };
 
