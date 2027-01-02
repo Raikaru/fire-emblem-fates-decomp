@@ -43,9 +43,14 @@ struct Session {
     Session(void) __attribute__((noinline,used));
 };
 
+struct ResultError;
+struct TitleInfo;
+struct ContentInfo;
 struct DataTitle {
     long long value;
     DataTitle(void) __attribute__((noinline,used));
+    ResultError Initialize(const TitleInfo &) const;
+    ResultError FindContentInfos(ContentInfo *, const unsigned short *, unsigned int) const;
 };
 }
 }

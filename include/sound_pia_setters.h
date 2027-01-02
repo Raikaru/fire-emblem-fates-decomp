@@ -39,6 +39,7 @@ struct ProcSessionBase {
     unsigned char monitorSd;
     void EnableMonitorSd(void);
     void DisableMonitorSd(void);
+    void SafeJump(int);
 };
 }
 }

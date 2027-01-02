@@ -77424,6 +77424,121 @@
         }
       ],
       "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "files/SpotSelectSequence",
+      "slug": "files_SpotSelectSequence",
+      "state": "implemented",
+      "source": "src/files/SpotSelectSequence.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/ContentsMenu.h",
+        "include/Fade.h",
+        "include/Proc.h",
+        "include/ProcInst.h",
+        "include/castle_ProcMoveSpot.h",
+        "include/GameHandle.h",
+        "include/Singleton.h",
+        "include/std_nothrow.h",
+        "include/GameSoundArchive.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_0045C69C",
+          "source_name": "castle::SpotSelectSequence::AroundBind(ProcInst*,const spot::Data*)",
+          "reference_label": "castle_SpotSelectSequence_AroundBind",
+          "cxx_symbol": "_ZN6castle18SpotSelectSequence10AroundBindEP8ProcInstPKN4spot4DataE",
+          "retail_name": "castle::SpotSelectSequence::AroundBind(ProcInst*,const spot::Data*)",
+          "address": "0x0045C69C",
+          "size": 328,
+          "reference_assembly": "asm/retail/fn_0045C69C.s"
+        },
+        {
+          "label": "fn_0045CBE4",
+          "source_name": "castle::SpotSelectSequence::DecideSpot(const spot::Data*)",
+          "reference_label": "castle_SpotSelectSequence_DecideSpot",
+          "cxx_symbol": "_ZN6castle18SpotSelectSequence10DecideSpotEPKN4spot4DataE",
+          "retail_name": "castle::SpotSelectSequence::DecideSpot(const spot::Data*)",
+          "address": "0x0045CBE4",
+          "size": 20,
+          "reference_assembly": "asm/retail/fn_0045CBE4.s"
+        },
+        {
+          "label": "fn_0045CFA0",
+          "source_name": "castle::SpotSelectSequence::SelectDLC(void)",
+          "reference_label": "castle_SpotSelectSequence_SelectDLC",
+          "cxx_symbol": "_ZN6castle18SpotSelectSequence9SelectDLCEv",
+          "retail_name": "castle::SpotSelectSequence::SelectDLC(void)",
+          "address": "0x0045CFA0",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_0045CFA0.s"
+        },
+        {
+          "label": "fn_004803F8",
+          "source_name": "castle::anonymous_namespace::ProcDecide::Create(ProcInst*)",
+          "reference_label": "castle_anonymous_namespace_ProcDecide_Create",
+          "cxx_symbol": "_ZN6castle46_GLOBAL__N__22_SpotSelectSequence_cpp_0000000010ProcDecide6CreateEP8ProcInst",
+          "retail_name": "castle::anonymous_namespace::ProcDecide::Create(ProcInst*)",
+          "address": "0x004803F8",
+          "size": 320,
+          "reference_assembly": "asm/retail/fn_004803F8.s"
+        },
+        {
+          "label": "fn_004806A0",
+          "source_name": "castle::anonymous_namespace::ProcDecide::~ProcDecide(void)",
+          "reference_label": "castle_anonymous_namespace_ProcDecide_ProcDecide",
+          "cxx_symbol": "_ZN6castle46_GLOBAL__N__22_SpotSelectSequence_cpp_0000000010ProcDecideD0Ev",
+          "retail_name": "castle::anonymous_namespace::ProcDecide::~ProcDecide(void)",
+          "address": "0x004806A0",
+          "size": 32,
+          "reference_assembly": "asm/retail/fn_004806A0.s"
+        },
+        {
+          "label": "fn_005A1EB0",
+          "source_name": "__sti___22_SpotSelectSequence_cpp",
+          "reference_label": "__sti___22_SpotSelectSequence_cpp",
+          "cxx_symbol": "__sti___22_SpotSelectSequence_cpp",
+          "retail_name": "__sti___22_SpotSelectSequence_cpp",
+          "address": "0x005A1EB0",
+          "size": 1876,
+          "reference_assembly": "asm/retail/fn_005A1EB0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
+    },
+    {
+      "name": "files/LinkEcPurchaseRouteSequence",
+      "slug": "files_LinkEcPurchaseRouteSequence",
+      "state": "implemented",
+      "source": "src/files/LinkEcPurchaseRouteSequence.cpp",
+      "headers": [
+        "include/GameColors.h",
+        "include/BasicMenuPosition.h",
+        "include/Fade.h",
+        "include/ProcInst.h",
+        "include/castle_DataStoreFinalizeSequence.h",
+        "include/tiny_methods_2.h",
+        "include/constructors.h",
+        "include/system_accessors.h",
+        "include/sound_pia_setters.h",
+        "include/ContentsUtil.h",
+        "include/Graphics.h",
+        "include/link_ec_sescmn_EcErrorHandling.h",
+        "include/nn_ec_CTR_EcApplet.h"
+      ],
+      "functions": [
+        {
+          "label": "fn_005B6DE0",
+          "source_name": "__sti___31_LinkEcPurchaseRouteSequence_cpp",
+          "reference_label": "__sti___31_LinkEcPurchaseRouteSequence_cpp",
+          "cxx_symbol": "__sti___31_LinkEcPurchaseRouteSequence_cpp",
+          "retail_name": "__sti___31_LinkEcPurchaseRouteSequence_cpp",
+          "address": "0x005B6DE0",
+          "size": 2096,
+          "reference_assembly": "asm/retail/fn_005B6DE0.s"
+        }
+      ],
+      "flags": "-O3 -Otime --split_sections --cpp --arm --cpu MPCore -I include"
     }
   ]
 }

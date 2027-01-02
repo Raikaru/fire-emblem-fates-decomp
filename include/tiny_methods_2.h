@@ -21,7 +21,9 @@ namespace CTR {
 struct ResultError {
     unsigned int result;
     int code;
+    ResultError(void);
     ResultError(unsigned int result, int code) __attribute__((noinline,used));
+    unsigned int GetResult(void) const;
 };
 }
 }

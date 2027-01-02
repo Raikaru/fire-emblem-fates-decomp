@@ -23,6 +23,7 @@ struct ContentSet {
 struct ContentInfo {
     unsigned char padding[0x10];
     unsigned char flags;
+    unsigned char pad09[7];
     bool IsOnDevice(void) const __attribute__((noinline,used));
     bool IsOwned(void) const __attribute__((noinline,used));
 };
