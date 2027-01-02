@@ -18,7 +18,9 @@ struct FieldColor {
     }
 };
 
-struct FieldWorld {
+// Known prefix of the object the static FieldWorld API forwards to.
+// Its complete size is not yet established.
+struct FieldWorldImpl {
     unsigned char pad00[0x8];
     FieldData *data;  // 0x08
     unsigned char pad0C[0x18];
@@ -32,6 +34,18 @@ struct FieldWorld {
     unsigned char pad58[0x4044];
     unsigned char keepTime;  // 0x409C
 
+    void ChangeLoad(void);
+    void Free(void);
+    void Tick(void);
+    void Resume(void);
+    void UpdateAll(void);
+};
+
+struct FieldWorld {
+    static void ChangeLoad(void);
+    static void Free(void);
+    static void Resume(void);
+    static void UpdateAll(void);
     static void SetCallback(FieldCallback*);
     static void SetKeepTime(bool);
     static void Finalize(void);
@@ -47,6 +61,6 @@ struct FieldWorld {
     static bool IsLoaded(const char *);
 };
 
-extern FieldWorld* g_FieldWorld;
+extern FieldWorldImpl* g_FieldWorld;
 
 #endif
